@@ -4,19 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "backfill = stagioni passate, update = stagione corrente, export = file CSV"
+        description: "backfill = stagioni passate, update = stagione corrente, export = file CSV, survey = prova rapida"
         type: choice
-        options: [backfill, update, export]
+        options: [backfill, update, export, survey]
         default: backfill
       seasons:
-        description: "Stagioni: 2025-26 oppure 2021-22,2022-23 oppure all"
-        default: "2025-26"
+        description: "Stagioni: all = le ultime 5 passate, oppure 2025-26 o 2021-22,2022-23"
+        default: "all"
       max_games:
         description: "Partite da elaborare in questo giro"
         default: "600"
       chain_left:
         description: "Riavvii automatici dopo questo giro (0 = nessuno)"
-        default: "0"
+        default: "12"
   schedule:
     # ore delle partite NBA (UTC): ogni 30 minuti
     - cron: "*/30 17-23,0-5 * * *"
@@ -28,7 +28,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: diretta-${{ github.event.inputs.mode == 'backfill' && 'backfill' || 'update' }}
+  group: diretta-${{ (github.event.inputs.mode == 'backfill' || github.event.inputs.mode == 'survey') && 'backfill' || 'update' }}
   cancel-in-progress: false
 
 jobs:

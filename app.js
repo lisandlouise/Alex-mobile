@@ -1,81 +1,56 @@
-let db;const $=id=>document.getElementById(id),now=()=>new Date().toISOString();
-function openDB(){return new Promise((ok,no)=>{let r=indexedDB.open("alex_mobile",2);r.onupgradeneeded=()=>{let d=r.result;if(!d.objectStoreNames.contains("games"))d.createObjectStore("games",{keyPath:"id"});if(!d.objectStoreNames.contains("logs"))d.createObjectStore("logs",{keyPath:"id",autoIncrement:true});if(!d.objectStoreNames.contains("players"))d.createObjectStore("players",{keyPath:"id"});if(!d.objectStoreNames.contains("playerStats"))d.createObjectStore("playerStats",{keyPath:"id"});if(!d.objectStoreNames.contains("meta"))d.createObjectStore("meta",{keyPath:"key"});};r.onsuccess=()=>{db=r.result;migrateLegacy().then(ok).catch(no)};r.onerror=()=>no(r.error)})}
-function all(s){return new Promise((ok,no)=>{let r=db.transaction(s).objectStore(s).getAll();r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
-function put(s,v){return new Promise((ok,no)=>{let t=db.transaction(s,"readwrite"),r=t.objectStore(s).put(v);r.onsuccess=()=>ok();r.onerror=()=>no(r.error)})}
-async function log(msg){await put("logs",{time:now(),msg})}
-function go(p){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("on",x.id===p));document.querySelectorAll(".nav button[data-p]").forEach(x=>x.classList.toggle("sel",x.dataset.p===p));if(p==="matches")renderMatches();if(p==="players")renderPlayers();if(p==="settings")renderLogs();home();window.scrollTo(0,0)}
-function setMatchMode(m){$("matchModeTitle").textContent=m==="initial"?"Acquisizione iniziale · 5 stagioni":"Aggiornamento quotidiano · stagione corrente";$("matchModeText").textContent=m==="initial"?"Importa una stagione alla volta dal 2021-22 al 2025-26. Le partite già presenti non vengono duplicate.":"Seleziona 2026-27 (o la stagione attiva) e importa solo i nuovi match conclusi. Gli ID già presenti vengono aggiornati.";$("season").value=m==="initial"?"2021-22":"2026-27"}
-
-async function migrateLegacy(){let meta=await get("meta","legacy_v1_migrated");if(meta)return;let old=await all("games");for(let g of old){if(Object.prototype.hasOwnProperty.call(g,"homeScore"))continue;if(!g.home||!g.away)continue;let score=String(g.score||"").trim(),m=score.match(/^(\d+)\s*[-:]\s*(\d+)$/),converted=m?`${m[2]}-${m[1]}`:score,hs=m?+m[2]:null,as=m?+m[1]:null;let id=`${g.date}_${slug(g.home)}_${slug(g.away)}`;await put("games",{id,date:g.date,season:seasonForDate(g.date),home:g.home,away:g.away,oddsHome:null,oddsAway:null,legacyOddsSelection1:g.o1??null,legacyOddsSelection2:g.o2??null,totalLine:g.line??null,overOdds:g.over??null,underOdds:g.under??null,score:converted,homeScore:hs,awayScore:as,winner:hs===null?"":hs>as?"H":hs<as?"A":"T",total:hs===null?g.total:hs+as,bookmaker:"Bet365",source:"Legacy ALEX v1",closingStatus:"DA_VERIFICARE",legacyImported:true,created:g.created||now(),updated:now()});if(g.id!==id){let t=db.transaction("games","readwrite");t.objectStore("games").delete(g.id);await new Promise((ok,no)=>{t.oncomplete=ok;t.onerror=()=>no(t.error)})}}await put("meta",{key:"legacy_v1_migrated",value:true});}
-function slug(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
-function csvParse(text){let rows=[],row=[],v="",q=false;for(let i=0;i<text.length;i++){let c=text[i];if(q){if(c==='"'&&text[i+1]==='"'){v+='"';i++}else if(c==='"')q=false;else v+=c}else if(c==='"')q=true;else if(c===','){row.push(v);v=""}else if(c==='\n'){row.push(v);rows.push(row);row=[];v=""}else if(c!=='\r')v+=c}if(v.length||row.length){row.push(v);rows.push(row)}return rows}
-function headerMap(h){return h.map(x=>String(x).trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""))}
-function field(row,h,names){for(let n of names){let i=h.indexOf(n);if(i>=0)return row[i]??""}return ""}
-function seasonForDate(d){let y=Number(String(d).slice(0,4)),m=Number(String(d).slice(5,7));return m>=10?`${y}-${String(y+1).slice(-2)}`:`${y-1}-${String(y).slice(-2)}`}
-function normalizeMatch(x,season){let date=String(x.date||x.data||"").slice(0,10),home=String(x.home||x.home_team||x.casa||"").trim(),away=String(x.away||x.away_team||x.trasferta||"").trim();if(!date||!home||!away)throw Error("Ogni riga deve avere data, casa e trasferta.");let score=String(x.score||x.result||x.risultato||"").trim(),m=score.match(/^(\d+)\s*[-:]\s*(\d+)$/),hs=m?+m[1]:null,as=m?+m[2]:null;let id=x.id||`${date}_${slug(home)}_${slug(away)}`;return{id,date,season:x.season||season||seasonForDate(date),home,away,oddsHome:numOrNull(x.oddsHome??x.o1??x["1"]),oddsAway:numOrNull(x.oddsAway??x.o2??x["2"]),totalLine:numOrNull(x.totalLine??x.line??x.linea),overOdds:numOrNull(x.overOdds??x.over),underOdds:numOrNull(x.underOdds??x.under),score:score,homeScore:hs,awayScore:as,winner:hs===null?"":hs>as?"H":hs<as?"A":"T",total:hs===null?null:hs+as,bookmaker:"Bet365",source:"Diretta.it",closingStatus:x.closingStatus||"DA_VERIFICARE",sourceUrl:x.sourceUrl||x.url||"",updated:now()}}
-function numOrNull(v){if(v===null||v===undefined||String(v).trim()==="")return null;let n=Number(String(v).replace(",","."));return Number.isFinite(n)?n:null}
-async function importMatches(){let f=$("matchFile").files[0];if(!f){$("matchStatus").textContent="Seleziona prima un CSV.";return}try{let rows=csvParse(await f.text());if(rows.length<2)throw Error("CSV vuoto.");let h=headerMap(rows[0]);let season=$("season").value,added=0,updated=0,skipped=0;for(let r of rows.slice(1)){if(!r.some(Boolean))continue;let x={date:field(r,h,["data","date"]),home:field(r,h,["casa","squadra casa","home","home_team"]),away:field(r,h,["trasferta","squadra trasferta","away","away_team"]),o1:field(r,h,["1","quota casa","odds home"]),o2:field(r,h,["2","quota trasferta","odds away"]),line:field(r,h,["linea","line","total line"]),over:field(r,h,["over"]),under:field(r,h,["under"]),score:field(r,h,["risultato","score","final score"]),url:field(r,h,["url","source url"])};try{let g=normalizeMatch(x,season),old=await new Promise(ok=>{let q=db.transaction("games").objectStore("games").get(g.id);q.onsuccess=()=>ok(q.result)});if(old){g.created=old.created||g.updated;await put("games",{...old,...g});updated++}else{g.created=g.updated;await put("games",g);added++}}catch(e){skipped++}}await log(`Collector Match ${season}: ${added} nuove, ${updated} aggiornate, ${skipped} saltate`);$("matchStatus").textContent=`Completato: ${added} nuove · ${updated} aggiornate · ${skipped} saltate. Le quote importate sono marcate DA_VERIFICARE fino al controllo della fonte.`;await renderMatches();await home()}catch(e){$("matchStatus").textContent="Errore: "+e.message}}
-async function importMatchJson(){let f=$("matchJson").files[0];if(!f){$("matchStatus").textContent="Seleziona un JSON.";return}try{let d=JSON.parse(await f.text()),arr=Array.isArray(d)?d:d.matches;if(!Array.isArray(arr))throw Error("Il JSON deve contenere un array matches.");let a=0,u=0;for(let x of arr){let g=normalizeMatch(x,$("season").value),old=await get("games",g.id);if(old)u++;else a++;await put("games",{...old,...g,created:old?.created||now()})}await log(`Import JSON Match: ${a} nuove, ${u} aggiornate`);$("matchStatus").textContent=`Importati ${a} nuovi match e aggiornati ${u}.`;renderMatches();home()}catch(e){$("matchStatus").textContent="Errore: "+e.message}}
-function get(s,id){return new Promise(ok=>{let r=db.transaction(s).objectStore(s).get(id);r.onsuccess=()=>ok(r.result)})}
-
-function nbaDateKey(d){return `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}`}
-function nbaDateISO(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
-function currentWeekRange(){const t=new Date(),start=new Date(t);start.setHours(12,0,0,0);start.setDate(t.getDate()-((t.getDay()+6)%7));const end=new Date(start);end.setDate(start.getDate()+6);return{start,end}}
-function updateWeekLabel(){const r=currentWeekRange(),fmt=d=>d.toLocaleDateString("it-IT",{day:"2-digit",month:"2-digit",year:"numeric"});const el=$("weekRangeLabel");if(el)el.textContent=`Settimana selezionata: ${fmt(r.start)} – ${fmt(r.end)} (lun–dom)`}
-
-async function collectCurrentWeekNBA(){
- const btn=$("collectWeekButton"),status=$("collectorStatus");if(btn)btn.disabled=true;
- const say=t=>{if(status)status.textContent=t};
- try{
-  updateWeekLabel();say("Leggo l'archivio NBA pubblicato da GitHub Actions…");
-  const url=`./data/nba_week.json?updated=${Date.now()}`;
-  const response=await fetch(url,{cache:"no-store",headers:{"Accept":"application/json"}});
-  if(!response.ok)throw Error(`Archivio remoto non ancora pubblicato (HTTP ${response.status}). Avvia prima il workflow GitHub Actions “ALEX NBA data collector”.`);
-  const payload=await response.json();
-  if(!payload||!Array.isArray(payload.games))throw Error("Il file NBA remoto non contiene l'elenco delle partite.");
-  const range=currentWeekRange(),from=nbaDateISO(range.start),to=nbaDateISO(range.end);
-  const games=payload.games.filter(g=>g.date>=from&&g.date<=to);
-  if(!games.length)throw Error(`Archivio letto, ma non contiene partite tra ${from} e ${to}. Controlla il workflow GitHub Actions.`);
-  let added=0,updated=0,statAdded=0,statUpdated=0;
-  for(const g of games){
-   const old=await get("games",String(g.id));
-   const merged={...old,...g,id:String(g.id),oddsHome:old?.oddsHome??null,oddsAway:old?.oddsAway??null,totalLine:old?.totalLine??null,overOdds:old?.overOdds??null,underOdds:old?.underOdds??null,bookmaker:old?.bookmaker||"Bet365",oddsUrl:old?.oddsUrl||"",oddsSource:old?.oddsSource||"",oddsUpdated:old?.oddsUpdated||null,created:old?.created||now(),updated:now()};
-   await put("games",merged);if(old)updated++;else added++;
-  }
-  for(const st of (payload.playerStats||[]).filter(x=>x.date>=from&&x.date<=to)){
-   const old=await get("playerStats",String(st.id));
-   await put("playerStats",{...old,...st,id:String(st.id),updated:now()});if(old)statUpdated++;else statAdded++;
-  }
-  await log(`Import archivio NBA remoto ${from}–${to}: ${added} nuove, ${updated} aggiornate, ${statAdded} nuove righe player, ${statUpdated} aggiornate`);
-  const stamp=payload.updatedAt?new Date(payload.updatedAt).toLocaleString("it-IT"):"data non indicata";
-  say(`Importazione completata. ${games.length} partite della settimana · ${added} nuove · ${updated} aggiornate · ${statAdded} nuove righe statistiche giocatori. Archivio remoto aggiornato: ${stamp}. Quote prematch da inserire nelle schede.`);
-  await renderMatches();await renderPlayers();await home();
- }catch(e){say(`Importazione non completata: ${e.message}`)}
- finally{if(btn)btn.disabled=false}
-}
-
-async function saveGameOdds(encodedId){
- const id=decodeURIComponent(String(encodedId)),key=encodeURIComponent(String(id)),g=await get("games",String(id));if(!g)return;
- const read=k=>numOrNull($("odds_"+k+"_"+key)?.value);
- const oddsHome=read("home"),oddsAway=read("away"),totalLine=read("line"),overOdds=read("over"),underOdds=read("under");
- if([oddsHome,oddsAway,totalLine,overOdds,underOdds].every(v=>v===null)){alert("Inserisci almeno una quota o la linea totale.");return}
- const bookmaker=$("book_"+key)?.value.trim()||"Bet365",oddsUrl=$("oddsurl_"+key)?.value.trim()||"";
- await put("games",{...g,oddsHome,oddsAway,totalLine,overOdds,underOdds,bookmaker,oddsUrl,oddsSource:"Diretta.it · inserimento assistito",oddsUpdated:now(),closingStatus:"QUOTE_INSERITE_DA_VERIFICARE",updated:now()});
- await log(`Quote inserite per ${g.away} @ ${g.home} (${g.date})`);await renderMatches();await home();
-}
-
-async function renderMatches(){let a=(await all("games")).sort((x,y)=>y.date.localeCompare(x.date)),q=($("matchSearch").value||"").toLowerCase();a=a.filter(g=>(g.home+g.away+g.date+g.season).toLowerCase().includes(q));$("matchCount").textContent=a.length+" partite";$("matchList").innerHTML=a.slice(0,100).map(g=>{const k=encodeURIComponent(String(g.id)),status=g.statusText||g.closingStatus||"",fmt=v=>v===null||v===undefined?"":String(v);return `<div class="game"><b>${esc(g.away)} @ ${esc(g.home)}</b><div class="tiny">${esc(g.date)} · ${esc(g.season||"")} · ${esc(g.score||status||"risultato non disponibile")}</div><span class="pill">1 casa ${g.oddsHome??"—"}</span><span class="pill">2 trasferta ${g.oddsAway??"—"}</span><span class="pill">Linea ${g.totalLine??"—"}</span><span class="pill">O ${g.overOdds??"—"}</span><span class="pill">U ${g.underOdds??"—"}</span><div class="tiny">${esc(g.bookmaker||"Bet365")} · ${esc(g.oddsSource||"quote non inserite")}</div><details style="margin-top:8px"><summary style="color:var(--a);font-weight:700;cursor:pointer">Inserisci / aggiorna quote prematch</summary><div class="tiny" style="margin:7px 0">Riporta le quote visibili su Diretta.it per il bookmaker selezionato.</div><div class="two"><div class="field"><label>Quota 1 · Casa</label><input id="odds_home_${k}" type="number" min="1" step="0.01" inputmode="decimal" placeholder="es. 1.85" value="${fmt(g.oddsHome)}"></div><div class="field"><label>Quota 2 · Trasferta</label><input id="odds_away_${k}" type="number" min="1" step="0.01" inputmode="decimal" placeholder="es. 2.05" value="${fmt(g.oddsAway)}"></div></div><div class="field"><label>Linea totale punti</label><input id="odds_line_${k}" type="number" step="0.5" inputmode="decimal" placeholder="es. 224.5" value="${fmt(g.totalLine)}"></div><div class="two"><div class="field"><label>Quota Over</label><input id="odds_over_${k}" type="number" min="1" step="0.01" inputmode="decimal" placeholder="es. 1.90" value="${fmt(g.overOdds)}"></div><div class="field"><label>Quota Under</label><input id="odds_under_${k}" type="number" min="1" step="0.01" inputmode="decimal" placeholder="es. 1.90" value="${fmt(g.underOdds)}"></div></div><div class="field"><label>Bookmaker</label><input id="book_${k}" value="${esc(g.bookmaker||"Bet365")}" placeholder="Bet365"></div><div class="field"><label>Link scheda partita Diretta.it (facoltativo)</label><input id="oddsurl_${k}" type="url" inputmode="url" placeholder="Incolla il link della partita" value="${esc(g.oddsUrl||"")}"></div><button class="btn" onclick="saveGameOdds('${k}')">Salva quote</button><a href="https://www.diretta.it/" target="_blank" rel="noopener" style="display:inline-block;color:var(--a);padding:8px 0">Apri Diretta.it ↗</a></details></div>`}).join("")||'<div class="empty">Archivio ancora vuoto.</div>'}
+const DB_NAME="alex_mobile",DB_VERSION=2,ARCHIVE_URL="./data/diretta_nba.json";
+let db;
+const $=id=>document.getElementById(id),now=()=>new Date().toISOString();
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,DB_VERSION);req.onupgradeneeded=()=>{const d=req.result;for(const [n,o] of [["games",{keyPath:"id"}],["logs",{keyPath:"id",autoIncrement:true}],["players",{keyPath:"id"}],["playerStats",{keyPath:"id"}],["meta",{keyPath:"key"}]])if(!d.objectStoreNames.contains(n))d.createObjectStore(n,o)};req.onsuccess=()=>{db=req.result;resolve()};req.onerror=()=>reject(req.error)})}
+function tx(store,mode="readonly"){return db.transaction(store,mode).objectStore(store)}
+function all(store){return new Promise((ok,no)=>{const r=tx(store).getAll();r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+function get(store,id){return new Promise((ok,no)=>{const r=tx(store).get(id);r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+function put(store,value){return new Promise((ok,no)=>{const r=tx(store,"readwrite").put(value);r.onsuccess=()=>ok();r.onerror=()=>no(r.error)})}
+async function log(message){await put("logs",{time:now(),message})}
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-async function addPlayer(){let name=$("playerName").value.trim();if(!name)return alert("Inserisci un nome.");let id=$("playerId").value.trim()||slug(name);await put("players",{id,name,playerId:$("playerId").value.trim(),added:now()});$("playerName").value="";$("playerId").value="";await log("Aggiunto giocatore: "+name);renderPlayers();home()}
-async function renderPlayers(){let p=await all("players"),s=await all("playerStats");$("playerList").innerHTML=p.map(x=>`<div class="card"><b>${esc(x.name)}</b><div class="tiny">ID: ${esc(x.playerId||"non impostato")}</div><button class="btn alt" onclick="removePlayer('${esc(x.id)}')">Rimuovi</button></div>`).join("")||'<div class="empty">Nessun giocatore selezionato.</div>';$("playerCount").textContent=s.length+" righe";$("playerStatsList").innerHTML=s.slice(-30).reverse().map(x=>`<div class="game"><b>${esc(x.player)}</b> · ${x.date||x.season||""}<div class="tiny">PTS ${x.pts??"—"} · REB ${x.reb??"—"} · AST ${x.ast??"—"} · MIN ${x.min??"—"}</div></div>`).join("")}
-async function removePlayer(id){let t=db.transaction("players","readwrite");t.objectStore("players").delete(id);await new Promise(ok=>t.oncomplete=ok);renderPlayers()}
-async function importPlayers(){let f=$("playerFile").files[0];if(!f)return alert("Seleziona un CSV.");let rows=csvParse(await f.text()),h=headerMap(rows[0]),season=$("playerSeason").value,n=0;for(let r of rows.slice(1)){let player=field(r,h,["player","giocatore","name","nome"]);if(!player)continue;let date=field(r,h,["date","data"]),id=field(r,h,["player id","player_id","id"])||slug(player),g={id:`${id}_${date||season}`,player,playerId:id,season,date,team:field(r,h,["team","squadra"]),min:field(r,h,["min","minutes"]),pts:numOrNull(field(r,h,["pts","points","punti"])),reb:numOrNull(field(r,h,["reb","rebounds","rimbalzi"])),ast:numOrNull(field(r,h,["ast","assists","assist"])),stl:numOrNull(field(r,h,["stl","steals"])),blk:numOrNull(field(r,h,["blk","blocks"])),source:"import CSV",updated:now()};await put("playerStats",g);n++}await log(`Import Player Stats ${season}: ${n} righe`);renderPlayers();home();alert(`Importate ${n} righe Player Stats.`)}
-function csvOut(rows,cols,name){let q=v=>{v=String(v??"");return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};let out=[cols.join(","),...rows.map(r=>cols.map(c=>q(r[c])).join(","))].join("\r\n");let u=URL.createObjectURL(new Blob(["\uFEFF"+out],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1200)}
-async function exportMatches(){let a=await all("games");csvOut(a,["date","season","home","away","oddsHome","oddsAway","totalLine","overOdds","underOdds","bookmaker","oddsUrl","oddsSource","oddsUpdated","score","winner","total","gameStatus","statusText","sourceUrl"],"alex_match_archive.csv")}
-async function exportPlayers(){let a=await all("playerStats");csvOut(a,["season","date","player","playerId","team","min","pts","reb","ast","stl","blk"],"alex_player_stats.csv")}
-async function backup(){let d={version:2,games:await all("games"),players:await all("players"),playerStats:await all("playerStats"),logs:await all("logs")},u=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:"application/json"})),a=document.createElement("a");a.href=u;a.download="alex_collectors_backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)}
-async function restore(e){try{let d=JSON.parse(await e.target.files[0].text());for(let x of d.games||[])await put("games",x);for(let x of d.players||[])await put("players",x);for(let x of d.playerStats||[])await put("playerStats",x);await log("Backup ripristinato");alert("Backup ripristinato")}catch(err){alert("Backup non valido: "+err.message)}e.target.value=""}
-async function renderLogs(){let a=(await all("logs")).sort((x,y)=>y.time.localeCompare(x.time));$("logs").innerHTML=a.slice(0,30).map(x=>`<div class="tiny">${new Date(x.time).toLocaleString("it-IT")} · ${esc(x.msg)}</div>`).join("")||"Nessuna operazione."}
-async function home(){if(!db)return;let g=await all("games"),p=await all("playerStats"),l=await all("logs"),seasons=new Set(g.map(x=>x.season));$("gameN").textContent=g.length;$("playerN").textContent=p.length;$("seasonN").textContent=[...["2021-22","2022-23","2023-24","2024-25","2025-26"]].filter(x=>seasons.has(x)).length+"/5";$("logN").textContent=l.length}
-function renderLogsSafe(){renderLogs()}
-openDB().then(async()=>{updateWeekLabel();await home();if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{})}).catch(e=>alert("Errore database: "+e.message));
+function money(v){return v==null?"—":Number(v).toFixed(2)}
+function implied(v){return Number(v)>1?(100/Number(v)).toFixed(1)+"%":"—"}
+function fixtureKey(g){return [g.date,String(g.home||"").toLowerCase(),String(g.away||"").toLowerCase()].join("|")}
+function uniqueGames(rows){const map=new Map();for(const g of rows){const key=fixtureKey(g),old=map.get(key);if(!old||String(g.id).length>String(old.id).length||g.source==="Diretta.it")map.set(key,g)}return [...map.values()]}
+async function syncArchive(){
+ const status=$("syncStatus"),button=$("syncButton");if(button)button.disabled=true;if(status)status.textContent="Scarico l'archivio Diretta.it e le quote Bet365…";
+ try{
+  const res=await fetch(ARCHIVE_URL+"?v="+Date.now(),{cache:"no-store"});
+  if(!res.ok)throw Error("Archivio non raggiungibile: HTTP "+res.status);
+  const payload=await res.json();if(!Array.isArray(payload.games))throw Error("Formato archivio non valido.");
+  let added=0,updated=0;
+  for(const remote of payload.games){
+   if(!remote.id||!remote.home||!remote.away||!remote.date)continue;
+   const id=String(remote.id),old=await get("games",id);
+   const merged={...old,...remote,id,created:old?.created||now(),updated:now()};
+   await put("games",merged);old?updated++:added++;
+  }
+  await put("meta",{key:"diretta_archive_sync",value:{updatedAt:payload.updatedAt,period:payload.period}});
+  await log(`Sincronizzazione Diretta: ${added} nuove partite, ${updated} aggiornate; quote aggiornate ${payload.lastRun?.bet365QuotesUpdated??0}`);
+  if(status)status.textContent=`Sincronizzazione completata · ${added} nuove · ${updated} aggiornate · ${payload.lastRun?.bet365QuotesUpdated??0} partite con quote aggiornate. Archivio: ${new Date(payload.updatedAt).toLocaleString("it-IT")}.`;
+  await render();
+ }catch(e){if(status)status.textContent="Sincronizzazione non riuscita: "+e.message;else alert("Sincronizzazione non riuscita: "+e.message)}
+ finally{if(button)button.disabled=false}
+}
+function switchPage(page){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("on",x.id===page));document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===page));if(page==="archive")render();if(page==="settings")renderLogs();if(page==="home")dashboard()}
+async function render(){
+ const q=($("search").value||"").toLowerCase(),allRows=uniqueGames(await all("games")).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+ const rows=allRows.filter(g=>(g.home+" "+g.away+" "+g.date).toLowerCase().includes(q));
+ $("matchCount").textContent=rows.length+" partite";
+ $("matches").innerHTML=rows.slice(0,150).map(g=>{
+  const closing=g.closingLine||{},status=g.quoteType==="CURRENT"?"Quote attuali":g.quoteType==="CLOSING_LINE_SALVATA"?"Chiusura salvata":g.quoteType==="CHIUSA_SENZA_SNAPSHOT_PREMATCH"?"Chiusura non acquisita":g.quoteStatus||"Quote non disponibili";
+  const line=g.quoteType==="CLOSING_LINE_SALVATA"?closing:g;
+  return `<article class="match"><div class="matchhead"><b>${esc(g.away)} @ ${esc(g.home)}</b><span>${esc(g.date)} · ${esc(g.startTime||"")}</span></div><div class="score">${g.score?esc(g.score):esc(g.statusText||"In programma")}</div><div class="market"><div><small>ML Casa</small><b>${money(line.moneylineHome)}</b><small>${implied(line.moneylineHome)}</small></div><div><small>ML Trasferta</small><b>${money(line.moneylineAway)}</b><small>${implied(line.moneylineAway)}</small></div><div><small>Totale</small><b>${line.totalLine??"—"}</b><small>Over ${money(line.overOdds)}</small></div><div><small>Under</small><b>${money(line.underOdds)}</b><small>Bet365</small></div></div><div class="foot">${esc(status)} · ${esc(g.quoteCapturedAt?new Date(g.quoteCapturedAt).toLocaleString("it-IT"):"nessun timestamp quote")}</div><details><summary>Storico quote (${(g.quoteHistory||[]).length})</summary>${(g.quoteHistory||[]).slice().reverse().map(h=>`<div class="history">${new Date(h.capturedAt).toLocaleString("it-IT")} · 1 ${money(h.moneylineHome)} · 2 ${money(h.moneylineAway)} · Tot ${h.totalLine??"—"} · O ${money(h.overOdds)} / U ${money(h.underOdds)}</div>`).join("")||"Nessuna rilevazione salvata."}</details><div class="foot">ID Diretta: ${esc(g.id)}</div></article>`;
+ }).join("")||'<p class="empty">Nessuna partita nell’archivio. Premi “Sincronizza”.</p>';
+ await dashboard();
+}
+async function dashboard(){
+ const rows=uniqueGames(await all("games")),withOdds=rows.filter(g=>g.moneylineHome||g.moneylineAway||g.overOdds||g.underOdds).length;
+ $("nGames").textContent=rows.length;$("nOdds").textContent=withOdds;
+ $("nUpcoming").textContent=rows.filter(g=>g.statusText!=="Conclusa"&&new Date(g.startTimeUtc||g.date)>new Date()).length;
+ const meta=await get("meta","diretta_archive_sync");$("lastSync").textContent=meta?.value?.updatedAt?new Date(meta.value.updatedAt).toLocaleString("it-IT"):"Mai";
+}
+async function renderLogs(){const logs=(await all("logs")).sort((a,b)=>b.time.localeCompare(a.time));$("logs").innerHTML=logs.slice(0,40).map(x=>`<p>${new Date(x.time).toLocaleString("it-IT")} · ${esc(x.message)}</p>`).join("")||"Nessuna operazione."}
+async function backup(){const data={database:DB_NAME,version:DB_VERSION,games:await all("games"),players:await all("players"),playerStats:await all("playerStats"),logs:await all("logs"),meta:await all("meta")};const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.href=u;a.download="ALEX_backup_completo.json";a.click();URL.revokeObjectURL(u)}
+async function restore(e){try{const d=JSON.parse(await e.target.files[0].text());for(const s of ["games","players","playerStats","logs","meta"])for(const x of d[s]||[])await put(s,x);alert("Backup ripristinato senza cancellare i dati esistenti.");await render()}catch(err){alert("Backup non valido: "+err.message)}e.target.value=""}
+openDB().then(async()=>{await render();if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{})}).catch(e=>alert("Errore database: "+e.message));

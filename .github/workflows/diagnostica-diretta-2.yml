@@ -1,0 +1,279 @@
+name: Diagnostica Diretta 2 (una tantum)
+
+on:
+  workflow_dispatch:
+    inputs:
+      match_url:
+        description: "URL partita di prova (lascia il valore predefinito)"
+        default: "https://www.diretta.it/partita/basket/detroit-pistons-UcjMRj6J/orlando-magic-QZMS36Dn/?mid=2gerMVzq"
+      season_url:
+        description: "Pagina risultati di una stagione passata (lascia il valore predefinito)"
+        default: "https://www.diretta.it/basket/usa/nba-2025-2026/risultati/"
+      event_id:
+        description: "ID evento (parametro mid)"
+        default: "2gerMVzq"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diagnostica-diretta-2
+  cancel-in-progress: false
+
+jobs:
+  diagnostica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Esegui diagnostica 2
+        env:
+          MATCH_URL: ${{ github.event.inputs.match_url }}
+          SEASON_URL: ${{ github.event.inputs.season_url }}
+          EVENT_ID: ${{ github.event.inputs.event_id }}
+        run: |
+          python - <<'PY'
+          #!/usr/bin/env python3
+          """Diagnostica 2 Diretta.it: cerca ID query quote, firma feed, Bet365, paging stagioni.
+
+          Scrive solo in data/diagnostica2/. Solo libreria standard. Termina sempre con exit 0.
+          Le righe del report sono brevi di proposito, per poterle leggere facilmente.
+          """
+          import datetime
+          import os
+          import pathlib
+          import re
+          import traceback
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          OUT = pathlib.Path("data/diagnostica2")
+          (OUT / "js").mkdir(parents=True, exist_ok=True)
+
+          UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36")
+          BASE = "https://www.diretta.it"
+          MATCH_URL = os.environ.get("MATCH_URL", "").strip() or (
+              BASE + "/partita/basket/detroit-pistons-UcjMRj6J/orlando-magic-QZMS36Dn/?mid=2gerMVzq")
+          SEASON_URL = os.environ.get("SEASON_URL", "").strip() or (
+              BASE + "/basket/usa/nba-2025-2026/risultati/")
+          EVENT_ID = os.environ.get("EVENT_ID", "").strip() or "2gerMVzq"
+          TIMEOUT = int(os.environ.get("FETCH_TIMEOUT", "40"))
+
+          REPORT = []
+
+
+          def log(msg=""):
+              print(msg, flush=True)
+              REPORT.append(str(msg))
+
+
+          def short(s, n=120):
+              return re.sub(r"\s+", " ", str(s))[:n]
+
+
+          def fetch(url, headers=None, timeout=None):
+              h = {"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9", "Accept": "*/*"}
+              if headers:
+                  h.update(headers)
+              req = urllib.request.Request(url, headers=h)
+              try:
+                  with urllib.request.urlopen(req, timeout=timeout or TIMEOUT) as r:
+                      raw = r.read()
+                      enc = r.headers.get_content_charset() or "utf-8"
+                      return {"status": r.status, "text": raw.decode(enc, "replace")}
+              except urllib.error.HTTPError as e:
+                  try:
+                      body = e.read().decode("utf-8", "replace")
+                  except Exception:
+                      body = ""
+                  return {"status": e.code, "text": body}
+              except Exception as e:
+                  return {"status": None, "text": "ERRORE %s: %s" % (type(e).__name__, e)}
+
+
+          def save(name, text):
+              (OUT / name).write_text(text, encoding="utf-8")
+
+
+          def contexts(text, pattern, width=300, limit=5, flags=0):
+              out = []
+              for m in re.finditer(pattern, text, flags):
+                  s = max(0, m.start() - width)
+                  e = min(len(text), m.end() + width)
+                  out.append(text[s:e].replace("\n", " "))
+                  if len(out) >= limit:
+                      break
+              return out
+
+
+          OP_RE = re.compile(r'\b([A-Z][A-Z0-9_]*QUERY[A-Z0-9_]*)\s*[:=]\s*"([A-Za-z0-9]{2,12})"')
+          CHUNK_RE = re.compile(r"[\"'`]\./([A-Za-z0-9_.\-]+\.js)[\"'`]")
+          FEEDNAME_RE = re.compile(r"\b(?:tr|t|r|f|df|dc|d)_\d+_[A-Za-z0-9_\-]{3,60}")
+
+
+          def find_config(text, label):
+              log("## Configurazione feed in %s" % label)
+              for key in ["feed_sign", "feedSign", "url_prefix", "feed_resolver", "x-fsign"]:
+                  vals = []
+                  for m in re.finditer(re.escape(key) + r"[\"']?\s*[:=]\s*[\"']?([^\"',}\s\\]{1,60})", text):
+                      if m.group(1) not in vals:
+                          vals.append(m.group(1))
+                  log("- %s = %s" % (key, vals[:5] or "non trovato"))
+
+
+          def step_match():
+              log("## 1. Pagina partita")
+              r = fetch(MATCH_URL)
+              log("- HTTP %s, %d caratteri" % (r["status"], len(r["text"])))
+              if r["status"] != 200:
+                  return "", []
+              html = r["text"]
+              save("match_page.html", html)
+              find_config(html, "pagina partita")
+              srcs = re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', html)
+              log("- script esterni: %d" % len(srcs))
+              cs = contexts(html, r"bet365", 90, 40, re.I)
+              save("bet365_ctx.txt", "\n\n".join(cs) or "nessun riscontro")
+              log("- riferimenti a bet365 nella pagina: %d (salvati in bet365_ctx.txt)" % len(cs))
+              for c in cs[:6]:
+                  log("  > %s" % short(c, 180))
+              return html, srcs
+
+
+          def step_season():
+              log("## 2. Pagina stagione passata: %s" % SEASON_URL)
+              r = fetch(SEASON_URL)
+              log("- HTTP %s, %d caratteri" % (r["status"], len(r["text"])))
+              if r["status"] != 200:
+                  return
+              t = r["text"]
+              save("season_page.html", t)
+              find_config(t, "pagina stagione")
+              names = sorted(set(FEEDNAME_RE.findall(t)))
+              log("- possibili nomi di feed (tr_/t_/r_/f_...): %s" % (names[:20] or "nessuno"))
+              cs = contexts(t, r"allEventsCount", 700, 4)
+              save("season_ctx.txt", "\n\n=====\n\n".join(cs))
+              for c in cs[:4]:
+                  pairs = re.findall(r"([A-Za-z_]\w{1,30}):\s*(\"[^\"]{0,50}\"|-?\d+|true|false|null)", c)
+                  log("- parametri vicino ad allEventsCount: %s" % short(pairs[:30], 700))
+              for c in contexts(t, r"Mostra (?:altre|altri|più)", 200, 3, re.I):
+                  log("- 'mostra altre': %s" % short(c, 300))
+
+
+          def step_js(srcs):
+              log("## 3. Codice JavaScript (anche moduli caricati dinamicamente)")
+              queue = [urllib.parse.urljoin(MATCH_URL, s) for s in srcs]
+              seen = set()
+              ops = {}
+              hits = []
+              counts = {}
+              needles = ["getOddsQuery", "getPrematchOddsExtendedQuery", "getDetailSummaryOddsFormQuery",
+                         "ODDS_COMPARISON", "fsdsFetcherOdds", "feed_resolver", "feed_sign", "x-fsign",
+                         "bettingType", "BETTING_TYPE", "HOME_AWAY", "OVER_UNDER", "betScope",
+                         "bookmakerId", "bookmakerIds", "oddsFormat"]
+              total = 0
+              while queue and len(seen) < 150 and total < 60_000_000:
+                  u = queue.pop(0)
+                  if u in seen:
+                      continue
+                  seen.add(u)
+                  host = urllib.parse.urlparse(u).netloc
+                  if not (host.endswith("diretta.it") or "flashscore" in host):
+                      continue
+                  r = fetch(u, timeout=60)
+                  if r["status"] != 200:
+                      log("- %s -> HTTP %s" % (u.rsplit("/", 1)[-1], r["status"]))
+                      continue
+                  t = r["text"]
+                  total += len(t)
+                  fname = u.split("?")[0].rsplit("/", 1)[-1]
+                  for k, v in OP_RE.findall(t):
+                      ops.setdefault(k, v)
+                  for ch in CHUNK_RE.findall(t):
+                      nu = urllib.parse.urljoin(u, ch)
+                      if nu not in seen:
+                          queue.append(nu)
+                  for n in needles:
+                      cs = contexts(t, re.escape(n), 450, 4)
+                      counts[n] = counts.get(n, 0) + len(cs)
+                      for c in cs:
+                          hits.append("[%s] [%s] %s" % (fname, n, c))
+                  for m in re.finditer(r"getOddsQuery\(\)\s*\{", t):
+                      hits.append("[%s] [DEF getOddsQuery] %s" % (fname, t[m.start():m.start() + 1800].replace("\n", " ")))
+                      break
+                  if re.search(r"odds", fname, re.I) and len(t) < 400000:
+                      (OUT / "js" / fname).write_text(t, encoding="utf-8")
+                      log("- file quote salvato: js/%s (%d caratteri)" % (fname, len(t)))
+              log("- file JS analizzati: %d" % len(seen))
+              log("- ricorrenze per termine: %s" % counts)
+              save("js_hits2.txt", "\n\n".join(hits[:500]) or "nessun riscontro")
+              save("op_ids.txt", "\n".join("%s=%s" % kv for kv in sorted(ops.items())))
+              log("- ID operazione (NOME_QUERY=id) trovati: %d, elenco in op_ids.txt" % len(ops))
+              rel = [(k, v) for k, v in sorted(ops.items()) if re.search(r"ODD|BETTING|BOOKMAKER", k)]
+              for k, v in rel:
+                  log("  %s=%s" % (k, v))
+              return rel
+
+
+          def step_probe(rel):
+              log("## 4. Prove sull'endpoint quote")
+              endpoint = "https://global.ds.lsapp.eu/odds/pq_graphql"
+              hdr = {"Origin": BASE, "Referer": BASE + "/", "Accept": "application/json"}
+              for k, v in rel[:12]:
+                  q = urllib.parse.urlencode({"_hash": v, "eventId": EVENT_ID,
+                                              "projectId": 2, "geoIpCode": "IT"})
+                  r = fetch(endpoint + "?" + q, headers=hdr)
+                  log("- %s=%s -> HTTP %s, %d car., bet365: %s" % (
+                      k, v, r["status"], len(r["text"]), "bet365" in r["text"].lower()))
+                  log("    > %s" % short(r["text"], 200))
+                  save("probe_%s.txt" % re.sub(r"\W", "_", k), r["text"])
+
+
+          def main():
+              log("# Diagnostica 2 - %s UTC" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
+              srcs, rel = [], []
+              for name, fn in (("pagina partita", lambda: step_match()),):
+                  try:
+                      srcs = fn()[1]
+                  except Exception:
+                      log("ERRORE %s:\n%s" % (name, traceback.format_exc()))
+              try:
+                  step_season()
+              except Exception:
+                  log("ERRORE stagione:\n%s" % traceback.format_exc())
+              try:
+                  rel = step_js(srcs)
+              except Exception:
+                  log("ERRORE js:\n%s" % traceback.format_exc())
+              try:
+                  step_probe(rel)
+              except Exception:
+                  log("ERRORE prove:\n%s" % traceback.format_exc())
+              save("report.md", "\n".join(REPORT))
+              log("Report salvato in data/diagnostica2/report.md")
+
+
+          if __name__ == "__main__":
+              main()
+
+          PY
+
+      - name: Salva i risultati nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/diagnostica2
+          if git diff --cached --quiet; then
+            echo "Niente da salvare"
+          else
+            git commit -m "Diagnostica 2 Diretta.it"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

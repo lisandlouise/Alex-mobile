@@ -1,0 +1,72 @@
+{
+ "2021-22": {
+  "partite": 1390,
+  "finite": 1390,
+  "controllate": 0,
+  "con_quote_bet365": 0,
+  "con_moneyline": 0,
+  "ml_quote_cambiate": 0,
+  "con_totale": 0,
+  "totale_prezzi_non_standard": 0,
+  "righe_totale_medie": 0,
+  "con_handicap": 0,
+  "handicap_prezzi_non_standard": 0,
+  "righe_handicap_medie": 0
+ },
+ "2022-23": {
+  "partite": 1386,
+  "finite": 1386,
+  "controllate": 0,
+  "con_quote_bet365": 0,
+  "con_moneyline": 0,
+  "ml_quote_cambiate": 0,
+  "con_totale": 0,
+  "totale_prezzi_non_standard": 0,
+  "righe_totale_medie": 0,
+  "con_handicap": 0,
+  "handicap_prezzi_non_standard": 0,
+  "righe_handicap_medie": 0
+ },
+ "2023-24": {
+  "partite": 1377,
+  "finite": 1377,
+  "controllate": 0,
+  "con_quote_bet365": 0,
+  "con_moneyline": 0,
+  "ml_quote_cambiate": 0,
+  "con_totale": 0,
+  "totale_prezzi_non_standard": 0,
+  "righe_totale_medie": 0,
+  "con_handicap": 0,
+  "handicap_prezzi_non_standard": 0,
+  "righe_handicap_medie": 0
+ },
+ "2024-25": {
+  "partite": 1386,
+  "finite": 1386,
+  "controllate": 0,
+  "con_quote_bet365": 0,
+  "con_moneyline": 0,
+  "ml_quote_cambiate": 0,
+  "con_totale": 0,
+  "totale_prezzi_non_standard": 0,
+  "righe_totale_medie": 0,
+  "con_handicap": 0,
+  "handicap_prezzi_non_standard": 0,
+  "righe_handicap_medie": 0
+ },
+ "2025-26": {
+  "partite": 1384,
+  "finite": 1384,
+  "controllate": 630,
+  "con_quote_bet365": 629,
+  "con_moneyline": 629,
+  "ml_quote_cambiate": 572,
+  "con_totale": 629,
+  "totale_prezzi_non_standard": 73,
+  "righe_totale_medie": 6.8,
+  "con_handicap": 629,
+  "handicap_prezzi_non_standard": 495,
+  "righe_handicap_medie": 4.7
+ }
+}

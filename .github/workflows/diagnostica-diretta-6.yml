@@ -1,0 +1,285 @@
+name: Diagnostica Diretta 6 (una tantum)
+
+on:
+  workflow_dispatch:
+    inputs:
+      event_id:
+        description: "ID evento di prova (lascia il valore predefinito)"
+        default: "2gerMVzq"
+      bookmaker_id:
+        description: "ID Bet365 Italia (lascia il valore predefinito)"
+        default: "419"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diagnostica-diretta-6
+  cancel-in-progress: false
+
+jobs:
+  diagnostica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Esegui diagnostica 6
+        env:
+          EVENT_ID: ${{ github.event.inputs.event_id }}
+          BOOKMAKER_ID: ${{ github.event.inputs.bookmaker_id }}
+        run: |
+          python - <<'PY'
+          #!/usr/bin/env python3
+          """Diagnostica 6 Diretta.it: mapping quote Bet365 (oce) + completezza stagioni + quote storiche.
+
+          Scrive solo in data/diagnostica6/. Solo libreria standard. Termina sempre con exit 0.
+          Righe del report brevi (max ~120 caratteri).
+          """
+          import collections
+          import datetime
+          import json
+          import os
+          import pathlib
+          import re
+          import time
+          import traceback
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          OUT = pathlib.Path("data/diagnostica6")
+          (OUT / "probes").mkdir(parents=True, exist_ok=True)
+
+          UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36")
+          BASE = "https://www.diretta.it"
+          ODDS_EP = "https://global.ds.lsapp.eu/odds/pq_graphql"
+          CAL_URL = BASE + "/basket/usa/nba/calendario/"
+          SIGN = os.environ.get("FEED_SIGN", "").strip() or "SW9D1eZo"
+          BM = os.environ.get("BOOKMAKER_ID", "").strip() or "419"
+          TEST_EVENT = os.environ.get("EVENT_ID", "").strip() or "2gerMVzq"
+          TIMEOUT = int(os.environ.get("FETCH_TIMEOUT", "60"))
+          SPORT_ID, COUNTRY_ID = "3", "200"
+          KNOWN_TOURNAMENT = "IBmris38"
+          MAX_PARTS = 30
+          SEASON_PAGES = [
+              ("2025-26", "/basket/usa/nba-2025-2026/risultati/"),
+              ("2024-25", "/basket/usa/nba-2024-2025/risultati/"),
+              ("2023-24", "/basket/usa/nba-2023-2024/risultati/"),
+              ("2022-23", "/basket/usa/nba-2022-2023/risultati/"),
+              ("2021-22", "/basket/usa/nba-2021-2022/risultati/"),
+              ("corrente", "/basket/usa/nba/risultati/"),
+          ]
+
+          REPORT = []
+
+
+          def log(msg=""):
+              print(msg, flush=True)
+              REPORT.append(str(msg))
+
+
+          def short(s, n=115):
+              return re.sub(r"\s+", " ", str(s))[:n]
+
+
+          def fetch(url, headers=None, timeout=None):
+              h = {"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9", "Accept": "*/*"}
+              if headers:
+                  h.update(headers)
+              req = urllib.request.Request(url, headers=h)
+              try:
+                  with urllib.request.urlopen(req, timeout=timeout or TIMEOUT) as r:
+                      raw = r.read()
+                      enc = r.headers.get_content_charset() or "utf-8"
+                      return {"status": r.status, "text": raw.decode(enc, "replace")}
+              except urllib.error.HTTPError as e:
+                  try:
+                      body = e.read().decode("utf-8", "replace")
+                  except Exception:
+                      body = ""
+                  return {"status": e.code, "text": body}
+              except Exception as e:
+                  return {"status": None, "text": "ERRORE %s: %s" % (type(e).__name__, e)}
+
+
+          def save(name, text):
+              (OUT / name).write_text(text, encoding="utf-8")
+
+
+          def parse_records(text):
+              recs = []
+              for chunk in re.split(r"\\?~AA÷", text)[1:]:
+                  body = re.split(r"\\?~", chunk)[0]
+                  parts = body.split("¬")
+                  fields = {"AA": parts[0]}
+                  for p in parts[1:]:
+                      if "÷" in p:
+                          k, v = p.split("÷", 1)
+                          fields.setdefault(k, v)
+                  recs.append(fields)
+              return recs
+
+
+          def utc(ts):
+              return datetime.datetime.fromtimestamp(int(ts), datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
+
+
+          def feed_get(tournament, season, part, tz="1"):
+              name = "tr_%s_%s_%s_%s_%s_%s_it_1" % (SPORT_ID, COUNTRY_ID, tournament, season, part, tz)
+              r = fetch("%s/x/feed/%s" % (BASE, name), headers={"x-fsign": SIGN, "Referer": BASE + "/", "Origin": BASE})
+              return name, r, (parse_records(r["text"]) if r["status"] == 200 else [])
+
+
+          def oce(event_id):
+              q = urllib.parse.urlencode({"_hash": "oce", "eventId": event_id, "projectId": "400",
+                                          "geoIpCode": "IT", "geoIpSubdivisionCode": ""})
+              r = fetch(ODDS_EP + "?" + q, headers={"Origin": BASE, "Referer": BASE + "/", "Accept": "application/json"})
+              if r["status"] != 200:
+                  return r["status"], None
+              try:
+                  return 200, json.loads(r["text"])
+              except Exception:
+                  return 200, None
+
+
+          def bm_entries(obj, bookmaker=BM):
+              """Voci quote del bookmaker richiesto: lista di dict EventOdds."""
+              try:
+                  odds = obj["data"]["findOddsByEventId"]["odds"] or []
+              except Exception:
+                  return []
+              return [o for o in odds if str(o.get("bookmakerId")) == str(bookmaker)]
+
+
+          def item_line(it):
+              return "p=%s v=%s o=%s h=%s sel=%s pos=%s act=%s res=%s" % (
+                  it.get("eventParticipantId"), it.get("value"), it.get("opening"), it.get("handicap"),
+                  it.get("selection"), it.get("position"), it.get("active"), it.get("result"))
+
+
+          def step_mapping():
+              log("## 1. Mapping quote Bet365 (id %s)" % BM)
+              r = fetch(CAL_URL)
+              cal = {x["AA"]: x for x in parse_records(r["text"])} if r["status"] == 200 else {}
+              log("- calendario: HTTP %s, %d partite" % (r["status"], len(cal)))
+              fin = sorted([x for x in cal.values() if x.get("AB") == "3" and x.get("AD", "").isdigit()],
+                           key=lambda x: -int(x["AD"]))
+              fut = sorted([x for x in cal.values() if x.get("AB") == "1" and x.get("AD", "").isdigit()
+                            and int(x["AD"]) > time.time()], key=lambda x: int(x["AD"]))
+              tests = [TEST_EVENT] + [x["AA"] for x in fin[:1] if x["AA"] != TEST_EVENT] + [x["AA"] for x in fut[:1]]
+              for eid in tests:
+                  rec = cal.get(eid, {})
+                  log("### evento %s" % eid)
+                  log("- feed: PX=%s PY=%s JA=%s JB=%s" % (rec.get("PX"), rec.get("PY"), rec.get("JA"), rec.get("JB")))
+                  log("- feed: casa=%s (%s) ospite=%s (%s) AB=%s" % (rec.get("AE"), rec.get("WM"), rec.get("AF"), rec.get("WN"), rec.get("AB")))
+                  st, obj = oce(eid)
+                  log("- oce: HTTP %s, json valido: %s" % (st, obj is not None))
+                  if not obj:
+                      continue
+                  save("probes/oce_%s.json" % eid, json.dumps(obj)[:2_000_000])
+                  fo = obj["data"]["findOddsByEventId"]
+                  log("- chiavi principali: %s" % list(fo.keys()))
+                  log("- extensions: %s" % short(json.dumps(obj.get("extensions")), 100))
+                  bms = [(b["bookmaker"]["id"], b["bookmaker"]["name"]) for b in fo["settings"]["bookmakers"]]
+                  log("- bookmaker (%d): %s" % (len(bms), short(bms, 105)))
+                  mine = bm_entries(obj)
+                  cnt = collections.Counter("%s/%s" % (o.get("bettingType"), o.get("bettingScope")) for o in mine)
+                  log("- voci bookmaker %s: %d totali" % (BM, len(mine)))
+                  for k, v in sorted(cnt.items()):
+                      log("    %s x%d" % (k, v))
+                  for bt in ("HOME_AWAY", "OVER_UNDER"):
+                      sel = [o for o in mine if o.get("bettingType") == bt and o.get("bettingScope") == "FULL_TIME"]
+                      log("- %s FULL_TIME: %d voci" % (bt, len(sel)))
+                      for i, o in enumerate(sel[:6]):
+                          log("  voce %d hasLive=%s items=%d" % (i, o.get("hasLiveBettingOffers"), len(o.get("odds") or [])))
+                          for it in (o.get("odds") or [])[:2]:
+                              log("    " + item_line(it))
+
+
+          def step_seasons():
+              log("## 2. Completezza stagioni e quote storiche")
+              for label, path in SEASON_PAGES:
+                  log("### stagione %s" % label)
+                  r = fetch(BASE + path)
+                  log("- pagina: HTTP %s, %d caratteri" % (r["status"], len(r["text"])))
+                  if r["status"] != 200:
+                      continue
+                  t = r["text"]
+                  sids = collections.Counter(m for m in re.findall(r"seasonId[\"']?\s*[:=]\s*[\"']?(\d+)", t) if m != "0")
+                  cnts = [m for m in re.findall(r"allEventsCount:\s*(\d+)", t)]
+                  tids = collections.Counter(re.findall(r"tournament_id[\"']?\s*[:=]\s*[\"']?([A-Za-z0-9]{8})", t))
+                  log("- seasonId: %s, allEventsCount: %s, tournament_id: %s" % (dict(sids), cnts[:4], dict(tids)))
+                  if not sids:
+                      continue
+                  sid = sids.most_common(1)[0][0]
+                  tour = tids.most_common(1)[0][0] if tids else KNOWN_TOURNAMENT
+                  events, ab = {}, collections.Counter()
+                  parts_ok = 0
+                  for part in range(0, MAX_PARTS):
+                      name, rr, recs = feed_get(tour, sid, part)
+                      if not recs:
+                          log("- parte %d vuota (HTTP %s): stop" % (part, rr["status"]))
+                          break
+                      parts_ok += 1
+                      tss = [int(x["AD"]) for x in recs if x.get("AD", "").isdigit()]
+                      for x in recs:
+                          events[x["AA"]] = x
+                          ab[x.get("AB")] += 1
+                      log("- parte %d: %d eventi, %s -> %s" % (part, len(recs), utc(min(tss)), utc(max(tss))))
+                  log("- TOTALE: %d partite uniche in %d parti" % (len(events), parts_ok))
+                  log("- codici stato AB: %s" % dict(ab))
+                  tss = [int(x["AD"]) for x in events.values() if x.get("AD", "").isdigit()]
+                  if tss:
+                      log("- intervallo: %s -> %s" % (utc(min(tss)), utc(max(tss))))
+                  done = sorted([x for x in events.values() if x.get("AB") == "3"], key=lambda x: int(x["AD"]))
+                  sample = done[len(done) // 4:len(done) // 4 + 1] + done[-3:-2]
+                  for x in sample[:2]:
+                      st, obj = oce(x["AA"])
+                      if not obj:
+                          log("- quote %s %s-%s: oce HTTP %s" % (x["AA"], x.get("WM"), x.get("WN"), st))
+                          continue
+                      mine = bm_entries(obj)
+                      ha = [o for o in mine if o.get("bettingType") == "HOME_AWAY" and o.get("bettingScope") == "FULL_TIME"]
+                      ou = [o for o in mine if o.get("bettingType") == "OVER_UNDER" and o.get("bettingScope") == "FULL_TIME"]
+                      log("- quote %s %s %s-%s: voci bm=%d, ML=%d, OU=%d" % (
+                          x["AA"], utc(x["AD"]), x.get("WM"), x.get("WN"), len(mine), len(ha), len(ou)))
+                      for o in ha[:1]:
+                          for it in (o.get("odds") or [])[:2]:
+                              log("    ML " + item_line(it))
+
+
+          def main():
+              log("# Diagnostica 6 - %s UTC" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
+              for name, fn in (("mapping", step_mapping), ("stagioni", step_seasons)):
+                  try:
+                      fn()
+                  except Exception:
+                      log("ERRORE %s:\n%s" % (name, traceback.format_exc()))
+                  save("report.md", "\n".join(REPORT))
+              log("Report salvato in data/diagnostica6/report.md")
+              save("report.md", "\n".join(REPORT))
+
+
+          if __name__ == "__main__":
+              main()
+
+          PY
+
+      - name: Salva i risultati nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/diagnostica6
+          if git diff --cached --quiet; then
+            echo "Niente da salvare"
+          else
+            git commit -m "Diagnostica 6 Diretta.it"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

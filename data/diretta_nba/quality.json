@@ -30,16 +30,16 @@
  "2023-24": {
   "partite": 1377,
   "finite": 1377,
-  "controllate": 260,
-  "con_quote_bet365": 260,
-  "con_moneyline": 260,
-  "ml_quote_cambiate": 233,
-  "con_totale": 260,
-  "totale_prezzi_non_standard": 4,
-  "righe_totale_medie": 7.3,
-  "con_handicap": 260,
-  "handicap_prezzi_non_standard": 172,
-  "righe_handicap_medie": 4.7
+  "controllate": 860,
+  "con_quote_bet365": 860,
+  "con_moneyline": 860,
+  "ml_quote_cambiate": 779,
+  "con_totale": 860,
+  "totale_prezzi_non_standard": 34,
+  "righe_totale_medie": 7.6,
+  "con_handicap": 860,
+  "handicap_prezzi_non_standard": 565,
+  "righe_handicap_medie": 4.6
  },
  "2024-25": {
   "partite": 1386,

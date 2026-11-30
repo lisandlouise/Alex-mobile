@@ -58,15 +58,15 @@
  "2025-26": {
   "partite": 1384,
   "finite": 1384,
-  "controllate": 630,
-  "con_quote_bet365": 629,
-  "con_moneyline": 629,
-  "ml_quote_cambiate": 572,
-  "con_totale": 629,
-  "totale_prezzi_non_standard": 73,
-  "righe_totale_medie": 6.8,
-  "con_handicap": 629,
-  "handicap_prezzi_non_standard": 495,
-  "righe_handicap_medie": 4.7
+  "controllate": 1230,
+  "con_quote_bet365": 1229,
+  "con_moneyline": 1229,
+  "ml_quote_cambiate": 1114,
+  "con_totale": 1229,
+  "totale_prezzi_non_standard": 184,
+  "righe_totale_medie": 7.1,
+  "con_handicap": 1229,
+  "handicap_prezzi_non_standard": 984,
+  "righe_handicap_medie": 4.5
  }
 }

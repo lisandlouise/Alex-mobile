@@ -1,0 +1,287 @@
+name: Diagnostica Diretta 3 (una tantum)
+
+on:
+  workflow_dispatch:
+    inputs:
+      match_url:
+        description: "URL partita di prova (lascia il valore predefinito)"
+        default: "https://www.diretta.it/partita/basket/detroit-pistons-UcjMRj6J/orlando-magic-QZMS36Dn/?mid=2gerMVzq"
+      season_url:
+        description: "Pagina risultati di una stagione passata (lascia il valore predefinito)"
+        default: "https://www.diretta.it/basket/usa/nba-2025-2026/risultati/"
+      event_id:
+        description: "ID evento (parametro mid)"
+        default: "2gerMVzq"
+      bookmaker_id:
+        description: "ID Bet365 Italia (lascia il valore predefinito)"
+        default: "419"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: diagnostica-diretta-3
+  cancel-in-progress: false
+
+jobs:
+  diagnostica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Esegui diagnostica 3
+        env:
+          MATCH_URL: ${{ github.event.inputs.match_url }}
+          SEASON_URL: ${{ github.event.inputs.season_url }}
+          EVENT_ID: ${{ github.event.inputs.event_id }}
+          BOOKMAKER_ID: ${{ github.event.inputs.bookmaker_id }}
+        run: |
+          python - <<'PY'
+          #!/usr/bin/env python3
+          """Diagnostica 3 Diretta.it: ID query quote, scope scommessa, feed stagioni, prove Bet365.
+
+          Scrive solo in data/diagnostica3/. Solo libreria standard. Termina sempre con exit 0.
+          """
+          import datetime
+          import itertools
+          import os
+          import pathlib
+          import re
+          import traceback
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          OUT = pathlib.Path("data/diagnostica3")
+          (OUT / "probes").mkdir(parents=True, exist_ok=True)
+
+          UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36")
+          BASE = "https://www.diretta.it"
+          MATCH_URL = os.environ.get("MATCH_URL", "").strip() or (
+              BASE + "/partita/basket/detroit-pistons-UcjMRj6J/orlando-magic-QZMS36Dn/?mid=2gerMVzq")
+          SEASON_URL = os.environ.get("SEASON_URL", "").strip() or (
+              BASE + "/basket/usa/nba-2025-2026/risultati/")
+          EVENT_ID = os.environ.get("EVENT_ID", "").strip() or "2gerMVzq"
+          BOOKMAKER_ID = os.environ.get("BOOKMAKER_ID", "").strip() or "419"
+          TIMEOUT = int(os.environ.get("FETCH_TIMEOUT", "40"))
+          ENDPOINTS = {
+              "odds": "https://global.ds.lsapp.eu/odds/pq_graphql",
+              "live400": "https://400.ds.lsapp.eu/pq_graphql",
+          }
+
+          REPORT = []
+
+
+          def log(msg=""):
+              print(msg, flush=True)
+              REPORT.append(str(msg))
+
+
+          def short(s, n=120):
+              return re.sub(r"\s+", " ", str(s))[:n]
+
+
+          def fetch(url, headers=None, timeout=None):
+              h = {"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9", "Accept": "*/*"}
+              if headers:
+                  h.update(headers)
+              req = urllib.request.Request(url, headers=h)
+              try:
+                  with urllib.request.urlopen(req, timeout=timeout or TIMEOUT) as r:
+                      raw = r.read()
+                      enc = r.headers.get_content_charset() or "utf-8"
+                      return {"status": r.status, "text": raw.decode(enc, "replace")}
+              except urllib.error.HTTPError as e:
+                  try:
+                      body = e.read().decode("utf-8", "replace")
+                  except Exception:
+                      body = ""
+                  return {"status": e.code, "text": body}
+              except Exception as e:
+                  return {"status": None, "text": "ERRORE %s: %s" % (type(e).__name__, e)}
+
+
+          def save(name, text):
+              (OUT / name).write_text(text, encoding="utf-8")
+
+
+          def contexts(text, pattern, width=300, limit=5, flags=0):
+              out = []
+              for m in re.finditer(pattern, text, flags):
+                  s = max(0, m.start() - width)
+                  e = min(len(text), m.end() + width)
+                  out.append(text[s:e].replace("\n", " "))
+                  if len(out) >= limit:
+                      break
+              return out
+
+
+          CONST_RE = re.compile(r'\b([A-Z][A-Z0-9_]{3,80})\s*[:=]\s*"([A-Za-z0-9_]{2,14})"')
+          CHUNK_RE = re.compile(r"[\"'`]\./([A-Za-z0-9_.\-]+\.js)[\"'`]")
+          WANT_RE = re.compile(r"ODDS|BETTING|BOOKMAKER|COMPARISON")
+
+
+          def get_scripts():
+              r = fetch(MATCH_URL)
+              log("- pagina partita: HTTP %s, %d caratteri" % (r["status"], len(r["text"])))
+              if r["status"] != 200:
+                  return []
+              return re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', r["text"])
+
+
+          def step_season_config():
+              log("## 1. Parametri della pagina stagione")
+              r = fetch(SEASON_URL)
+              log("- HTTP %s, %d caratteri" % (r["status"], len(r["text"])))
+              if r["status"] != 200:
+                  return
+              t = r["text"]
+              pairs = []
+              for m in re.finditer(r"\b((?:tournament|stage|season|sport|country|league|competition)\w{0,20})[\"']?\s*[:=]\s*[\"']?([A-Za-z0-9_\-]{1,40})", t):
+                  p = (m.group(1), m.group(2))
+                  if p not in pairs:
+                      pairs.append(p)
+              log("- parametri di contesto: %s" % short(pairs[:50], 900))
+              for c in contexts(t, r"[\"'`]tr_", 150, 5):
+                  log("- uso di 'tr_' nella pagina: %s" % short(c, 300))
+              for c in contexts(t, r"/x/feed/", 150, 5):
+                  log("- uso di /x/feed/ nella pagina: %s" % short(c, 300))
+
+
+          def step_js(srcs):
+              log("## 2. Codice JavaScript")
+              queue = [urllib.parse.urljoin(MATCH_URL, s) for s in srcs]
+              seen = set()
+              consts = {}
+              dumps = []
+              scopes = {}
+              total = 0
+              while queue and len(seen) < 160 and total < 70_000_000:
+                  u = queue.pop(0)
+                  if u in seen:
+                      continue
+                  seen.add(u)
+                  host = urllib.parse.urlparse(u).netloc
+                  if not (host.endswith("diretta.it") or "flashscore" in host):
+                      continue
+                  r = fetch(u, timeout=60)
+                  if r["status"] != 200:
+                      continue
+                  t = r["text"]
+                  total += len(t)
+                  fname = u.split("?")[0].rsplit("/", 1)[-1]
+                  for ch in CHUNK_RE.findall(t):
+                      nu = urllib.parse.urljoin(u, ch)
+                      if nu not in seen:
+                          queue.append(nu)
+                  for k, v in CONST_RE.findall(t):
+                      if WANT_RE.search(k):
+                          consts.setdefault(k, v)
+                  for c in contexts(t, r"ODDS_EVENT\w*\s*[:=]", 1000, 2):
+                      dumps.append("[%s] [ODDS_EVENT const] %s" % (fname, c))
+                  for c in contexts(t, r"\bFULL_TIME\s*:\s*\"ft\"", 700, 1):
+                      dumps.append("[%s] [scopes] %s" % (fname, c))
+                      for k, v in re.findall(r"\b([A-Z][A-Z0-9_]{2,40})\s*:\s*\"([a-z0-9]{1,10})\"", c):
+                          scopes[k] = v
+                  if "getOddsQuery(" in t:
+                      m = re.search(r"class Ae\b[^{]{0,40}\{", t)
+                      if m:
+                          dumps.append("[%s] [class Ae] %s" % (fname, t[m.start():m.start() + 2200].replace("\n", " ")))
+                      for c in contexts(t, r"getPrematchOddsExtendedQuery\(", 50, 1):
+                          dumps.append("[%s] [prematch ext] %s" % (fname, c))
+                  for c in contexts(t, r"[\"'`]tr_", 250, 4):
+                      dumps.append("[%s] [tr_] %s" % (fname, c))
+              log("- file JS analizzati: %d" % len(seen))
+              save("js_dump.txt", "\n\n".join(dumps) or "nessun riscontro")
+              save("consts.txt", "\n".join("%s=%s" % kv for kv in sorted(consts.items())))
+              log("- costanti con ODDS/BETTING/BOOKMAKER/COMPARISON: %d (consts.txt)" % len(consts))
+              for k, v in sorted(consts.items()):
+                  if re.search(r"ODDS", k) and not re.search(r"WINNER|FORMAT", k):
+                      log("  %s=%s" % (k, v))
+              log("- scope scommessa trovati: %s" % short(sorted(scopes.items()), 400))
+              return consts, scopes
+
+
+          def probe(label, endpoint, params):
+              q = urllib.parse.urlencode(params)
+              r = fetch(endpoint + "?" + q, headers={"Origin": BASE, "Referer": BASE + "/",
+                                                     "Accept": "application/json"})
+              body = r["text"]
+              has365 = "bet365" in body.lower() or ('"%s"' % BOOKMAKER_ID) in body
+              log("- %s -> HTTP %s, %d car., id/bet365: %s" % (label, r["status"], len(body), has365))
+              log("    > %s" % short(body, 220))
+              if len(body) < 250000:
+                  save("probes/%s.txt" % re.sub(r"[^A-Za-z0-9_.-]", "_", label)[:120], body)
+              return r
+
+
+          def step_probe(consts, scopes):
+              log("## 3. Prove richieste quote (evento %s, bookmaker %s)" % (EVENT_ID, BOOKMAKER_ID))
+              cands = []
+              for k, v in sorted(consts.items()):
+                  if re.search(r"ODDS", k) and not re.search(r"WINNER|FORMAT|MENU", k) and re.fullmatch(r"[a-z0-9]{2,10}", v):
+                      cands.append((k, v))
+              log("- ID candidati: %s" % short(cands, 500))
+              scope_list = ["FULL_TIME"] + [k for k in scopes if re.search(r"FULL|OT|OVER", k) and k != "FULL_TIME"][:3]
+              base = {"eventId": EVENT_ID, "bookmakerId": BOOKMAKER_ID}
+              ok = []
+              for (k, v), (ep_name, ep) in itertools.product(cands[:12], ENDPOINTS.items()):
+                  p = dict(base, _hash=v, betType="HOME_AWAY", betScope="FULL_TIME")
+                  r = probe("%s_%s_%s_A" % (ep_name, k, v), ep, p)
+                  if r["status"] == 200 and len(r["text"]) > 60:
+                      ok.append((k, v, ep_name, ep))
+                  p2 = dict(p, projectId=2, geoIpCode="IT")
+                  probe("%s_%s_%s_B" % (ep_name, k, v), ep, p2)
+              log("- richieste con risposta utile: %s" % short([(a, b, c) for a, b, c, _ in ok], 400))
+              for k, v, ep_name, ep in ok[:4]:
+                  for bt, sc in itertools.product(["HOME_AWAY", "OVER_UNDER"], scope_list):
+                      probe("%s_%s_%s_%s_%s" % (ep_name, k, v, bt, sc), ep,
+                            dict(base, _hash=v, betType=bt, betScope=sc))
+
+
+          def main():
+              log("# Diagnostica 3 - %s UTC" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
+              srcs, consts, scopes = [], {}, {}
+              try:
+                  srcs = get_scripts()
+              except Exception:
+                  log("ERRORE pagina partita:\n%s" % traceback.format_exc())
+              try:
+                  step_season_config()
+              except Exception:
+                  log("ERRORE stagione:\n%s" % traceback.format_exc())
+              try:
+                  consts, scopes = step_js(srcs)
+              except Exception:
+                  log("ERRORE js:\n%s" % traceback.format_exc())
+              try:
+                  step_probe(consts, scopes)
+              except Exception:
+                  log("ERRORE prove:\n%s" % traceback.format_exc())
+              save("report.md", "\n".join(REPORT))
+              log("Report salvato in data/diagnostica3/report.md")
+
+
+          if __name__ == "__main__":
+              main()
+
+          PY
+
+      - name: Salva i risultati nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/diagnostica3
+          if git diff --cached --quiet; then
+            echo "Niente da salvare"
+          else
+            git commit -m "Diagnostica 3 Diretta.it"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

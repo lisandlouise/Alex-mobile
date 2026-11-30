@@ -5,6 +5,7 @@ Modi:
   backfill  stagioni passate: elenco partite + quote mostrate da Diretta.it per le partite finite
   update    stagione corrente: partite, risultati, quote finali e rilevazioni prematch con orario
   export    genera data/diretta_nba/flat.csv (una riga per partita) per le analisi
+  survey    controllo qualita': 20 partite sparse per ogni stagione passata + campioni grezzi
 
 Fonte unica: Diretta.it. Bookmaker: Bet365 Italia (id 419). Solo libreria standard.
 Gli archivi non vengono mai svuotati: un dato valido non e' sovrascritto da un valore vuoto.
@@ -55,6 +56,8 @@ class Ctx:
 
 
 CTX = Ctx()
+RAW_LAST = {"entries": None}  # voci Bet365 grezze dell'ultima risposta (per i campioni)
+SEASON_FILE_RE = re.compile(r"^\d{4}-\d{2}$")
 
 
 def log(msg):
@@ -211,9 +214,11 @@ def extract_odds(obj, game):
             v = to_float(it.get("value"))
             if line is None or sel not in ("OVER", "UNDER") or v is None:
                 continue
-            row = lines.setdefault(line, [line, None, None, None, None])
+            row = lines.setdefault(line, [line, None, None, None, None, 1])
             i = 1 if sel == "OVER" else 3
             row[i], row[i + 1] = to_float(it.get("opening")), v
+            if it.get("active") is False:
+                row[5] = 0
     out["ou"] = [lines[k] for k in sorted(lines)]
     if lines:
         scope_used = scope_used or sc
@@ -233,8 +238,10 @@ def extract_odds(obj, game):
                 key, i = -hv, 3
             else:
                 continue
-            row = lines.setdefault(key, [key, None, None, None, None])
+            row = lines.setdefault(key, [key, None, None, None, None, 1])
             row[i], row[i + 1] = to_float(it.get("opening")), v
+            if it.get("active") is False:
+                row[5] = 0
     out["ah"] = [lines[k] for k in sorted(lines)]
     if lines:
         scope_used = scope_used or sc
@@ -295,6 +302,8 @@ def fetch_odds(event_id, game):
     data = obj.get("data") or {}
     if "findOddsByEventId" not in data:
         return "format", None
+    RAW_LAST["entries"] = [o for o in (data["findOddsByEventId"] or {}).get("odds") or []
+                           if str(o.get("bookmakerId")) == BOOKMAKER_ID] if isinstance(data.get("findOddsByEventId"), dict) else []
     odds = extract_odds(obj, game)
     return ("ok", odds) if odds else ("none", None)
 
@@ -368,7 +377,7 @@ def fetch_season_games(arc):
     return total, False
 
 
-def process_final_odds(arc, todo, deadline, cap, stats, save_every=40):
+def process_final_odds(arc, todo, deadline, cap, stats, save_every=40, raw_limit=0):
     consec = 0
     for g in todo:
         if stats["done"] >= cap or time.time() > deadline:
@@ -388,6 +397,7 @@ def process_final_odds(arc, todo, deadline, cap, stats, save_every=40):
         if kind == "ok":
             g["odds"] = odds
             stats["ok"] += 1
+            sample_raw(arc["season"], g, raw_limit)
             if ml_consistent(g, odds) is False:
                 stats["ml_incoerenti"] += 1
                 log("ATTENZIONE: esito moneyline non coerente col punteggio per %s" % g["id"])
@@ -396,6 +406,72 @@ def process_final_odds(arc, todo, deadline, cap, stats, save_every=40):
         if stats["done"] % save_every == 0:
             save_season(arc)
         time.sleep(CTX.pause + random.random() * 0.3)
+
+
+def sample_raw(season, g, limit):
+    """Salva le voci Bet365 grezze di una partita per stagione (max `limit` in totale)."""
+    if limit <= 0 or not RAW_LAST["entries"]:
+        return
+    p = DATA_DIR / "raw_samples.json"
+    try:
+        cur = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    except Exception:
+        return
+    if season in cur or len(cur) >= limit:
+        return
+    cur[season] = {"id": g["id"], "ts": g.get("ts"), "hp": g.get("hp"), "ap": g.get("ap"),
+                   "hs": g.get("hs"), "as": g.get("as"), "entries": RAW_LAST["entries"]}
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(cur, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def _flat(rows, default=1.91):
+    """True se almeno un prezzo e' diverso dal valore standard 1.91 (quota 'reale')."""
+    for r in rows or []:
+        for v in r[1:5]:
+            if v is not None and abs(v - default) > 1e-9:
+                return True
+    return False
+
+
+def write_quality():
+    out = {}
+    for p in sorted(DATA_DIR.glob("*.json")):
+        if not SEASON_FILE_RE.match(p.stem):
+            continue
+        try:
+            games = json.loads(p.read_text(encoding="utf-8")).get("games", {}).values()
+        except Exception:
+            continue
+        games = list(games)
+        fin = [g for g in games if g.get("st") == STATUS_FINISHED]
+        checked = [g for g in fin if g.get("oc")]
+        withodds = [g for g in checked if g.get("odds")]
+        ml = [g for g in withodds if g["odds"].get("ml")]
+        ou = [g for g in withodds if g["odds"].get("ou")]
+        ah = [g for g in withodds if g["odds"].get("ah")]
+        out[p.stem] = {
+            "partite": len(games), "finite": len(fin), "controllate": len(checked),
+            "con_quote_bet365": len(withodds), "con_moneyline": len(ml),
+            "ml_quote_cambiate": len([g for g in ml if g["odds"]["ml"]["h"].get("o") != g["odds"]["ml"]["h"].get("v")]),
+            "con_totale": len(ou), "totale_prezzi_non_standard": len([g for g in ou if _flat(g["odds"]["ou"])]),
+            "righe_totale_medie": round(sum(len(g["odds"]["ou"]) for g in ou) / len(ou), 1) if ou else 0,
+            "con_handicap": len(ah), "handicap_prezzi_non_standard": len([g for g in ah if _flat(g["odds"]["ah"])]),
+            "righe_handicap_medie": round(sum(len(g["odds"]["ah"]) for g in ah) / len(ah), 1) if ah else 0,
+        }
+    if out:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        (DATA_DIR / "quality.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    return out
+
+
+def pick_spread(items, k):
+    """Sceglie k partite equidistanti nel tempo."""
+    items = sorted(items, key=lambda g: g.get("ts") or 0)
+    if k <= 0 or k >= len(items):
+        return items
+    step = len(items) / float(k)
+    return [items[int(i * step + step / 2)] for i in range(k)]
 
 
 def new_stats():
@@ -431,13 +507,18 @@ def run_backfill(args):
         todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")),
                       key=lambda g: -(g.get("ts") or 0))
         log("Stagione %s: %d partite finite senza controllo quote" % (name, len(todo)))
+        if args.order == "spread":
+            todo = pick_spread(todo, args.per_season or len(todo))
         before = stats["done"]
-        process_final_odds(arc, todo, deadline, args.max_games, stats)
+        season_cap = stats["done"] + args.per_season if args.per_season else args.max_games
+        process_final_odds(arc, todo, deadline, min(season_cap, args.max_games), stats, raw_limit=args.sample_raw)
         save_if_data(arc)
         remaining += len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")])
         log("Stagione %s: elaborate %d partite in questo giro" % (name, stats["done"] - before))
         if stats["aborted"]:
             break
+    if stats["done"]:
+        write_quality()
     return {"remaining": remaining, "progress": stats["done"] + listed, "stats": stats}
 
 
@@ -498,7 +579,7 @@ def run_update(args):
     stats = new_stats()
     todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")),
                   key=lambda g: -(g.get("ts") or 0))
-    process_final_odds(arc, todo, deadline, args.max_games, stats)
+    process_final_odds(arc, todo, deadline, args.max_games, stats, raw_limit=args.sample_raw)
 
     # 2) rilevazioni prematch con orario
     snaps_done, snap_err, consec = 0, 0, 0
@@ -528,6 +609,7 @@ def run_update(args):
     save_if_data(arc)
     if hour == 7:
         export_csv()
+        write_quality()
     remaining = len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")])
     return {"remaining": remaining, "progress": stats["done"] + snaps_done,
             "stats": stats, "snaps": snaps_done, "snap_err": snap_err}
@@ -536,6 +618,8 @@ def run_update(args):
 def export_csv():
     rows = []
     for p in sorted(DATA_DIR.glob("*.json")):
+        if not SEASON_FILE_RE.match(p.stem):
+            continue
         try:
             arc = json.loads(p.read_text(encoding="utf-8"))
         except Exception:
@@ -604,16 +688,26 @@ def write_outputs(res):
 def main(argv=None):
     global DATA_DIR
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["backfill", "update", "export"], default="update")
+    ap.add_argument("--mode", choices=["backfill", "update", "export", "survey"], default="update")
     ap.add_argument("--seasons", default="2025-26")
     ap.add_argument("--max-games", type=int, default=600)
     ap.add_argument("--max-minutes", type=int, default=150)
     ap.add_argument("--refresh-list", action="store_true")
+    ap.add_argument("--order", choices=["recent", "spread"], default="recent")
+    ap.add_argument("--per-season", type=int, default=0)
+    ap.add_argument("--sample-raw", type=int, default=0)
     ap.add_argument("--data-dir", default=str(DATA_DIR))
     args = ap.parse_args(argv)
     DATA_DIR = pathlib.Path(args.data_dir)
+    if args.mode == "survey":
+        args.mode, args.seasons, args.order = "backfill", "all", "spread"
+        args.per_season = args.per_season or 20
+        args.sample_raw = args.sample_raw or 6
+        args.max_games = max(args.max_games, 200)
+    if args.sample_raw == 0 and args.mode in ("backfill", "update"):
+        args.sample_raw = 6  # un campione grezzo per stagione, utile per controlli futuri
     if args.mode == "update" and args.max_games == 600:
-        args.max_games = 80
+        args.max_games = 150
     if args.mode == "update":
         args.max_minutes = min(args.max_minutes, 20)
 

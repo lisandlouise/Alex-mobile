@@ -1,263 +1,651 @@
 #!/usr/bin/env python3
-"""ALEX NBA: Diretta.it games/results + Bet365 match odds. No other sources."""
-from __future__ import annotations
-import argparse, datetime as dt, json, re, time
-from pathlib import Path
-from zoneinfo import ZoneInfo
-from urllib.parse import urljoin
-import requests
+"""Collector NBA da Diretta.it: partite, risultati e quote Bet365 Italia.
+
+Modi:
+  backfill  stagioni passate: elenco partite + quote mostrate da Diretta.it per le partite finite
+  update    stagione corrente: partite, risultati, quote finali e rilevazioni prematch con orario
+  export    genera data/diretta_nba/flat.csv (una riga per partita) per le analisi
+
+Fonte unica: Diretta.it. Bookmaker: Bet365 Italia (id 419). Solo libreria standard.
+Gli archivi non vengono mai svuotati: un dato valido non e' sovrascritto da un valore vuoto.
+"""
+import argparse
+import csv
+import datetime
+import json
+import os
+import pathlib
+import random
+import re
+import sys
+import time
+import traceback
+import urllib.error
+import urllib.request
+
+try:
+    from zoneinfo import ZoneInfo
+    ROME = ZoneInfo("Europe/Rome")
+except Exception:  # fallback senza tzdata
+    ROME = datetime.timezone(datetime.timedelta(hours=1))
 
 BASE = "https://www.diretta.it"
-PAGES = [BASE + "/basket/usa/nba/calendario/", BASE + "/basket/usa/nba/risultati/"]
 ODDS_URL = "https://global.ds.lsapp.eu/odds/pq_graphql"
-OUT = Path("data/diretta_nba.json")
-ROME = ZoneInfo("Europe/Rome")
-S = requests.Session()
-S.headers.update({
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
-    "Accept": "*/*", "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
-    "Referer": BASE + "/", "Origin": BASE, "x-fsign": "SW9D1eZo",
-})
+UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/126.0 Mobile Safari/537.36")
+SPORT_ID, COUNTRY_ID, TOURNAMENT_ID = "3", "200", "IBmris38"
+BOOKMAKER_ID = "419"  # bet365.it
+SCOPES = ("FULL_TIME_OVER_TIME", "FULL_TIME")  # NBA: supplementari inclusi
+FEED_SIGN_DEFAULT = "SW9D1eZo"
+SEASONS = {"2021-22": "172", "2022-23": "176", "2023-24": "183",
+           "2024-25": "184", "2025-26": "187", "2026-27": "190"}
+STATUS_SCHEDULED, STATUS_FINISHED = 1, 3
+DATA_DIR = pathlib.Path("data/diretta_nba")
 
-def get(url, params=None):
-    err = None
-    for attempt in range(3):
+
+class Ctx:
+    def __init__(self):
+        self.t0 = time.time()
+        self.lines = []
+        self.ok = 0
+        self.fail = 0
+        self.sign = FEED_SIGN_DEFAULT
+        self.pause = 0.7
+        self.statuses = {}
+
+
+CTX = Ctx()
+
+
+def log(msg):
+    print(msg, flush=True)
+    CTX.lines.append(str(msg))
+
+
+# ----------------------------------------------------------------- rete
+def http_get(url, headers=None, timeout=90, attempts=4):
+    h = {"User-Agent": UA, "Accept-Language": "it-IT,it;q=0.9", "Accept": "*/*"}
+    if headers:
+        h.update(headers)
+    last = (None, "nessuna risposta")
+    for i in range(attempts):
+        req = urllib.request.Request(url, headers=h)
         try:
-            r = S.get(url, params=params, timeout=30)
-            r.raise_for_status()
-            return r.text
-        except Exception as exc:
-            err = exc
-            time.sleep(attempt + 1)
-    raise RuntimeError(f"Richiesta fallita {url}: {err}")
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                text = r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
+                CTX.ok += 1
+                return r.status, text
+        except urllib.error.HTTPError as e:
+            last = (e.code, "")
+            if e.code in (429, 500, 502, 503, 504) and i < attempts - 1:
+                time.sleep(2 * (i + 1) ** 2 + random.random())
+                continue
+            break
+        except Exception as e:
+            last = (None, "%s: %s" % (type(e).__name__, e))
+            if i < attempts - 1:
+                time.sleep(2 * (i + 1) ** 2)
+                continue
+    CTX.fail += 1
+    return last
 
-def norm(s):
-    return (s or "").replace(r"\u00ac", "¬").replace(r"\u00f7", "÷").replace(r"\u007e", "~") \
-        .replace(r"\u00AC", "¬").replace(r"\u00F7", "÷").replace(r"\u007E", "~").replace(r"\~", "~")
 
-def get_feed(html, name):
-    key = re.escape(name)
-    patterns = [
-        r"""initialFeeds\s*\[\s*['"]""" + key + r"""['"]\s*\]\s*=\s*\{[\s\S]{0,16000}?\bdata\s*:\s*\\?`([\s\S]*?)\\?`""",
-        r"""['"]""" + key + r"""['"]\s*:\s*\{[\s\S]{0,16000}?\bdata\s*:\s*\\?`([\s\S]*?)\\?`""",
-    ]
-    for pattern in patterns:
-        m = re.search(pattern, html)
-        if m and "~AA÷" in norm(m.group(1)):
-            return norm(m.group(1))
-    # Fallback is deliberately bounded to avoid treating unrelated page text as a feed.
-    m = re.search(r"(?:\\~|~)AA(?:\\u00f7|÷)", html)
-    if m:
-        raw = norm(html[max(0, m.start()-30000):m.start()+2500000])
-        if "~AA÷" in raw:
-            return raw
-    return ""
+def feed_headers():
+    return {"x-fsign": CTX.sign, "Referer": BASE + "/", "Origin": BASE}
 
-def parse_feed(blob):
-    events = []
-    for chunk in re.split(r"(?=~AA÷)", norm(blob)):
-        if not chunk.startswith("~AA÷"):
-            continue
-        row = {}
-        for token in chunk.strip("¬").split("¬"):
-            if "÷" in token:
-                k, v = token.split("÷", 1)
-                row.setdefault(k.lstrip("~"), v)
-        if row.get("AA"):
-            events.append(row)
-    return events
 
-def as_int(v):
-    try: return int(v)
-    except (TypeError, ValueError): return None
+def find_sign(html):
+    m = re.search(r"feed_sign[\"']?\s*[:=]\s*[\"']([A-Za-z0-9]{4,20})", html or "")
+    return m.group(1) if m else None
 
-def make_game(e):
-    epoch = as_int(e.get("AD"))
-    home, away = (e.get("AE") or "").strip(), (e.get("AF") or "").strip()
-    if not epoch or not home or not away: return None
-    utc = dt.datetime.fromtimestamp(epoch, dt.timezone.utc)
-    local = utc.astimezone(ROME)
-    hs, aws = as_int(e.get("AG")), as_int(e.get("AH"))
-    status = str(e.get("AB", ""))
-    final = hs is not None and aws is not None and status not in ("0", "1")
-    return {
-        "id": str(e["AA"]), "date": local.date().isoformat(), "startTime": local.strftime("%H:%M"),
-        "timezone": "Europe/Rome", "startTimeUtc": utc.isoformat(),
-        "home": home, "away": away, "homeScore": hs if final else None,
-        "awayScore": aws if final else None, "score": f"{hs}-{aws}" if final else "",
-        "statusCode": status, "statusText": "Conclusa" if final else "Da giocare/in corso",
-        "source": "Diretta.it", "sourceUrl": BASE + "/basket/usa/nba/",
-        "updatedAt": dt.datetime.now(dt.timezone.utc).isoformat()
-    }
 
-def num(v):
+# --------------------------------------------------------------- parsing
+def parse_feed(text):
+    """Record evento del feed (delimitatori ~ ¬ ÷, anche dentro stringhe JS con backslash)."""
+    recs, stage = [], None
+    for chunk in re.split(r"\\?~", text or ""):
+        if chunk.startswith("ZA÷"):
+            stage = chunk[3:].split("¬", 1)[0]
+        elif chunk.startswith("AA÷"):
+            parts = chunk.split("¬")
+            f = {"AA": parts[0][3:]}
+            for p in parts[1:]:
+                if "÷" in p:
+                    k, v = p.split("÷", 1)
+                    f.setdefault(k, v)
+            f["_stage"] = stage
+            recs.append(f)
+    return recs
+
+
+def num(x):
+    return int(x) if isinstance(x, str) and re.fullmatch(r"-?\d+", x) else None
+
+
+def to_float(x):
     try:
-        if v is None or v == "": return None
-        return float(str(v).replace(",", "."))
-    except (ValueError, TypeError):
+        v = float(x)
+        return v if v == v else None
+    except (TypeError, ValueError):
         return None
 
-def odds_request(event_id):
-    params = {"_hash":"oce", "eventId":event_id, "projectId":"2", "geoIpCode":"IT"}
-    raw = get(ODDS_URL, params=params)
-    try: obj = json.loads(raw)
-    except json.JSONDecodeError as exc: raise RuntimeError(f"Risposta quote non JSON per {event_id}") from exc
+
+def to_game(rec):
+    gid = rec.get("AA", "")
+    ts = num(rec.get("AD"))
+    if not re.fullmatch(r"[A-Za-z0-9]{6,12}", gid) or ts is None:
+        return None
+    g = {"id": gid, "ts": ts, "st": num(rec.get("AB")),
+         "hn": rec.get("AE") or rec.get("CX"), "an": rec.get("AF"),
+         "ha": rec.get("WM"), "aa": rec.get("WN"),
+         "hp": rec.get("JA"), "ap": rec.get("JB"),
+         "hid": rec.get("PX"), "aid": rec.get("PY"),
+         "hs": num(rec.get("AG")), "as": num(rec.get("AH")),
+         "stg": rec.get("_stage")}
+    qh = [num(rec.get(k)) for k in ("BA", "BC", "BE", "BG")]
+    qa = [num(rec.get(k)) for k in ("BB", "BD", "BF", "BH")]
+    if None not in qh + qa:
+        g["qh"], g["qa"] = qh, qa
+    return g
+
+
+def merge_game(old, new):
+    """Aggiorna senza mai sostituire un dato valido con un valore vuoto."""
+    if old is None:
+        return dict(new)
+    for k, v in new.items():
+        if v is None or v == "":
+            continue
+        old[k] = v
+    return old
+
+
+# ------------------------------------------------------------------ quote
+def hval(h):
+    if isinstance(h, dict):
+        return to_float(h.get("value"))
+    return to_float(h)
+
+
+def pick_entries(odds, btype):
+    """Voci Bet365 del tipo richiesto, nel periodo preferito (con supplementari)."""
+    mine = [o for o in odds if str(o.get("bookmakerId")) == BOOKMAKER_ID and o.get("bettingType") == btype]
+    for sc in SCOPES:
+        sel = [o for o in mine if o.get("bettingScope") == sc]
+        if sel:
+            return sel, sc
+    return [], None
+
+
+def extract_odds(obj, game):
+    """Da una risposta 'oce' ricava ML, totale e handicap di Bet365. None se non ci sono quote."""
+    fo = ((obj or {}).get("data") or {}).get("findOddsByEventId")
+    if not isinstance(fo, dict):
+        return None
+    odds = fo.get("odds") or []
+    hp, ap = game.get("hp"), game.get("ap")
+    out = {"ml": None, "ou": [], "ah": []}
+    scope_used = None
+
+    ent, sc = pick_entries(odds, "HOME_AWAY")
+    for e in ent:
+        sides = {}
+        for it in e.get("odds") or []:
+            pid = it.get("eventParticipantId")
+            side = "h" if pid and pid == hp else "a" if pid and pid == ap else None
+            v = to_float(it.get("value"))
+            if side and v is not None:
+                sides[side] = {"o": to_float(it.get("opening")), "v": v,
+                               "r": (it.get("result") or "")[:1]}
+        if "h" in sides and "a" in sides:
+            out["ml"] = sides
+            scope_used = scope_used or sc
+            break
+
+    ent, sc = pick_entries(odds, "OVER_UNDER")
+    lines = {}
+    for e in ent:
+        for it in e.get("odds") or []:
+            line = hval(it.get("handicap"))
+            sel = str(it.get("selection") or "").upper()
+            v = to_float(it.get("value"))
+            if line is None or sel not in ("OVER", "UNDER") or v is None:
+                continue
+            row = lines.setdefault(line, [line, None, None, None, None])
+            i = 1 if sel == "OVER" else 3
+            row[i], row[i + 1] = to_float(it.get("opening")), v
+    out["ou"] = [lines[k] for k in sorted(lines)]
+    if lines:
+        scope_used = scope_used or sc
+
+    ent, sc = pick_entries(odds, "ASIAN_HANDICAP")
+    lines = {}
+    for e in ent:
+        for it in e.get("odds") or []:
+            pid = it.get("eventParticipantId")
+            hv = hval(it.get("handicap"))
+            v = to_float(it.get("value"))
+            if hv is None or v is None or not pid:
+                continue
+            if pid == hp:
+                key, i = hv, 1
+            elif pid == ap:
+                key, i = -hv, 3
+            else:
+                continue
+            row = lines.setdefault(key, [key, None, None, None, None])
+            row[i], row[i + 1] = to_float(it.get("opening")), v
+    out["ah"] = [lines[k] for k in sorted(lines)]
+    if lines:
+        scope_used = scope_used or sc
+
+    if out["ml"] is None and not out["ou"] and not out["ah"]:
+        return None
+    out["sc"] = scope_used
+    out["t"] = int(time.time())
+    return out
+
+
+def main_line(rows, opening=False):
+    """Linea principale: quella con le due quote piu' vicine fra loro (a parita', la piu' centrale)."""
+    ia, ib = (1, 3) if opening else (2, 4)
+    ok = [r for r in rows if r[ia] is not None and r[ib] is not None]
+    if not ok:
+        return None
+    lines = sorted(r[0] for r in rows)
+    med = lines[len(lines) // 2]
+    return min(ok, key=lambda r: (round(abs(r[ia] - r[ib]), 6), abs(r[0] - med)))
+
+
+def ml_consistent(game, odds):
+    """True/False se l'esito WON/LOST delle quote coincide col punteggio; None se non verificabile."""
+    ml = (odds or {}).get("ml")
+    if not ml or game.get("hs") is None or game.get("as") is None or game["hs"] == game["as"]:
+        return None
+    home_won = game["hs"] > game["as"]
+    rh, ra = ml["h"].get("r"), ml["a"].get("r")
+    if rh in ("W", "L") and ra in ("W", "L"):
+        return (rh == "W") == home_won and (ra == "W") == (not home_won)
+    return None
+
+
+def snapshot_row(odds, t):
+    ml = odds.get("ml") or {}
+    ou = main_line(odds.get("ou") or [])
+    ah = main_line(odds.get("ah") or [])
+    return [t,
+            (ml.get("h") or {}).get("v"), (ml.get("a") or {}).get("v"),
+            ou[0] if ou else None, ou[2] if ou else None, ou[4] if ou else None,
+            ah[0] if ah else None, ah[2] if ah else None, ah[4] if ah else None]
+
+
+def fetch_odds(event_id, game):
+    """(kind, odds): kind = ok | none | http | format."""
+    q = ("?_hash=oce&eventId=%s&projectId=400&geoIpCode=IT&geoIpSubdivisionCode=" % event_id)
+    st, text = http_get(ODDS_URL + q, headers={"Origin": BASE, "Referer": BASE + "/",
+                                               "Accept": "application/json"}, attempts=3)
+    if st != 200:
+        return "http", None
+    try:
+        obj = json.loads(text)
+    except Exception:
+        return "format", None
+    if not isinstance(obj, dict) or "data" not in obj:
+        return "format", None
     data = obj.get("data") or {}
-    event = data.get("findOddsByEventId") or {}
-    if not event:
-        return None
-    bookmaker_ids = set()
-    for entry in (event.get("settings") or {}).get("bookmakers", []):
-        bk = entry.get("bookmaker") or {}
-        if str(bk.get("name", "")).strip().lower() == "bet365":
-            bookmaker_ids.add(str(bk.get("id")))
-    if not bookmaker_ids:
-        return None
+    if "findOddsByEventId" not in data:
+        return "format", None
+    odds = extract_odds(obj, game)
+    return ("ok", odds) if odds else ("none", None)
 
-    markets = event.get("odds") or []
-    # NBA full-game prices normally include overtime. Prefer that scope, then FULL_TIME.
-    def chosen_market(kind):
-        candidates = [m for m in markets if m.get("bettingType") == kind
-                      and str(m.get("bookmakerId")) in bookmaker_ids]
-        candidates.sort(key=lambda m: 0 if m.get("bettingScope") == "FULL_TIME_OVER_TIME" else
-                        1 if m.get("bettingScope") == "FULL_TIME" else 9)
-        if candidates and candidates[0].get("bettingScope") in ("FULL_TIME_OVER_TIME", "FULL_TIME"):
-            return candidates[0]
-        return None
 
-    ml = chosen_market("HOME_AWAY")
-    home_odd = away_odd = None
-    if ml:
-        for outcome in ml.get("odds") or []:
-            label = str(outcome.get("type") or outcome.get("selection") or outcome.get("name") or "").lower()
-            side = str(outcome.get("side") or "").lower()
-            value = num(outcome.get("value"))
-            if label in ("1", "home", "h") or side == "home": home_odd = value
-            elif label in ("2", "away", "a") or side == "away": away_odd = value
-        # Fallback to provider order only if labels are absent and exactly two prices exist.
-        vals = ml.get("odds") or []
-        if home_odd is None and away_odd is None and len(vals) == 2:
-            home_odd, away_odd = num(vals[0].get("value")), num(vals[1].get("value"))
+# --------------------------------------------------------------- archivio
+def season_label(dt=None):
+    dt = dt or datetime.datetime.now(ROME)
+    y = dt.year if dt.month >= 8 else dt.year - 1
+    return "%d-%02d" % (y, (y + 1) % 100)
 
-    totals = []
-    for market in markets:
-        if market.get("bettingType") != "OVER_UNDER" or str(market.get("bookmakerId")) not in bookmaker_ids:
+
+def load_season(label):
+    p = DATA_DIR / ("%s.json" % label)
+    if p.exists():
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            d.setdefault("games", {})
+            d.setdefault("meta", {})
+            return d
+        except Exception as e:
+            raise SystemExit("ERRORE: archivio %s illeggibile (%s). Nessuna modifica fatta." % (p, e))
+    return {"season": label, "sid": SEASONS.get(label), "meta": {}, "games": {}}
+
+
+def save_season(arc):
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    games = sorted(arc["games"].values(), key=lambda g: (g.get("ts") or 0, g["id"]))
+    out = {"season": arc["season"], "sid": arc.get("sid"), "meta": arc.get("meta", {}),
+           "games": {g["id"]: g for g in games}}
+    p = DATA_DIR / ("%s.json" % arc["season"])
+    tmp = p.with_suffix(".tmp")
+    tmp.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    os.replace(tmp, p)
+
+
+def save_if_data(arc):
+    """Non crea archivi vuoti: scrive solo se c'e' almeno una partita."""
+    if arc["games"]:
+        save_season(arc)
+
+
+def upsert(arc, recs):
+    n_new = 0
+    for r in recs:
+        g = to_game(r)
+        if not g:
             continue
-        if market.get("bettingScope") not in ("FULL_TIME_OVER_TIME", "FULL_TIME"):
+        CTX.statuses[g["st"]] = CTX.statuses.get(g["st"], 0) + 1
+        if g["id"] not in arc["games"]:
+            n_new += 1
+        arc["games"][g["id"]] = merge_game(arc["games"].get(g["id"]), g)
+    return n_new
+
+
+def fetch_season_games(arc):
+    """Elenco completo della stagione dai feed a pagine (parte 0 = piu' recente). (n_nuove, completo)."""
+    sid = arc.get("sid")
+    if not sid:
+        return 0, False
+    total = 0
+    for part in range(40):
+        url = "%s/x/feed/tr_%s_%s_%s_%s_%d_1_it_1" % (BASE, SPORT_ID, COUNTRY_ID, TOURNAMENT_ID, sid, part)
+        st, text = http_get(url, headers=feed_headers())
+        if st != 200:
+            log("ERRORE HTTP %s sul feed stagione %s parte %d" % (st, arc["season"], part))
+            return total, False
+        recs = parse_feed(text)
+        if not recs:
+            return total, True
+        total += upsert(arc, recs)
+    return total, False
+
+
+def process_final_odds(arc, todo, deadline, cap, stats, save_every=40):
+    consec = 0
+    for g in todo:
+        if stats["done"] >= cap or time.time() > deadline:
+            break
+        kind, odds = fetch_odds(g["id"], g)
+        stats["done"] += 1
+        if kind == "http" or kind == "format":
+            stats["err_" + kind] += 1
+            consec += 1
+            if consec >= 8:
+                log("INTERROTTO: 8 errori consecutivi (possibile blocco o limite del servizio quote)")
+                stats["aborted"] = True
+                break
             continue
-        over = under = None
-        line = num(market.get("handicap") or market.get("line"))
-        for outcome in market.get("odds") or []:
-            label = str(outcome.get("type") or outcome.get("selection") or outcome.get("name") or "").lower()
-            side = str(outcome.get("side") or "").lower()
-            value = num(outcome.get("value"))
-            if "over" in label or side == "over": over = value
-            elif "under" in label or side == "under": under = value
-            if line is None: line = num(outcome.get("handicap") or outcome.get("line"))
-        if line is not None and (over is not None or under is not None):
-            totals.append({"line":line,"over":over,"under":under,"scope":market.get("bettingScope")})
-    if totals:
-        # Prefer the line with both prices closest to balanced; otherwise first complete line.
-        complete = [x for x in totals if x["over"] and x["under"]]
-        if complete:
-            selected = min(complete, key=lambda x: abs(x["over"] - x["under"]))
+        consec = 0
+        g["oc"] = int(time.time())
+        if kind == "ok":
+            g["odds"] = odds
+            stats["ok"] += 1
+            if ml_consistent(g, odds) is False:
+                stats["ml_incoerenti"] += 1
+                log("ATTENZIONE: esito moneyline non coerente col punteggio per %s" % g["id"])
         else:
-            selected = totals[0]
+            stats["none"] += 1
+        if stats["done"] % save_every == 0:
+            save_season(arc)
+        time.sleep(CTX.pause + random.random() * 0.3)
+
+
+def new_stats():
+    return {"done": 0, "ok": 0, "none": 0, "err_http": 0, "err_format": 0,
+            "ml_incoerenti": 0, "aborted": False}
+
+
+# ------------------------------------------------------------------ modi
+def run_backfill(args):
+    cur = season_label()
+    names = [s.strip() for s in args.seasons.split(",") if s.strip()]
+    if names == ["all"]:
+        names = sorted((s for s in SEASONS if s != cur), reverse=True)
+    deadline = CTX.t0 + args.max_minutes * 60
+    stats, remaining, listed = new_stats(), 0, 0
+    for name in names:
+        if name not in SEASONS:
+            log("Stagione sconosciuta: %s (valide: %s)" % (name, ", ".join(sorted(SEASONS))))
+            continue
+        if name == cur:
+            log("Stagione %s: e' quella corrente, la gestisce la modalita' update" % name)
+            continue
+        arc = load_season(name)
+        arc["sid"] = SEASONS[name]
+        if not arc["meta"].get("list_done") or args.refresh_list:
+            n, complete = fetch_season_games(arc)
+            listed += n
+            if complete:
+                arc["meta"]["list_done"] = int(time.time())
+            log("Stagione %s: elenco partite %s (+%d nuove, %d totali)" % (
+                name, "completo" if complete else "INCOMPLETO", n, len(arc["games"])))
+            save_if_data(arc)
+        todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")),
+                      key=lambda g: -(g.get("ts") or 0))
+        log("Stagione %s: %d partite finite senza controllo quote" % (name, len(todo)))
+        before = stats["done"]
+        process_final_odds(arc, todo, deadline, args.max_games, stats)
+        save_if_data(arc)
+        remaining += len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")])
+        log("Stagione %s: elaborate %d partite in questo giro" % (name, stats["done"] - before))
+        if stats["aborted"]:
+            break
+    return {"remaining": remaining, "progress": stats["done"] + listed, "stats": stats}
+
+
+def snapshot_due(g, now):
+    if g.get("st") != STATUS_SCHEDULED or not g.get("ts"):
+        return False
+    h = (g["ts"] - now) / 3600.0
+    if h <= 0 or h > 48:
+        return False
+    snaps = g.get("snaps") or []
+    if not snaps:
+        return True
+    gap = (now - snaps[-1][0]) / 60.0
+    need = 360 if h > 24 else 120 if h > 6 else 45 if h > 1 else 12
+    return gap >= need
+
+
+def run_update(args):
+    now = int(time.time())
+    label = season_label()
+    arc = load_season(label)
+    arc["sid"] = SEASONS.get(label) or arc.get("sid")
+    deadline = CTX.t0 + args.max_minutes * 60
+
+    st, html = http_get(BASE + "/basket/usa/nba/calendario/")
+    n_cal = 0
+    if st == 200:
+        sign = find_sign(html)
+        if sign:
+            CTX.sign = sign
+        recs = parse_feed(html)
+        if not recs:
+            log("ATTENZIONE: pagina calendario scaricata ma senza partite riconoscibili (formato cambiato?)")
+        n_cal = upsert(arc, recs)
+        log("Calendario: %d record, %d partite nuove" % (len(recs), n_cal))
     else:
-        selected = {}
-    if all(x is None for x in (home_odd, away_odd, selected.get("line"), selected.get("over"), selected.get("under"))):
-        return None
-    return {
-        "bookmaker":"Bet365", "moneylineHome":home_odd, "moneylineAway":away_odd,
-        "totalLine":selected.get("line"), "overOdds":selected.get("over"),
-        "underOdds":selected.get("under"), "totalMarkets":totals,
-        "oddsScope":selected.get("scope"), "quoteStatus":"OK"
-    }
+        log("ERRORE HTTP %s sulla pagina calendario" % st)
 
-def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("--from", dest="start"); p.add_argument("--to", dest="end")
-    p.add_argument("--no-odds", action="store_true")
-    a = p.parse_args()
-    today = dt.datetime.now(ROME).date()
-    start = dt.date.fromisoformat(a.start) if a.start else today - dt.timedelta(days=7)
-    end = dt.date.fromisoformat(a.end) if a.end else today + dt.timedelta(days=7)
-    archive = {"schema":3,"games":[]}
-    if OUT.exists():
-        archive = json.loads(OUT.read_text(encoding="utf-8"))
-    games = {str(g["id"]):g for g in archive.get("games",[]) if g.get("id")}
-    pages_events = {}
-    for url in PAGES:
-        html = get(url)
-        print(f"Diretta {url}: HTTP OK, {len(html)} byte")
-        for feed_name in ("summary-fixtures","summary-results"):
-            parsed = parse_feed(get_feed(html, feed_name))
-            print(f"{feed_name}: {len(parsed)} eventi")
-            for ev in parsed:
-                g = make_game(ev)
-                if g and start <= dt.date.fromisoformat(g["date"]) <= end:
-                    pages_events[g["id"]] = g
-    if not pages_events:
-        raise SystemExit(f"Nessun evento NBA trovato tra {start} e {end}; archivio lasciato intatto.")
-
-    updated_quotes = 0
-    quote_errors = 0
-    now = dt.datetime.now(dt.timezone.utc)
-    for event_id, fresh in pages_events.items():
-        old = games.get(event_id, {})
-        merged = {**old, **fresh}
-        merged.setdefault("quoteHistory", [])
-        # Fetch live Bet365 markets only for not-yet-started games.
-        start_utc = dt.datetime.fromisoformat(fresh["startTimeUtc"])
-        if not a.no_odds and start_utc > now:
-            try:
-                q = odds_request(event_id)
-                if q:
-                    stamp = now.isoformat()
-                    snapshot = {"capturedAt":stamp, **q}
-                    hist = merged.setdefault("quoteHistory", [])
-                    signature = json.dumps({k:q.get(k) for k in ("moneylineHome","moneylineAway","totalLine","overOdds","underOdds")}, sort_keys=True)
-                    previous_signature = None
-                    if hist:
-                        previous_signature = json.dumps({k:hist[-1].get(k) for k in ("moneylineHome","moneylineAway","totalLine","overOdds","underOdds")}, sort_keys=True)
-                    if signature != previous_signature:
-                        hist.append(snapshot)
-                        merged["quoteHistory"] = hist[-200:]
-                    merged.update({k:v for k,v in q.items() if k != "totalMarkets"})
-                    merged["totalMarkets"] = q.get("totalMarkets", [])
-                    merged["quoteCapturedAt"] = stamp
-                    merged["quoteType"] = "CURRENT"
-                    merged["quoteSource"] = "Diretta.it"
-                    updated_quotes += 1
+    hour = datetime.datetime.now(datetime.timezone.utc).hour
+    if arc["sid"] and (not arc["meta"].get("list_done") or hour in (7, 12)):
+        full = not arc["meta"].get("list_done")
+        if full:
+            n, complete = fetch_season_games(arc)
+            if complete:
+                arc["meta"]["list_done"] = now
+        else:
+            n = 0
+            for part in (0, 1):
+                u = "%s/x/feed/tr_%s_%s_%s_%s_%d_1_it_1" % (BASE, SPORT_ID, COUNTRY_ID, TOURNAMENT_ID, arc["sid"], part)
+                s2, t2 = http_get(u, headers=feed_headers())
+                if s2 == 200:
+                    n += upsert(arc, parse_feed(t2))
                 else:
-                    merged.setdefault("quoteStatus", "BET365_NON_DISPONIBILE")
-            except Exception as exc:
-                quote_errors += 1
-                merged["quoteStatus"] = "ERRORE_RECUPERO"
-                print(f"Quote {event_id}: {exc}")
-        elif start_utc <= now and merged.get("quoteHistory"):
-            # Closing line is the last quote captured before tip-off, not a retroactive reconstruction.
-            last = merged["quoteHistory"][-1]
-            merged["closingLine"] = {k:last.get(k) for k in
-                ("moneylineHome","moneylineAway","totalLine","overOdds","underOdds","capturedAt")}
-            merged["quoteType"] = "CLOSING_LINE_SALVATA"
-        elif start_utc <= now:
-            merged["quoteType"] = "CHIUSA_SENZA_SNAPSHOT_PREMATCH"
-        games[event_id] = merged
+                    log("ERRORE HTTP %s sul feed stagione parte %d" % (s2, part))
+        log("Feed stagione %s: +%d partite nuove" % (label, n))
 
-    # Archive all known games; preserve all unknown legacy fields and existing history.
-    payload = {
-        "schema":3,"source":"Diretta.it","bookmaker":"Bet365",
-        "updatedAt":now.isoformat(),"period":{"from":start.isoformat(),"to":end.isoformat()},
-        "games":sorted(games.values(),key=lambda g:(g.get("date",""),g.get("startTimeUtc",""))),
-        "lastRun":{"gamesInWindow":len(pages_events),"bet365QuotesUpdated":updated_quotes,
-                   "quoteErrors":quote_errors,"eventsParsed":len(pages_events)}
-    }
-    OUT.parent.mkdir(parents=True,exist_ok=True)
-    tmp=OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
-    tmp.replace(OUT)
-    print(f"ARCHIVIO: {len(pages_events)} eventi aggiornati; quote Bet365 aggiornate: {updated_quotes}; errori quote: {quote_errors}")
-    if quote_errors: raise SystemExit("Raccolta completata parzialmente: controllare gli errori quote nei log.")
+    # 1) quote finali delle partite finite
+    stats = new_stats()
+    todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")),
+                  key=lambda g: -(g.get("ts") or 0))
+    process_final_odds(arc, todo, deadline, args.max_games, stats)
 
-if __name__=="__main__": main()
+    # 2) rilevazioni prematch con orario
+    snaps_done, snap_err, consec = 0, 0, 0
+    for g in sorted(arc["games"].values(), key=lambda g: g.get("ts") or 0):
+        if snaps_done >= 40 or time.time() > deadline or stats["aborted"]:
+            break
+        if not snapshot_due(g, now):
+            continue
+        kind, odds = fetch_odds(g["id"], g)
+        if kind in ("http", "format"):
+            snap_err += 1
+            consec += 1
+            if consec >= 8:
+                log("INTERROTTO rilevazioni: 8 errori consecutivi")
+                break
+            continue
+        consec = 0
+        t = int(time.time())
+        if kind == "ok":
+            g["pre"] = odds
+            g.setdefault("snaps", []).append(snapshot_row(odds, t))
+            snaps_done += 1
+        else:
+            g.setdefault("snaps", []).append([t] + [None] * 8)
+        time.sleep(CTX.pause + random.random() * 0.3)
+
+    save_if_data(arc)
+    if hour == 7:
+        export_csv()
+    remaining = len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")])
+    return {"remaining": remaining, "progress": stats["done"] + snaps_done,
+            "stats": stats, "snaps": snaps_done, "snap_err": snap_err}
+
+
+def export_csv():
+    rows = []
+    for p in sorted(DATA_DIR.glob("*.json")):
+        try:
+            arc = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for g in arc.get("games", {}).values():
+            o = g.get("odds") or {}
+            pre = g.get("pre") or {}
+            ml = o.get("ml") or {}
+            ou_c, ou_o = main_line(o.get("ou") or []), main_line(o.get("ou") or [], True)
+            ah_c, ah_o = main_line(o.get("ah") or []), main_line(o.get("ah") or [], True)
+            pre_ou = main_line(pre.get("ou") or [])
+            pre_ml = pre.get("ml") or {}
+            dt = datetime.datetime.fromtimestamp(g["ts"], ROME) if g.get("ts") else None
+            hs, as_ = g.get("hs"), g.get("as")
+            rows.append({
+                "season": arc.get("season"), "id": g["id"], "ts": g.get("ts"),
+                "date_it": dt.strftime("%Y-%m-%d") if dt else "", "time_it": dt.strftime("%H:%M") if dt else "",
+                "stage": g.get("stg") or "", "status": g.get("st"),
+                "home": g.get("hn"), "away": g.get("an"), "home_abbr": g.get("ha"), "away_abbr": g.get("aa"),
+                "home_pts": hs, "away_pts": as_,
+                "total": (hs + as_) if hs is not None and as_ is not None else "",
+                "margin": (hs - as_) if hs is not None and as_ is not None else "",
+                "ml_home_open": (ml.get("h") or {}).get("o"), "ml_home_close": (ml.get("h") or {}).get("v"),
+                "ml_away_open": (ml.get("a") or {}).get("o"), "ml_away_close": (ml.get("a") or {}).get("v"),
+                "ou_line_open": ou_o[0] if ou_o else "", "ou_over_open": ou_o[1] if ou_o else "",
+                "ou_under_open": ou_o[3] if ou_o else "",
+                "ou_line_close": ou_c[0] if ou_c else "", "ou_over_close": ou_c[2] if ou_c else "",
+                "ou_under_close": ou_c[4] if ou_c else "",
+                "ah_line_open": ah_o[0] if ah_o else "", "ah_home_open": ah_o[1] if ah_o else "",
+                "ah_away_open": ah_o[3] if ah_o else "",
+                "ah_line_close": ah_c[0] if ah_c else "", "ah_home_close": ah_c[2] if ah_c else "",
+                "ah_away_close": ah_c[4] if ah_c else "",
+                "n_ou_lines": len(o.get("ou") or []), "odds_checked": 1 if g.get("oc") else 0,
+                "pre_ml_home": (pre_ml.get("h") or {}).get("v"), "pre_ml_away": (pre_ml.get("a") or {}).get("v"),
+                "pre_ou_line": pre_ou[0] if pre_ou else "", "pre_ou_over": pre_ou[2] if pre_ou else "",
+                "pre_ou_under": pre_ou[4] if pre_ou else "",
+                "n_snaps": len(g.get("snaps") or []),
+            })
+    if not rows:
+        log("Export: nessuna partita, file non scritto")
+        return 0
+    rows.sort(key=lambda r: (r["ts"] or 0, r["id"]))
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    p = DATA_DIR / "flat.csv"
+    with open(p, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: ("" if v is None else v) for k, v in r.items()})
+    log("Export: %d righe in %s" % (len(rows), p))
+    return len(rows)
+
+
+# ------------------------------------------------------------------ main
+def write_outputs(res):
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write("remaining=%d\nprogress=%d\n" % (res.get("remaining", 0), res.get("progress", 0)))
+    summ = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summ:
+        with open(summ, "a", encoding="utf-8") as f:
+            f.write("### Collector Diretta NBA\n\n" + "\n".join("- " + l for l in CTX.lines[-60:]) + "\n")
+
+
+def main(argv=None):
+    global DATA_DIR
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=["backfill", "update", "export"], default="update")
+    ap.add_argument("--seasons", default="2025-26")
+    ap.add_argument("--max-games", type=int, default=600)
+    ap.add_argument("--max-minutes", type=int, default=150)
+    ap.add_argument("--refresh-list", action="store_true")
+    ap.add_argument("--data-dir", default=str(DATA_DIR))
+    args = ap.parse_args(argv)
+    DATA_DIR = pathlib.Path(args.data_dir)
+    if args.mode == "update" and args.max_games == 600:
+        args.max_games = 80
+    if args.mode == "update":
+        args.max_minutes = min(args.max_minutes, 20)
+
+    res = {"remaining": 0, "progress": 0}
+    try:
+        if args.mode == "backfill":
+            res = run_backfill(args)
+        elif args.mode == "update":
+            res = run_update(args)
+        else:
+            export_csv()
+    except SystemExit:
+        raise
+    except Exception:
+        log("ERRORE imprevisto:\n" + traceback.format_exc())
+        write_outputs(res)
+        return 1
+    st = res.get("stats")
+    if st:
+        log("Quote: %d con Bet365, %d senza quote Bet365, %d errori HTTP, %d risposte in formato imprevisto, "
+            "%d moneyline incoerenti" % (st["ok"], st["none"], st["err_http"], st["err_format"], st["ml_incoerenti"]))
+    if args.mode == "update":
+        log("Rilevazioni prematch: %d, errori %d" % (res.get("snaps", 0), res.get("snap_err", 0)))
+    log("Codici stato visti: %s" % CTX.statuses)
+    log("Richieste riuscite %d, fallite %d. Partite ancora senza controllo quote: %d" % (
+        CTX.ok, CTX.fail, res.get("remaining", 0)))
+    write_outputs(res)
+    if CTX.ok == 0 and CTX.fail > 0:
+        log("ERRORE: nessuna richiesta a Diretta.it riuscita; archivi lasciati intatti")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

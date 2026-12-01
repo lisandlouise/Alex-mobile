@@ -11,7 +11,24 @@
   "righe_totale_medie": 7.5,
   "con_handicap": 1389,
   "handicap_prezzi_non_standard": 1389,
-  "righe_handicap_medie": 4.7
+  "righe_handicap_medie": 4.7,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 0,
+  "fasi": {
+   "preseason": 66,
+   "regular": 1230,
+   "allstar": 1,
+   "playoff": 93
+  },
+  "stage": {
+   "USA: NBA - Preparazione": 66,
+   "USA: NBA": 1230,
+   "USA: NBA - All Stars": 1,
+   "USA: NBA - Play Off Promozione": 6,
+   "USA: NBA - Play Off": 87
+  }
  },
  "2022-23": {
   "partite": 1386,
@@ -25,7 +42,24 @@
   "righe_totale_medie": 7.3,
   "con_handicap": 1385,
   "handicap_prezzi_non_standard": 929,
-  "righe_handicap_medie": 4.6
+  "righe_handicap_medie": 4.6,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 0,
+  "fasi": {
+   "preseason": 65,
+   "regular": 1230,
+   "allstar": 1,
+   "playoff": 90
+  },
+  "stage": {
+   "USA: NBA - Preparazione": 65,
+   "USA: NBA": 1230,
+   "USA: NBA - All Stars": 1,
+   "USA: NBA - Play Off Promozione": 6,
+   "USA: NBA - Play Off": 84
+  }
  },
  "2023-24": {
   "partite": 1377,
@@ -39,7 +73,24 @@
   "righe_totale_medie": 7.6,
   "con_handicap": 1377,
   "handicap_prezzi_non_standard": 873,
-  "righe_handicap_medie": 4.6
+  "righe_handicap_medie": 4.6,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 0,
+  "fasi": {
+   "preseason": 64,
+   "regular": 1224,
+   "allstar": 1,
+   "playoff": 88
+  },
+  "stage": {
+   "USA: NBA - Preparazione": 64,
+   "USA: NBA": 1224,
+   "USA: NBA - All Stars": 1,
+   "USA: NBA - Play Off Promozione": 6,
+   "USA: NBA - Play Off": 82
+  }
  },
  "2024-25": {
   "partite": 1386,
@@ -53,7 +104,24 @@
   "righe_totale_medie": 8.4,
   "con_handicap": 1386,
   "handicap_prezzi_non_standard": 1080,
-  "righe_handicap_medie": 5.0
+  "righe_handicap_medie": 5.0,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 0,
+  "fasi": {
+   "preseason": 69,
+   "regular": 1224,
+   "allstar": 3,
+   "playoff": 90
+  },
+  "stage": {
+   "USA: NBA - Preparazione": 69,
+   "USA: NBA": 1224,
+   "USA: NBA - All Stars": 3,
+   "USA: NBA - Play Off Promozione": 6,
+   "USA: NBA - Play Off": 84
+  }
  },
  "2025-26": {
   "partite": 1384,
@@ -67,6 +135,50 @@
   "righe_totale_medie": 7.1,
   "con_handicap": 1383,
   "handicap_prezzi_non_standard": 1113,
-  "righe_handicap_medie": 4.6
+  "righe_handicap_medie": 4.6,
+  "con_primo_tempo_bet365": 596,
+  "con_primo_quarto_bet365": 596,
+  "con_sisal": 526,
+  "versione_quote_2": 600,
+  "fasi": {
+   "preseason": 65,
+   "regular": 1224,
+   "allstar": 4,
+   "playoff": 91
+  },
+  "stage": {
+   "USA: NBA - Preparazione": 65,
+   "USA: NBA": 1224,
+   "USA: NBA - All Stars": 3,
+   "USA: NBA - All Stars - Play Offs": 1,
+   "USA: NBA - Play Off Promozione": 6,
+   "USA: NBA - Play Off": 85
+  }
+ },
+ "2026-27": {
+  "partite": 482,
+  "finite": 369,
+  "controllate": 150,
+  "con_quote_bet365": 150,
+  "con_moneyline": 150,
+  "ml_quote_cambiate": 142,
+  "con_totale": 150,
+  "totale_prezzi_non_standard": 150,
+  "righe_totale_medie": 4.1,
+  "con_handicap": 150,
+  "handicap_prezzi_non_standard": 150,
+  "righe_handicap_medie": 2.9,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 0,
+  "fasi": {
+   "preseason": 66,
+   "regular": 416
+  },
+  "stage": {
+   "USA: NBA - Preparazione": 66,
+   "USA: NBA": 416
+  }
  }
 }

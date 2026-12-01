@@ -11,6 +11,7 @@ Fonte unica: Diretta.it. Bookmaker: Bet365 Italia (id 419). Solo libreria standa
 Gli archivi non vengono mai svuotati: un dato valido non e' sovrascritto da un valore vuoto.
 """
 import argparse
+import collections
 import csv
 import datetime
 import json
@@ -37,6 +38,8 @@ UA = ("Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 "
 SPORT_ID, COUNTRY_ID, TOURNAMENT_ID = "3", "200", "IBmris38"
 BOOKMAKER_ID = "419"  # bet365.it
 SCOPES = ("FULL_TIME_OVER_TIME", "FULL_TIME")  # NBA: supplementari inclusi
+SCOPE_SETS = {"full": SCOPES, "h1": ("FIRST_HALF",), "q1": ("FIRST_QUARTER",)}
+ODDS_VERSION = 2  # 2 = tutte le linee, 1o tempo/1o quarto, Sisal
 FEED_SIGN_DEFAULT = "SW9D1eZo"
 SEASONS = {"2021-22": "172", "2022-23": "176", "2023-24": "183",
            "2024-25": "184", "2025-26": "187", "2026-27": "190"}
@@ -53,6 +56,8 @@ class Ctx:
         self.sign = FEED_SIGN_DEFAULT
         self.pause = 0.7
         self.statuses = {}
+        self.book_names = {}   # id bookmaker -> nome, letto dalle risposte
+        self.sisal_warned = False
 
 
 CTX = Ctx()
@@ -170,42 +175,55 @@ def hval(h):
     return to_float(h)
 
 
-def pick_entries(odds, btype):
-    """Voci Bet365 del tipo richiesto, nel periodo preferito (con supplementari)."""
-    mine = [o for o in odds if str(o.get("bookmakerId")) == BOOKMAKER_ID and o.get("bettingType") == btype]
-    for sc in SCOPES:
+def bookmaker_names(fo):
+    out = {}
+    try:
+        for b in ((fo.get("settings") or {}).get("bookmakers") or []):
+            bm = b.get("bookmaker") or {}
+            if bm.get("id") is not None:
+                out[str(bm["id"])] = str(bm.get("name") or "")
+    except Exception:
+        pass
+    return out
+
+
+def sisal_id():
+    forced = os.environ.get("SISAL_ID", "").strip()
+    if forced:
+        return forced
+    for i, n in CTX.book_names.items():
+        if "sisal" in n.lower():
+            return i
+    return None
+
+
+def _entries(odds, bm, btype, scopes):
+    """Voci del bookmaker per tipo di scommessa, nel primo periodo disponibile fra `scopes`."""
+    mine = [o for o in odds if str(o.get("bookmakerId")) == str(bm) and o.get("bettingType") == btype]
+    for sc in scopes:
         sel = [o for o in mine if o.get("bettingScope") == sc]
         if sel:
             return sel, sc
     return [], None
 
 
-def extract_odds(obj, game):
-    """Da una risposta 'oce' ricava ML, totale e handicap di Bet365. None se non ci sono quote."""
-    fo = ((obj or {}).get("data") or {}).get("findOddsByEventId")
-    if not isinstance(fo, dict):
-        return None
-    odds = fo.get("odds") or []
-    hp, ap = game.get("hp"), game.get("ap")
-    out = {"ml": None, "ou": [], "ah": []}
-    scope_used = None
-
-    ent, sc = pick_entries(odds, "HOME_AWAY")
+def _parse_ml(ent, hp, ap, allow_draw):
     for e in ent:
         sides = {}
         for it in e.get("odds") or []:
             pid = it.get("eventParticipantId")
-            side = "h" if pid and pid == hp else "a" if pid and pid == ap else None
             v = to_float(it.get("value"))
-            if side and v is not None:
-                sides[side] = {"o": to_float(it.get("opening")), "v": v,
-                               "r": (it.get("result") or "")[:1]}
+            if v is None:
+                continue
+            side = "h" if pid and pid == hp else "a" if pid and pid == ap else "d" if allow_draw else None
+            if side and side not in sides:
+                sides[side] = {"o": to_float(it.get("opening")), "v": v, "r": (it.get("result") or "")[:1]}
         if "h" in sides and "a" in sides:
-            out["ml"] = sides
-            scope_used = scope_used or sc
-            break
+            return sides
+    return None
 
-    ent, sc = pick_entries(odds, "OVER_UNDER")
+
+def _parse_ou(ent):
     lines = {}
     for e in ent:
         for it in e.get("odds") or []:
@@ -219,11 +237,10 @@ def extract_odds(obj, game):
             row[i], row[i + 1] = to_float(it.get("opening")), v
             if it.get("active") is False:
                 row[5] = 0
-    out["ou"] = [lines[k] for k in sorted(lines)]
-    if lines:
-        scope_used = scope_used or sc
+    return [lines[k] for k in sorted(lines)]
 
-    ent, sc = pick_entries(odds, "ASIAN_HANDICAP")
+
+def _parse_ah(ent, hp, ap):
     lines = {}
     for e in ent:
         for it in e.get("odds") or []:
@@ -242,13 +259,63 @@ def extract_odds(obj, game):
             row[i], row[i + 1] = to_float(it.get("opening")), v
             if it.get("active") is False:
                 row[5] = 0
-    out["ah"] = [lines[k] for k in sorted(lines)]
-    if lines:
-        scope_used = scope_used or sc
+    return [lines[k] for k in sorted(lines)]
 
-    if out["ml"] is None and not out["ou"] and not out["ah"]:
+
+def market_for(odds, bm, scopes, hp, ap):
+    """Mercati di un bookmaker in un periodo: ml (1X2 / vincente), ou, ah. None se non c'e' nulla."""
+    scs, ml = {}, None
+    for bt in ("HOME_AWAY", "HOME_DRAW_AWAY"):
+        ent, sc = _entries(odds, bm, bt, scopes)
+        ml = _parse_ml(ent, hp, ap, bt == "HOME_DRAW_AWAY")
+        if ml:
+            scs["ml"] = sc
+            break
+    ent, sc = _entries(odds, bm, "OVER_UNDER", scopes)
+    ou = _parse_ou(ent)
+    if ou:
+        scs["ou"] = sc
+    ent, sc = _entries(odds, bm, "ASIAN_HANDICAP", scopes)
+    ah = _parse_ah(ent, hp, ap)
+    if ah:
+        scs["ah"] = sc
+    if ml is None and not ou and not ah:
         return None
-    out["sc"] = scope_used
+    return {"ml": ml, "ou": ou, "ah": ah, "sc": next(iter(scs.values())), "scs": scs}
+
+
+def extract_odds(obj, game):
+    """Da una risposta 'oce': Bet365 partita intera (ml, ou, ah) + 'x' con 1o tempo, 1o quarto e Sisal."""
+    fo = ((obj or {}).get("data") or {}).get("findOddsByEventId")
+    if not isinstance(fo, dict):
+        return None
+    CTX.book_names.update(bookmaker_names(fo))
+    odds = fo.get("odds") or []
+    hp, ap = game.get("hp"), game.get("ap")
+    sid = sisal_id()
+    if sid is None and CTX.book_names and not CTX.sisal_warned:
+        CTX.sisal_warned = True
+        log("ATTENZIONE: Sisal non trovato fra i bookmaker: %s" % ", ".join(sorted(CTX.book_names.values())))
+    main = market_for(odds, BOOKMAKER_ID, SCOPE_SETS["full"], hp, ap)
+    extra = {}
+    for key, bm in (("b365", BOOKMAKER_ID), ("sisal", sid)):
+        if not bm:
+            continue
+        for sk, scopes in SCOPE_SETS.items():
+            if key == "b365" and sk == "full":
+                continue
+            m = market_for(odds, bm, scopes, hp, ap)
+            if m:
+                m.pop("sc", None)
+                extra.setdefault(key, {})[sk] = {k: v for k, v in m.items() if v}
+    if main is None and not extra:
+        return None
+    out = {"ml": None, "ou": [], "ah": [], "sc": None, "scs": {}}
+    if main:
+        out.update(main)
+    if extra:
+        out["x"] = extra
+    out["v"] = ODDS_VERSION
     out["t"] = int(time.time())
     return out
 
@@ -262,6 +329,41 @@ def main_line(rows, opening=False):
     lines = sorted(r[0] for r in rows)
     med = lines[len(lines) // 2]
     return min(ok, key=lambda r: (round(abs(r[ia] - r[ib]), 6), abs(r[0] - med)))
+
+
+def closing_rows(rows):
+    """Righe in vigore alla chiusura (flag 'attivo'); se manca il flag, la linea principale per prezzi."""
+    act = [r for r in rows or [] if len(r) > 5 and r[5] == 1]
+    if act:
+        return act
+    m = main_line(rows or [])
+    return [m] if m else []
+
+
+def mean_or_none(vals):
+    vals = [v for v in vals if v is not None]
+    return round(sum(vals) / len(vals), 4) if vals else None
+
+
+def game_phase(stage, home="", away=""):
+    st = (stage or "").lower()
+    if "all-star" in st or "all star" in st or "allstar" in st or "star game" in st or "rising" in st:
+        return "allstar"
+    h, a = (home or "").lower(), (away or "").lower()
+    if h.startswith("team ") or a.startswith("team ") or h in ("usa", "world") or a in ("usa", "world"):
+        return "allstar"
+    if "prepar" in st or "pre-season" in st or "preseason" in st:
+        return "preseason"
+    if "play off" in st or "playoff" in st or "play-off" in st:
+        return "playoff"
+    if "play in" in st or "play-in" in st:
+        return "playin"
+    return "regular" if st else ""
+
+
+def needs_odds(g):
+    """Partita finita da controllare: mai controllata o controllata con una versione vecchia dei dati."""
+    return not g.get("oc") or g.get("ov") != ODDS_VERSION
 
 
 def ml_consistent(game, odds):
@@ -283,7 +385,9 @@ def snapshot_row(odds, t):
     return [t,
             (ml.get("h") or {}).get("v"), (ml.get("a") or {}).get("v"),
             ou[0] if ou else None, ou[2] if ou else None, ou[4] if ou else None,
-            ah[0] if ah else None, ah[2] if ah else None, ah[4] if ah else None]
+            ah[0] if ah else None, ah[2] if ah else None, ah[4] if ah else None,
+            ((((odds.get("x") or {}).get("sisal") or {}).get("full") or {}).get("ml") or {}).get("h", {}).get("v"),
+            ((((odds.get("x") or {}).get("sisal") or {}).get("full") or {}).get("ml") or {}).get("a", {}).get("v")]
 
 
 def fetch_odds(event_id, game):
@@ -302,8 +406,13 @@ def fetch_odds(event_id, game):
     data = obj.get("data") or {}
     if "findOddsByEventId" not in data:
         return "format", None
-    RAW_LAST["entries"] = [o for o in (data["findOddsByEventId"] or {}).get("odds") or []
-                           if str(o.get("bookmakerId")) == BOOKMAKER_ID] if isinstance(data.get("findOddsByEventId"), dict) else []
+    fo = data["findOddsByEventId"]
+    if isinstance(fo, dict):
+        CTX.book_names.update(bookmaker_names(fo))
+        keep = {BOOKMAKER_ID, sisal_id()}
+        RAW_LAST["entries"] = [o for o in fo.get("odds") or [] if str(o.get("bookmakerId")) in keep]
+    else:
+        RAW_LAST["entries"] = []
     odds = extract_odds(obj, game)
     return ("ok", odds) if odds else ("none", None)
 
@@ -331,7 +440,10 @@ def load_season(label):
 def save_season(arc):
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     games = sorted(arc["games"].values(), key=lambda g: (g.get("ts") or 0, g["id"]))
-    out = {"season": arc["season"], "sid": arc.get("sid"), "meta": arc.get("meta", {}),
+    meta = arc.get("meta", {})
+    if CTX.book_names:
+        meta["bookmakers"] = CTX.book_names
+    out = {"season": arc["season"], "sid": arc.get("sid"), "meta": meta,
            "games": {g["id"]: g for g in games}}
     p = DATA_DIR / ("%s.json" % arc["season"])
     tmp = p.with_suffix(".tmp")
@@ -394,6 +506,7 @@ def process_final_odds(arc, todo, deadline, cap, stats, save_every=40, raw_limit
             continue
         consec = 0
         g["oc"] = int(time.time())
+        g["ov"] = ODDS_VERSION
         if kind == "ok":
             g["odds"] = odds
             stats["ok"] += 1
@@ -458,6 +571,12 @@ def write_quality():
             "righe_totale_medie": round(sum(len(g["odds"]["ou"]) for g in ou) / len(ou), 1) if ou else 0,
             "con_handicap": len(ah), "handicap_prezzi_non_standard": len([g for g in ah if _flat(g["odds"]["ah"])]),
             "righe_handicap_medie": round(sum(len(g["odds"]["ah"]) for g in ah) / len(ah), 1) if ah else 0,
+            "con_primo_tempo_bet365": len([g for g in withodds if ((g["odds"].get("x") or {}).get("b365") or {}).get("h1")]),
+            "con_primo_quarto_bet365": len([g for g in withodds if ((g["odds"].get("x") or {}).get("b365") or {}).get("q1")]),
+            "con_sisal": len([g for g in withodds if (g["odds"].get("x") or {}).get("sisal")]),
+            "versione_quote_2": len([g for g in fin if g.get("ov") == ODDS_VERSION]),
+            "fasi": dict(collections.Counter(game_phase(g.get("stg"), g.get("hn"), g.get("an")) for g in games)),
+            "stage": dict(collections.Counter(g.get("stg") for g in games)),
         }
     if out:
         DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -504,16 +623,16 @@ def run_backfill(args):
             log("Stagione %s: elenco partite %s (+%d nuove, %d totali)" % (
                 name, "completo" if complete else "INCOMPLETO", n, len(arc["games"])))
             save_if_data(arc)
-        todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")),
+        todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and needs_odds(g)),
                       key=lambda g: -(g.get("ts") or 0))
-        log("Stagione %s: %d partite finite senza controllo quote" % (name, len(todo)))
+        log("Stagione %s: %d partite finite da controllare" % (name, len(todo)))
         if args.order == "spread":
             todo = pick_spread(todo, args.per_season or len(todo))
         before = stats["done"]
         season_cap = stats["done"] + args.per_season if args.per_season else args.max_games
         process_final_odds(arc, todo, deadline, min(season_cap, args.max_games), stats, raw_limit=args.sample_raw)
         save_if_data(arc)
-        remaining += len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")])
+        remaining += len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and needs_odds(g)])
         log("Stagione %s: elaborate %d partite in questo giro" % (name, stats["done"] - before))
         if stats["aborted"]:
             break
@@ -577,7 +696,7 @@ def run_update(args):
 
     # 1) quote finali delle partite finite
     stats = new_stats()
-    todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")),
+    todo = sorted((g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and needs_odds(g)),
                   key=lambda g: -(g.get("ts") or 0))
     process_final_odds(arc, todo, deadline, args.max_games, stats, raw_limit=args.sample_raw)
 
@@ -603,16 +722,113 @@ def run_update(args):
             g.setdefault("snaps", []).append(snapshot_row(odds, t))
             snaps_done += 1
         else:
-            g.setdefault("snaps", []).append([t] + [None] * 8)
+            g.setdefault("snaps", []).append([t] + [None] * 10)
         time.sleep(CTX.pause + random.random() * 0.3)
 
     save_if_data(arc)
     if hour == 7:
         export_csv()
         write_quality()
-    remaining = len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and not g.get("oc")])
+    remaining = len([g for g in arc["games"].values() if g.get("st") == STATUS_FINISHED and needs_odds(g)])
     return {"remaining": remaining, "progress": stats["done"] + snaps_done,
             "stats": stats, "snaps": snaps_done, "snap_err": snap_err}
+
+
+def _ties(rows, opening):
+    """Quante righe hanno la stessa distanza minima fra le due quote (1 = linea principale univoca)."""
+    ia, ib = (1, 3) if opening else (2, 4)
+    ok = [round(abs(r[ia] - r[ib]), 6) for r in rows if r[ia] is not None and r[ib] is not None]
+    return ok.count(min(ok)) if ok else ""
+
+
+def market_cols(prefix, m, pre=False):
+    """Colonne piatte di un mercato {'ml','ou','ah'}; linea principale all'apertura e alla chiusura."""
+    c = {}
+    m = m or {}
+    ml = m.get("ml") or {}
+    for side in ("h", "d", "a"):
+        if side in ml:
+            c[prefix + "ml_%s_open" % side] = ml[side].get("o")
+            c[prefix + "ml_%s_close" % side] = ml[side].get("v")
+    for mk, na, nb in (("ou", "over", "under"), ("ah", "home", "away")):
+        rows = m.get(mk) or []
+        if not rows:
+            continue
+        o, cl, act = main_line(rows, True), main_line(rows), [r for r in rows if len(r) > 5 and r[5] == 1]
+        c[prefix + mk + "_open_line"] = o[0] if o else ""
+        c[prefix + mk + "_open_" + na] = o[1] if o else ""
+        c[prefix + mk + "_open_" + nb] = o[3] if o else ""
+        c[prefix + mk + "_close_line"] = cl[0] if cl else ""
+        c[prefix + mk + "_close_" + na] = cl[2] if cl else ""
+        c[prefix + mk + "_close_" + nb] = cl[4] if cl else ""
+        c[prefix + mk + "_open_ties"] = _ties(rows, True)
+        c[prefix + mk + "_close_ties"] = _ties(rows, False)
+        c[prefix + mk + "_active_line"] = mean_or_none([r[0] for r in act]) if act else ""
+        c[prefix + mk + "_n_active"] = len(act)
+        c[prefix + mk + "_n_lines"] = len(rows)
+        c[prefix + mk + "_min_line"] = min(r[0] for r in rows)
+        c[prefix + mk + "_max_line"] = max(r[0] for r in rows)
+        c[prefix + mk + "_prices_real"] = 1 if _flat(rows) else 0
+    if m.get("scs"):
+        c[prefix + "scope"] = "ot" if "FULL_TIME_OVER_TIME" in m["scs"].values() else \
+            "ft" if "FULL_TIME" in m["scs"].values() else \
+            "h1" if "FIRST_HALF" in m["scs"].values() else "q1" if "FIRST_QUARTER" in m["scs"].values() else ""
+    return c
+
+
+def game_row(arc, g):
+    o = g.get("odds") or {}
+    pre = g.get("pre") or {}
+    dt = datetime.datetime.fromtimestamp(g["ts"], ROME) if g.get("ts") else None
+    hs, as_ = g.get("hs"), g.get("as")
+    qh, qa = g.get("qh"), g.get("qa")
+    snaps = [x for x in (g.get("snaps") or []) if x and x[1] is not None]
+    last = snaps[-1] if snaps else None
+    row = {
+        "season": arc.get("season"), "id": g["id"], "ts": g.get("ts"),
+        "date_it": dt.strftime("%Y-%m-%d") if dt else "", "time_it": dt.strftime("%H:%M") if dt else "",
+        "stage": g.get("stg") or "", "phase": game_phase(g.get("stg"), g.get("hn"), g.get("an")),
+        "status": g.get("st"),
+        "home": g.get("hn"), "away": g.get("an"), "home_abbr": g.get("ha"), "away_abbr": g.get("aa"),
+        "home_pts": hs, "away_pts": as_,
+        "total": (hs + as_) if hs is not None and as_ is not None else "",
+        "margin": (hs - as_) if hs is not None and as_ is not None else "",
+        "overtime": (1 if sum(qh) != hs or sum(qa) != as_ else 0) if qh and qa and hs is not None else "",
+        "odds_checked": 1 if g.get("oc") else 0, "odds_version": g.get("ov") or 1,
+    }
+    if qh and qa:
+        for i in range(4):
+            row["q%d_home" % (i + 1)], row["q%d_away" % (i + 1)] = qh[i], qa[i]
+        row["h1_home"], row["h1_away"] = qh[0] + qh[1], qa[0] + qa[1]
+    if o:
+        row.update(market_cols("b365_full_", {k: o.get(k) for k in ("ml", "ou", "ah", "scs")}))
+        for bk in ("b365", "sisal"):
+            for sk in ("full", "h1", "q1"):
+                m = ((o.get("x") or {}).get(bk) or {}).get(sk)
+                if m:
+                    row.update(market_cols("%s_%s_" % (bk, sk), m))
+    if pre:
+        pm = pre.get("ml") or {}
+        po, pa = main_line(pre.get("ou") or []), main_line(pre.get("ah") or [])
+        sm = ((((pre.get("x") or {}).get("sisal") or {}).get("full") or {}).get("ml")) or {}
+        row.update({"pre_b365_ml_h": (pm.get("h") or {}).get("v"), "pre_b365_ml_a": (pm.get("a") or {}).get("v"),
+                    "pre_b365_ou_line": po[0] if po else "", "pre_b365_ou_over": po[2] if po else "",
+                    "pre_b365_ou_under": po[4] if po else "",
+                    "pre_b365_ah_line": pa[0] if pa else "", "pre_b365_ah_home": pa[2] if pa else "",
+                    "pre_b365_ah_away": pa[4] if pa else "",
+                    "pre_sisal_ml_h": (sm.get("h") or {}).get("v"), "pre_sisal_ml_a": (sm.get("a") or {}).get("v"),
+                    "pre_t": (pre.get("t") or ""), "pre_hours_before": round((g["ts"] - pre["t"]) / 3600.0, 2)
+                    if pre.get("t") and g.get("ts") else ""})
+    row["n_snaps"] = len(g.get("snaps") or [])
+    if last and g.get("ts"):
+        row["last_snap_hours_before"] = round((g["ts"] - last[0]) / 3600.0, 2)
+    return row
+
+
+def _row_weight(r):
+    """Per scegliere fra due righe duplicate: finita, con quote controllate, piu' campi pieni."""
+    return (1 if r.get("status") == STATUS_FINISHED else 0, r.get("odds_checked") or 0,
+            sum(1 for v in r.values() if v not in ("", None)))
 
 
 def export_csv():
@@ -625,51 +841,32 @@ def export_csv():
         except Exception:
             continue
         for g in arc.get("games", {}).values():
-            o = g.get("odds") or {}
-            pre = g.get("pre") or {}
-            ml = o.get("ml") or {}
-            ou_c, ou_o = main_line(o.get("ou") or []), main_line(o.get("ou") or [], True)
-            ah_c, ah_o = main_line(o.get("ah") or []), main_line(o.get("ah") or [], True)
-            pre_ou = main_line(pre.get("ou") or [])
-            pre_ml = pre.get("ml") or {}
-            dt = datetime.datetime.fromtimestamp(g["ts"], ROME) if g.get("ts") else None
-            hs, as_ = g.get("hs"), g.get("as")
-            rows.append({
-                "season": arc.get("season"), "id": g["id"], "ts": g.get("ts"),
-                "date_it": dt.strftime("%Y-%m-%d") if dt else "", "time_it": dt.strftime("%H:%M") if dt else "",
-                "stage": g.get("stg") or "", "status": g.get("st"),
-                "home": g.get("hn"), "away": g.get("an"), "home_abbr": g.get("ha"), "away_abbr": g.get("aa"),
-                "home_pts": hs, "away_pts": as_,
-                "total": (hs + as_) if hs is not None and as_ is not None else "",
-                "margin": (hs - as_) if hs is not None and as_ is not None else "",
-                "ml_home_open": (ml.get("h") or {}).get("o"), "ml_home_close": (ml.get("h") or {}).get("v"),
-                "ml_away_open": (ml.get("a") or {}).get("o"), "ml_away_close": (ml.get("a") or {}).get("v"),
-                "ou_line_open": ou_o[0] if ou_o else "", "ou_over_open": ou_o[1] if ou_o else "",
-                "ou_under_open": ou_o[3] if ou_o else "",
-                "ou_line_close": ou_c[0] if ou_c else "", "ou_over_close": ou_c[2] if ou_c else "",
-                "ou_under_close": ou_c[4] if ou_c else "",
-                "ah_line_open": ah_o[0] if ah_o else "", "ah_home_open": ah_o[1] if ah_o else "",
-                "ah_away_open": ah_o[3] if ah_o else "",
-                "ah_line_close": ah_c[0] if ah_c else "", "ah_home_close": ah_c[2] if ah_c else "",
-                "ah_away_close": ah_c[4] if ah_c else "",
-                "n_ou_lines": len(o.get("ou") or []), "odds_checked": 1 if g.get("oc") else 0,
-                "pre_ml_home": (pre_ml.get("h") or {}).get("v"), "pre_ml_away": (pre_ml.get("a") or {}).get("v"),
-                "pre_ou_line": pre_ou[0] if pre_ou else "", "pre_ou_over": pre_ou[2] if pre_ou else "",
-                "pre_ou_under": pre_ou[4] if pre_ou else "",
-                "n_snaps": len(g.get("snaps") or []),
-            })
+            rows.append(game_row(arc, g))
     if not rows:
         log("Export: nessuna partita, file non scritto")
         return 0
+    best = {}
+    for r in rows:
+        k = (r["date_it"], r["home"], r["away"])
+        if k not in best or _row_weight(r) > _row_weight(best[k]):
+            best[k] = r
+    dropped = len(rows) - len(best)
+    rows = list(best.values())
     rows.sort(key=lambda r: (r["ts"] or 0, r["id"]))
+    cols = []
+    for r in rows:
+        for k in r:
+            if k not in cols:
+                cols.append(k)
+    used = [k for k in cols if any(r.get(k) not in ("", None) for r in rows)]
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     p = DATA_DIR / "flat.csv"
     with open(p, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w = csv.DictWriter(f, fieldnames=used, extrasaction="ignore")
         w.writeheader()
         for r in rows:
-            w.writerow({k: ("" if v is None else v) for k, v in r.items()})
-    log("Export: %d righe in %s" % (len(rows), p))
+            w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in used})
+    log("Export: %d righe (%d duplicati scartati), %d colonne in %s" % (len(rows), dropped, len(used), p))
     return len(rows)
 
 

@@ -1,0 +1,55 @@
+name: OddsPapi storico
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "probe = prova su 1 partita, recover = recupero partite"
+        type: choice
+        options: [probe, recover]
+        default: probe
+      from_date:
+        description: "Data iniziale (solo recover)"
+        default: "2026-11-01"
+      max_calls:
+        description: "Chiamate massime in questo giro (solo recover)"
+        default: "120"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oddspapi
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: OddsPapi
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          MODE: ${{ github.event.inputs.mode }}
+          FROM_DATE: ${{ github.event.inputs.from_date }}
+          MAX_CALLS: ${{ github.event.inputs.max_calls }}
+        run: python oddspapi_storico.py --mode "$MODE" --from-date "$FROM_DATE" --max-calls "$MAX_CALLS"
+      - name: Salva i dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/oddspapi
+          if git diff --cached --quiet; then echo "Nessuna modifica"; else
+            git commit -m "OddsPapi storico"
+            ok=0
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+              sleep 5
+            done
+            [ "$ok" = "1" ] || { echo "ERRORE: salvataggio non riuscito"; exit 1; }
+          fi

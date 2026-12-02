@@ -961,6 +961,7 @@ def main(argv=None):
             res = run_update(args)
         else:
             export_csv()
+            write_quality()
     except SystemExit:
         raise
     except Exception:

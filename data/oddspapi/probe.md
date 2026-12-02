@@ -1,5 +1,4 @@
-# OddsPapi probe - 2026-12-02 13:47 UTC
-- /markets: HTTP 200, 8892 definizioni basket
+# OddsPapi probe - 2026-12-02 17:57 UTC
 - /fixtures 2026-11-27..2026-12-02: HTTP 200, 35 partite
 - partita Philadelphia 76ers - Memphis Grizzlies, inizio 2026-12-02 00:00 UTC, id id1100013273719814
 - /historical-odds [pinnacle,bet365.it,sisal.it] senza filtro 'active': HTTP 200
@@ -27,4 +26,4 @@ sisal.it | OU | 66 | 1392 (1119), -16.4, -0.2 | 123, 2.4, 2.4 | 396
 - testa a testa pinnacle mercato 111 (Winner (incl. overtime)): {'111': {'righe': 757, 'prima': 115, 'primo': '2026-12-01T02:05:10.829Z', 'ultimo': '2026-12-02T02:17:38.646Z', 'distinti': 244}, '112': {'righe': 757, 'prima': 115, 'primo': '2026-12-01T02:05:10.829Z', 'ultimo': '2026-12-02T02:17:38.646Z', 'distinti': 240}}
 - testa a testa sisal.it mercato 111 (Winner (incl. overtime)): {'111': {'righe': 14, 'prima': 13, 'primo': '2026-12-01T07:36:53.389Z', 'ultimo': '2026-12-02T02:22:08.483Z', 'distinti': 5}, '112': {'righe': 14, 'prima': 13, 'primo': '2026-12-01T07:36:53.389Z', 'ultimo': '2026-12-02T02:22:08.483Z', 'distinti': 4}}
 - serie complete del testa a testa in data/oddspapi/probe_testa_a_testa.json
-Chiamate del mese: 63/240
+Chiamate del mese: 186/240

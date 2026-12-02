@@ -39,7 +39,7 @@ SPORT_ID, COUNTRY_ID, TOURNAMENT_ID = "3", "200", "IBmris38"
 BOOKMAKER_ID = "419"  # bet365.it
 SCOPES = ("FULL_TIME_OVER_TIME", "FULL_TIME")  # NBA: supplementari inclusi
 SCOPE_SETS = {"full": SCOPES, "h1": ("FIRST_HALF",), "q1": ("FIRST_QUARTER",)}
-ODDS_VERSION = 2  # 2 = tutte le linee, 1o tempo/1o quarto, Sisal
+ODDS_VERSION = 3  # 2 = tutte le linee, 1o tempo/1o quarto, Sisal; 3 = + riepilogo di tutti i bookmaker
 FEED_SIGN_DEFAULT = "SW9D1eZo"
 SEASONS = {"2021-22": "172", "2022-23": "176", "2023-24": "183",
            "2024-25": "184", "2025-26": "187", "2026-27": "190"}
@@ -284,6 +284,24 @@ def market_for(odds, bm, scopes, hp, ap):
     return {"ml": ml, "ou": ou, "ah": ah, "sc": next(iter(scs.values())), "scs": scs}
 
 
+def compact_market(m):
+    """Riepilogo di un mercato: ml [h_ap, h_ch, a_ap, a_ch]; ou/ah [linea_ap, q1_ap, q2_ap, linea_ch, q1_ch, q2_ch, n_linee, linea_attiva]."""
+    out = {}
+    ml = (m or {}).get("ml") or {}
+    if "h" in ml and "a" in ml:
+        out["ml"] = [ml["h"].get("o"), ml["h"].get("v"), ml["a"].get("o"), ml["a"].get("v")]
+    for k in ("ou", "ah"):
+        rows = (m or {}).get(k) or []
+        if not rows:
+            continue
+        o, c = main_line(rows, True), main_line(rows)
+        act = [r[0] for r in rows if len(r) > 5 and r[5] == 1]
+        out[k] = [o[0] if o else None, o[1] if o else None, o[3] if o else None,
+                  c[0] if c else None, c[2] if c else None, c[4] if c else None,
+                  len(rows), round(sum(act) / len(act), 3) if act else None]
+    return out
+
+
 def extract_odds(obj, game):
     """Da una risposta 'oce': Bet365 partita intera (ml, ou, ah) + 'x' con 1o tempo, 1o quarto e Sisal."""
     fo = ((obj or {}).get("data") or {}).get("findOddsByEventId")
@@ -308,13 +326,20 @@ def extract_odds(obj, game):
             if m:
                 m.pop("sc", None)
                 extra.setdefault(key, {})[sk] = {k: v for k, v in m.items() if v}
-    if main is None and not extra:
-        return None
+    bk = {}
+    for bid in sorted({str(o.get("bookmakerId")) for o in odds if o.get("bookmakerId") is not None}):
+        cm = compact_market(market_for(odds, bid, SCOPES, hp, ap))
+        if cm:
+            bk[bid] = cm
+    if main is None and "b365" not in extra:
+        return None   # nessuna quota Bet365: la partita resta 'senza quote' come prima
     out = {"ml": None, "ou": [], "ah": [], "sc": None, "scs": {}}
     if main:
         out.update(main)
     if extra:
         out["x"] = extra
+    if bk:
+        out["bk"] = bk
     out["v"] = ODDS_VERSION
     out["t"] = int(time.time())
     return out
@@ -807,6 +832,17 @@ def game_row(arc, g):
                 m = ((o.get("x") or {}).get(bk) or {}).get(sk)
                 if m:
                     row.update(market_cols("%s_%s_" % (bk, sk), m))
+    for bid, cm in sorted((o.get("bk") or {}).items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
+        pf = "bk%s_" % bid
+        if "ml" in cm:
+            row.update({pf + "ml_h_open": cm["ml"][0], pf + "ml_h_close": cm["ml"][1],
+                        pf + "ml_a_open": cm["ml"][2], pf + "ml_a_close": cm["ml"][3]})
+        for k, (na, nb) in (("ou", ("over", "under")), ("ah", ("home", "away"))):
+            if k in cm:
+                v = cm[k]
+                row.update({pf + k + "_open_line": v[0], pf + k + "_open_" + na: v[1], pf + k + "_open_" + nb: v[2],
+                            pf + k + "_close_line": v[3], pf + k + "_close_" + na: v[4], pf + k + "_close_" + nb: v[5],
+                            pf + k + "_n_lines": v[6], pf + k + "_active_line": v[7]})
     if pre:
         pm = pre.get("ml") or {}
         po, pa = main_line(pre.get("ou") or []), main_line(pre.get("ah") or [])
@@ -866,6 +902,15 @@ def export_csv():
         w.writeheader()
         for r in rows:
             w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in used})
+    names = {}
+    for q in sorted(DATA_DIR.glob("*.json")):
+        if SEASON_FILE_RE.match(q.stem):
+            try:
+                names.update(json.loads(q.read_text(encoding="utf-8")).get("meta", {}).get("bookmakers") or {})
+            except Exception:
+                pass
+    if names:
+        (DATA_DIR / "bookmakers.json").write_text(json.dumps(names, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     log("Export: %d righe (%d duplicati scartati), %d colonne in %s" % (len(rows), dropped, len(used), p))
     return len(rows)
 

@@ -32,7 +32,7 @@ UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0 M
 TOURNAMENT, SPORT = 132, 11
 SLUGS = ["pinnacle", "bet365.it", "goldbet.it"]   # recupero: Goldbet al posto di Sisal
 SLUGS_CLONI = ["pinnacle", "goldbet.it", "lottomatica.it"]   # prova sui cloni
-HARD_CAP = 240
+HARD_CAP = 248
 SEED_USED = int(os.environ.get("SEED_USED", "60"))   # richieste gia' usate prima del contatore (stima)
 R, LAST = [], [0.0]
 

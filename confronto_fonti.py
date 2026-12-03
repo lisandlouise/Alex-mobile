@@ -164,6 +164,26 @@ def main():
         log("- minuti tra il cambio su OddsPapi e la prima fotografia Diretta che lo mostra: " + stat(lag_min))
     else:
         log("- nessun confronto possibile: le fotografie Diretta non coprono le partite recuperate (partite recenti senza fotografie)")
+    log("")
+    log("## 4. Solo Diretta: ultima fotografia prima dell'inizio contro il valore finale salvato (nessun dato OddsPapi)")
+    rows4 = []
+    for g in dg.values():
+        ml = ((g.get("odds") or {}).get("ml")) or {}
+        hc = (ml.get("h") or {}).get("v")
+        sn = [x for x in (g.get("snaps") or []) if x and x[1] is not None and g.get("ts") and x[0] <= g["ts"]]
+        if hc and sn:
+            last = sn[-1]
+            rows4.append((hc - last[1], g["id"], g.get("hn"), g.get("an"), last[1], hc, (g["ts"] - last[0]) / 60.0))
+    log("- partite con fotografie prima dell'inizio e valore finale: %d" % len(rows4))
+    if rows4:
+        eq = sum(1 for x in rows4 if abs(x[0]) <= 0.011)
+        log("- valore finale uguale all'ultima fotografia (+-0.01): %d; piu' alto: %d; piu' basso: %d" % (
+            eq, sum(1 for x in rows4 if x[0] > 0.011), sum(1 for x in rows4 if x[0] < -0.011)))
+        log("- minuti tra ultima fotografia e inizio: " + stat([x[6] for x in rows4]))
+        log("- differenza assoluta: " + stat([abs(x[0]) for x in rows4]))
+        log("### 10 differenze peggiori (id | squadre | ultima fotografia | valore finale | minuti prima dell'inizio)")
+        for x in sorted(rows4, key=lambda y: -abs(y[0]))[:10]:
+            log("- %s %s-%s: %.2f -> %.2f | %.0f" % (x[1], x[2], x[3], x[4], x[5], x[6]))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(R) + "\n", encoding="utf-8")
 

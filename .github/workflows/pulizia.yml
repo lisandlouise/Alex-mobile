@@ -1,0 +1,43 @@
+name: Pulizia repository
+
+on:
+  workflow_dispatch:
+    inputs:
+      paths:
+        description: "Percorsi da cancellare, separati da virgola"
+        required: true
+      apply:
+        description: "0 = prova a vuoto, 1 = cancella davvero"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pulizia
+  cancel-in-progress: false
+
+jobs:
+  pulizia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pulizia
+        env:
+          PATHS: ${{ github.event.inputs.paths }}
+          APPLY: ${{ github.event.inputs.apply }}
+        run: python pulizia.py --paths "$PATHS" --apply "$APPLY"
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/inventario
+          git add -A .
+          if git diff --cached --quiet; then echo "Nessuna modifica"; else
+            git commit -m "Pulizia repository"
+            for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          fi

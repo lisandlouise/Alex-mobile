@@ -3,6 +3,7 @@
 
 Modi:
   probe    1 partita: tabella bookmaker x mercato x prima/dopo l'inizio -> data/oddspapi/probe.md
+  cloni    10-20 partite recenti con pinnacle,goldbet.it,lottomatica.it -> storico_cloni/ + indice_cloni.csv
   recover  tutte le partite NBA concluse dal --from (default 2026-11-01) che OddsPapi ancora serve:
            una chiamata per partita, solo righe PRIMA dell'inizio
            -> data/oddspapi/storico/<data>_<fixtureId>.json.gz + indice.csv
@@ -29,7 +30,8 @@ OP = "https://api.oddspapi.io/v4"
 KEY = os.environ.get("ODDSPAPI_KEY", "").strip()
 UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36"
 TOURNAMENT, SPORT = 132, 11
-SLUGS = ["pinnacle", "bet365.it", "sisal.it"]
+SLUGS = ["pinnacle", "bet365.it", "goldbet.it"]   # recupero: Goldbet al posto di Sisal
+SLUGS_CLONI = ["pinnacle", "goldbet.it", "lottomatica.it"]   # prova sui cloni
 HARD_CAP = 240
 SEED_USED = int(os.environ.get("SEED_USED", "60"))   # richieste gia' usate prima del contatore (stima)
 R, LAST = [], [0.0]
@@ -119,6 +121,27 @@ def items(obj):
 
 
 # ------------------------------------------------------------ mercati
+def valid_slugs(slugs):
+    """Toglie gli slug assenti dal catalogo OddsPapi (1 chiamata, poi in cache); se il catalogo non c'e', li tiene."""
+    p = OUT / "slug_catalogo.json"
+    known = None
+    try:
+        known = set(json.loads(p.read_text(encoding="utf-8")))
+    except Exception:
+        st, obj, text = op("/bookmakers")
+        bms = items(obj) if obj is not None else []
+        if bms:
+            known = {str(b.get("slug") or b.get("_key") or "") for b in bms if isinstance(b, dict)}
+            OUT.mkdir(parents=True, exist_ok=True)
+            p.write_text(json.dumps(sorted(known)), encoding="utf-8")
+    if not known:
+        return list(slugs)
+    ok = [x for x in slugs if x in known]
+    if len(ok) != len(slugs):
+        log("ATTENZIONE: slug assenti dal catalogo, tolti: %s" % ", ".join(x for x in slugs if x not in known))
+    return ok
+
+
 def load_markets():
     p = OUT / "mercati_nba.json"
     if p.exists():
@@ -303,37 +326,46 @@ def link_diretta(f, t0, games):
 
 
 def recover(args):
-    log("# OddsPapi recupero - %s UTC" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
+    cloni = args.mode == "cloni"
+    slugs = valid_slugs(SLUGS_CLONI if cloni else SLUGS)
+    sto = OUT / ("storico_cloni" if cloni else "storico")
+    log("# OddsPapi %s - %s UTC" % ("prova cloni" if cloni else "recupero", datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")))
+    log("- bookmaker richiesti: %s" % ",".join(slugs))
     mk = load_markets()
     first = datetime.date.fromisoformat(args.from_date)
     days = (datetime.date.today() - first).days
     fx = fixtures(min(days, 31))
-    STO.mkdir(parents=True, exist_ok=True)
-    idx_p = OUT / "indice.csv"
+    sto.mkdir(parents=True, exist_ok=True)
+    idx_p = OUT / ("indice_cloni.csv" if cloni else "indice.csv")
     rows_idx, done = [], set()
     if idx_p.exists():
         rows_idx = list(csv.DictReader(open(idx_p, encoding="utf-8")))
+        for r in rows_idx:
+            r["bookmaker"] = r.get("bookmaker") or "pinnacle,bet365.it,sisal.it"   # primo giro, prima del cambio
         done = {r["fixtureId"] for r in rows_idx if r.get("esito") in ("ok", "404")}
     games = diretta_games()
-    todo = sorted([f for f in fx if start_of(f) < time.time() - 4 * 3600
-                   and datetime.datetime.fromtimestamp(start_of(f), datetime.timezone.utc).date() >= first
-                   and str(f.get("fixtureId") or f.get("id")) not in done], key=start_of)
-    log("- da scaricare: %d partite (le piu' vecchie per prime: escono prima dalla finestra); chiamate del mese %d/%d" % (
-        len(todo), COUNTER["chiamate"], HARD_CAP))
+    cand = [f for f in fx if start_of(f) < time.time() - 4 * 3600
+            and datetime.datetime.fromtimestamp(start_of(f), datetime.timezone.utc).date() >= first
+            and str(f.get("fixtureId") or f.get("id")) not in done]
+    # recupero: le piu' vecchie per prime (escono prima dalla finestra); cloni: le piu' recenti
+    todo = sorted(cand, key=start_of, reverse=cloni)
+    log("- da scaricare: %d partite (%s); chiamate del mese %d/%d" % (
+        len(todo), "le piu' recenti per prime" if cloni else "le piu' vecchie per prime: escono prima dalla finestra",
+        COUNTER["chiamate"], HARD_CAP))
     n = 0
     for f in todo:
         if n >= args.max_calls:
             break
         fid, t0 = str(f.get("fixtureId") or f.get("id")), start_of(f)
         date = datetime.datetime.fromtimestamp(t0, datetime.timezone.utc).strftime("%Y-%m-%d")
-        st, obj, text = op("/historical-odds", fixtureId=fid, bookmakers=",".join(SLUGS))
+        st, obj, text = op("/historical-odds", fixtureId=fid, bookmakers=",".join(slugs))
         if st == "CAP":
             log("STOP: " + text)
             break
         n += 1
         rec = {"fixtureId": fid, "data": date, "inizio_utc": datetime.datetime.fromtimestamp(t0, datetime.timezone.utc).isoformat(),
                "casa": f.get("participant1Name"), "ospite": f.get("participant2Name"),
-               "diretta_id": link_diretta(f, t0, games), "esito": "", "righe_prima": 0}
+               "diretta_id": link_diretta(f, t0, games), "esito": "", "righe_prima": 0, "bookmaker": ",".join(slugs)}
         if st == 200 and obj is not None:
             parsed, store, tot = parse_history(obj), {}, 0
             for book, mks in parsed.items():
@@ -351,7 +383,7 @@ def recover(args):
                             tot += len(pre)
                     if ent["e"]:
                         store.setdefault(book, {})[mid] = ent
-            with gzip.open(STO / ("%s_%s.json.gz" % (date, fid)), "wt", encoding="utf-8") as fh:
+            with gzip.open(sto / ("%s_%s.json.gz" % (date, fid)), "wt", encoding="utf-8") as fh:
                 json.dump({"fixtureId": fid, "casa": rec["casa"], "ospite": rec["ospite"], "inizio_utc": rec["inizio_utc"],
                            "campi": "bookmaker -> codice mercato -> {m famiglia, linea, e: esito -> [orario, quota, limite]}",
                            "quote": store}, fh, separators=(",", ":"))
@@ -370,8 +402,55 @@ def recover(args):
     log("- esiti: " + short({e: sum(1 for r in rows_idx if r['esito'] == e) for e in {r['esito'] for r in rows_idx}}))
 
 
+POST_IDS = ["id1100013273719612", "id1100013273719616", "id1100013273719650"]   # Bulls-Spurs, Bucks-Lakers, Jazz-Spurs
+
+
+def post(args):
+    """3 partite con grande scarto: storia completa bet365.it (anche DOPO l'inizio) contro la chiusura di Diretta."""
+    log("# OddsPapi: storia completa vs chiusura Diretta - %s UTC" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
+    mk = load_markets()
+    games = {g["id"]: g for g in diretta_games()}
+    idx = {}
+    try:
+        idx = {r["fixtureId"]: r for r in csv.DictReader(open(OUT / "indice.csv", encoding="utf-8"))}
+    except Exception as e:
+        log("indice.csv non leggibile: %s" % e)
+    n = 0
+    for fid in POST_IDS:
+        if n >= min(args.max_calls, 3):
+            break
+        r = idx.get(fid, {})
+        g = games.get(r.get("diretta_id") or "", {})
+        ml = ((g.get("odds") or {}).get("ml")) or {}
+        t0 = ts(r.get("inizio_utc"))
+        st, obj, text = op("/historical-odds", fixtureId=fid, bookmakers="bet365.it")
+        if st == "CAP":
+            log("STOP: " + text)
+            break
+        n += 1
+        log("")
+        log("## %s - %s vs %s (inizio %s UTC)" % (fid, r.get("casa"), r.get("ospite"), r.get("inizio_utc")))
+        log("- Diretta: apertura casa %s / ospite %s; chiusura casa %s / ospite %s; fotografie %d" % (
+            (ml.get("h") or {}).get("o"), (ml.get("a") or {}).get("o"), (ml.get("h") or {}).get("v"), (ml.get("a") or {}).get("v"),
+            len(g.get("snaps") or [])))
+        if st != 200 or obj is None:
+            log("- risposta %s: %s" % (st, short(text, 150)))
+            continue
+        for book, mks in parse_history(obj).items():
+            for mid, ocs in mks.items():
+                if family(mk.get(mid)) != "ML":
+                    continue
+                for oc, rows in ocs.items():
+                    log("- esito %s (%d righe; minuti rispetto all'inizio: prezzo, * = non attivo):" % (oc, len(rows)))
+                    tail = rows[-14:]
+                    log("  " + " | ".join("%+.0f: %s%s" % (((ts(x.get("createdAt")) or 0) - (t0 or 0)) / 60.0, x.get("price"),
+                                                          "" if x.get("active") is not False else "*") for x in tail))
+    log("")
+    log("Come leggere: se il prezzo uguale alla chiusura Diretta compare con minuti POSITIVI, Diretta registra un valore dopo l'inizio (live).")
+
+
 def write_index(p, rows):
-    cols = ["fixtureId", "data", "inizio_utc", "casa", "ospite", "diretta_id", "esito", "righe_prima"]
+    cols = ["fixtureId", "data", "inizio_utc", "casa", "ospite", "diretta_id", "esito", "righe_prima", "bookmaker"]
     OUT.mkdir(parents=True, exist_ok=True)
     with open(p, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
@@ -382,7 +461,7 @@ def write_index(p, rows):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["probe", "recover"], default="probe")
+    ap.add_argument("--mode", choices=["probe", "recover", "cloni", "post"], default="probe")
     ap.add_argument("--from-date", default="2026-11-01")
     ap.add_argument("--max-calls", type=int, default=120)
     args = ap.parse_args()
@@ -393,13 +472,15 @@ def main():
             log("ODDSPAPI_KEY non impostata")
         elif args.mode == "probe":
             probe()
+        elif args.mode == "post":
+            post(args)
         else:
             recover(args)
     except Exception:
         log("ERRORE:\n" + traceback.format_exc())
     counter_save(COUNTER)
     log("Chiamate del mese: %d/%d" % (COUNTER["chiamate"], HARD_CAP))
-    (OUT / ("probe.md" if args.mode == "probe" else "recupero.md")).write_text("\n".join(R)[:48000], encoding="utf-8")
+    (OUT / {"probe": "probe.md", "recover": "recupero.md", "cloni": "cloni.md", "post": "post.md"}[args.mode]).write_text("\n".join(R)[:48000], encoding="utf-8")
 
 
 if __name__ == "__main__":

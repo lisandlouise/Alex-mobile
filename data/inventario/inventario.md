@@ -1,0 +1,119 @@
+# Inventario repository
+- file tracciati: 350, dimensione totale 57.7 MB
+
+## Cartelle di primo e secondo livello
+- (radice): 13 file, 76.7 KB, ultimo commit ?
+- .github/workflows: 16 file, 104.3 KB, ultimo commit 2026-12-03
+- data: 1 file, 137 B, ultimo commit 2026-12-03
+- data/diagnostica: 6 file, 874.6 KB, ultimo commit 2026-11-30
+- data/diagnostica2: 12 file, 877.3 KB, ultimo commit 2026-11-30
+- data/diagnostica3: 15 file, 13.2 KB, ultimo commit 2026-11-30
+- data/diagnostica4: 27 file, 20.4 KB, ultimo commit 2026-11-30
+- data/diagnostica5: 57 file, 2.2 MB, ultimo commit 2026-11-30
+- data/diagnostica6: 4 file, 1.3 MB, ultimo commit 2026-11-30
+- data/diagnostica7: 1 file, 7.1 KB, ultimo commit 2026-11-30
+- data/diretta_nba: 10 file, 43.1 MB, ultimo commit 2026-12-03
+- data/oddspapi: 179 file, 7.1 MB, ultimo commit 2026-12-02
+- data/verifica_fonti: 7 file, 2.0 MB, ultimo commit 2026-12-03
+- scripts: 2 file, 46.2 KB, ultimo commit 2026-12-02
+
+## File nella radice
+- README.md (2.0 KB, ultimo commit 2026-11-27)
+- app.js (7.2 KB, ultimo commit 2026-11-30)
+- collect_pinnapi.py (5.5 KB, ultimo commit 2026-12-03)
+- icon-192.png (1.4 KB, ultimo commit 2026-11-23)
+- icon-512.png (3.9 KB, ultimo commit 2026-11-23)
+- index.html (5.4 KB, ultimo commit 2026-11-30)
+- inventario.py (3.3 KB, ultimo commit 2026-12-03)
+- manifest.webmanifest (393 B, ultimo commit 2026-11-23)
+- oddspapi_storico.py (17.2 KB, ultimo commit 2026-12-02)
+- sw.js (796 B, ultimo commit 2026-11-30)
+- verifica2.py (8.6 KB, ultimo commit 2026-12-02)
+- verifica_fonti.py (16.2 KB, ultimo commit 2026-12-02)
+- verifica_pinnapi.py (4.8 KB, ultimo commit 2026-12-03)
+
+## Script (cartelle scripts/, tests/ e file .py/.sh/.js fuori da data)
+- app.js (7.2 KB, ultimo commit 2026-11-30)
+- collect_pinnapi.py (5.5 KB, ultimo commit 2026-12-03)
+- inventario.py (3.3 KB, ultimo commit 2026-12-03)
+- oddspapi_storico.py (17.2 KB, ultimo commit 2026-12-02)
+- scripts/collect_diretta_nba.py (38.9 KB, ultimo commit 2026-12-02)
+- scripts/collect_nba.py (7.3 KB, ultimo commit 2026-11-27)
+- sw.js (796 B, ultimo commit 2026-11-30)
+- verifica2.py (8.6 KB, ultimo commit 2026-12-02)
+- verifica_fonti.py (16.2 KB, ultimo commit 2026-12-02)
+- verifica_pinnapi.py (4.8 KB, ultimo commit 2026-12-03)
+
+## Workflow e ultima esecuzione
+- collect-diretta-nba.yml | nome: Collector Diretta NBA | attivazioni: schedule, workflow_dispatch | ultima: 2026-12-03T08:56 (schedule, success) | ultimo commit del file 2026-11-30
+- collect-nba.yml | nome: ? | attivazioni: nessuna | ultima: 2026-12-03T17:21 (push, failure) | ultimo commit del file 2026-11-27
+- collect-pinnapi.yml | nome: Raccolta Pinnacle (pinnapi) | attivazioni: schedule, workflow_dispatch | ultima: nessuna esecuzione | ultimo commit del file 2026-12-03
+- diagnostica-diretta-2.yml | nome: Diagnostica Diretta 2 (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T12:51 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- diagnostica-diretta-3.yml | nome: Diagnostica Diretta 3 (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T13:01 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- diagnostica-diretta-4.yml | nome: Diagnostica Diretta 4 (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T15:39 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- diagnostica-diretta-5.yml | nome: Diagnostica Diretta 5 (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T16:53 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- diagnostica-diretta-6.yml | nome: Diagnostica Diretta 6 (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T17:26 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- diagnostica-diretta-7.yml | nome: Diagnostica Diretta 7 (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T17:40 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- diagnostica-diretta.yml | nome: Diagnostica Diretta (una tantum) | attivazioni: workflow_dispatch | ultima: 2026-11-30T11:45 (workflow_dispatch, success) | ultimo commit del file 2026-11-30
+- inventario.yml | nome: Inventario repository | attivazioni: workflow_dispatch | ultima: 2026-12-03T17:22 (workflow_dispatch, in corso) | ultimo commit del file 2026-12-03
+- oddspapi-storico.yml | nome: OddsPapi storico | attivazioni: workflow_dispatch | ultima: 2026-12-02T17:58 (workflow_dispatch, success) | ultimo commit del file 2026-12-02
+- test-diretta-nba.yml | nome: Analisi completa Diretta NBA | attivazioni: workflow_dispatch | ultima: 2026-11-27T16:58 (workflow_dispatch, success) | ultimo commit del file 2026-11-27
+- verifica-fonti.yml | nome: Verifica fonti quote | attivazioni: workflow_dispatch | ultima: 2026-12-02T10:32 (workflow_dispatch, success) | ultimo commit del file 2026-12-02
+- verifica-fonti2.yml | nome: Verifica fonti 2 | attivazioni: workflow_dispatch | ultima: 2026-12-02T11:55 (workflow_dispatch, success) | ultimo commit del file 2026-12-02
+- verifica-pinnapi.yml | nome: Verifica pinnapi | attivazioni: workflow_dispatch | ultima: 2026-12-03T09:57 (workflow_dispatch, success) | ultimo commit del file 2026-12-03
+
+## Contenuto di data/ (cartelle e file principali)
+- data/diagnostica/archivio.html (525.5 KB)
+- data/diagnostica/inline_config.txt (4.1 KB)
+- data/diagnostica/js_hits.txt (18.3 KB)
+- data/diagnostica/match_page.html (308.0 KB)
+- data/diagnostica/odds_probe_oce.json (263 B)
+- data/diagnostica/report.md (18.4 KB)
+- data/diagnostica2/bet365_ctx.txt (7.3 KB)
+- data/diagnostica2/js_hits2.txt (127.7 KB)
+- data/diagnostica2/match_page.html (308.0 KB)
+- data/diagnostica2/op_ids.txt (1.7 KB)
+- data/diagnostica2/probe_LEAGUE_PAGE_SINGLE_EVENT_PREMATCH_ODDS_QUERY.txt (16 B)
+- data/diagnostica2/probe_LEAGUE_WINNER_ODDS_QUERY.txt (11 B)
+- data/diagnostica2/probe_LEAGUE_WINNER_TOP_ODDS_QUERY.txt (11 B)
+- data/diagnostica2/probe_TEAM_WINNER_ODDS_QUERY.txt (11 B)
+- data/diagnostica2/probe_TEAM_WINNER_TOP_ODDS_QUERY.txt (11 B)
+- data/diagnostica2/report.md (4.1 KB)
+- data/diagnostica2/season_ctx.txt (5.8 KB)
+- data/diagnostica2/season_page.html (422.6 KB)
+- data/diagnostica3/consts.txt (811 B)
+- data/diagnostica3/js_dump.txt (2.3 KB)
+- data/diagnostica3/report.md (5.3 KB)
+- data/diagnostica4/consts.txt (3.0 KB)
+- data/diagnostica4/js_dump.txt (5.7 KB)
+- data/diagnostica4/report.md (7.8 KB)
+- data/diagnostica5/report.md (31.0 KB)
+- data/diagnostica6/probes/oce_2gerMVzq.json (421.0 KB)
+- data/diagnostica6/probes/oce_Q9wOY8Kl.json (473.2 KB)
+- data/diagnostica6/probes/oce_lUqptiSE.json (417.3 KB)
+- data/diagnostica6/report.md (9.6 KB)
+- data/diagnostica7/report.md (7.1 KB)
+- data/diretta_nba/2021-22.json (4.4 MB)
+- data/diretta_nba/2022-23.json (4.9 MB)
+- data/diretta_nba/2023-24.json (5.4 MB)
+- data/diretta_nba/2024-25.json (6.9 MB)
+- data/diretta_nba/2025-26.json (8.3 MB)
+- data/diretta_nba/2026-27.json (1.9 MB)
+- data/diretta_nba/bookmakers.json (369 B)
+- data/diretta_nba/flat.csv (11.2 MB)
+- data/diretta_nba/quality.json (4.1 KB)
+- data/diretta_nba/raw_samples.json (77.5 KB)
+- data/nba_week.json (137 B)
+- data/oddspapi/contatore.json (71 B)
+- data/oddspapi/indice.csv (18.3 KB)
+- data/oddspapi/mercati_nba.json (1.1 MB)
+- data/oddspapi/probe.md (3.0 KB)
+- data/oddspapi/probe_testa_a_testa.json (101.7 KB)
+- data/oddspapi/recupero.md (339 B)
+- data/verifica_fonti/bookmakers_oddspapi.json (28.7 KB)
+- data/verifica_fonti/pinnapi.md (2.0 KB)
+- data/verifica_fonti/pinnapi_campione_nba.json (6.1 KB)
+- data/verifica_fonti/pinnapi_lines_campione.json (2.3 KB)
+- data/verifica_fonti/report.md (15.2 KB)
+- data/verifica_fonti/summary.json (2.0 MB)
+- data/verifica_fonti/verifica2.md (4.5 KB)

@@ -1,0 +1,48 @@
+name: Raccolta Pinnacle (pinnapi)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # ore delle partite NBA (UTC): ogni 15 minuti
+    - cron: "*/15 15-23,0-4 * * *"
+    # mattina e primo pomeriggio: una volta all'ora (aperture e movimenti)
+    - cron: "7 5-14 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pinnapi
+  cancel-in-progress: false
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Raccolta
+        env:
+          PINNAPI_KEY: ${{ secrets.PINNAPI_KEY }}
+        run: python collect_pinnapi.py
+      - name: Salva i dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data/pinnapi
+          git add data/pinnapi
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da salvare"
+          else
+            git commit -m "Quote Pinnacle"
+            ok=0
+            for i in 1 2 3 4; do
+              if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+              sleep $((5 * i))
+            done
+            [ "$ok" = "1" ] || { echo "ERRORE: salvataggio non riuscito"; exit 1; }
+          fi

@@ -1,1 +1,0 @@
-{"data":{"findLiveOddsForBookmaker":{"__typename":"EventLiveOddsOverview","shouldUpdate":false,"subscriptionSubjects":{"__typename":"SubscriptionSubjects","updateLiveOddsByBookmakerSubscriptionSubjects":["/fsds/changes/dlo2/event/liveodds/2gerMVzq/419/HOME_AWAY/FULL_TIME"]},"eventOddsOverview":null}}}

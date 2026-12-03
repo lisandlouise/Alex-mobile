@@ -72,6 +72,7 @@ def main():
     d_open, d_close, n_upd, span = [], [], [], []
     lag_min, snap_tot, snap_diff, snap_all_games = [], 0, 0, 0
     first_seen = []
+    pos, signed, worst = {}, [], []
     for f in files:
         try:
             doc = json.load(gzip.open(f, "rt", encoding="utf-8"))
@@ -101,6 +102,16 @@ def main():
         home, away = (ser[0], ser[1]) if cost1 <= cost2 else (ser[1], ser[0])
         if hc:
             d_close.append(abs(home[-1][1] - hc))
+            signed.append(hc - home[-1][1])
+            # dove sta la chiusura Diretta nella serie OddsPapi (0 = ultimo prezzo, 1 = penultimo ...)
+            k = min(range(len(home)), key=lambda i: abs(home[i][1] - hc))
+            back = len(home) - 1 - k
+            exact = abs(home[k][1] - hc) <= 0.011
+            lab = "ultimo prezzo" if back == 0 and exact else ("1 passo prima" if back == 1 and exact else
+                  ("2+ passi prima" if back >= 2 and exact else "nessun prezzo uguale"))
+            pos[lab] = pos.get(lab, 0) + 1
+            worst.append((abs(hc - home[-1][1]), doc.get("fixtureId"), doc.get("casa"), doc.get("ospite"),
+                          hc, [x[1] for x in home[-4:]], (t0 - home[-1][0]) / 60.0 if t0 else None))
         if ho:
             d_open.append(abs(home[0][1] - ho))
         # fotografie Diretta (snaps: [t, ml_h, ml_a, ...])
@@ -132,6 +143,19 @@ def main():
     log("- apertura Diretta vs primo prezzo OddsPapi: " + stat(d_open) +
         "; entro 0.02: %d/%d" % (sum(1 for x in d_open if x <= 0.02), len(d_open)))
     log("  (la finestra OddsPapi parte dal primo dato disponibile: l'apertura puo' differire perche' OddsPapi non risale a tutta la storia)")
+    log("")
+    log("## 2b. Dove sta la chiusura Diretta nella serie bet365.it")
+    for k, v in sorted(pos.items(), key=lambda kv: -kv[1]):
+        log("- %s: %d" % (k, v))
+    if signed:
+        pos_n = sum(1 for x in signed if x > 0.011); neg_n = sum(1 for x in signed if x < -0.011)
+        log("- Diretta piu' alta dell'ultimo prezzo reale: %d; piu' bassa: %d; uguale (+-0.01): %d" % (pos_n, neg_n, len(signed) - pos_n - neg_n))
+        log("- differenza con segno media %.3f" % (sum(signed) / len(signed)))
+    log("- minuti tra l'ultimo aggiornamento OddsPapi e l'inizio: " + stat([w[6] for w in worst if w[6] is not None]))
+    log("")
+    log("### 15 differenze peggiori (chiusura Diretta | ultimi 4 prezzi bet365.it | minuti dall'ultimo agg. all'inizio)")
+    for w in sorted(worst, reverse=True)[:15]:
+        log("- %s %s-%s: Diretta %.2f | %s | %s" % (w[1], w[2], w[3], w[4], w[5], "n/d" if w[6] is None else "%.0f" % w[6]))
     log("")
     log("## 3. Ritardo delle fotografie Diretta")
     log("- partite collegate con fotografie Diretta: %d; confronti: %d" % (snap_all_games, snap_tot))

@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "probe = prova su 1 partita, recover = recupero partite"
+        description: "probe = prova su 1 partita, recover = recupero partite, cloni = prova cloni Goldbet/Lottomatica, post = 3 partite complete (max 3 chiamate)"
         type: choice
-        options: [probe, recover]
+        options: [probe, recover, cloni, post]
         default: probe
       from_date:
         description: "Data iniziale (solo recover)"

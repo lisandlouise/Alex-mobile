@@ -28,7 +28,9 @@ def get(url, headers=None, timeout=20, maxb=3_000_000):
 
 
 def snip(b, n=240):
-    return re.sub(r"\s+", " ", b[:n].decode("utf-8", "replace"))
+    if isinstance(b, bytes):
+        b = b.decode("utf-8", "replace")
+    return re.sub(r"\s+", " ", b[:n])
 
 
 def js(b):

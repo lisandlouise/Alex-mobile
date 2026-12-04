@@ -1,4 +1,4 @@
-# Diretta vs OddsPapi (bet365.it, moneyline) - 2026-12-03 18:50 UTC
+# Diretta vs OddsPapi (bet365.it, moneyline) - 2026-12-04 07:49 UTC
 - file storico OddsPapi: 173; partite Diretta in archivio: 7418
 - partite con ML bet365.it in OddsPapi: 172; collegate a Diretta: 172
 
@@ -40,3 +40,20 @@
 ## 3. Ritardo delle fotografie Diretta
 - partite collegate con fotografie Diretta: 0; confronti: 0
 - nessun confronto possibile: le fotografie Diretta non coprono le partite recuperate (partite recenti senza fotografie)
+
+## 4. Solo Diretta: ultima fotografia prima dell'inizio contro il valore finale salvato (nessun dato OddsPapi)
+- partite con fotografie prima dell'inizio e valore finale: 19
+- valore finale uguale all'ultima fotografia (+-0.01): 4; piu' alto: 7; piu' basso: 8
+- minuti tra ultima fotografia e inizio: n=19, mediana 702.8, 75% 848.7, 90% 938.6, max 1058.5
+- differenza assoluta: n=19, mediana 0.1, 75% 0.2, 90% 0.3, max 0.9
+### 10 differenze peggiori (id | squadre | ultima fotografia | valore finale | minuti prima dell'inizio)
+- IT91zsDj Milwaukee Bucks-New York Knicks: 3.50 -> 2.63 | 643
+- 67HFqoj4 Philadelphia 76ers-Denver Nuggets: 2.95 -> 3.35 | 583
+- Ei7tmKdd Los Angeles Clippers-Minnesota Timberwolves: 2.75 -> 2.44 | 793
+- 2VEfdOZ9 New Orleans Pelicans-Los Angeles Lakers: 4.00 -> 3.70 | 643
+- EXKNsPKG Detroit Pistons-Memphis Grizzlies: 1.38 -> 1.61 | 583
+- KEeIEQjU Cleveland Cavaliers-Indiana Pacers: 1.65 -> 1.81 | 819
+- GzvzX76b Chicago Bulls-New York Knicks: 3.50 -> 3.65 | 879
+- SdWLN3Tp Portland Trail Blazers-Minnesota Timberwolves: 1.70 -> 1.55 | 1059
+- n1cAGnMH Philadelphia 76ers-Memphis Grizzlies: 1.45 -> 1.57 | 819
+- AwySYTyn Miami Heat-Atlanta Hawks: 1.72 -> 1.65 | 849

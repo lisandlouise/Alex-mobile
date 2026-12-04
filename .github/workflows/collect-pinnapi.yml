@@ -2,12 +2,6 @@ name: Raccolta Pinnacle (pinnapi)
 
 on:
   workflow_dispatch:
-  schedule:
-    # ore delle partite NBA (UTC): ogni 15 minuti
-    - cron: "*/15 15-23,0-4 * * *"
-    # mattina e primo pomeriggio: una volta all'ora (aperture e movimenti)
-    - cron: "7 5-14 * * *"
-
 permissions:
   contents: write
 

@@ -1,2 +1,5 @@
-# Pulizia - CANCELLAZIONE
-- CANCELLATO: data/nba_week.json (1 file tracciati)
+# Pulizia - PROVA A VUOTO (non cancella nulla)
+- da cancellare: verifica_nba.py (1 file tracciati)
+- da cancellare: verifica_nba2.py (1 file tracciati)
+- da cancellare: .github/workflows/verifica-nba.yml (1 file tracciati)
+- da cancellare: .github/workflows/verifica-nba2.yml (1 file tracciati)

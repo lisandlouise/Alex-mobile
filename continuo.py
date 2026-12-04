@@ -4,6 +4,7 @@
   Quote Diretta (update)  ogni 10 min nelle ore delle partite (UTC 16-05), ogni ora altrimenti
   Infortuni ESPN          ogni 20 min (UTC 12-04), ogni ora altrimenti
   Box score ESPN recenti  ogni 3 ore
+  Registro giocate finte  ogni 30 min (registra dopo le 08:00 italiane, completa le righe a partita finita)
 Salva nel repository: Pinnacle/ESPN ogni 30 min, Diretta ogni 2 ore, tutto a fine corsa.
 Non ferma mai il ciclo per un errore. Solo libreria standard."""
 import datetime, os, pathlib, subprocess, sys, time, traceback
@@ -28,9 +29,10 @@ TASKS = [
     ("diretta", [PY, "scripts/collect_diretta_nba.py", "--mode", "update", "--max-minutes", "8"], 720, lambda h: 600 if (h >= 16 or h <= 5) else 3600),
     ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
     ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 10800),
+    ("registro", [PY, "registro.py"], 300, lambda h: 1800),
 ]
 SAVES = [
-    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live"], 1800),
+    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/registro"], 1800),
     ("diretta", ["data/diretta_nba"], 7200),
 ]
 

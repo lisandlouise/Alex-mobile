@@ -1,5 +1,5 @@
-# Pulizia - PROVA A VUOTO (non cancella nulla)
-- da cancellare: verifica_nba.py (1 file tracciati)
-- da cancellare: verifica_nba2.py (1 file tracciati)
-- da cancellare: .github/workflows/verifica-nba.yml (1 file tracciati)
-- da cancellare: .github/workflows/verifica-nba2.yml (1 file tracciati)
+# Pulizia - CANCELLAZIONE
+- CANCELLATO: verifica_nba.py (1 file tracciati)
+- CANCELLATO: verifica_nba2.py (1 file tracciati)
+- CANCELLATO: .github/workflows/verifica-nba.yml (1 file tracciati)
+- CANCELLATO: .github/workflows/verifica-nba2.yml (1 file tracciati)

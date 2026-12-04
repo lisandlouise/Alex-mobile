@@ -415,6 +415,42 @@ def snapshot_row(odds, t):
             ((((odds.get("x") or {}).get("sisal") or {}).get("full") or {}).get("ml") or {}).get("a", {}).get("v")]
 
 
+# Gruppi di bookmaker con quote quasi sempre identiche (da catalogo, da confermare con i dati): clone -> principale
+CLONI_NOTI = {"199": "159", "335": "188", "823": "188", "467": "188"}
+LIVE_COLS = ["ml_h", "ml_a", "ou_linea", "ou_over", "ou_under", "ah_linea", "ah_h", "ah_a"]
+
+
+def live_row(g, odds, t, skip_clones=False):
+    """Una rilevazione prematch di TUTTI i bookmaker, per file che si accoda: {g, t, s, b: {id: [ml_h, ml_a, ou_l, ou_o, ou_u, ah_l, ah_h, ah_a]}}.
+    I valori sono le quote correnti (colonna 'chiusura' del riepilogo, in prematch = quota di adesso)."""
+    b = {}
+    for bid, cm in ((odds or {}).get("bk") or {}).items():
+        if skip_clones and bid in CLONI_NOTI:
+            continue
+        ml = cm.get("ml") or [None] * 4
+        ou = cm.get("ou") or [None] * 8
+        ah = cm.get("ah") or [None] * 8
+        row = [ml[1], ml[3], ou[3], ou[4], ou[5], ah[3], ah[4], ah[5]]
+        if any(v is not None for v in row):
+            b[bid] = row
+    return {"g": g["id"], "t": t, "s": g.get("ts"), "b": b} if b else None
+
+
+def append_live(rows, data_dir=None):
+    rows = [r for r in rows if r]
+    if not rows:
+        return
+    d = pathlib.Path(data_dir or DATA_DIR) / "live"
+    d.mkdir(parents=True, exist_ok=True)
+    by_day = collections.defaultdict(list)
+    for r in rows:
+        by_day[datetime.datetime.fromtimestamp(r["t"], datetime.timezone.utc).strftime("%Y-%m-%d")].append(r)
+    for day, rs in by_day.items():
+        with open(d / (day + ".jsonl"), "a", encoding="utf-8") as f:
+            for r in rs:
+                f.write(json.dumps(r, separators=(",", ":")) + "\n")
+
+
 def fetch_odds(event_id, game):
     """(kind, odds): kind = ok | none | http | format."""
     q = ("?_hash=oce&eventId=%s&projectId=400&geoIpCode=IT&geoIpSubdivisionCode=" % event_id)
@@ -727,6 +763,7 @@ def run_update(args):
 
     # 2) rilevazioni prematch con orario
     snaps_done, snap_err, consec = 0, 0, 0
+    live_rows = []
     for g in sorted(arc["games"].values(), key=lambda g: g.get("ts") or 0):
         if snaps_done >= 40 or time.time() > deadline or stats["aborted"]:
             break
@@ -745,12 +782,14 @@ def run_update(args):
         if kind == "ok":
             g["pre"] = odds
             g.setdefault("snaps", []).append(snapshot_row(odds, t))
+            live_rows.append(live_row(g, odds, t, skip_clones=os.environ.get("ESCLUDI_CLONI") == "1"))
             snaps_done += 1
         else:
             g.setdefault("snaps", []).append([t] + [None] * 10)
         time.sleep(CTX.pause + random.random() * 0.3)
 
     save_if_data(arc)
+    append_live(live_rows)
     if hour == 7:
         export_csv()
         write_quality()

@@ -156,13 +156,12 @@ def extract_box(d):
 
 
 def compact_odds(d):
-    keep = {}
-    for k in ("odds", "pickcenter", "againstTheSpread"):
-        v = d.get(k)
-        if v:
-            s = json.dumps(v, ensure_ascii=False, separators=(",", ":"))
-            keep[k] = v if len(s) <= 6000 else None
-    return {k: v for k, v in keep.items() if v}
+    """Solo il blocco 'odds' (poche righe per book), se piccolo; pickcenter e againstTheSpread pesano troppo e si scartano."""
+    v = d.get("odds")
+    if not v:
+        return {}
+    s = json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+    return {"odds": v} if len(s) <= 2500 else {}
 
 
 def day_events(day):

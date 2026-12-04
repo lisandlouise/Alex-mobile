@@ -1,0 +1,53 @@
+name: Raccolta ESPN (infortuni e box score)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "injuries = infortuni, boxscores = ultimi giorni, backfill = storico"
+        type: choice
+        options: [injuries, boxscores, backfill]
+        default: injuries
+      from_date:
+        description: "Data iniziale (solo backfill)"
+        default: "2021-10-01"
+      to_date:
+        description: "Data finale (solo backfill, vuoto = oggi)"
+        default: ""
+      max_minutes:
+        description: "Minuti massimi di lavoro (backfill)"
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: espn-${{ github.event.inputs.mode || (github.event.schedule == '40 7 * * *' && 'boxscores' || 'injuries') }}
+  cancel-in-progress: false
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '40 7 * * *' && 'boxscores' || 'injuries') }}
+      FROM_DATE: ${{ github.event.inputs.from_date || '2021-10-01' }}
+      TO_DATE: ${{ github.event.inputs.to_date || '' }}
+      MAX_MIN: ${{ github.event.inputs.max_minutes || '300' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Raccolta
+        run: python collect_espn.py --mode "$MODE" --from-date "$FROM_DATE" --to-date "$TO_DATE" --max-minutes "$MAX_MIN"
+      - name: Salva
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/espn
+          if git diff --cached --quiet; then echo "Nessuna modifica"; else
+            git commit -m "ESPN ${MODE}"
+            for i in 1 2 3 4; do git pull --rebase origin main && git push origin HEAD:main && break; sleep $((5 * i)); done
+          fi

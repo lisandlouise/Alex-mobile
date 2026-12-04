@@ -114,3 +114,7 @@
 {"t":1796417876,"a":"541960","team":"Toronto Raptors","n":"Kawhi Leonard","ev":"gone","s":"Out"}
 {"t":1796419085,"a":"-61762","team":"Houston Rockets","n":"Fred VanVleet","ev":"gone","s":"Day-To-Day"}
 {"t":1796419085,"a":"-61758","team":"Houston Rockets","n":"Isaiah Crawford","ev":"gone","s":"Day-To-Day"}
+{"team":"Detroit Pistons","n":"Ebuka Okorie","pos":"G","s":"Out","d":"2026-12-04T22:19Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Oblique","location":"Torso","detail":"Strain","side":"Left","returnDate":"2026-12-05"},"c":"Okorie (oblique) is questionable for Saturday's game versus Boston.","t":1796423921,"a":"542379","ev":"new"}
+{"team":"Detroit Pistons","n":"Cade Cunningham","pos":"G","s":"Out","d":"2026-12-04T22:19Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Knee","location":"Leg","side":"Right","returnDate":"2026-12-13"},"c":"Cunningham (knee) won't play Saturday against the Celtics.","t":1796423921,"a":"542378","ev":"new"}
+{"t":1796423921,"a":"542072","team":"Detroit Pistons","n":"Cade Cunningham","ev":"gone","s":"Out"}
+{"t":1796423921,"a":"540845","team":"Detroit Pistons","n":"Ebuka Okorie","ev":"gone","s":"Out"}

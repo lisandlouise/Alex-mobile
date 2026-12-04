@@ -30,7 +30,7 @@ TASKS = [
     ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 10800),
 ]
 SAVES = [
-    ("rapido", ["data/pinnapi", "data/espn"], 1800),
+    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live"], 1800),
     ("diretta", ["data/diretta_nba"], 7200),
 ]
 

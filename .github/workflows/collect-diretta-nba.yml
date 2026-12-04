@@ -17,12 +17,6 @@ on:
       chain_left:
         description: "Riavvii automatici dopo questo giro (0 = nessuno)"
         default: "12"
-  schedule:
-    # ore delle partite NBA (UTC): ogni 30 minuti
-    - cron: "*/30 17-23,0-5 * * *"
-    # mattina e primo pomeriggio: risultati e quote finali
-    - cron: "10 7,12 * * *"
-
 permissions:
   contents: write
   actions: write

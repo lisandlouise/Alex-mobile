@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Coordinatore della raccolta continua: resta attivo per ~5h40 e richiama a intervalli i collector.
+  Pinnacle (pinnapi)      ogni 15 min di sera/notte (UTC 15-04), ogni ora altrimenti  [tetto 95 richieste/giorno nello script]
+  Quote Diretta (update)  ogni 10 min nelle ore delle partite (UTC 16-05), ogni ora altrimenti
+  Infortuni ESPN          ogni 20 min (UTC 12-04), ogni ora altrimenti
+  Box score ESPN recenti  ogni 3 ore
+Salva nel repository: Pinnacle/ESPN ogni 30 min, Diretta ogni 2 ore, tutto a fine corsa.
+Non ferma mai il ciclo per un errore. Solo libreria standard."""
+import datetime, os, pathlib, subprocess, sys, time, traceback
+
+PY = sys.executable
+MAX_MIN = float(os.environ.get("MAX_MIN", "335"))
+START = time.time()
+TICK = float(os.environ.get("TICK", "20"))
+
+
+def utc_h():
+    return datetime.datetime.now(datetime.timezone.utc).hour
+
+
+def log(m):
+    print("[%s] %s" % (datetime.datetime.now(datetime.timezone.utc).strftime("%H:%M:%S"), m), flush=True)
+
+
+TASKS = [
+    # nome, comando, durata massima (s), intervallo (s) in funzione dell'ora UTC
+    ("pinnapi", [PY, "collect_pinnapi.py"], 240, lambda h: 900 if (h >= 15 or h <= 4) else 3600),
+    ("diretta", [PY, "scripts/collect_diretta_nba.py", "--mode", "update", "--max-minutes", "8"], 720, lambda h: 600 if (h >= 16 or h <= 5) else 3600),
+    ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
+    ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 10800),
+]
+SAVES = [
+    ("rapido", ["data/pinnapi", "data/espn"], 1800),
+    ("diretta", ["data/diretta_nba"], 7200),
+]
+
+
+def sh(cmd, timeout=300):
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        return r.returncode, (r.stdout or "") + (r.stderr or "")
+    except Exception as e:
+        return 1, str(e)
+
+
+def save(paths, label):
+    sh(["git", "config", "user.name", "github-actions[bot]"])
+    sh(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
+    present = [p for p in paths if pathlib.Path(p).exists()]
+    if present:
+        sh(["git", "add"] + present)
+    if sh(["git", "diff", "--cached", "--quiet"])[0] != 0:
+        rc, out = sh(["git", "commit", "-m", "Raccolta continua: %s" % label])
+        if rc != 0:
+            log("commit non riuscito: %s" % out[-200:])
+            return
+    # commit locali non ancora spediti si riprovano ad ogni salvataggio
+    for i in range(3):
+        rc, out = sh(["git", "pull", "--rebase", "--autostash", "origin", "main"], 300)
+        if rc == 0:
+            rc, out = sh(["git", "push", "origin", "HEAD:main"], 300)
+            if rc == 0:
+                log("salvato: %s" % label)
+                return
+        sh(["git", "rebase", "--abort"])
+        time.sleep(5 * (i + 1))
+    log("salvataggio %s non riuscito, riprovo al prossimo giro: %s" % (label, out[-200:]))
+
+
+def main():
+    log("avvio, durata massima %.0f minuti" % MAX_MIN)
+    due = {n: 0.0 for n, *_ in TASKS}
+    saved = {n: START for n, *_ in SAVES}
+    last_ok = {}
+    while time.time() - START < MAX_MIN * 60:
+        for name, cmd, tmo, every in TASKS:
+            if time.time() < due[name]:
+                continue
+            if time.time() - START > MAX_MIN * 60 - 60:
+                break
+            t0 = time.time()
+            try:
+                rc, out = sh(cmd, tmo)
+            except Exception:
+                rc, out = 1, traceback.format_exc()
+            tail = " | ".join([l for l in out.strip().split("\n") if l.strip()][-2:])[:240]
+            log("%s: codice %s in %.0fs - %s" % (name, rc, time.time() - t0, tail))
+            due[name] = time.time() + every(utc_h())
+        for name, paths, every in SAVES:
+            if time.time() - saved[name] >= every:
+                save(paths, name)
+                saved[name] = time.time()
+        time.sleep(TICK)
+    log("fine del tempo: salvataggio finale")
+    save(["data/pinnapi", "data/espn", "data/diretta_nba"], "finale")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception:
+        log("ERRORE:\n" + traceback.format_exc())

@@ -4,7 +4,14 @@ Scrive data/inventario/esecuzioni.md (riepilogo in testa). Solo lettura (gh). Es
 import collections, datetime, json, os, pathlib, statistics, subprocess, traceback
 
 OUT = pathlib.Path("data/inventario/esecuzioni.md")
-WF = [("collect-diretta-nba.yml", "Diretta quote"), ("collect-pinnapi.yml", "Pinnacle"), ("collect-espn.yml", "ESPN")]
+WF = [("raccolta-continua.yml", "Raccolta continua (coordinatore)"), ("collect-diretta-nba.yml", "Diretta quote (manuale)"), ("collect-pinnapi.yml", "Pinnacle (manuale)"), ("collect-espn.yml", "ESPN (manuale/storico)")]
+FRESCHEZZA = [("data/pinnapi", "Pinnacle", 180), ("data/espn/infortuni", "Infortuni ESPN", 1440), ("data/espn/box_recenti", "Box score recenti ESPN", 720),
+              ("data/espn/box", "Box score storico ESPN (backfill)", None), ("data/diretta_nba/live", "Fotografie Diretta di tutti i book", 360),
+              ("data/diretta_nba/2026-27.json", "Archivio stagione corrente Diretta", 360), ("data/registro", "Registro giocate finte", None)]
+ATTESI = {"README.md", "collect_pinnapi.py", "collect_espn.py", "oddspapi_storico.py", "inventario.py", "esecuzioni.py", "continuo.py", "registro.py",
+          "scripts/collect_diretta_nba.py", ".github/workflows/raccolta-continua.yml", ".github/workflows/collect-diretta-nba.yml",
+          ".github/workflows/collect-pinnapi.yml", ".github/workflows/collect-espn.yml", ".github/workflows/oddspapi-storico.yml",
+          ".github/workflows/inventario.yml", ".github/workflows/esecuzioni.yml", ".github/workflows/registro-prova.yml", ".gitattributes"}
 L = []
 
 
@@ -52,6 +59,34 @@ def main():
             except Exception:
                 dur = -1
             log("  %s %s %.0f" % (r["createdAt"][:16], r.get("conclusion") or r.get("status"), dur))
+    log("")
+    log("## Freschezza dei dati (ultimo commit)")
+    for path, label, soglia in FRESCHEZZA:
+        try:
+            out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", path], capture_output=True, text=True, timeout=60).stdout.strip()
+        except Exception:
+            out = ""
+        if not out:
+            log("- %s (%s): nessun commit" % (label, path))
+            continue
+        age = (now - t(out)).total_seconds() / 60.0
+        verdict = "" if soglia is None else (" OK" if age <= soglia else " DA CONTROLLARE (oltre %d min)" % soglia)
+        log("- %s (%s): %s UTC, %.0f minuti fa%s" % (label, path, out[:16].replace("T", " "), age, verdict))
+    log("")
+    log("## File non previsti (da valutare per la cancellazione)")
+    try:
+        files = subprocess.run(["git", "ls-files"], capture_output=True, text=True, timeout=60).stdout.split("\n")
+    except Exception:
+        files = []
+    strani = [f for f in files if f and f not in ATTESI and not f.startswith("data/")]
+    log("- fuori da data/: %s" % (", ".join(strani) if strani else "nessuno"))
+    cart = collections.Counter("/".join(f.split("/")[:2]) for f in files if f.startswith("data/"))
+    log("- cartelle in data/ (file): " + ", ".join("%s %d" % (k, v) for k, v in sorted(cart.items())))
+    try:
+        tot = sum(os.path.getsize(f) for f in files if f and os.path.exists(f))
+        log("- file tracciati %d, dimensione totale %.1f MB" % (len([f for f in files if f]), tot / 1e6))
+    except Exception:
+        pass
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(L) + "\n", encoding="utf-8")
 

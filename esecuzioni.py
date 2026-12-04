@@ -82,6 +82,16 @@ def main():
     log("- fuori da data/: %s" % (", ".join(strani) if strani else "nessuno"))
     cart = collections.Counter("/".join(f.split("/")[:2]) for f in files if f.startswith("data/"))
     log("- cartelle in data/ (file): " + ", ".join("%s %d" % (k, v) for k, v in sorted(cart.items())))
+    dim = collections.Counter()
+    for f in files:
+        if f and f.startswith("data/") and os.path.exists(f):
+            dim["/".join(f.split("/")[:3] if f.startswith("data/espn/") or f.startswith("data/diretta_nba/") else f.split("/")[:2])] += os.path.getsize(f)
+    log("- dimensione per cartella (MB): " + ", ".join("%s %.1f" % (k, v / 1e6) for k, v in dim.most_common(12)))
+    try:
+        gitsz = subprocess.run(["git", "count-objects", "-vH"], capture_output=True, text=True, timeout=60).stdout.replace("\n", "; ")
+        log("- cronologia git: " + gitsz[:300])
+    except Exception:
+        pass
     try:
         tot = sum(os.path.getsize(f) for f in files if f and os.path.exists(f))
         log("- file tracciati %d, dimensione totale %.1f MB" % (len([f for f in files if f]), tot / 1e6))

@@ -190,3 +190,5 @@
 {"t":1796509529,"a":"542441","team":"New York Knicks","n":"Jordan Clarkson","ev":"gone","s":"Day-To-Day"}
 {"t":1796509529,"a":"542440","team":"New York Knicks","n":"Karl-Anthony Towns","ev":"gone","s":"Day-To-Day"}
 {"t":1796509529,"a":"542439","team":"New York Knicks","n":"Andre Drummond","ev":"gone","s":"Out"}
+{"team":"New York Knicks","n":"Jordan Clarkson","pos":"G","s":"Out","d":"2026-12-05T22:13Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Foot","location":"Leg","detail":"Plantar Fasciitis","side":"Right","returnDate":"2026-12-10"},"c":"Clarkson (foot) has been ruled out for Sunday's game against Washington.","t":1796510736,"a":"542461","ev":"new"}
+{"t":1796510736,"a":"-61872","team":"New York Knicks","n":"Jordan Clarkson","ev":"gone","s":"Out"}

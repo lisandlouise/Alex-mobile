@@ -171,3 +171,6 @@
 {"t":1796496658,"a":"-61817","team":"New York Knicks","n":"Jordan Clarkson","ev":"gone","s":"Day-To-Day"}
 {"team":"New Orleans Pelicans","n":"Jalen Green","pos":"G","s":"Day-To-Day","d":"2026-12-05T19:31Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Illness","location":"Other","returnDate":"2026-12-07"},"c":"Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports.","t":1796500290,"a":"542445","ev":"new"}
 {"t":1796500290,"a":"-61820","team":"New Orleans Pelicans","n":"Jalen Green","ev":"gone","s":"Day-To-Day"}
+{"team":"Portland Trail Blazers","n":"Jrue Holiday","pos":"G","s":"Out","d":"2026-12-05T21:00Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Shoulder","location":"Arm","detail":"Soreness","side":"Left","returnDate":"2026-12-08"},"c":"Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.","t":1796505133,"a":"542451","ev":"new"}
+{"t":1796505133,"a":"542385","team":"Portland Trail Blazers","n":"Robert Williams III","ev":"gone","s":"Out"}
+{"t":1796505133,"a":"542384","team":"Portland Trail Blazers","n":"Jrue Holiday","ev":"gone","s":"Day-To-Day"}

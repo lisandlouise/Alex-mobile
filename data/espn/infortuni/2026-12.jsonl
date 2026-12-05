@@ -136,3 +136,5 @@
 {"t":1796436275,"a":"542309","team":"Dallas Mavericks","n":"Marcus Sasser","ev":"gone","s":"Day-To-Day"}
 {"t":1796436275,"a":"542308","team":"Dallas Mavericks","n":"Caleb Martin","ev":"gone","s":"Day-To-Day"}
 {"t":1796436275,"a":"542307","team":"Dallas Mavericks","n":"Tobi Lawal","ev":"gone","s":"Out"}
+{"team":"Atlanta Hawks","n":"Luguentz Dort","pos":"G","s":"Day-To-Day","d":"2026-12-05T07:00Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Shoulder","location":"Arm","detail":"Bruise","side":"Left","returnDate":"2026-12-12"},"c":"Dort (shoulder) won't return to Friday's game against the 76ers.","t":1796455153,"a":"-61855","ev":"new"}
+{"t":1796455153,"a":"542387","team":"Atlanta Hawks","n":"Luguentz Dort","ev":"gone","s":"Out"}

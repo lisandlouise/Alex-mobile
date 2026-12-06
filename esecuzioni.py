@@ -32,6 +32,60 @@ def t(s):
     return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+def foto_diretta(now):
+    """Le fotografie Diretta: sono arrivate vicino all'inizio? Coincidono con il valore finale salvato?"""
+    import glob, json
+    log("")
+    log("## Fotografie Diretta (e` il test di affidabilita`)")
+    n_f = n_r = 0
+    ultimo = None
+    libri = []
+    for f in sorted(glob.glob("data/diretta_nba/live/*.jsonl")):
+        n_f += 1
+        for line in open(f, encoding="utf-8"):
+            try:
+                r = json.loads(line)
+            except Exception:
+                continue
+            n_r += 1
+            libri.append(len(r.get("b") or {}))
+            ultimo = max(ultimo or 0, r.get("t", 0))
+    log("- file 'live': %d, rilevazioni %d, book per rilevazione (media) %s, ultima rilevazione %s" % (
+        n_f, n_r, ("%.1f" % (sum(libri) / len(libri))) if libri else "n/d",
+        datetime.datetime.fromtimestamp(ultimo, datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC") if ultimo else "nessuna"))
+    files = sorted(glob.glob("data/diretta_nba/20*.json"))
+    if not files:
+        return
+    try:
+        games = list(json.load(open(files[-1], encoding="utf-8")).get("games", {}).values())
+    except Exception as e:
+        log("- archivio non leggibile: %s" % e)
+        return
+    ts_now = now.timestamp()
+    rec = [g for g in games if g.get("ts") and ts_now - 72 * 3600 <= g["ts"] <= ts_now]
+    log("- partite iniziate nelle ultime 72 ore: %d" % len(rec))
+    righe, vicini = [], []
+    for g in sorted(rec, key=lambda g: g["ts"]):
+        sn = [x for x in (g.get("snaps") or []) if x and x[0] <= g["ts"] and x[1] is not None]
+        ult = (g["ts"] - sn[-1][0]) / 60.0 if sn else None
+        ml = ((g.get("odds") or {}).get("ml")) or {}
+        fin = (ml.get("h") or {}).get("v")
+        righe.append("  %s-%s: fotografie %d, ultima a %s minuti dall'inizio, valore finale casa %s, ultima fotografia casa %s" % (
+            g.get("hn"), g.get("an"), len(sn), "n/d" if ult is None else "%.0f" % ult, fin, sn[-1][1] if sn else "n/d"))
+        if sn and ult is not None and ult <= 90 and fin:
+            vicini.append((fin - sn[-1][1], ult))
+    for r in righe[-14:]:
+        log(r)
+    log("- partite con ultima fotografia a 90 minuti o meno dall'inizio: %d su %d" % (len(vicini), len(rec)))
+    if vicini:
+        uguali = sum(1 for d, _ in vicini if abs(d) <= 0.011)
+        log("  valore finale uguale alla fotografia (+-0.01): %d; piu' alto: %d; piu' basso: %d; differenza assoluta media %.3f" % (
+            uguali, sum(1 for d, _ in vicini if d > 0.011), sum(1 for d, _ in vicini if d < -0.011),
+            sum(abs(d) for d, _ in vicini) / len(vicini)))
+    futuri = [g for g in games if g.get("st") == 1 and g.get("ts") and ts_now < g["ts"] <= ts_now + 24 * 3600]
+    log("- partite nelle prossime 24 ore: %d; con almeno una fotografia: %d" % (len(futuri), sum(1 for g in futuri if any(x and x[1] is not None for x in (g.get("snaps") or [])))))
+
+
 def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     log("# Esecuzioni reali dei workflow - %s UTC" % now.strftime("%Y-%m-%d %H:%M"))
@@ -72,6 +126,7 @@ def main():
         age = (now - t(out)).total_seconds() / 60.0
         verdict = "" if soglia is None else (" OK" if age <= soglia else " DA CONTROLLARE (oltre %d min)" % soglia)
         log("- %s (%s): %s UTC, %.0f minuti fa%s" % (label, path, out[:16].replace("T", " "), age, verdict))
+    foto_diretta(now)
     log("")
     log("## File non previsti (da valutare per la cancellazione)")
     try:

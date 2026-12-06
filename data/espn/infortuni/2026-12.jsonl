@@ -258,3 +258,9 @@
 {"t":1796592814,"a":"-61822","team":"New Orleans Pelicans","n":"Herbert Jones","ev":"gone","s":"Day-To-Day"}
 {"t":1796592814,"a":"542430","team":"Toronto Raptors","n":"RJ Barrett","ev":"gone","s":"Out"}
 {"t":1796592814,"a":"-61829","team":"Toronto Raptors","n":"Trayce Jackson-Davis","ev":"gone","s":"Day-To-Day"}
+{"team":"New Orleans Pelicans","n":"Bennedict Mathurin","pos":"G","s":"Day-To-Day","d":"2026-12-06T21:29Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Foot","location":"Leg","returnDate":"2026-12-07"},"c":"Mathurin (foot) is questionable to play in Monday's game against the Warriors.","t":1796594030,"a":"542539","ev":"new"}
+{"team":"New Orleans Pelicans","n":"Karlo Matkovic","pos":"F","s":"Day-To-Day","d":"2026-12-06T21:27Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Achilles","location":"Leg","detail":"Soreness","side":"Left","returnDate":"2026-12-07"},"c":"Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.","t":1796594030,"a":"542538","ev":"new"}
+{"team":"New York Knicks","n":"OG Anunoby","pos":"F","s":"Out","d":"2026-12-06T21:31Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Hamstring","location":"Leg","detail":"Soreness","side":"Right","returnDate":"2026-12-10"},"c":"Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.","t":1796594030,"a":"542540","ev":"new"}
+{"t":1796594030,"a":"-61898","team":"New Orleans Pelicans","n":"Karlo Matkovic","ev":"gone","s":"Day-To-Day"}
+{"t":1796594030,"a":"-61821","team":"New Orleans Pelicans","n":"Bennedict Mathurin","ev":"gone","s":"Day-To-Day"}
+{"t":1796594030,"a":"542456","team":"New York Knicks","n":"OG Anunoby","ev":"gone","s":"Day-To-Day"}

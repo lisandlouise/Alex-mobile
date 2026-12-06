@@ -85,7 +85,7 @@ def main():
                 rc, out = sh(cmd, tmo)
             except Exception:
                 rc, out = 1, traceback.format_exc()
-            tail = " | ".join([l for l in out.strip().split("\n") if l.strip()][-2:])[:240]
+            tail = " | ".join([l for l in out.strip().split("\n") if l.strip()][-4:])[:400]
             log("%s: codice %s in %.0fs - %s" % (name, rc, time.time() - t0, tail))
             due[name] = time.time() + every(utc_h())
         for name, paths, every in SAVES:

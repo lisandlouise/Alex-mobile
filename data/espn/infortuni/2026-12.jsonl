@@ -240,3 +240,5 @@
 {"t":1796585514,"a":"542437","team":"Chicago Bulls","n":"Norman Powell","ev":"gone","s":"Out"}
 {"t":1796585514,"a":"542390","team":"Dallas Mavericks","n":"Marcus Sasser","ev":"gone","s":"Out"}
 {"t":1796585514,"a":"542467","team":"Phoenix Suns","n":"Dejounte Murray","ev":"gone","s":"Out"}
+{"team":"Houston Rockets","n":"Tari Eason","pos":"F","s":"Day-To-Day","d":"2026-12-05T23:21Z","det":{},"c":"Eason (illness) is questionable for Sunday's game against the Suns.","t":1796587954,"a":"542466","ev":"chg"}
+{"team":"Houston Rockets","n":"Isaiah Crawford","pos":"F","s":"Day-To-Day","d":"2026-12-05T23:18Z","det":{},"c":"Crawford (knee) is listed as questionable Sunday's game against Phoenix.","t":1796587954,"a":"542465","ev":"chg"}

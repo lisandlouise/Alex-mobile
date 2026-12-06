@@ -764,12 +764,16 @@ def run_update(args):
     # 2) rilevazioni prematch con orario
     snaps_done, snap_err, consec = 0, 0, 0
     live_rows = []
+    kinds = collections.Counter()
+    in_window = sum(1 for g in arc["games"].values() if g.get("st") == STATUS_SCHEDULED and g.get("ts") and 0 < (g["ts"] - now) / 3600.0 <= 48)
+    n_due = sum(1 for g in arc["games"].values() if snapshot_due(g, now))
     for g in sorted(arc["games"].values(), key=lambda g: g.get("ts") or 0):
         if snaps_done >= 40 or time.time() > deadline or stats["aborted"]:
             break
         if not snapshot_due(g, now):
             continue
         kind, odds = fetch_odds(g["id"], g)
+        kinds[kind] += 1
         if kind in ("http", "format"):
             snap_err += 1
             consec += 1
@@ -789,7 +793,11 @@ def run_update(args):
         time.sleep(CTX.pause + random.random() * 0.3)
 
     save_if_data(arc)
-    append_live(live_rows)
+    live_ok = [r for r in live_rows if r]
+    append_live(live_ok)
+    log("Fotografie: partite entro 48h %d, da fare %d, esiti %s, righe 'live' scritte %d" % (in_window, n_due, dict(kinds), len(live_ok)))
+    if snaps_done and not live_ok:
+        log("ATTENZIONE: fotografie fatte ma nessuna riga 'live' (riepilogo bookmaker assente nelle quote)")
     if hour == 7:
         export_csv()
         write_quality()

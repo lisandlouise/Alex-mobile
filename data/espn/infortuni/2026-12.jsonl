@@ -264,3 +264,15 @@
 {"t":1796594030,"a":"-61898","team":"New Orleans Pelicans","n":"Karlo Matkovic","ev":"gone","s":"Day-To-Day"}
 {"t":1796594030,"a":"-61821","team":"New Orleans Pelicans","n":"Bennedict Mathurin","ev":"gone","s":"Day-To-Day"}
 {"t":1796594030,"a":"542456","team":"New York Knicks","n":"OG Anunoby","ev":"gone","s":"Day-To-Day"}
+{"team":"Cleveland Cavaliers","n":"Meleek Thomas","pos":"G","s":"Out","d":"2026-12-06T22:10Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Illness","location":"Other","returnDate":"2026-12-10"},"c":"Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.","t":1796595250,"a":"-61903","ev":"new"}
+{"t":1796595250,"a":"542513","team":"Cleveland Cavaliers","n":"Meleek Thomas","ev":"gone","s":"Day-To-Day"}
+{"t":1796595250,"a":"542457","team":"Cleveland Cavaliers","n":"Jarrett Allen","ev":"gone","s":"Day-To-Day"}
+{"t":1796595250,"a":"-61816","team":"Indiana Pacers","n":"T.J. McConnell","ev":"gone","s":"Day-To-Day"}
+{"t":1796595250,"a":"542085","team":"Indiana Pacers","n":"Tyrese Haliburton","ev":"gone","s":"Out"}
+{"team":"Charlotte Hornets","n":"Coby White","pos":"G","s":"Day-To-Day","d":"2026-12-06T22:19Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Back","location":"Torso","detail":"Soreness","returnDate":"2026-12-07"},"c":"White closed with 25 points (8-18 FG, 4-10 3Pt, 5-5 FT), three rebounds, four assists and one steal across 30 minutes during Wednesday's 105-99 loss to Boston.","t":1796596460,"a":"-61906","ev":"new"}
+{"team":"Cleveland Cavaliers","n":"Meleek Thomas","pos":"G","s":"Out","d":"2026-12-06T22:12Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Illness","location":"Other","returnDate":"2026-12-10"},"c":"Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.","t":1796596460,"a":"542543","ev":"new"}
+{"team":"Indiana Pacers","n":"Johnny Furphy","pos":"G","s":"Out","d":"2026-12-06T22:20Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Knee","location":"Leg","returnDate":"2026-12-10"},"c":"Furphy (reconditioning) has been ruled out for Monday's game against the Heat.","t":1796596460,"a":"542545","ev":"new"}
+{"team":"Minnesota Timberwolves","n":"Jaden McDaniels","pos":"F","s":"Out","d":"2026-12-06T22:24Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Illness","location":"Other","returnDate":"2026-12-10"},"c":"McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.","t":1796596460,"a":"-61907","ev":"new"}
+{"t":1796596460,"a":"540867","team":"Charlotte Hornets","n":"Dennis Schroder","ev":"gone","s":"Out"}
+{"t":1796596460,"a":"-61903","team":"Cleveland Cavaliers","n":"Meleek Thomas","ev":"gone","s":"Out"}
+{"t":1796596460,"a":"542510","team":"Minnesota Timberwolves","n":"Jaden McDaniels","ev":"gone","s":"Day-To-Day"}

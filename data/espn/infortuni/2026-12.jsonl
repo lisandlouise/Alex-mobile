@@ -280,3 +280,4 @@
 {"team":"Minnesota Timberwolves","n":"Jaden McDaniels","pos":"F","s":"Out","d":"2026-12-06T22:25Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Illness","location":"Other","returnDate":"2026-12-10"},"c":"McDaniels (illness) has been ruled out for Sunday's game against the Clippers.","t":1796597677,"a":"542548","ev":"new"}
 {"t":1796597677,"a":"-61906","team":"Charlotte Hornets","n":"Coby White","ev":"gone","s":"Day-To-Day"}
 {"t":1796597677,"a":"-61907","team":"Minnesota Timberwolves","n":"Jaden McDaniels","ev":"gone","s":"Out"}
+{"team":"Phoenix Suns","n":"Dejounte Murray","pos":"G","s":"Out","d":"2026-12-06T19:12Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Not Injury Related","returnDate":"2026-12-10"},"c":"Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.","t":1796598897,"a":"542525","ev":"chg"}

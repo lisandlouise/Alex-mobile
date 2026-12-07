@@ -1,89 +1,89 @@
-data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata
-2026-12-01,401910068,CLE,IND,1,3992,James Harden,34.4,non_in_box,,,ignoto,1,2026-11-29
-2026-12-01,401910068,CLE,IND,1,4432158,Evan Mobley,31.6,non_in_box,,,ignoto,9,2026-11-11
-2026-12-01,401910069,MEM,PHI,0,5041935,Cameron Boozer,30.6,non_in_box,,,ignoto,6,2026-11-19
-2026-12-01,401910069,MEM,PHI,0,2991070,Jerami Grant,20.9,non_in_box,,,ignoto,6,2026-11-19
-2026-12-01,401910069,PHI,MEM,1,3917376,Jaylen Brown,31.2,non_in_box,,,ignoto,3,2026-11-25
-2026-12-01,401910069,PHI,MEM,1,3912848,Dean Wade,26.2,non_in_box,,,ignoto,3,2026-11-25
-2026-12-01,401910070,ATL,MIA,0,2490149,CJ McCollum,26.2,non_in_box,,,ignoto,6,2026-11-15
-2026-12-01,401910071,NY,CHI,0,3062679,Josh Hart,30.3,non_in_box,,,ignoto,2,2026-11-27
-2026-12-01,401910071,CHI,NY,1,5095151,Caleb Wilson,30.7,non_in_box,,,ignoto,10,2026-11-11
-2026-12-01,401910071,CHI,NY,1,2595516,Norman Powell,29.6,non_in_box,,,ignoto,5,2026-11-20
-2026-12-01,401910072,TOR,HOU,0,4395625,RJ Barrett,35.3,non_in_box,,,ignoto,6,2026-11-17
-2026-12-01,401910072,TOR,HOU,0,6450,Kawhi Leonard,23.0,non_in_box,,LEFT KNEE SWELLING,infortunio,18,2026-10-23
-2026-12-01,401910072,HOU,TOR,1,2991230,Fred VanVleet,30.0,DNP,RIGHT KNEE INJURY MANAGEMENT,RIGHT KNEE INJURY MANAGEMENT,infortunio,1,2026-11-30
-2026-12-01,401910074,MIN,POR,0,4432816,LaMelo Ball,30.1,non_in_box,,,ignoto,3,2026-11-25
-2026-12-01,401910074,MIN,POR,0,4594268,Anthony Edwards,28.2,non_in_box,,,ignoto,18,2026-10-26
-2026-12-01,401910074,POR,MIN,1,6606,Damian Lillard,29.5,DNP,SORE RIGHT CALF,SORE RIGHT CALF,infortunio,3,2026-11-25
-2026-12-01,401910075,UTAH,GS,0,4066336,Lauri Markkanen,29.3,non_in_box,,,ignoto,13,2026-11-06
-2026-12-01,401910075,UTAH,GS,0,3133602,Svi Mykhailiuk,24.9,non_in_box,,,ignoto,2,2026-11-27
-2026-12-01,401910075,UTAH,GS,0,4277961,Jaren Jackson Jr.,22.1,non_in_box,,,ignoto,16,2026-10-26
-2026-12-01,401910075,GS,UTAH,1,3975,Stephen Curry,26.5,non_in_box,,,ignoto,9,2026-11-11
-2026-12-02,401910076,MEM,DET,0,5041935,Cameron Boozer,30.6,non_in_box,,,ignoto,7,2026-11-19
-2026-12-02,401910076,MEM,DET,0,2991070,Jerami Grant,20.9,non_in_box,,,ignoto,7,2026-11-19
-2026-12-02,401910076,DET,MEM,1,4432166,Cade Cunningham,35.1,non_in_box,,RIGHT KNEE SORENESS,infortunio,5,2026-11-22
-2026-12-02,401910077,DEN,PHI,0,4592427,Spencer Jones,17.4,non_in_box,,,ignoto,2,2026-11-29
-2026-12-02,401910077,PHI,DEN,1,1966,LeBron James,32.3,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910077,PHI,DEN,1,3917376,Jaylen Brown,31.2,non_in_box,,,ignoto,4,2026-11-25
-2026-12-02,401910077,PHI,DEN,1,3059318,Joel Embiid,31.1,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910077,PHI,DEN,1,3912848,Dean Wade,26.2,non_in_box,,,ignoto,4,2026-11-25
-2026-12-02,401910078,CHA,BOS,0,3032979,Dennis Schroder,29.2,non_in_box,,LEFT HAMSTRING STRAIN,infortunio,11,2026-11-04
-2026-12-02,401910079,ORL,DAL,0,4432573,Paolo Banchero,25.7,non_in_box,,,ignoto,18,2026-10-23
-2026-12-02,401910079,DAL,ORL,1,3138160,Caleb Martin,23.9,non_in_box,,,ignoto,2,2026-11-27
-2026-12-02,401910080,NY,MIL,0,3136195,Karl-Anthony Towns,34.1,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910080,MIL,NY,1,3133628,Myles Turner,25.0,non_in_box,,,ignoto,2,2026-11-28
-2026-12-02,401910081,NO,LAL,1,3907497,Dejounte Murray,30.2,non_in_box,,,ignoto,11,2026-11-11
-2026-12-02,401910081,NO,LAL,1,4277813,Herbert Jones,28.5,non_in_box,,,ignoto,2,2026-11-29
-2026-12-02,401910082,BKN,OKC,0,5279130,Nolan Traore,24.2,non_in_box,,,ignoto,6,2026-11-20
-2026-12-02,401910082,OKC,BKN,1,4433255,Chet Holmgren,30.0,non_in_box,,,ignoto,19,2026-10-25
-2026-12-02,401910082,OKC,BKN,1,4593803,Jalen Williams,26.7,non_in_box,,,ignoto,19,2026-10-25
-2026-12-02,401910083,SAC,PHX,0,3064440,Zach LaVine,32.3,non_in_box,,,ignoto,4,2026-11-23
-2026-12-02,401910083,SAC,PHX,0,5107897,Jonathan Mogbo,17.3,non_in_box,,,ignoto,2,2026-11-08
-2026-12-02,401910083,PHX,SAC,1,4437244,Jalen Green,26.9,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910084,MIN,LAC,0,4432816,LaMelo Ball,30.1,non_in_box,,,ignoto,4,2026-11-25
-2026-12-02,401910084,MIN,LAC,0,3032976,Rudy Gobert,29.7,DNP,SORE RIGHT FOOT,SORE RIGHT FOOT,infortunio,1,2026-12-01
-2026-12-02,401910084,MIN,LAC,0,4594268,Anthony Edwards,28.2,non_in_box,,,ignoto,19,2026-10-26
-2026-12-02,401910084,LAC,MIN,1,4066648,Rui Hachimura,31.1,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910084,LAC,MIN,1,3913176,Brandon Ingram,29.8,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910085,IND,ATL,0,4396993,Tyrese Haliburton,25.2,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910085,ATL,IND,1,2490149,CJ McCollum,26.2,non_in_box,,,ignoto,7,2026-11-15
-2026-12-02,401910088,TOR,SA,0,4433134,Scottie Barnes,36.3,DNP,RIGHT ELBOW,RIGHT ELBOW,infortunio,1,2026-12-01
-2026-12-02,401910088,TOR,SA,0,4395625,RJ Barrett,35.3,non_in_box,,,ignoto,7,2026-11-17
-2026-12-02,401910088,TOR,SA,0,4395724,Immanuel Quickley,33.1,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910088,TOR,SA,0,5093267,Collin Murray-Boyles,26.5,non_in_box,,,ignoto,1,2026-12-01
-2026-12-02,401910088,TOR,SA,0,6450,Kawhi Leonard,23.0,non_in_box,,LEFT KNEE SWELLING,infortunio,19,2026-10-23
-2026-12-02,401910088,SA,TOR,1,4845367,Stephon Castle,32.7,non_in_box,,,ignoto,1,2026-11-30
-2026-12-03,401910087,CLE,CHI,0,4432158,Evan Mobley,31.6,non_in_box,,,ignoto,10,2026-11-11
-2026-12-03,401910087,CHI,CLE,1,5095151,Caleb Wilson,30.7,non_in_box,,,ignoto,11,2026-11-11
-2026-12-03,401910087,CHI,CLE,1,2595516,Norman Powell,29.6,non_in_box,,,ignoto,6,2026-11-20
-2026-12-03,401910089,UTAH,POR,0,4066336,Lauri Markkanen,29.3,non_in_box,,,ignoto,14,2026-11-06
-2026-12-03,401910089,UTAH,POR,0,3133602,Svi Mykhailiuk,24.9,DNP,LEFT CALF,LEFT CALF,infortunio,3,2026-11-27
-2026-12-03,401910089,UTAH,POR,0,4277961,Jaren Jackson Jr.,22.1,non_in_box,,,ignoto,17,2026-10-26
-2026-12-03,401910089,POR,UTAH,1,6606,Damian Lillard,29.5,DNP,RIGHT CALF,RIGHT CALF,infortunio,4,2026-11-25
-2026-12-04,401909450,PHI,ATL,0,3917376,Jaylen Brown,31.2,non_in_box,,,ignoto,5,2026-11-25
-2026-12-04,401909450,PHI,ATL,0,3912848,Dean Wade,26.2,non_in_box,,,ignoto,5,2026-11-25
-2026-12-04,401909450,ATL,PHI,1,2490149,CJ McCollum,26.2,non_in_box,,,ignoto,8,2026-11-15
-2026-12-04,401909451,DAL,SA,1,3138160,Caleb Martin,23.9,non_in_box,,,ignoto,3,2026-11-27
-2026-12-04,401909451,DAL,SA,1,5148538,Tarik Biberovic,19.3,non_in_box,,,ignoto,14,2026-10-14
-2026-12-05,401909452,DET,BOS,1,4432166,Cade Cunningham,35.1,non_in_box,,RIGHT KNEE SORENESS,infortunio,6,2026-11-22
-2026-12-05,401909453,MEM,POR,0,5041935,Cameron Boozer,30.6,non_in_box,,,ignoto,8,2026-11-19
-2026-12-05,401909453,MEM,POR,0,2991070,Jerami Grant,20.9,non_in_box,,,ignoto,8,2026-11-19
-2026-12-05,401909453,POR,MEM,1,3995,Jrue Holiday,30.3,non_in_box,,,ignoto,1,2026-12-03
-2026-12-05,401909453,POR,MEM,1,6606,Damian Lillard,29.5,non_in_box,,RIGHT CALF,infortunio,5,2026-11-25
-2026-12-06,401937096,PHX,HOU,0,4437244,Jalen Green,26.9,non_in_box,,,ignoto,2,2026-12-01
-2026-12-06,401937097,MIL,UTAH,0,3133628,Myles Turner,25.0,non_in_box,,,ignoto,3,2026-11-28
-2026-12-06,401937097,UTAH,MIL,1,4066336,Lauri Markkanen,29.3,non_in_box,,,ignoto,15,2026-11-06
-2026-12-06,401937097,UTAH,MIL,1,3133602,Svi Mykhailiuk,24.9,DNP,LEFT CALF STRAIN,LEFT CALF STRAIN,infortunio,4,2026-11-27
-2026-12-06,401937097,UTAH,MIL,1,4277961,Jaren Jackson Jr.,22.1,non_in_box,,,ignoto,18,2026-10-26
-2026-12-06,401937098,ORL,CLE,0,4432573,Paolo Banchero,25.7,non_in_box,,,ignoto,19,2026-10-23
-2026-12-06,401937098,CLE,ORL,1,4432158,Evan Mobley,31.6,non_in_box,,,ignoto,11,2026-11-11
-2026-12-06,401937099,WSH,NY,0,4432907,Justin Champagnie,16.5,non_in_box,,,ignoto,6,2026-10-26
-2026-12-06,401937099,NY,WSH,1,3934719,OG Anunoby,35.0,non_in_box,,,ignoto,1,2026-12-02
-2026-12-06,401937100,MIN,LAC,1,4431671,Jaden McDaniels,33.9,DNP,ILLNESS,ILLNESS,malattia,1,2026-12-02
-2026-12-06,401937100,MIN,LAC,1,4432816,LaMelo Ball,30.1,non_in_box,,,ignoto,5,2026-11-25
-2026-12-06,401937100,MIN,LAC,1,4594268,Anthony Edwards,28.2,non_in_box,,,ignoto,20,2026-10-26
-2026-12-06,401937101,OKC,LAL,1,4433255,Chet Holmgren,30.0,non_in_box,,,ignoto,20,2026-10-25
-2026-12-06,401937101,OKC,LAL,1,4593803,Jalen Williams,26.7,non_in_box,,,ignoto,20,2026-10-25
-2026-12-06,401937102,SAC,DEN,0,3064440,Zach LaVine,32.3,non_in_box,,,ignoto,5,2026-11-23
-2026-12-06,401937102,SAC,DEN,0,5107897,Jonathan Mogbo,17.3,non_in_box,,,ignoto,3,2026-11-08
-2026-12-06,401937102,DEN,SAC,1,4592427,Spencer Jones,17.4,non_in_box,,,ignoto,3,2026-11-29
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2026-12-01,401910068,CLE,IND,1,3992,James Harden,34.4,non_in_box,,,ignoto,1,2026-11-29,1
+2026-12-01,401910068,CLE,IND,1,4432158,Evan Mobley,31.6,non_in_box,,,ignoto,9,2026-11-11,0
+2026-12-01,401910069,MEM,PHI,0,5041935,Cameron Boozer,30.6,non_in_box,,,ignoto,6,2026-11-19,0
+2026-12-01,401910069,MEM,PHI,0,2991070,Jerami Grant,20.9,non_in_box,,,ignoto,6,2026-11-19,0
+2026-12-01,401910069,PHI,MEM,1,3917376,Jaylen Brown,31.2,non_in_box,,,ignoto,3,2026-11-25,0
+2026-12-01,401910069,PHI,MEM,1,3912848,Dean Wade,26.2,non_in_box,,,ignoto,3,2026-11-25,0
+2026-12-01,401910070,ATL,MIA,0,2490149,CJ McCollum,26.2,non_in_box,,,ignoto,6,2026-11-15,0
+2026-12-01,401910071,NY,CHI,0,3062679,Josh Hart,30.3,non_in_box,,,ignoto,2,2026-11-27,0
+2026-12-01,401910071,CHI,NY,1,5095151,Caleb Wilson,30.7,non_in_box,,,ignoto,10,2026-11-11,0
+2026-12-01,401910071,CHI,NY,1,2595516,Norman Powell,29.6,non_in_box,,,ignoto,5,2026-11-20,0
+2026-12-01,401910072,TOR,HOU,0,4395625,RJ Barrett,35.3,non_in_box,,,ignoto,6,2026-11-17,0
+2026-12-01,401910072,TOR,HOU,0,6450,Kawhi Leonard,23.0,non_in_box,,LEFT KNEE SWELLING,infortunio,18,2026-10-23,0
+2026-12-01,401910072,HOU,TOR,1,2991230,Fred VanVleet,30.0,DNP,RIGHT KNEE INJURY MANAGEMENT,RIGHT KNEE INJURY MANAGEMENT,infortunio,1,2026-11-30,1
+2026-12-01,401910074,MIN,POR,0,4432816,LaMelo Ball,30.1,non_in_box,,,ignoto,3,2026-11-25,0
+2026-12-01,401910074,MIN,POR,0,4594268,Anthony Edwards,28.2,non_in_box,,,ignoto,18,2026-10-26,0
+2026-12-01,401910074,POR,MIN,1,6606,Damian Lillard,29.5,DNP,SORE RIGHT CALF,SORE RIGHT CALF,infortunio,3,2026-11-25,0
+2026-12-01,401910075,UTAH,GS,0,4066336,Lauri Markkanen,29.3,non_in_box,,,ignoto,13,2026-11-06,0
+2026-12-01,401910075,UTAH,GS,0,3133602,Svi Mykhailiuk,24.9,non_in_box,,,ignoto,2,2026-11-27,0
+2026-12-01,401910075,UTAH,GS,0,4277961,Jaren Jackson Jr.,22.1,non_in_box,,,ignoto,16,2026-10-26,0
+2026-12-01,401910075,GS,UTAH,1,3975,Stephen Curry,26.5,non_in_box,,,ignoto,9,2026-11-11,0
+2026-12-02,401910076,MEM,DET,0,5041935,Cameron Boozer,30.6,non_in_box,,,ignoto,7,2026-11-19,0
+2026-12-02,401910076,MEM,DET,0,2991070,Jerami Grant,20.9,non_in_box,,,ignoto,7,2026-11-19,0
+2026-12-02,401910076,DET,MEM,1,4432166,Cade Cunningham,35.1,non_in_box,,RIGHT KNEE SORENESS,infortunio,5,2026-11-22,0
+2026-12-02,401910077,DEN,PHI,0,4592427,Spencer Jones,17.4,non_in_box,,,ignoto,2,2026-11-29,0
+2026-12-02,401910077,PHI,DEN,1,1966,LeBron James,32.3,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910077,PHI,DEN,1,3917376,Jaylen Brown,31.2,non_in_box,,,ignoto,4,2026-11-25,0
+2026-12-02,401910077,PHI,DEN,1,3059318,Joel Embiid,31.1,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910077,PHI,DEN,1,3912848,Dean Wade,26.2,non_in_box,,,ignoto,4,2026-11-25,0
+2026-12-02,401910078,CHA,BOS,0,3032979,Dennis Schroder,29.2,non_in_box,,LEFT HAMSTRING STRAIN,infortunio,11,2026-11-04,0
+2026-12-02,401910079,ORL,DAL,0,4432573,Paolo Banchero,25.7,non_in_box,,,ignoto,18,2026-10-23,0
+2026-12-02,401910079,DAL,ORL,1,3138160,Caleb Martin,23.9,non_in_box,,,ignoto,2,2026-11-27,0
+2026-12-02,401910080,NY,MIL,0,3136195,Karl-Anthony Towns,34.1,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910080,MIL,NY,1,3133628,Myles Turner,25.0,non_in_box,,,ignoto,2,2026-11-28,0
+2026-12-02,401910081,NO,LAL,1,3907497,Dejounte Murray,30.2,non_in_box,,,ignoto,11,2026-11-11,0
+2026-12-02,401910081,NO,LAL,1,4277813,Herbert Jones,28.5,non_in_box,,,ignoto,2,2026-11-29,0
+2026-12-02,401910082,BKN,OKC,0,5279130,Nolan Traore,24.2,non_in_box,,,ignoto,6,2026-11-20,0
+2026-12-02,401910082,OKC,BKN,1,4433255,Chet Holmgren,30.0,non_in_box,,,ignoto,19,2026-10-25,0
+2026-12-02,401910082,OKC,BKN,1,4593803,Jalen Williams,26.7,non_in_box,,,ignoto,19,2026-10-25,0
+2026-12-02,401910083,SAC,PHX,0,3064440,Zach LaVine,32.3,non_in_box,,,ignoto,4,2026-11-23,0
+2026-12-02,401910083,SAC,PHX,0,5107897,Jonathan Mogbo,17.3,non_in_box,,,ignoto,2,2026-11-08,0
+2026-12-02,401910083,PHX,SAC,1,4437244,Jalen Green,26.9,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910084,MIN,LAC,0,4432816,LaMelo Ball,30.1,non_in_box,,,ignoto,4,2026-11-25,0
+2026-12-02,401910084,MIN,LAC,0,3032976,Rudy Gobert,29.7,DNP,SORE RIGHT FOOT,SORE RIGHT FOOT,infortunio,1,2026-12-01,1
+2026-12-02,401910084,MIN,LAC,0,4594268,Anthony Edwards,28.2,non_in_box,,,ignoto,19,2026-10-26,0
+2026-12-02,401910084,LAC,MIN,1,4066648,Rui Hachimura,31.1,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910084,LAC,MIN,1,3913176,Brandon Ingram,29.8,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910085,IND,ATL,0,4396993,Tyrese Haliburton,25.2,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910085,ATL,IND,1,2490149,CJ McCollum,26.2,non_in_box,,,ignoto,7,2026-11-15,0
+2026-12-02,401910088,TOR,SA,0,4433134,Scottie Barnes,36.3,DNP,RIGHT ELBOW,RIGHT ELBOW,infortunio,1,2026-12-01,1
+2026-12-02,401910088,TOR,SA,0,4395625,RJ Barrett,35.3,non_in_box,,,ignoto,7,2026-11-17,0
+2026-12-02,401910088,TOR,SA,0,4395724,Immanuel Quickley,33.1,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910088,TOR,SA,0,5093267,Collin Murray-Boyles,26.5,non_in_box,,,ignoto,1,2026-12-01,1
+2026-12-02,401910088,TOR,SA,0,6450,Kawhi Leonard,23.0,non_in_box,,LEFT KNEE SWELLING,infortunio,19,2026-10-23,0
+2026-12-02,401910088,SA,TOR,1,4845367,Stephon Castle,32.7,non_in_box,,,ignoto,1,2026-11-30,1
+2026-12-03,401910087,CLE,CHI,0,4432158,Evan Mobley,31.6,non_in_box,,,ignoto,10,2026-11-11,0
+2026-12-03,401910087,CHI,CLE,1,5095151,Caleb Wilson,30.7,non_in_box,,,ignoto,11,2026-11-11,0
+2026-12-03,401910087,CHI,CLE,1,2595516,Norman Powell,29.6,non_in_box,,,ignoto,6,2026-11-20,0
+2026-12-03,401910089,UTAH,POR,0,4066336,Lauri Markkanen,29.3,non_in_box,,,ignoto,14,2026-11-06,0
+2026-12-03,401910089,UTAH,POR,0,3133602,Svi Mykhailiuk,24.9,DNP,LEFT CALF,LEFT CALF,infortunio,3,2026-11-27,0
+2026-12-03,401910089,UTAH,POR,0,4277961,Jaren Jackson Jr.,22.1,non_in_box,,,ignoto,17,2026-10-26,0
+2026-12-03,401910089,POR,UTAH,1,6606,Damian Lillard,29.5,DNP,RIGHT CALF,RIGHT CALF,infortunio,4,2026-11-25,0
+2026-12-04,401909450,PHI,ATL,0,3917376,Jaylen Brown,31.2,non_in_box,,,ignoto,5,2026-11-25,0
+2026-12-04,401909450,PHI,ATL,0,3912848,Dean Wade,26.2,non_in_box,,,ignoto,5,2026-11-25,0
+2026-12-04,401909450,ATL,PHI,1,2490149,CJ McCollum,26.2,non_in_box,,,ignoto,8,2026-11-15,0
+2026-12-04,401909451,DAL,SA,1,3138160,Caleb Martin,23.9,non_in_box,,,ignoto,3,2026-11-27,0
+2026-12-04,401909451,DAL,SA,1,5148538,Tarik Biberovic,19.3,non_in_box,,,ignoto,14,2026-10-14,0
+2026-12-05,401909452,DET,BOS,1,4432166,Cade Cunningham,35.1,non_in_box,,RIGHT KNEE SORENESS,infortunio,6,2026-11-22,0
+2026-12-05,401909453,MEM,POR,0,5041935,Cameron Boozer,30.6,non_in_box,,,ignoto,8,2026-11-19,0
+2026-12-05,401909453,MEM,POR,0,2991070,Jerami Grant,20.9,non_in_box,,,ignoto,8,2026-11-19,0
+2026-12-05,401909453,POR,MEM,1,3995,Jrue Holiday,30.3,non_in_box,,,ignoto,1,2026-12-03,1
+2026-12-05,401909453,POR,MEM,1,6606,Damian Lillard,29.5,non_in_box,,RIGHT CALF,infortunio,5,2026-11-25,0
+2026-12-06,401937096,PHX,HOU,0,4437244,Jalen Green,26.9,non_in_box,,,ignoto,2,2026-12-01,0
+2026-12-06,401937097,MIL,UTAH,0,3133628,Myles Turner,25.0,non_in_box,,,ignoto,3,2026-11-28,0
+2026-12-06,401937097,UTAH,MIL,1,4066336,Lauri Markkanen,29.3,non_in_box,,,ignoto,15,2026-11-06,0
+2026-12-06,401937097,UTAH,MIL,1,3133602,Svi Mykhailiuk,24.9,DNP,LEFT CALF STRAIN,LEFT CALF STRAIN,infortunio,4,2026-11-27,0
+2026-12-06,401937097,UTAH,MIL,1,4277961,Jaren Jackson Jr.,22.1,non_in_box,,,ignoto,18,2026-10-26,0
+2026-12-06,401937098,ORL,CLE,0,4432573,Paolo Banchero,25.7,non_in_box,,,ignoto,19,2026-10-23,0
+2026-12-06,401937098,CLE,ORL,1,4432158,Evan Mobley,31.6,non_in_box,,,ignoto,11,2026-11-11,0
+2026-12-06,401937099,WSH,NY,0,4432907,Justin Champagnie,16.5,non_in_box,,,ignoto,6,2026-10-26,0
+2026-12-06,401937099,NY,WSH,1,3934719,OG Anunoby,35.0,non_in_box,,,ignoto,1,2026-12-02,1
+2026-12-06,401937100,MIN,LAC,1,4431671,Jaden McDaniels,33.9,DNP,ILLNESS,ILLNESS,malattia,1,2026-12-02,1
+2026-12-06,401937100,MIN,LAC,1,4432816,LaMelo Ball,30.1,non_in_box,,,ignoto,5,2026-11-25,0
+2026-12-06,401937100,MIN,LAC,1,4594268,Anthony Edwards,28.2,non_in_box,,,ignoto,20,2026-10-26,0
+2026-12-06,401937101,OKC,LAL,1,4433255,Chet Holmgren,30.0,non_in_box,,,ignoto,20,2026-10-25,0
+2026-12-06,401937101,OKC,LAL,1,4593803,Jalen Williams,26.7,non_in_box,,,ignoto,20,2026-10-25,0
+2026-12-06,401937102,SAC,DEN,0,3064440,Zach LaVine,32.3,non_in_box,,,ignoto,5,2026-11-23,0
+2026-12-06,401937102,SAC,DEN,0,5107897,Jonathan Mogbo,17.3,non_in_box,,,ignoto,3,2026-11-08,0
+2026-12-06,401937102,DEN,SAC,1,4592427,Spencer Jones,17.4,non_in_box,,,ignoto,3,2026-11-29,0

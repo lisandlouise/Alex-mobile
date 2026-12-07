@@ -1,71 +1,48 @@
-data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata
-2022-05-01,401433610,MIL,BOS,0,6609,Khris Middleton,32.8,non_in_box,,,ignoto,4,2022-04-20
-2022-05-01,401434770,MEM,GS,1,2991235,Steven Adams,20.2,non_in_box,,COACH'S DECISION,scelta_tecnica,3,2022-04-23
-2022-05-02,401434050,PHI,MIA,0,3059318,Joel Embiid,38.4,non_in_box,,,ignoto,1,2022-04-28
-2022-05-02,401434050,MIA,PHI,1,3012,Kyle Lowry,30.5,non_in_box,,,ignoto,3,2022-04-22
-2022-05-02,401434070,DAL,PHX,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,41,2022-01-25
-2022-05-02,401434070,PHX,DAL,1,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,34,2021-11-15
-2022-05-03,401433611,MIL,BOS,0,6609,Khris Middleton,32.8,non_in_box,,,ignoto,5,2022-04-20
-2022-05-03,401433611,BOS,MIL,1,2990992,Marcus Smart,32.0,non_in_box,,,ignoto,1,2022-05-01
-2022-05-03,401433611,BOS,MIL,1,2451037,Daniel Theis,23.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-05-01
-2022-05-03,401434771,GS,MEM,0,4269,Nemanja Bjelica,16.5,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-04-24
-2022-05-03,401434771,MEM,GS,1,2991235,Steven Adams,20.2,non_in_box,,COACH'S DECISION,scelta_tecnica,4,2022-04-23
-2022-05-04,401434051,PHI,MIA,0,3059318,Joel Embiid,38.4,non_in_box,,,ignoto,2,2022-04-28
-2022-05-04,401434051,MIA,PHI,1,3012,Kyle Lowry,30.5,non_in_box,,,ignoto,4,2022-04-22
-2022-05-04,401434110,DAL,PHX,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,42,2022-01-25
-2022-05-04,401434110,PHX,DAL,1,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,35,2021-11-15
-2022-05-06,401434111,PHX,DAL,0,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,36,2021-11-15
-2022-05-06,401434111,DAL,PHX,1,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,43,2022-01-25
-2022-05-07,401433612,MIL,BOS,1,6609,Khris Middleton,32.8,non_in_box,,,ignoto,6,2022-04-20
-2022-05-07,401434772,MEM,GS,0,3155526,Dillon Brooks,28.3,DNP,SUSPENDED BY LEAGUE,SUSPENDED BY LEAGUE,sospeso,1,2022-05-03
-2022-05-07,401434772,GS,MEM,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,1,2022-05-03
-2022-05-08,401434112,PHX,DAL,0,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,37,2021-11-15
-2022-05-08,401434112,DAL,PHX,1,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,44,2022-01-25
-2022-05-09,401433613,BOS,MIL,0,4066211,Robert Williams III,21.8,non_in_box,,,ignoto,1,2022-05-07
-2022-05-09,401433613,MIL,BOS,1,6609,Khris Middleton,32.8,non_in_box,,,ignoto,7,2022-04-20
-2022-05-09,401434773,MEM,GS,0,4279888,Ja Morant,36.5,non_in_box,,,ignoto,1,2022-05-07
-2022-05-09,401434773,GS,MEM,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,2,2022-05-03
-2022-05-09,401434773,GS,MEM,1,2386,Andre Iguodala,16.4,non_in_box,,,ignoto,1,2022-04-24
-2022-05-10,401434054,MIA,PHI,1,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,1,2022-05-08
-2022-05-10,401434113,DAL,PHX,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,45,2022-01-25
-2022-05-10,401434113,PHX,DAL,1,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,38,2021-11-15
-2022-05-11,401433614,MIL,BOS,0,6609,Khris Middleton,32.8,non_in_box,,,ignoto,8,2022-04-20
-2022-05-11,401433614,BOS,MIL,1,4066211,Robert Williams III,21.8,non_in_box,,,ignoto,2,2022-05-07
-2022-05-11,401434774,GS,MEM,0,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,3,2022-05-03
-2022-05-11,401434774,GS,MEM,0,2386,Andre Iguodala,16.4,non_in_box,,,ignoto,2,2022-04-24
-2022-05-11,401434774,MEM,GS,1,4279888,Ja Morant,36.5,non_in_box,,,ignoto,2,2022-05-07
-2022-05-12,401434055,MIA,PHI,0,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,2,2022-05-08
-2022-05-12,401434114,PHX,DAL,0,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,39,2021-11-15
-2022-05-12,401434114,DAL,PHX,1,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,46,2022-01-25
-2022-05-13,401433615,BOS,MIL,0,4066211,Robert Williams III,21.8,non_in_box,,,ignoto,3,2022-05-07
-2022-05-13,401433615,MIL,BOS,1,6609,Khris Middleton,32.8,non_in_box,,,ignoto,9,2022-04-20
-2022-05-13,401434775,MEM,GS,0,4279888,Ja Morant,36.5,non_in_box,,,ignoto,3,2022-05-07
-2022-05-13,401434775,GS,MEM,1,2594922,Otto Porter Jr.,21.4,DNP,SORE RIGHT FOOT,SORE RIGHT FOOT,infortunio,1,2022-05-11
-2022-05-13,401434775,GS,MEM,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,4,2022-05-03
-2022-05-13,401434775,GS,MEM,1,2386,Andre Iguodala,16.4,non_in_box,,,ignoto,3,2022-04-24
-2022-05-15,401433616,MIL,BOS,0,6609,Khris Middleton,32.8,non_in_box,,,ignoto,10,2022-04-20
-2022-05-15,401433616,BOS,MIL,1,4066211,Robert Williams III,21.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,4,2022-05-07
-2022-05-15,401434115,DAL,PHX,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,47,2022-01-25
-2022-05-15,401434115,PHX,DAL,1,2579294,Frank Kaminsky,20.0,non_in_box,,,ignoto,40,2021-11-15
-2022-05-17,401438130,BOS,MIA,0,2990992,Marcus Smart,36.5,non_in_box,,,ignoto,1,2022-05-15
-2022-05-17,401438130,BOS,MIA,0,3213,Al Horford,35.9,non_in_box,,,ignoto,1,2022-05-15
-2022-05-17,401438130,MIA,BOS,1,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,3,2022-05-08
-2022-05-18,401438944,DAL,GS,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,48,2022-01-25
-2022-05-18,401438944,GS,DAL,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,5,2022-05-03
-2022-05-19,401438131,BOS,MIA,0,3078576,Derrick White,24.9,DNP,PERSONAL REASONS,PERSONAL REASONS,personale,1,2022-05-17
-2022-05-19,401438131,MIA,BOS,1,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,4,2022-05-08
-2022-05-20,401438945,DAL,GS,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,49,2022-01-25
-2022-05-20,401438945,GS,DAL,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,6,2022-05-03
-2022-05-21,401438132,BOS,MIA,1,4066211,Robert Williams III,22.3,non_in_box,,,ignoto,1,2022-05-19
-2022-05-22,401438946,GS,DAL,0,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,7,2022-05-03
-2022-05-22,401438946,DAL,GS,1,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,50,2022-01-25
-2022-05-23,401438133,MIA,BOS,0,4395725,Tyler Herro,26.5,non_in_box,,,ignoto,1,2022-05-21
-2022-05-23,401438133,BOS,MIA,1,2990992,Marcus Smart,37.0,non_in_box,,,ignoto,1,2022-05-21
-2022-05-24,401438947,GS,DAL,0,2594922,Otto Porter Jr.,19.9,DNP,SORE LEFT FOOT,SORE LEFT FOOT,infortunio,1,2022-05-22
-2022-05-24,401438947,GS,DAL,0,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,8,2022-05-03
-2022-05-24,401438947,DAL,GS,1,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,51,2022-01-25
-2022-05-25,401438134,MIA,BOS,1,4395725,Tyler Herro,26.5,non_in_box,,,ignoto,2,2022-05-21
-2022-05-26,401438948,DAL,GS,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,ignoto,52,2022-01-25
-2022-05-26,401438948,GS,DAL,1,2594922,Otto Porter Jr.,19.9,DNP,SORE LEFT FOOT,SORE LEFT FOOT,infortunio,2,2022-05-22
-2022-05-26,401438948,GS,DAL,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,9,2022-05-03
-2022-05-27,401438135,MIA,BOS,0,4395725,Tyler Herro,26.5,non_in_box,,,ignoto,3,2022-05-21
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2022-05-01,401434770,MEM,GS,1,2991235,Steven Adams,20.2,non_in_box,,COACH'S DECISION,scelta_tecnica,3,2022-04-23,0
+2022-05-02,401434050,PHI,MIA,0,3059318,Joel Embiid,38.4,non_in_box,,,ignoto,1,2022-04-28,1
+2022-05-02,401434050,MIA,PHI,1,3012,Kyle Lowry,30.5,non_in_box,,,ignoto,3,2022-04-22,0
+2022-05-03,401433611,MIL,BOS,0,4277887,Lindell Wigginton,17.4,non_in_box,,,uscito,1,2022-04-10,0
+2022-05-03,401433611,BOS,MIL,1,2990992,Marcus Smart,32.0,non_in_box,,,ignoto,1,2022-05-01,1
+2022-05-03,401433611,BOS,MIL,1,2451037,Daniel Theis,23.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-05-01,1
+2022-05-03,401434771,GS,MEM,0,4269,Nemanja Bjelica,16.5,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-04-24,0
+2022-05-03,401434771,MEM,GS,1,2991235,Steven Adams,20.2,non_in_box,,COACH'S DECISION,scelta_tecnica,4,2022-04-23,0
+2022-05-04,401434051,PHI,MIA,0,3059318,Joel Embiid,38.4,non_in_box,,,ignoto,2,2022-04-28,0
+2022-05-04,401434051,MIA,PHI,1,3012,Kyle Lowry,30.5,non_in_box,,,ignoto,4,2022-04-22,0
+2022-05-07,401434772,MEM,GS,0,3155526,Dillon Brooks,28.3,DNP,SUSPENDED BY LEAGUE,SUSPENDED BY LEAGUE,sospeso,1,2022-05-03,1
+2022-05-07,401434772,GS,MEM,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,1,2022-05-03,1
+2022-05-09,401433613,BOS,MIL,0,4066211,Robert Williams III,21.8,non_in_box,,,ignoto,1,2022-05-07,1
+2022-05-09,401433613,MIL,BOS,1,4277887,Lindell Wigginton,17.4,non_in_box,,,uscito,2,2022-04-10,0
+2022-05-09,401434773,MEM,GS,0,4279888,Ja Morant,36.5,non_in_box,,,uscito,1,2022-05-07,1
+2022-05-09,401434773,GS,MEM,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,2,2022-05-03,0
+2022-05-09,401434773,GS,MEM,1,2386,Andre Iguodala,16.4,non_in_box,,,ignoto,1,2022-04-24,0
+2022-05-10,401434054,MIA,PHI,1,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,1,2022-05-08,1
+2022-05-11,401433614,MIL,BOS,0,4277887,Lindell Wigginton,17.4,non_in_box,,,uscito,3,2022-04-10,0
+2022-05-11,401433614,BOS,MIL,1,4066211,Robert Williams III,21.8,non_in_box,,,ignoto,2,2022-05-07,0
+2022-05-11,401434774,GS,MEM,0,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,3,2022-05-03,0
+2022-05-11,401434774,GS,MEM,0,2386,Andre Iguodala,16.4,non_in_box,,,ignoto,2,2022-04-24,0
+2022-05-11,401434774,MEM,GS,1,4279888,Ja Morant,36.5,non_in_box,,,uscito,2,2022-05-07,0
+2022-05-12,401434055,MIA,PHI,0,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,2,2022-05-08,0
+2022-05-13,401433615,BOS,MIL,0,4066211,Robert Williams III,21.8,non_in_box,,,ignoto,3,2022-05-07,0
+2022-05-13,401434775,MEM,GS,0,4279888,Ja Morant,36.5,non_in_box,,,uscito,3,2022-05-07,0
+2022-05-13,401434775,GS,MEM,1,2594922,Otto Porter Jr.,21.4,DNP,SORE RIGHT FOOT,SORE RIGHT FOOT,infortunio,1,2022-05-11,1
+2022-05-13,401434775,GS,MEM,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,4,2022-05-03,0
+2022-05-13,401434775,GS,MEM,1,2386,Andre Iguodala,16.4,non_in_box,,,ignoto,3,2022-04-24,0
+2022-05-15,401433616,BOS,MIL,1,4066211,Robert Williams III,21.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,4,2022-05-07,0
+2022-05-17,401438130,BOS,MIA,0,2990992,Marcus Smart,36.5,non_in_box,,,ignoto,1,2022-05-15,1
+2022-05-17,401438130,BOS,MIA,0,3213,Al Horford,35.9,non_in_box,,,ignoto,1,2022-05-15,1
+2022-05-17,401438130,MIA,BOS,1,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,3,2022-05-08,0
+2022-05-18,401438944,GS,DAL,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,5,2022-05-03,0
+2022-05-19,401438131,BOS,MIA,0,3078576,Derrick White,24.9,DNP,PERSONAL REASONS,PERSONAL REASONS,personale,1,2022-05-17,1
+2022-05-19,401438131,MIA,BOS,1,3012,Kyle Lowry,29.9,non_in_box,,,ignoto,4,2022-05-08,0
+2022-05-20,401438945,GS,DAL,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,6,2022-05-03,0
+2022-05-21,401438132,BOS,MIA,1,4066211,Robert Williams III,22.3,non_in_box,,,ignoto,1,2022-05-19,1
+2022-05-22,401438946,GS,DAL,0,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,7,2022-05-03,0
+2022-05-23,401438133,MIA,BOS,0,4395725,Tyler Herro,26.5,non_in_box,,,ignoto,1,2022-05-21,1
+2022-05-23,401438133,BOS,MIA,1,2990992,Marcus Smart,37.0,non_in_box,,,ignoto,1,2022-05-21,1
+2022-05-24,401438947,GS,DAL,0,2594922,Otto Porter Jr.,19.9,DNP,SORE LEFT FOOT,SORE LEFT FOOT,infortunio,1,2022-05-22,1
+2022-05-24,401438947,GS,DAL,0,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,8,2022-05-03,0
+2022-05-25,401438134,MIA,BOS,1,4395725,Tyler Herro,26.5,non_in_box,,,ignoto,2,2022-05-21,0
+2022-05-26,401438948,GS,DAL,1,2594922,Otto Porter Jr.,19.9,DNP,SORE LEFT FOOT,SORE LEFT FOOT,infortunio,2,2022-05-22,0
+2022-05-26,401438948,GS,DAL,1,3134903,Gary Payton II,17.7,non_in_box,,,ignoto,9,2022-05-03,0
+2022-05-27,401438135,MIA,BOS,0,4395725,Tyler Herro,26.5,non_in_box,,,ignoto,3,2022-05-21,0

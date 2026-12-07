@@ -1,35 +1,38 @@
-# Assenze dedotte dai box score ESPN (versione 2)
+# Assenze dedotte dai box score ESPN (versione 3)
 
-Generato: 2026-12-07 09:31 UTC
+Generato: 2026-12-07 09:58 UTC
 
 - Partite lette: 7371 (senza colonna MIN, scartate: 0)
 - Squadra-partita valutate (>= 5 partite di storia nella stagione): 13797
 - Righe giocatore lette: 197587, segnate 'non gioca' da ESPN: 36744
-- Assenze di rotazione dedotte: 22160, di cui oltre 10 partite consecutive: 5115
+- Assenze di rotazione dedotte: 19358, di cui oltre 10 partite consecutive: 2797, di cui nuove (giocava la partita prima): 6369
+- Righe scartate perche' giocatore 'uscito' (oltre le prime 3 partite di assenza): 241
 - Rotazione: primi 8 per minuti medi, minimo 15, ultime 10 partite GIOCATE, almeno 3 partite con la squadra
 
 ## Squadra-partita per numero di assenti di rotazione
-- 0 assenti: 2809 (20.4%)
-- 1 assenti: 4601 (33.3%)
-- 2 assenti: 3447 (25.0%)
-- 3 assenti: 1776 (12.9%)
-- 4 assenti: 708 (5.1%)
-- 5 assenti: 287 (2.1%)
-- 6 assenti: 121 (0.9%)
-- 7 assenti: 40 (0.3%)
-- 8 assenti: 8 (0.1%)
+- 0 assenti: 3339 (24.2%)
+- 1 assenti: 4875 (35.3%)
+- 2 assenti: 3331 (24.1%)
+- 3 assenti: 1528 (11.1%)
+- 4 assenti: 490 (3.6%)
+- 5 assenti: 157 (1.1%)
+- 6 assenti: 52 (0.4%)
+- 7 assenti: 20 (0.1%)
+- 8 assenti: 5 (0.0%)
 
 ## Tipo di motivo (assenze di rotazione; 'ignoto' = ESPN non scrive nulla)
-- ignoto: 15479 (69.9%)
-- infortunio: 4226 (19.1%)
-- scelta_tecnica: 1492 (6.7%)
-- malattia: 396 (1.8%)
-- altro: 226 (1.0%)
-- sospeso: 160 (0.7%)
-- riposo: 81 (0.4%)
-- non_con_squadra: 53 (0.2%)
+- ignoto: 11729 (60.6%)
+- infortunio: 4081 (21.1%)
+- scelta_tecnica: 1131 (5.8%)
+- uscito: 961 (5.0%)
+- scambiato: 732 (3.8%)
+- malattia: 297 (1.5%)
+- sospeso: 155 (0.8%)
+- altro: 111 (0.6%)
+- riposo: 68 (0.4%)
+- non_con_squadra: 50 (0.3%)
 - personale: 24 (0.1%)
-- non_vestito: 23 (0.1%)
+- non_vestito: 19 (0.1%)
 
 ## Motivi scritti da ESPN per chi non gioca (primi 25)
 - COACH'S DECISION: 31141

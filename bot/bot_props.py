@@ -1,0 +1,671 @@
+#!/usr/bin/env python3
+"""Bot Telegram per raccogliere A MANO le quote props a gradini di bet365.it (punti 20+/25+/30+, rimbalzi e assist
+5+/7+/10+). Nessun server: il coordinatore (continuo.py) lo richiama ogni ~5 minuti la sera e ogni ~15 minuti di giorno.
+A ogni giro:
+  1. legge i messaggi arrivati (getUpdates) e salva le quote in data/props/quote_manuali.csv (una riga per gradino);
+  2. se props_task.py ha appena scritto una lista nuova (data/props/liste/lista_*.csv), sceglie le righe e la invia;
+  3. completa gli esiti con i box score ESPN recenti (valore reale, vinta/persa/rimborsata);
+  4. dopo le 8:00 italiane manda il riepilogo della sera prima.
+Una riga della lista = un giocatore e una statistica; si risponde con le 3 quote dei gradini: "1 1.30 1.95 3.40",
+"-" per un gradino che non c'è, "1 nc" (o il pulsante) se la statistica non c'è proprio.
+Segreti (Settings > Secrets del repo): TELEGRAM_TOKEN e TELEGRAM_CHAT_ID. Senza TELEGRAM_CHAT_ID il bot risponde a chi
+gli scrive soltanto con il suo chat id (serve una volta, per la configurazione). Esce sempre con 0.
+Quando scrive qualcosa (quote, lista inviata, esiti, riepilogo) lascia il file data/props/bot_da_salvare: il coordinatore
+lo vede e salva subito data/props nel repo, senza aspettare il salvataggio ogni 30 minuti.
+DIPENDENZE da non cambiare senza avvisare l'altra chat: da registro_totale.py usa espn_giorno, leggi_infortuni,
+stato_rotazione, leggi_box_stagione, minuti, ET; legge i file ingresso_partite_* e ingresso_fuori_* scritti da props_task.py
+e le liste lista_* (colonne nome, pid, squadra, stat, attesi, minuti_persi_nuovi, p_<gradino>)."""
+import csv, datetime, glob, hashlib, json, os, pathlib, random, re, sys, time, traceback, urllib.request
+from zoneinfo import ZoneInfo
+
+RADICE = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RADICE))
+os.chdir(RADICE)
+import registro_totale as T  # noqa: E402
+
+# ------------------------------------------------------------------ PARAMETRI (si possono cambiare qui)
+RIGHE_TOTALI = int(os.environ.get("RIGHE_TOTALI", "10"))        # righe per lista (giocatore + statistica)
+RIGHE_CASUALI = int(os.environ.get("RIGHE_CASUALI", "3"))       # di cui scelte a caso
+PROB_MIN = float(os.environ.get("PROB_MIN", "0.35"))            # una riga entra se almeno un gradino ha
+PROB_MAX = float(os.environ.get("PROB_MAX", "0.65"))            # probabilità del modello in questo intervallo
+SOGLIA_VANTAGGIO = float(os.environ.get("SOGLIA_VANTAGGIO", "0.05"))  # soglia della giocata finta
+LISTA_NOTTURNA = os.environ.get("LISTA_NOTTURNA", "no").lower() in ("si", "sì", "yes", "1", "true")
+GRADINI = {"punti": [20, 25, 30], "rimbalzi": [5, 7, 10], "assist": [5, 7, 10]}   # gradini di bet365
+BOOKMAKER = "bet365"
+# ------------------------------------------------------------------
+
+TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
+CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+PROPS = pathlib.Path("data/props")
+LISTE = PROPS / "liste"
+QM = PROPS / "quote_manuali.csv"
+STATO = PROPS / "bot_stato.json"
+FLAG = PROPS / "bot_da_salvare"
+ROME = ZoneInfo("Europe/Rome")
+UTC = datetime.timezone.utc
+COLONNA_BOX = {"punti": "PTS", "rimbalzi": "REB", "assist": "AST"}
+COLS = ["data", "lista", "numero_riga", "tipo", "giocatore", "pid", "partita", "inizio_partita_utc", "bookmaker",
+        "statistica", "soglia", "quota", "orario_risposta_utc", "prob_modello", "vantaggio_lordo", "lista_superata",
+        "valore_reale", "esito"]
+ESEMPIO = ("Formato: numero e le 3 quote dei gradini, nell'ordine della lista\n"
+           "• 1 1.30 1.95 3.40\n"
+           "• 1 1.30 1.95 -   (il 30+ non c'è)\n"
+           "• 1 nc   (la statistica non c'è proprio)\n"
+           "Più righe nello stesso messaggio vanno bene; la virgola va bene. Se sbagli, rimanda la riga: vale l'ultima.\n"
+           "Comandi: /lista rimanda la lista, /stato righe raccolte.")
+
+
+def log(m):
+    print("bot: %s" % m, flush=True)
+
+
+# ------------------------------------------------------------------ utilità
+def roma(ts):
+    return datetime.datetime.fromtimestamp(ts, UTC).astimezone(ROME)
+
+
+def utc_iso(ts):
+    return datetime.datetime.fromtimestamp(ts, UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def da_iso(s):
+    try:
+        return datetime.datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC).timestamp()
+    except (ValueError, TypeError):
+        return None
+
+
+def notte(ts):
+    t = roma(ts)
+    m = t.hour * 60 + t.minute
+    return 30 <= m < 8 * 60
+
+
+def it(x, dec=2):
+    return ("%.*f" % (dec, x)).replace(".", ",")
+
+
+def pct(x):
+    return "%+.0f%%" % (100 * x)
+
+
+def fnum(x):
+    try:
+        return float(str(x).replace(",", "."))
+    except (ValueError, TypeError):
+        return None
+
+
+def sigla_ts(sigla):
+    return datetime.datetime.strptime(sigla, "%Y-%m-%d_%H%MZ").replace(tzinfo=UTC).timestamp()
+
+
+def carica_stato():
+    try:
+        st = json.loads(STATO.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        st = {}
+    for k, v in (("offset", 0), ("liste", {}), ("viste", {}), ("riepiloghi", [])):
+        st.setdefault(k, v)
+    return st
+
+
+def salva_stato(st):
+    limite = time.time() - 4 * 86400
+    st["liste"] = {s: l for s, l in st["liste"].items() if l.get("inviata", 0) > limite or s == st.get("attiva")}
+    st["viste"] = {s: v for s, v in st["viste"].items() if sigla_ts(s) > limite}
+    st["riepiloghi"] = st["riepiloghi"][-30:]
+    STATO.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# ------------------------------------------------------------------ Telegram
+def tg(metodo, **dati):
+    req = urllib.request.Request("https://api.telegram.org/bot%s/%s" % (TOKEN, metodo),
+                                 data=json.dumps(dati).encode("utf-8"), headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as r:
+            d = json.loads(r.read().decode("utf-8"))
+        if not d.get("ok"):
+            log("Telegram %s rifiutato: %s" % (metodo, str(d.get("description"))[:150]))
+            return None
+        return d.get("result")
+    except Exception as e:  # il token non compare mai nel messaggio
+        log("Telegram %s non riuscito: %s" % (metodo, type(e).__name__))
+        return None
+
+
+def invia(testo, tastiera=None, chat=None):
+    pezzi, cur = [], ""
+    for riga in testo.split("\n"):
+        if len(cur) + len(riga) > 3800:
+            pezzi.append(cur)
+            cur = ""
+        cur += riga + "\n"
+    pezzi.append(cur)
+    ok = True
+    for i, p in enumerate(pezzi):
+        dati = {"chat_id": chat or CHAT_ID, "text": p.strip(), "disable_web_page_preview": True}
+        if tastiera and i == len(pezzi) - 1:
+            dati["reply_markup"] = {"inline_keyboard": tastiera}
+        ok = tg("sendMessage", **dati) is not None and ok
+    return ok
+
+
+# ------------------------------------------------------------------ dati di contorno (letti una volta per giro)
+_CACHE = {}
+
+
+def infortuni():
+    if "inj" not in _CACHE:
+        _CACHE["inj"] = T.leggi_infortuni()[0]
+    return _CACHE["inj"]
+
+
+def rotazioni(now):
+    if "rot" not in _CACHE:
+        _CACHE["rot"] = T.stato_rotazione(now)
+    return _CACHE["rot"]
+
+
+def box_stagione(now):
+    if "box" not in _CACHE:
+        _CACHE["box"] = T.leggi_box_stagione(now)
+    return _CACHE["box"]
+
+
+def valori_box(g):
+    """{pid: {'punti': x, 'rimbalzi': y, 'assist': z}} per chi ha giocato, None per chi non ha giocato."""
+    L = g.get("L") or []
+    if "MIN" not in L or any(c not in L for c in COLONNA_BOX.values()):
+        return None
+    im = L.index("MIN")
+    idx = {s: L.index(c) for s, c in COLONNA_BOX.items()}
+    out = {}
+    for t in g.get("T") or []:
+        for r in t.get("r", []):
+            v = r[4:]
+            if r[2] or len(v) <= max([im] + list(idx.values())) or T.minuti(v[im]) <= 0:
+                out[str(r[0])] = None
+                continue
+            out[str(r[0])] = {s: fnum(v[i]) for s, i in idx.items()}
+    return out
+
+
+def medie_recenti(now):
+    """{(pid, statistica): media delle ultime 10 partite giocate} (stagione in corso)."""
+    storia = {}
+    for g in box_stagione(now):
+        for pid, vals in (valori_box(g) or {}).items():
+            if vals is None:
+                continue
+            for s, x in vals.items():
+                if x is not None:
+                    storia.setdefault((pid, s), []).append(x)
+    return {k: sum(x[-10:]) / len(x[-10:]) for k, x in storia.items()}
+
+
+# ------------------------------------------------------------------ 1. lista
+def data_usa(sigla):
+    try:
+        with open(LISTE / ("ingresso_partite_%s.csv" % sigla), encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                return datetime.date.fromisoformat(r["data"])
+    except (OSError, KeyError, ValueError):
+        pass
+    return datetime.datetime.fromtimestamp(sigla_ts(sigla), UTC).astimezone(T.ET).date()
+
+
+def prepara_lista(sigla, now):
+    with open(LISTE / ("lista_%s.csv" % sigla), encoding="utf-8") as f:
+        righe = list(csv.DictReader(f))
+    d_us = data_usa(sigla)
+    evs = T.espn_giorno(d_us) or []
+    per_squadra = {}
+    for e in evs:
+        per_squadra[e["ha"]] = e
+        per_squadra[e["aa"]] = e
+    medie = medie_recenti(now)
+    cand = []
+    for r in righe:
+        stat = r.get("stat") or "punti"
+        e = per_squadra.get(r.get("squadra"))
+        if stat not in GRADINI or not e or e["start"] <= now + 300:
+            continue
+        probs = [fnum(r.get("p_%d" % th)) for th in GRADINI[stat]]
+        if None in probs or not any(PROB_MIN <= p <= PROB_MAX for p in probs):
+            continue
+        mu = fnum(r.get("attesi", r.get("punti_attesi")))
+        media = medie.get((str(r["pid"]), stat))
+        cand.append({"giocatore": r["nome"], "pid": str(r["pid"]), "squadra": r["squadra"], "stat": stat,
+                     "gradini": GRADINI[stat], "prob": probs, "mu": mu,
+                     "media10": None if media is None else round(media, 1),
+                     "mpn": fnum(r.get("minuti_persi_nuovi")) or 0.0, "inizio": e["start"],
+                     "partita": "%s-%s" % (e["aa"], e["ha"])})
+
+    def scarto(c):  # quanto il modello si discosta dalla media recente, in proporzione
+        if c["mu"] is None or c["media10"] is None:
+            return 0
+        return abs(c["mu"] - c["media10"]) / max(c["media10"], 1.0)
+
+    ordinati = sorted(cand, key=lambda c: (0 if c["mpn"] > 0 else 1, -c["mpn"], -scarto(c)))
+    n_pri = max(0, RIGHE_TOTALI - RIGHE_CASUALI)
+    pri, resto = ordinati[:n_pri], ordinati[n_pri:]
+    seme = int(hashlib.sha256(sigla.encode()).hexdigest()[:8], 16)
+    cas = random.Random(seme).sample(resto, min(RIGHE_CASUALI, len(resto)))
+    for c in pri:
+        c["tipo"] = "priorita"
+    for c in cas:
+        c["tipo"] = "casuale"
+    ordine_stat = list(GRADINI)
+    scelte = sorted(pri + cas, key=lambda c: (c["inizio"], c["partita"], c["giocatore"], ordine_stat.index(c["stat"])))
+    for i, c in enumerate(scelte, 1):
+        c["n"] = i
+    primo = min((e["start"] for e in evs if e["start"] > now), default=None)
+    with open(LISTE / ("bot_%s.csv" % sigla), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["numero_riga", "tipo", "giocatore", "pid", "squadra", "partita", "inizio_partita_utc", "statistica",
+                    "gradini", "prob_modello", "attesi", "media_ultime10", "minuti_persi_nuovi", "seme"])
+        for c in scelte:
+            w.writerow([c["n"], c["tipo"], c["giocatore"], c["pid"], c["squadra"], c["partita"], utc_iso(c["inizio"]),
+                        c["stat"], " ".join(map(str, c["gradini"])), " ".join("%.3f" % p for p in c["prob"]),
+                        c["mu"], c["media10"], c["mpn"], seme])
+    return {"data": d_us.isoformat(), "seme": seme, "primo": primo, "righe": scelte}
+
+
+def gradini_txt(c):
+    return " ".join("%d+" % g for g in c["gradini"])
+
+
+def testo_lista(sigla, L):
+    t = roma(sigla_ts(sigla))
+    out = ["🏀 Lista props bet365 %s (calcolata alle %s) – %d righe" % (t.strftime("%d/%m"), t.strftime("%H:%M"), len(L["righe"]))]
+    partita = None
+    for c in L["righe"]:
+        if c["partita"] != partita:
+            partita = c["partita"]
+            out += ["", "%s %s" % (partita, roma(c["inizio"]).strftime("%H:%M"))]
+        out.append("%d) %s – %s %s" % (c["n"], c["giocatore"], c["stat"], gradini_txt(c)))
+    out += ["", "Rispondi: numero e le 3 quote (es. 1 1.30 1.95 3.40), - se un gradino manca, 1 nc se non c'è niente.",
+            "Pulsanti sotto = statistica che non c'è. /aiuto per l'esempio."]
+    return "\n".join(out)
+
+
+def tastiera(sigla, L):
+    bott = [{"text": "❌ %d" % c["n"], "callback_data": "nc|%s|%d" % (sigla, c["n"])} for c in L["righe"]]
+    return [bott[i:i + 5] for i in range(0, len(bott), 5)]
+
+
+def controlla_nuove_liste(st, now):
+    for f in sorted(glob.glob(str(LISTE / "lista_*.csv"))):
+        sigla = os.path.basename(f)[6:-4]
+        try:
+            ts = sigla_ts(sigla)
+        except ValueError:
+            continue
+        if sigla in st["liste"] or sigla in st["viste"]:
+            continue
+        if now - ts > 3 * 3600:
+            st["viste"][sigla] = "vecchia"
+            continue
+        L = prepara_lista(sigla, now)
+        if not L["righe"]:
+            st["viste"][sigla] = "vuota"
+            log("lista %s: nessuna riga con un gradino fra %.0f%% e %.0f%%" % (sigla, PROB_MIN * 100, PROB_MAX * 100))
+            continue
+        if notte(now) and not LISTA_NOTTURNA:
+            st["viste"][sigla] = "notte"
+            log("lista %s non inviata: è notte (LISTA_NOTTURNA = no)" % sigla)
+            continue
+        if invia(testo_lista(sigla, L), tastiera(sigla, L)):
+            L["inviata"] = now
+            da_salvare()
+            st["liste"][sigla] = L
+            st["attiva"] = sigla
+            log("lista %s inviata: %d righe" % (sigla, len(L["righe"])))
+
+
+def lista_per(st, ts):
+    """Lista a cui si riferisce un messaggio scritto all'orario ts: l'ultima inviata prima di quel momento."""
+    ok = [(L["inviata"], s) for s, L in st["liste"].items() if L.get("inviata", 0) <= ts + 30]
+    return max(ok)[1] if ok else None
+
+
+# ------------------------------------------------------------------ 2-3. risposte e salvataggio
+RE_Q = re.compile(r"^\d+(?:[.,]\d+)?$")
+RE_RIGA = re.compile(r"^(\d+)[).:]?\s+(.+)$")
+NC = {"nc", "x", "non c'è", "non ce", "non c'e", "nessuno"}
+
+
+def leggi_quota(tok):
+    """None = non capita; 'manca' = '-'; altrimenti la quota."""
+    if tok in ("-", "–", "—"):
+        return "manca"
+    if not RE_Q.match(tok):
+        return None
+    q = fnum(tok)
+    return q if 1.01 <= q <= 100 else None
+
+
+def prepara_csv():
+    if QM.exists():
+        with open(QM, encoding="utf-8") as f:
+            righe = f.read().strip().split("\n")
+        if righe and righe[0].strip().split(",") == COLS:
+            return
+        if len(righe) > 1:
+            vecchio = PROPS / ("quote_manuali_vecchio_%d.csv" % time.time())
+            QM.rename(vecchio)
+            log("quote_manuali.csv aveva un formato vecchio: spostato in %s" % vecchio.name)
+    with open(QM, "w", encoding="utf-8", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerow(COLS)
+
+
+def leggi_csv():
+    try:
+        with open(QM, encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+    except OSError:
+        return []
+
+
+def scrivi_csv(rows):
+    da_salvare()
+    tmp = QM.with_suffix(".tmp")
+    with open(tmp, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, COLS, lineterminator="\n", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+    tmp.replace(QM)
+
+
+def da_salvare():
+    FLAG.write_text("1", encoding="utf-8")
+
+
+def aggiungi_csv(rows):
+    da_salvare()
+    with open(QM, "a", encoding="utf-8", newline="") as f:
+        csv.DictWriter(f, COLS, lineterminator="\n", extrasaction="ignore").writerows(rows)
+
+
+def superata(sigla, c, now):
+    """(True, motivo) se dopo la lista il giocatore o un compagno di rotazione è diventato OUT."""
+    try:
+        with open(LISTE / ("ingresso_fuori_%s.csv" % sigla), encoding="utf-8") as f:
+            prima = {x.strip() for x in f.read().split("\n")[1:] if x.strip()}
+    except OSError:
+        return False, ""
+    nuovi = {pid for pid, s in infortuni().items() if s == "out"} - prima
+    if not nuovi:
+        return False, ""
+    if c["pid"] in nuovi:
+        return True, "%s è OUT" % c["giocatore"]
+    for pid, nome, _, _ in (rotazioni(now).get(c["squadra"]) or {}).get("rot", []):
+        if str(pid) in nuovi:
+            return True, "%s (compagno) è OUT" % nome
+    return False, ""
+
+
+def ricalcolo_txt(L, now):
+    if not L.get("primo"):
+        return "nessun ricalcolo previsto"
+    t = L["primo"] - 3600
+    if t <= now:
+        return "nessun altro ricalcolo prima delle partite"
+    if notte(t) and not LISTA_NOTTURNA:
+        return "il ricalcolo delle %s non arriverà (notte)" % roma(t).strftime("%H:%M")
+    return "ricalcolo alle %s" % roma(t).strftime("%H:%M")
+
+
+def registra(st, sigla, n, quote, t_msg, now):
+    """quote = lista di 'manca' o quota, una per gradino. Ritorna il testo di risposta per la riga."""
+    L = st["liste"][sigla]
+    if not 1 <= n <= len(L["righe"]):
+        return "%d) non c'è nella lista (righe 1-%d)." % (n, len(L["righe"]))
+    c = L["righe"][n - 1]
+    if t_msg >= c["inizio"]:
+        return "%d) %s: partita già iniziata, quote NON salvate." % (n, c["giocatore"])
+    sup, motivo = superata(sigla, c, now)
+    rows, pezzi = [], []
+    for g, p, q in zip(c["gradini"], c["prob"], quote):
+        q = None if q == "manca" else q
+        vant = round(p * q - 1, 4) if q else None
+        rows.append({"data": L["data"], "lista": "lista_%s.csv" % sigla, "numero_riga": n, "tipo": c["tipo"],
+                     "giocatore": c["giocatore"], "pid": c["pid"], "partita": c["partita"],
+                     "inizio_partita_utc": utc_iso(c["inizio"]), "bookmaker": BOOKMAKER, "statistica": c["stat"],
+                     "soglia": g, "quota": q or "", "orario_risposta_utc": utc_iso(t_msg), "prob_modello": p,
+                     "vantaggio_lordo": "" if vant is None else vant, "lista_superata": "sì" if sup else "no",
+                     "valore_reale": "", "esito": ""})
+        if not q:
+            pezzi.append("%d+ –" % g)
+            continue
+        txt = "%d+ %s (mod %.0f%%" % (g, it(q), 100 * p)
+        txt += ")" if sup else " → %s)" % pct(vant)
+        pezzi.append(txt)
+    aggiungi_csv(rows)
+    testo = "%d) %s %s: %s" % (n, c["giocatore"], c["stat"], " · ".join(pezzi))
+    if sup:
+        testo += "\n⚠️ Lista superata (%s), %s. Salvato senza vantaggio." % (motivo, ricalcolo_txt(L, now))
+    return testo
+
+
+def comando(st, testo, now):
+    cmd = testo.split()[0].lower().split("@")[0]
+    if cmd in ("/start", "/aiuto", "/help"):
+        return ESEMPIO
+    if cmd == "/lista":
+        s = st.get("attiva")
+        if not s or s not in st["liste"]:
+            return "Nessuna lista attiva per ora."
+        invia(testo_lista(s, st["liste"][s]), tastiera(s, st["liste"][s]))
+        return None
+    if cmd == "/stato":
+        rows = leggi_csv()
+        chiavi = {(r["lista"], r["numero_riga"]) for r in rows if r["quota"]}
+        return "Quote salvate: %d (righe giocatore-statistica con almeno una quota: %d). Lista attiva: %s." % (
+            sum(1 for r in rows if r["quota"]), len(chiavi), st.get("attiva") or "nessuna")
+    return "Comando sconosciuto.\n\n" + ESEMPIO
+
+
+def gestisci_testo(st, testo, t_msg, now):
+    testo = testo.strip()
+    if testo.startswith("/"):
+        return comando(st, testo, now)
+    sigla = lista_per(st, t_msg)
+    if not sigla:
+        return "Non c'è ancora una lista a cui riferire le quote."
+    risposte, errori = [], []
+    for riga in [x.strip() for x in testo.split("\n") if x.strip()]:
+        m = RE_RIGA.match(riga)
+        if not m:
+            errori.append(riga)
+            continue
+        n, resto = int(m.group(1)), m.group(2).strip().lower()
+        if resto in NC or resto.replace(" ", "") == "---":
+            risposte.append(registra(st, sigla, n, ["manca"] * 3, t_msg, now))
+            continue
+        q = [leggi_quota(t) for t in resto.split()]
+        if len(q) != 3 or None in q:
+            errori.append(riga)
+            continue
+        risposte.append(registra(st, sigla, n, q, t_msg, now))
+    if errori:
+        risposte.append("Non ho capito (niente salvato): %s\n\n%s" % (" | ".join(errori), ESEMPIO))
+    return "\n".join(risposte)
+
+
+def leggi_messaggi(st, now):
+    ups = tg("getUpdates", offset=st["offset"], timeout=0, allowed_updates=["message", "callback_query"])
+    if not ups:
+        return
+    da_salvare()
+    for u in ups:
+        st["offset"] = u["update_id"] + 1
+        try:
+            if "callback_query" in u:
+                cq = u["callback_query"]
+                if str((cq.get("from") or {}).get("id")) != CHAT_ID:
+                    continue
+                tg("answerCallbackQuery", callback_query_id=cq["id"])
+                parti = str(cq.get("data", "")).split("|")
+                if len(parti) == 3 and parti[0] == "nc" and parti[1] in st["liste"]:
+                    invia(registra(st, parti[1], int(parti[2]), ["manca"] * 3, now, now) + " (non c'è)")
+                continue
+            msg = u.get("message") or {}
+            if str((msg.get("chat") or {}).get("id")) != CHAT_ID or not msg.get("text"):
+                continue
+            r = gestisci_testo(st, msg["text"], float(msg.get("date") or now), now)
+            if r:
+                invia(r)
+        except Exception:
+            log("errore su un messaggio:\n" + traceback.format_exc()[-600:])
+
+
+def configurazione(st):
+    """Senza TELEGRAM_CHAT_ID: risponde a chi scrive con il suo chat id, e basta."""
+    ups = tg("getUpdates", offset=st["offset"], timeout=0, allowed_updates=["message"])
+    for u in ups or []:
+        st["offset"] = u["update_id"] + 1
+        chat = ((u.get("message") or {}).get("chat") or {}).get("id")
+        if chat:
+            invia("Il tuo chat id è: %s\nMettilo nei Secrets del repo come TELEGRAM_CHAT_ID." % chat, chat=chat)
+            log("chat id comunicato a chi ha scritto")
+
+
+# ------------------------------------------------------------------ 4. esiti
+def aggiorna_esiti(now):
+    rows = leggi_csv()
+    da_fare = [r for r in rows if not r["esito"] and (da_iso(r["inizio_partita_utc"]) or now) < now - 3 * 3600]
+    if not da_fare:
+        return
+    idx = {}
+    for g in box_stagione(now):
+        v = valori_box(g)
+        if v is not None:
+            idx[(g.get("d"), "%s-%s" % (g.get("a"), g.get("h")))] = v
+    cambiate = 0
+    for r in da_fare:
+        gioc = idx.get((r["data"], r["partita"]))
+        if gioc is None:
+            continue
+        vals = gioc.get(r["pid"])
+        x = None if vals is None else vals.get(r["statistica"])
+        if x is None:  # non è sceso in campo: rimborsata
+            r["valore_reale"], r["esito"] = "", "rimborsata"
+        else:
+            r["valore_reale"] = int(x)
+            r["esito"] = "vinta" if x >= fnum(r["soglia"]) else "persa"
+        cambiate += 1
+    if cambiate:
+        scrivi_csv(rows)
+        log("esiti completati: %d righe" % cambiate)
+
+
+# ------------------------------------------------------------------ 5. riepilogo del mattino
+def ultime(rows):
+    """Per ogni (lista, riga, bookmaker, gradino) vale l'ultima risposta."""
+    d = {}
+    for r in rows:
+        d[(r["lista"], r["numero_riga"], r["bookmaker"], r["soglia"])] = r
+    return list(d.values())
+
+
+def rendimento(rr):
+    rr = [r for r in rr if r["quota"] and r["esito"] in ("vinta", "persa")]
+    if not rr:
+        return "nessuna"
+    g = sum(fnum(r["quota"]) - 1 if r["esito"] == "vinta" else -1.0 for r in rr)
+    return "%s u su %d (%s)" % (("+" if g >= 0 else "") + it(g), len(rr), pct(g / len(rr)))
+
+
+def sopra(r):
+    v = fnum(r["vantaggio_lordo"])
+    return r["lista_superata"] == "no" and v is not None and v >= SOGLIA_VANTAGGIO
+
+
+def calibrazione(rows, tipo):
+    gruppi = {}
+    for r in rows:
+        if r["tipo"] != tipo or r["esito"] not in ("vinta", "persa"):
+            continue
+        fascia = int(fnum(r["prob_modello"]) * 10) * 10
+        e, n = gruppi.get(fascia, (0, 0))
+        gruppi[fascia] = (e + (r["esito"] == "vinta"), n + 1)
+    if not gruppi:
+        return "nessun dato"
+    return " · ".join("%d-%d%%: %d su %d" % (f, f + 10, e, n) for f, (e, n) in sorted(gruppi.items()))
+
+
+def riepilogo(st, now):
+    loc = roma(now)
+    if loc.hour < 8:
+        return
+    d = (loc.date() - datetime.timedelta(days=1)).isoformat()
+    if d in st["riepiloghi"]:
+        return
+    tutte = ultime(leggi_csv())
+    sera = [r for r in tutte if r["data"] == d]
+    if not sera:
+        st["riepiloghi"].append(d)
+        return
+    if any(not r["esito"] for r in sera) and loc.hour < 12:
+        return  # aspetta i box score fino a mezzogiorno
+    out = ["☀️ Riepilogo serata %s" % datetime.date.fromisoformat(d).strftime("%d/%m"), ""]
+    per_riga = {}
+    for r in sera:
+        per_riga.setdefault((r["lista"], int(r["numero_riga"])), []).append(r)
+    for (lista, n), rr in sorted(per_riga.items()):
+        r0 = rr[0]
+        vr = r0["valore_reale"]
+        stato = "in attesa" if not r0["esito"] else ("non ha giocato" if vr == "" else vr)
+        pz = []
+        for r in sorted(rr, key=lambda x: fnum(x["soglia"])):
+            if not r["quota"]:
+                continue
+            seg = {"vinta": "✅", "persa": "❌", "rimborsata": "↩️"}.get(r["esito"], "⏳")
+            pz.append("%s+ %s %s" % (r["soglia"], it(fnum(r["quota"])), seg))
+        out.append("%d) %s %s %s: %s" % (n, r0["giocatore"], r0["statistica"], stato, " · ".join(pz) or "nessuna quota"))
+    with_q = lambda rr: {(r["lista"], r["numero_riga"]) for r in rr if r["quota"]}
+    out += ["", "Rendimento finto (1 unità a gradino):",
+            "• tutte – stasera %s · totale %s" % (rendimento(sera), rendimento(tutte)),
+            "• vantaggio ≥ %s – stasera %s · totale %s" % (pct(SOGLIA_VANTAGGIO), rendimento([r for r in sera if sopra(r)]),
+                                                         rendimento([r for r in tutte if sopra(r)])),
+            "", "Raccolte in totale: %d righe giocatore-statistica, %d quote" % (
+                len(with_q(tutte)), sum(1 for r in tutte if r["quota"])),
+            "", "Calibrazione (probabilità del modello → gradini entrati):",
+            "• priorità: %s" % calibrazione(tutte, "priorita"),
+            "• casuali: %s" % calibrazione(tutte, "casuale")]
+    if invia("\n".join(out)):
+        st["riepiloghi"].append(d)
+        da_salvare()
+        log("riepilogo %s inviato" % d)
+
+
+# ------------------------------------------------------------------
+def main():
+    now = time.time()
+    if not TOKEN:
+        log("manca il secret TELEGRAM_TOKEN: bot fermo")
+        return
+    PROPS.mkdir(parents=True, exist_ok=True)
+    LISTE.mkdir(parents=True, exist_ok=True)
+    st = carica_stato()
+    try:
+        if not CHAT_ID:
+            configurazione(st)
+            return
+        prepara_csv()
+        leggi_messaggi(st, now)
+        salva_stato(st)  # subito: se il giro viene interrotto dopo, le risposte lette non si rileggono
+        controlla_nuove_liste(st, now)
+        aggiorna_esiti(now)
+        riepilogo(st, now)
+    finally:
+        salva_stato(st)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception:
+        log("ERRORE:\n" + traceback.format_exc()[-1500:])

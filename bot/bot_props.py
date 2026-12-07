@@ -6,8 +6,9 @@ A ogni giro:
   2. se props_task.py ha appena scritto una lista nuova (data/props/liste/lista_*.csv), sceglie le righe e la invia;
   3. completa gli esiti con i box score ESPN recenti (valore reale, vinta/persa/rimborsata);
   4. dopo le 8:00 italiane manda il riepilogo della sera prima.
-Una riga della lista = un giocatore e una statistica; si risponde con le 3 quote dei gradini: "1 1.30 1.95 3.40",
-"-" per un gradino che non c'è, "1 nc" (o il pulsante) se la statistica non c'è proprio.
+Una riga della lista = un giocatore e una statistica, con una scala di 3 gradini suggerita vicino al suo valore atteso.
+Risposte: "1 1.30 1.95 3.40" = le 3 quote dei gradini suggeriti ("-" se uno manca); "1 3 1.12 5 1.40 7 2.55" = coppie
+gradino-quota con i gradini veri di bet365 (quanti ce ne sono); "1 nc" (o il pulsante) se la statistica non c'è.
 Segreti (Settings > Secrets del repo): TELEGRAM_TOKEN e TELEGRAM_CHAT_ID. Senza TELEGRAM_CHAT_ID il bot risponde a chi
 gli scrive soltanto con il suo chat id (serve una volta, per la configurazione). Esce sempre con 0.
 Quando scrive qualcosa (quote, lista inviata, esiti, riepilogo) lascia il file data/props/bot_da_salvare: il coordinatore
@@ -26,11 +27,16 @@ import registro_totale as T  # noqa: E402
 # ------------------------------------------------------------------ PARAMETRI (si possono cambiare qui)
 RIGHE_TOTALI = int(os.environ.get("RIGHE_TOTALI", "10"))        # righe per lista (giocatore + statistica)
 RIGHE_CASUALI = int(os.environ.get("RIGHE_CASUALI", "3"))       # di cui scelte a caso
-PROB_MIN = float(os.environ.get("PROB_MIN", "0.35"))            # una riga entra se almeno un gradino ha
-PROB_MAX = float(os.environ.get("PROB_MAX", "0.65"))            # probabilità del modello in questo intervallo
+PROB_MIN = float(os.environ.get("PROB_MIN", "0.35"))            # una riga entra se almeno un gradino della scala
+PROB_MAX = float(os.environ.get("PROB_MAX", "0.65"))            # suggerita ha probabilità in questo intervallo
 SOGLIA_VANTAGGIO = float(os.environ.get("SOGLIA_VANTAGGIO", "0.05"))  # soglia della giocata finta
 LISTA_NOTTURNA = os.environ.get("LISTA_NOTTURNA", "no").lower() in ("si", "sì", "yes", "1", "true")
-GRADINI = {"punti": [20, 25, 30], "rimbalzi": [5, 7, 10], "assist": [5, 7, 10]}   # gradini di bet365
+# scale tipiche di bet365: per ogni riga il bot suggerisce quella col gradino centrale più vicino al 50%
+SCALE = {"punti": [[10, 15, 20], [15, 20, 25], [20, 25, 30], [25, 30, 35], [30, 35, 40]],
+         "rimbalzi": [[3, 5, 7], [5, 7, 10], [7, 10, 13], [10, 13, 15]],
+         "assist": [[3, 5, 7], [5, 7, 10], [7, 10, 13], [10, 13, 15]]}
+MIN_MINUTI = float(os.environ.get("MIN_MINUTI", "22"))  # solo chi gioca almeno tanti minuti (media ultime 10): bet365
+                                                         # di solito non ha props per i giocatori di panchina
 BOOKMAKER = "bet365"
 # ------------------------------------------------------------------
 
@@ -47,11 +53,12 @@ COLONNA_BOX = {"punti": "PTS", "rimbalzi": "REB", "assist": "AST"}
 COLS = ["data", "lista", "numero_riga", "tipo", "giocatore", "pid", "partita", "inizio_partita_utc", "bookmaker",
         "statistica", "soglia", "quota", "orario_risposta_utc", "prob_modello", "vantaggio_lordo", "lista_superata",
         "valore_reale", "esito"]
-ESEMPIO = ("Formato: numero e le 3 quote dei gradini, nell'ordine della lista\n"
-           "• 1 1.30 1.95 3.40\n"
-           "• 1 1.30 1.95 -   (il 30+ non c'è)\n"
+ESEMPIO = ("Formato:\n"
+           "• 1 1.30 1.95 3.40   (quote dei 3 gradini della lista)\n"
+           "• 1 1.30 1.95 -   (l'ultimo gradino non c'è)\n"
+           "• 1 3 1.12 5 1.40 7 2.55   (gradini diversi: gradino e quota, a coppie, quanti ce ne sono)\n"
            "• 1 nc   (la statistica non c'è proprio)\n"
-           "Più righe nello stesso messaggio vanno bene; la virgola va bene. Se sbagli, rimanda la riga: vale l'ultima.\n"
+           "Più righe nello stesso messaggio vanno bene; la virgola va bene. Se sbagli, rimanda la riga intera: vale l'ultima.\n"
            "Comandi: /lista rimanda la lista, /stato righe raccolte.")
 
 
@@ -192,15 +199,25 @@ def valori_box(g):
 
 
 def medie_recenti(now):
-    """{(pid, statistica): media delle ultime 10 partite giocate} (stagione in corso)."""
+    """{(pid, statistica): media delle ultime 10 partite giocate} (stagione in corso); statistica 'minuti' compresa."""
     storia = {}
     for g in box_stagione(now):
+        L = g.get("L") or []
+        im = L.index("MIN") if "MIN" in L else None
+        minuti_g = {}
+        for t in g.get("T") or []:
+            for r in t.get("r", []):
+                v = r[4:]
+                if im is not None and not r[2] and len(v) > im:
+                    minuti_g[str(r[0])] = T.minuti(v[im])
         for pid, vals in (valori_box(g) or {}).items():
             if vals is None:
                 continue
             for s, x in vals.items():
                 if x is not None:
                     storia.setdefault((pid, s), []).append(x)
+            if pid in minuti_g:
+                storia.setdefault((pid, "minuti"), []).append(minuti_g[pid])
     return {k: sum(x[-10:]) / len(x[-10:]) for k, x in storia.items()}
 
 
@@ -229,15 +246,25 @@ def prepara_lista(sigla, now):
     for r in righe:
         stat = r.get("stat") or "punti"
         e = per_squadra.get(r.get("squadra"))
-        if stat not in GRADINI or not e or e["start"] <= now + 300:
+        if stat not in SCALE or not e or e["start"] <= now + 300:
             continue
-        probs = [fnum(r.get("p_%d" % th)) for th in GRADINI[stat]]
-        if None in probs or not any(PROB_MIN <= p <= PROB_MAX for p in probs):
+        if (medie.get((str(r.get("pid")), "minuti")) or 0) < MIN_MINUTI:
+            continue
+        p_tutte = {}
+        for k, v in r.items():
+            if k and k.startswith("p_") and k[2:].isdigit() and fnum(v) is not None:
+                p_tutte[k[2:]] = fnum(v)
+        scale = [s for s in SCALE[stat] if all(str(g) in p_tutte for g in s)]
+        if not scale:
+            continue
+        gradini = min(scale, key=lambda s: abs(p_tutte[str(s[1])] - 0.5))
+        probs = [p_tutte[str(g)] for g in gradini]
+        if not any(PROB_MIN <= p <= PROB_MAX for p in probs):
             continue
         mu = fnum(r.get("attesi", r.get("punti_attesi")))
         media = medie.get((str(r["pid"]), stat))
         cand.append({"giocatore": r["nome"], "pid": str(r["pid"]), "squadra": r["squadra"], "stat": stat,
-                     "gradini": GRADINI[stat], "prob": probs, "mu": mu,
+                     "gradini": gradini, "prob": probs, "p_tutte": p_tutte, "mu": mu,
                      "media10": None if media is None else round(media, 1),
                      "mpn": fnum(r.get("minuti_persi_nuovi")) or 0.0, "inizio": e["start"],
                      "partita": "%s-%s" % (e["aa"], e["ha"])})
@@ -256,7 +283,7 @@ def prepara_lista(sigla, now):
         c["tipo"] = "priorita"
     for c in cas:
         c["tipo"] = "casuale"
-    ordine_stat = list(GRADINI)
+    ordine_stat = list(SCALE)
     scelte = sorted(pri + cas, key=lambda c: (c["inizio"], c["partita"], c["giocatore"], ordine_stat.index(c["stat"])))
     for i, c in enumerate(scelte, 1):
         c["n"] = i
@@ -286,7 +313,8 @@ def testo_lista(sigla, L):
             out += ["", "%s %s" % (partita, roma(c["inizio"]).strftime("%H:%M"))]
         out.append("%d) %s – %s %s" % (c["n"], c["giocatore"], c["stat"], gradini_txt(c)))
     out += ["", "Rispondi: numero e le 3 quote (es. 1 1.30 1.95 3.40), - se un gradino manca, 1 nc se non c'è niente.",
-            "Pulsanti sotto = statistica che non c'è. /aiuto per l'esempio."]
+            "Se bet365 ha gradini diversi: gradino e quota a coppie (es. 1 3 1.12 5 1.40 7 2.55).",
+            "Pulsanti sotto = statistica che non c'è. /aiuto per gli esempi."]
     return "\n".join(out)
 
 
@@ -344,6 +372,26 @@ def leggi_quota(tok):
         return None
     q = fnum(tok)
     return q if 1.01 <= q <= 100 else None
+
+
+def leggi_coppie(L, n, tok):
+    """3 quote -> sui gradini suggeriti della riga; numero pari di valori -> coppie gradino-quota. None se non capito."""
+    if len(tok) == 3 and 1 <= n <= len(L["righe"]):
+        q = [leggi_quota(t) for t in tok]
+        if None not in q:
+            return [(g, None if x == "manca" else x) for g, x in zip(L["righe"][n - 1]["gradini"], q)]
+    if len(tok) < 2 or len(tok) % 2:
+        return None
+    coppie = []
+    for g_tok, q_tok in zip(tok[0::2], tok[1::2]):
+        g_tok = g_tok.rstrip("+")
+        q = leggi_quota(q_tok)
+        if not g_tok.isdigit() or not 1 <= int(g_tok) <= 60 or q is None:
+            return None
+        coppie.append((int(g_tok), None if q == "manca" else q))
+    if len({g for g, _ in coppie}) != len(coppie):
+        return None
+    return sorted(coppie)
 
 
 def prepara_csv():
@@ -417,27 +465,39 @@ def ricalcolo_txt(L, now):
     return "ricalcolo alle %s" % roma(t).strftime("%H:%M")
 
 
-def registra(st, sigla, n, quote, t_msg, now):
-    """quote = lista di 'manca' o quota, una per gradino. Ritorna il testo di risposta per la riga."""
+def prob_gradino(c, g):
+    d = c.get("p_tutte") or {str(x): p for x, p in zip(c["gradini"], c["prob"])}
+    return d.get(str(g))
+
+
+def registra(st, sigla, n, coppie, t_msg, now):
+    """coppie = [(gradino, quota oppure None)] oppure None = scala suggerita senza quote (non c'è).
+    Ritorna il testo di risposta per la riga."""
     L = st["liste"][sigla]
     if not 1 <= n <= len(L["righe"]):
         return "%d) non c'è nella lista (righe 1-%d)." % (n, len(L["righe"]))
     c = L["righe"][n - 1]
     if t_msg >= c["inizio"]:
         return "%d) %s: partita già iniziata, quote NON salvate." % (n, c["giocatore"])
+    if coppie is None:
+        coppie = [(g, None) for g in c["gradini"]]
     sup, motivo = superata(sigla, c, now)
     rows, pezzi = [], []
-    for g, p, q in zip(c["gradini"], c["prob"], quote):
-        q = None if q == "manca" else q
-        vant = round(p * q - 1, 4) if q else None
+    for g, q in coppie:
+        p = prob_gradino(c, g)
+        vant = round(p * q - 1, 4) if (q and p is not None) else None
         rows.append({"data": L["data"], "lista": "lista_%s.csv" % sigla, "numero_riga": n, "tipo": c["tipo"],
                      "giocatore": c["giocatore"], "pid": c["pid"], "partita": c["partita"],
                      "inizio_partita_utc": utc_iso(c["inizio"]), "bookmaker": BOOKMAKER, "statistica": c["stat"],
-                     "soglia": g, "quota": q or "", "orario_risposta_utc": utc_iso(t_msg), "prob_modello": p,
+                     "soglia": g, "quota": q or "", "orario_risposta_utc": utc_iso(t_msg),
+                     "prob_modello": "" if p is None else p,
                      "vantaggio_lordo": "" if vant is None else vant, "lista_superata": "sì" if sup else "no",
                      "valore_reale": "", "esito": ""})
         if not q:
             pezzi.append("%d+ –" % g)
+            continue
+        if p is None:
+            pezzi.append("%d+ %s (modello non calcola questo gradino)" % (g, it(q)))
             continue
         txt = "%d+ %s (mod %.0f%%" % (g, it(q), 100 * p)
         txt += ")" if sup else " → %s)" % pct(vant)
@@ -482,13 +542,13 @@ def gestisci_testo(st, testo, t_msg, now):
             continue
         n, resto = int(m.group(1)), m.group(2).strip().lower()
         if resto in NC or resto.replace(" ", "") == "---":
-            risposte.append(registra(st, sigla, n, ["manca"] * 3, t_msg, now))
+            risposte.append(registra(st, sigla, n, None, t_msg, now))
             continue
-        q = [leggi_quota(t) for t in resto.split()]
-        if len(q) != 3 or None in q:
+        coppie = leggi_coppie(st["liste"][sigla], n, resto.split())
+        if coppie is None:
             errori.append(riga)
             continue
-        risposte.append(registra(st, sigla, n, q, t_msg, now))
+        risposte.append(registra(st, sigla, n, coppie, t_msg, now))
     if errori:
         risposte.append("Non ho capito (niente salvato): %s\n\n%s" % (" | ".join(errori), ESEMPIO))
     return "\n".join(risposte)
@@ -509,7 +569,7 @@ def leggi_messaggi(st, now):
                 tg("answerCallbackQuery", callback_query_id=cq["id"])
                 parti = str(cq.get("data", "")).split("|")
                 if len(parti) == 3 and parti[0] == "nc" and parti[1] in st["liste"]:
-                    invia(registra(st, parti[1], int(parti[2]), ["manca"] * 3, now, now) + " (non c'è)")
+                    invia(registra(st, parti[1], int(parti[2]), None, now, now) + " (non c'è)")
                 continue
             msg = u.get("message") or {}
             if str((msg.get("chat") or {}).get("id")) != CHAT_ID or not msg.get("text"):
@@ -563,11 +623,12 @@ def aggiorna_esiti(now):
 
 # ------------------------------------------------------------------ 5. riepilogo del mattino
 def ultime(rows):
-    """Per ogni (lista, riga, bookmaker, gradino) vale l'ultima risposta."""
-    d = {}
+    """Per ogni (lista, riga, bookmaker) vale solo l'ultima risposta (tutti i suoi gradini)."""
+    ultimo = {}
     for r in rows:
-        d[(r["lista"], r["numero_riga"], r["bookmaker"], r["soglia"])] = r
-    return list(d.values())
+        k = (r["lista"], r["numero_riga"], r["bookmaker"])
+        ultimo[k] = max(ultimo.get(k, ""), r["orario_risposta_utc"])
+    return [r for r in rows if r["orario_risposta_utc"] == ultimo[(r["lista"], r["numero_riga"], r["bookmaker"])]]
 
 
 def rendimento(rr):
@@ -587,6 +648,8 @@ def calibrazione(rows, tipo):
     gruppi = {}
     for r in rows:
         if r["tipo"] != tipo or r["esito"] not in ("vinta", "persa"):
+            continue
+        if fnum(r["prob_modello"]) is None:
             continue
         fascia = int(fnum(r["prob_modello"]) * 10) * 10
         e, n = gruppi.get(fascia, (0, 0))

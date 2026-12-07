@@ -60,19 +60,12 @@ def coppia(x):
         return "", ""
 
 
-def main():
-    nomi = {}
-    for fn in ("giocatori.json", "giocatori_recenti.json"):
-        try:
-            nomi.update(json.load(open(os.path.join(ROOT, fn), encoding="utf-8")))
-        except (OSError, ValueError):
-            pass
-    buf = io.StringIO()
-    w = csv.writer(buf, lineterminator="\n")
-    w.writerow(COLONNE)
+def scrivi_box(w, partite, nomi, da_data=""):
+    """Scrive su `w` (csv.writer) una riga per giocatore e partita; restituisce il numero di righe."""
     n = 0
-    partite, _ = filtra_nba(leggi_partite())
     for g in partite:
+        if da_data and (g.get("d") or "") < da_data:
+            continue
         L = g.get("L") or []
         ix = {k: L.index(k) for k in ("MIN", "PTS", "FG", "3PT", "FT", "REB", "AST", "TO", "+/-") if k in L}
 
@@ -100,6 +93,21 @@ def main():
                 w.writerow([g.get("d"), g.get("e"), sq, opp, casa, pid, nomi.get(pid, ""), tit, nog, mot,
                             mins, pts, reb, ast, tf, tt, fga, fta, to, pm, g.get("st")])
                 n += 1
+    return n
+
+
+def main():
+    nomi = {}
+    for fn in ("giocatori.json", "giocatori_recenti.json"):
+        try:
+            nomi.update(json.load(open(os.path.join(ROOT, fn), encoding="utf-8")))
+        except (OSError, ValueError):
+            pass
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(COLONNE)
+    partite, _ = filtra_nba(leggi_partite())
+    n = scrivi_box(w, partite, nomi)
     ora = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         z.writestr("LEGGIMI.txt", LEGGIMI.format(ora=ora))

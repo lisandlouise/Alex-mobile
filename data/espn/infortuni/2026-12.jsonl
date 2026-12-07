@@ -306,3 +306,5 @@
 {"t":1796657950,"a":"541553","team":"Dallas Mavericks","n":"Dereck Lively II","ev":"gone","s":"Out"}
 {"team":"Toronto Raptors","n":"Trayce Jackson-Davis","pos":"F","s":"Out","d":"2026-12-07T15:38Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Left","returnDate":"2026-12-22"},"c":"Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.","t":1796659161,"a":"542622","ev":"new"}
 {"t":1796659161,"a":"542535","team":"Toronto Raptors","n":"Trayce Jackson-Davis","ev":"gone","s":"Out"}
+{"team":"Atlanta Hawks","n":"Luguentz Dort","pos":"G","s":"Out","d":"2026-12-07T16:08Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Shoulder","location":"Arm","detail":"Sprain","side":"Left","returnDate":"2026-12-17"},"c":"Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.","t":1796660364,"a":"542627","ev":"new"}
+{"t":1796660364,"a":"-61855","team":"Atlanta Hawks","n":"Luguentz Dort","ev":"gone","s":"Day-To-Day"}

@@ -2,10 +2,11 @@
 """Lista props punti giornaliera. Il coordinatore lo chiama ogni ~5 minuti; decide da solo quando lavorare:
   - 'serata': dalle 18:00 italiane, una volta al giorno (data USA), se c'e' ancora una partita da giocare;
   - 'pre'   : fra 5 e 65 minuti prima dell'inizio della PRIMA partita della giornata, una volta.
-Ogni lista va in data/props/liste/lista_AAAA-MM-GG_HHMMZ.csv (con gli ingressi usati accanto). Serve data/props/modello.pkl
-(creato dal workflow 'Allena modello props'). Crea anche data/props/quote_manuali.csv (solo intestazione) se manca.
+Ogni lista va in data/props/liste/lista_AAAA-MM-GG_HHMMZ.csv (con gli ingressi usati accanto): una riga per giocatore e
+statistica (colonna 'stat': punti, rimbalzi, assist). Serve data/props/modello.pkl (punti); modello_rimbalzi.pkl e
+modello_assist.pkl si aggiungono se ci sono. Tutti creati dal workflow 'Allena modello props'.
 Esce sempre con 0."""
-import datetime, json, os, pathlib, subprocess, sys, tempfile, time, traceback
+import csv, datetime, json, os, pathlib, subprocess, sys, tempfile, time, traceback
 from zoneinfo import ZoneInfo
 
 import registro_totale as T
@@ -14,8 +15,8 @@ import props_dati as D
 PROPS = pathlib.Path(os.environ.get("PROPS_DIR", "data/props"))
 ROME = ZoneInfo("Europe/Rome")
 MODELLO = PROPS / "modello.pkl"
+MODELLI = [("punti", MODELLO), ("rimbalzi", PROPS / "modello_rimbalzi.pkl"), ("assist", PROPS / "modello_assist.pkl")]
 STATO = PROPS / "stato.json"
-HEAD_QUOTE = "data,giocatore,soglia,bookmaker,quota,orario\n"
 
 
 def log(m):
@@ -42,20 +43,37 @@ def esegui(now, motivo, giorno):
         if not n:
             log("props: nessuna partita da giocare, niente lista")
             return False
-        cmd = [sys.executable, "modello_punti.py", "prevedi", "--box", box, "--modello", str(MODELLO),
-               "--oggi", str(p_oggi), "--fuori", str(p_fuori), "--out", str(out)]
-        r = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
-        tail = " | ".join([l for l in (r.stdout + r.stderr).strip().split("\n") if l.strip()][-3:])[:400]
-        log("props (%s): codice %s - %s" % (motivo, r.returncode, tail))
-        return r.returncode == 0
+        parti = []
+        for stat, mod in MODELLI:
+            if not mod.exists():
+                log("props: manca %s (%s) - lancia il workflow 'Allena modello props'" % (mod.name, stat))
+                continue
+            tmp_out = os.path.join(tmp, "lista_%s.csv" % stat)
+            cmd = [sys.executable, "modello_punti.py", "prevedi", "--box", box, "--modello", str(mod),
+                   "--oggi", str(p_oggi), "--fuori", str(p_fuori), "--out", tmp_out]
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=900)
+            tail = " | ".join([l for l in (r.stdout + r.stderr).strip().split("\n") if l.strip()][-2:])[:300]
+            log("props %s (%s): codice %s - %s" % (stat, motivo, r.returncode, tail))
+            if r.returncode == 0 and os.path.exists(tmp_out):
+                parti.append(tmp_out)
+        if not parti:
+            return False
+        righe, campi = [], []
+        for f in parti:
+            with open(f, encoding="utf-8") as fh:
+                rd = csv.DictReader(fh)
+                campi += [c for c in rd.fieldnames or [] if c not in campi]
+                righe += list(rd)
+        with open(out, "w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, campi, lineterminator="\n")
+            w.writeheader()
+            w.writerows(righe)
+        return True
 
 
 def main():
     now = time.time()
     PROPS.mkdir(parents=True, exist_ok=True)
-    qm = PROPS / "quote_manuali.csv"
-    if not qm.exists():
-        qm.write_text(HEAD_QUOTE, encoding="utf-8")
     d_us = datetime.datetime.fromtimestamp(now, datetime.timezone.utc).astimezone(T.ET).date()
     evs = [e for e in (T.espn_giorno(d_us) or []) if e["state"] == "pre" and e["start"] > now]
     if not evs:

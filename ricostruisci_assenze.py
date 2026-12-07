@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Ricostruisce le assenze storiche dai box score ESPN gia' scaricati (nessuna chiamata di rete). Versione 2.
+"""Ricostruisce le assenze storiche dai box score ESPN gia' scaricati (nessuna chiamata di rete). Versione 3.
 
 ESPN non conserva lo storico degli infortuni, ma ogni box score dice chi ha giocato.
 Per ogni squadra e partita, i giocatori di ROTAZIONE (primi 8 per minuti medi, con almeno 15 minuti medi,
 calcolati sulle ultime 10 partite GIOCATE con quella squadra nella stessa stagione) che non hanno giocato
 sono "assenti". Un giocatore resta assente finche' non rigioca (le assenze lunghe non spariscono) e smette
 di contare per la vecchia squadra quando compare in un box di un'altra squadra (scambio).
+TIPO 'uscito': in una stagione GIA' CONCLUSA, il giocatore non rigioca piu' con nessuna squadra (taglio, ritiro,
+stagione finita): si tengono solo le prime 3 partite di assenza e poi non conta piu'. Se ESPN indica un
+infortunio resta infortunio con tutta la durata (interruttore USCITO_ANCHE_SE_INFORTUNIO).
+TIPO 'scambiato': non rigioca piu' con questa squadra ma gioca con un'altra piu' avanti nella stagione.
 E' una DEDUZIONE dalle assenze, non un infortunio ufficiale.
 
 Uscite in data/espn/assenze/:
   AAAA-MM.csv            una riga per giocatore di rotazione assente in quella partita
-  partite_squadra.csv    una riga per squadra e partita: quanti assenti e quanti minuti medi persi
+  partite_squadra.csv    una riga per squadra e partita: assenti totali, nuovi e in corso, con i minuti medi persi
   riepilogo.md           controlli e statistiche (leggere questo per primo)
 """
 import csv, datetime, glob, json, os
@@ -19,6 +23,8 @@ from collections import Counter, defaultdict, deque
 ROOT = os.environ.get("ESPN_DIR", "data/espn")
 OUT = os.path.join(ROOT, "assenze")
 FINESTRA, ROTAZIONE, MIN_STORIA, MIN_MEDI, MIN_GIOCATE = 10, 8, 5, 15.0, 3
+MAX_PARTITE_USCITO = 3
+USCITO_ANCHE_SE_INFORTUNIO = False
 
 TIPI = [("COACH", "scelta_tecnica"), ("REST", "riposo"), ("SUSPEND", "sospeso"), ("PERSONAL", "personale"),
         ("NOT WITH TEAM", "non_con_squadra"), ("DID NOT DRESS", "non_vestito"),
@@ -83,14 +89,27 @@ def main():
             pass
     partite = leggi_partite()
     os.makedirs(OUT, exist_ok=True)
+    # passata 1: per ogni (stagione, giocatore) la lista (numero partita, squadra) in cui ha giocato davvero
+    giocato = defaultdict(list)
+    for n, g in enumerate(partite):
+        labels = g.get("L") or []
+        if "MIN" not in labels:
+            continue
+        im, st = labels.index("MIN"), stagione(g.get("d", "1970-01-01"))
+        for t in g.get("T") or []:
+            for r in t.get("r", []):
+                vals = r[4:]
+                if not r[2] and len(vals) > im and minuti(vals[im]) > 0:
+                    giocato[(st, r[0])].append((n, t.get("t")))
+    ultima_stag = max([stagione(g.get("d", "1970-01-01")) for g in partite] or [0])
     stato_stag, n_partite_sq = None, Counter()
     giocatori = {}  # pid -> dict(team, mins deque, streak, last_date, last_reason)
     righe_mese = defaultdict(list)
     righe_sq = []
     motivi, tipi_ct = Counter(), Counter()
-    n_dnp = n_righe = n_senza_label = n_valutati = n_assenze = n_lunghe = 0
+    n_dnp = n_righe = n_senza_label = n_valutati = n_assenze = n_lunghe = n_nuove = n_uscito_tagliate = 0
     distr = Counter()
-    for g in partite:
+    for n_gara, g in enumerate(partite):
         labels = g.get("L") or []
         try:
             im = labels.index("MIN")
@@ -123,64 +142,88 @@ def main():
             for pid in gioc:
                 s = giocatori.get(pid)
                 if s is None:
-                    giocatori[pid] = {"team": sq, "mins": deque(maxlen=FINESTRA), "streak": 0, "last_date": "", "last_reason": ""}
+                    giocatori[pid] = {"team": sq, "mins": deque(maxlen=FINESTRA), "streak": 0, "last_date": "", "last_reason": "", "last_idx": -9, "out": False}
                 elif s["team"] != sq:
-                    s.update(team=sq, mins=deque(maxlen=FINESTRA), streak=0, last_reason="")
+                    s.update(team=sq, mins=deque(maxlen=FINESTRA), streak=0, last_reason="", last_idx=-9, out=False)
             valutata = n_partite_sq[sq] >= MIN_STORIA
-            persi, n_ass = 0.0, 0
+            persi = persi_nuovi = 0.0
+            n_ass = n_new = 0
             if valutata:
                 n_valutati += 1
                 cand = []
-                for pid, s in giocatori.items():
-                    if s["team"] == sq and len(s["mins"]) >= MIN_GIOCATE:
-                        cand.append((sum(s["mins"]) / len(s["mins"]), pid))
+                for pid, s_ in giocatori.items():
+                    if s_["team"] == sq and not s_["out"] and len(s_["mins"]) >= MIN_GIOCATE:
+                        cand.append((sum(s_["mins"]) / len(s_["mins"]), pid))
                 cand.sort(reverse=True)
                 for media, pid in cand[:ROTAZIONE]:
                     if media < MIN_MEDI:
                         break
                     if gioc.get(pid, 0) > 0:
                         continue
-                    s = giocatori[pid]
+                    s_ = giocatori[pid]
                     mot = dnp.get(pid, "")
                     if mot:
-                        s["last_reason"] = mot
-                    s["streak"] += 1
+                        s_["last_reason"] = mot
+                    s_["streak"] += 1
+                    ref = mot or s_["last_reason"]
+                    tipo = tipo_motivo(ref)
+                    if st < ultima_stag:  # solo stagioni concluse: si sa se rigioca
+                        dopo = [tm for (k, tm) in giocato.get((st, pid), []) if k > n_gara]
+                        if not dopo:
+                            if tipo != "infortunio" or USCITO_ANCHE_SE_INFORTUNIO:
+                                tipo = "uscito"
+                        elif sq not in dopo:
+                            tipo = "scambiato"
+                    if tipo == "uscito" and s_["streak"] > MAX_PARTITE_USCITO:
+                        s_["out"] = True
+                        n_uscito_tagliate += 1
+                        continue
+                    nuova = 1 if s_["last_idx"] == n_partite_sq[sq] - 1 else 0
                     stato = "DNP" if pid in dnp else ("non_in_box" if pid not in gioc else "0_min")
-                    ref = mot or s["last_reason"]
                     n_ass += 1
                     persi += media
+                    if nuova:
+                        n_new += 1
+                        persi_nuovi += media
+                        n_nuove += 1
                     n_assenze += 1
-                    n_lunghe += 1 if s["streak"] > 10 else 0
-                    tipi_ct[tipo_motivo(ref)] += 1
+                    n_lunghe += 1 if s_["streak"] > 10 else 0
+                    tipi_ct[tipo] += 1
                     righe_mese[d[:7]].append([d, g["e"], sq, opp, casa, pid, nomi.get(pid, ""), round(media, 1), stato,
-                                              mot, ref, tipo_motivo(ref), s["streak"], s["last_date"]])
+                                              mot, ref, tipo, s_["streak"], s_["last_date"], nuova])
                 distr[n_ass] += 1
-            righe_sq.append([d, g["e"], sq, opp, casa, 1 if valutata else 0, n_ass if valutata else "", round(persi, 1) if valutata else ""])
+            if valutata:
+                righe_sq.append([d, g["e"], sq, opp, casa, 1, n_ass, round(persi, 1), n_new, round(persi_nuovi, 1),
+                                 n_ass - n_new, round(persi - persi_nuovi, 1)])
+            else:
+                righe_sq.append([d, g["e"], sq, opp, casa, 0, "", "", "", "", "", ""])
             # aggiorna la storia
             for pid, m in gioc.items():
                 s = giocatori[pid]
                 if m > 0:
                     s["mins"].append(m)
-                    s["streak"], s["last_date"], s["last_reason"] = 0, d, ""
+                    s["streak"], s["last_date"], s["last_reason"], s["last_idx"], s["out"] = 0, d, "", n_partite_sq[sq], False
             n_partite_sq[sq] += 1
     for mese, righe in righe_mese.items():
         with open(os.path.join(OUT, mese + ".csv"), "w", encoding="utf-8", newline="") as fh:
             w = csv.writer(fh)
             w.writerow(["data", "event", "squadra", "avversario", "casa", "pid", "nome", "min_medi", "stato", "motivo_box",
-                        "motivo_noto", "tipo_motivo", "partite_consecutive_assente", "ultima_partita_giocata"])
+                        "motivo_noto", "tipo_motivo", "partite_consecutive_assente", "ultima_partita_giocata", "nuova_assenza"])
             w.writerows(righe)
     with open(os.path.join(OUT, "partite_squadra.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["data", "event", "squadra", "avversario", "casa", "valutata", "assenti_rotazione", "min_medi_persi"])
+        w.writerow(["data", "event", "squadra", "avversario", "casa", "valutata", "assenti_rotazione", "min_medi_persi",
+                    "nuove_assenze", "minuti_persi_nuovi", "assenze_in_corso", "minuti_persi_noti"])
         w.writerows(righe_sq)
     with open(os.path.join(OUT, "riepilogo.md"), "w", encoding="utf-8") as fh:
         tot = max(1, n_valutati)
-        fh.write("# Assenze dedotte dai box score ESPN (versione 2)\n\n")
+        fh.write("# Assenze dedotte dai box score ESPN (versione 3)\n\n")
         fh.write("Generato: %s UTC\n\n" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
         fh.write("- Partite lette: %d (senza colonna MIN, scartate: %d)\n" % (len(partite), n_senza_label))
         fh.write("- Squadra-partita valutate (>= %d partite di storia nella stagione): %d\n" % (MIN_STORIA, n_valutati))
         fh.write("- Righe giocatore lette: %d, segnate 'non gioca' da ESPN: %d\n" % (n_righe, n_dnp))
-        fh.write("- Assenze di rotazione dedotte: %d, di cui oltre 10 partite consecutive: %d\n" % (n_assenze, n_lunghe))
+        fh.write("- Assenze di rotazione dedotte: %d, di cui oltre 10 partite consecutive: %d, di cui nuove (giocava la partita prima): %d\n" % (n_assenze, n_lunghe, n_nuove))
+        fh.write("- Righe scartate perche' giocatore 'uscito' (oltre le prime %d partite di assenza): %d\n" % (MAX_PARTITE_USCITO, n_uscito_tagliate))
         fh.write("- Rotazione: primi %d per minuti medi, minimo %.0f, ultime %d partite GIOCATE, almeno %d partite con la squadra\n\n" % (ROTAZIONE, MIN_MEDI, FINESTRA, MIN_GIOCATE))
         fh.write("## Squadra-partita per numero di assenti di rotazione\n")
         for k in sorted(distr):
@@ -191,7 +234,7 @@ def main():
         fh.write("\n## Motivi scritti da ESPN per chi non gioca (primi 25)\n")
         for mot, c in motivi.most_common(25):
             fh.write("- %s: %d\n" % (mot, c))
-    print("Fatto: %d partite, %d assenze dedotte (%d oltre 10 partite). Vedi %s/riepilogo.md" % (len(partite), n_assenze, n_lunghe, OUT))
+    print("Fatto: %d partite, %d assenze dedotte (%d oltre 10 partite, %d nuove). Vedi %s/riepilogo.md" % (len(partite), n_assenze, n_lunghe, n_nuove, OUT))
 
 
 if __name__ == "__main__":

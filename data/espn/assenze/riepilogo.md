@@ -1,6 +1,6 @@
 # Assenze dedotte dai box score ESPN (versione 3)
 
-Generato: 2026-12-07 10:10 UTC
+Generato: 2026-12-07 10:16 UTC
 
 - Partite lette: 7336 (senza colonna MIN, scartate: 0)
 - Squadra-partita valutate (>= 5 partite di storia nella stagione): 12982

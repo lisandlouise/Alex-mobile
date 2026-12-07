@@ -7,11 +7,12 @@ OUT = pathlib.Path("data/inventario/esecuzioni.md")
 WF = [("raccolta-continua.yml", "Raccolta continua (coordinatore)"), ("collect-diretta-nba.yml", "Diretta quote (manuale)"), ("collect-pinnapi.yml", "Pinnacle (manuale)"), ("collect-espn.yml", "ESPN (manuale/storico)")]
 FRESCHEZZA = [("data/pinnapi", "Pinnacle", 180), ("data/espn/infortuni", "Infortuni ESPN", 1440), ("data/espn/box_recenti", "Box score recenti ESPN", 720),
               ("data/espn/box", "Box score storico ESPN (backfill)", None), ("data/diretta_nba/live", "Fotografie Diretta di tutti i book", 360),
-              ("data/diretta_nba/2026-27.json", "Archivio stagione corrente Diretta", 360), ("data/registro", "Registro giocate finte", None)]
-ATTESI = {"README.md", "collect_pinnapi.py", "collect_espn.py", "oddspapi_storico.py", "inventario.py", "esecuzioni.py", "continuo.py", "registro.py",
+              ("data/diretta_nba/2026-27.json", "Archivio stagione corrente Diretta", 360), ("data/registro", "Registro giocate finte (e totale con assenze)", None),
+              ("data/props/liste", "Liste props punti", None)]
+ATTESI = {"README.md", "collect_pinnapi.py", "collect_espn.py", "oddspapi_storico.py", "inventario.py", "esecuzioni.py", "continuo.py", "registro.py", "registro_totale.py", "props_dati.py", "props_task.py", "modello_punti.py", "pacchetto_analisi.py", "ricostruisci_assenze.py",
           "scripts/collect_diretta_nba.py", ".github/workflows/raccolta-continua.yml", ".github/workflows/collect-diretta-nba.yml",
           ".github/workflows/collect-pinnapi.yml", ".github/workflows/collect-espn.yml", ".github/workflows/oddspapi-storico.yml",
-          ".github/workflows/inventario.yml", ".github/workflows/esecuzioni.yml", ".github/workflows/registro-prova.yml", ".gitattributes"}
+          ".github/workflows/inventario.yml", ".github/workflows/esecuzioni.yml", ".github/workflows/registro-prova.yml", ".github/workflows/assenze.yml", ".github/workflows/props-allena.yml", ".gitattributes"}
 L = []
 
 

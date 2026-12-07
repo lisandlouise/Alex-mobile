@@ -67,12 +67,12 @@ def append_lines(p, rows):
 
 # ---------------------------------------------------------------- infortuni
 def athlete_id(ath):
-    """Codice ESPN del giocatore (quello dei box score): athlete.id se c'e', altrimenti dal link della scheda (/id/NNN/).
-    NON si usa it.get("id"): e' il codice dell'infortunio, non del giocatore."""
+    """Codice ESPN del giocatore (lo stesso dei box score): athlete.id se c'è, altrimenti dal link della scheda (/id/NNN/).
+    Il rapporto infortuni di ESPN di solito NON ha athlete.id: il campo id della voce è il codice dell'infortunio."""
     if ath.get("id"):
         return str(ath["id"])
     for l in ath.get("links") or []:
-        m = re.search(r"/id/(\d+)", l.get("href") or "")
+        m = re.search(r"/id/(\d+)", (l or {}).get("href") or "")
         if m:
             return m.group(1)
     return ""

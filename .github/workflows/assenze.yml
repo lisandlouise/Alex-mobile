@@ -21,13 +21,15 @@ jobs:
           python-version: "3.12"
       - name: Ricostruisci le assenze dai box score
         run: python ricostruisci_assenze.py
+      - name: Crea il pacchetto per la chat di analisi
+        run: python pacchetto_analisi.py
       - name: Salva i risultati
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add data/espn/assenze
+          git add data/espn/assenze data/espn/pacchetto_analisi.zip
           if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
-          git commit -m "Assenze ricostruite dai box score"
+          git commit -m "Assenze ricostruite e pacchetto analisi"
           for i in 1 2 3 4 5; do
             git pull --rebase --autostash && git push && exit 0
             sleep 10

@@ -1,1 +1,1 @@
-data,giocatore,soglia,bookmaker,quota,orario
+data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,statistica,soglia,quota,orario_risposta_utc,prob_modello,vantaggio_lordo,lista_superata,valore_reale,esito

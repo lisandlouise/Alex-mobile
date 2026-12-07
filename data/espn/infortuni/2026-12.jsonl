@@ -322,3 +322,8 @@
 {"t":1796666067,"a":"542539","team":"New Orleans Pelicans","n":"Bennedict Mathurin","ev":"gone","s":"Day-To-Day"}
 {"t":1796666067,"a":"542538","team":"New Orleans Pelicans","n":"Karlo Matkovic","ev":"gone","s":"Day-To-Day"}
 {"t":1796666067,"a":"-61856","team":"New York Knicks","n":"Jaden Akins","ev":"gone","s":"Day-To-Day"}
+{"team":"Brooklyn Nets","n":"Egor Demin","pos":"G","s":"Day-To-Day","d":"2026-12-06T20:41Z","det":{},"c":"Demin (back) is listed as probable for Monday's game against the Bulls.","t":1796667290,"a":"542530","ev":"chg"}
+{"team":"Philadelphia 76ers","n":"Dean Wade","pos":"F","s":"Out","d":"2026-12-07T17:57Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Illness","location":"Other","side":"Not Specified","returnDate":"2026-12-10"},"c":"Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com","t":1796667290,"a":"542669","ev":"new"}
+{"team":"Philadelphia 76ers","n":"Jaylen Brown","pos":"G","s":"Out","d":"2026-12-07T17:56Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Hamstring","location":"Leg","side":"Left","returnDate":"2026-12-10"},"c":"Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.","t":1796667290,"a":"542668","ev":"new"}
+{"t":1796667290,"a":"542305","team":"Philadelphia 76ers","n":"Dean Wade","ev":"gone","s":"Out"}
+{"t":1796667290,"a":"542302","team":"Philadelphia 76ers","n":"Jaylen Brown","ev":"gone","s":"Out"}

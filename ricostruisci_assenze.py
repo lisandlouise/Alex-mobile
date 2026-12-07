@@ -80,6 +80,20 @@ def leggi_partite():
     return partite
 
 
+def filtra_nba(partite):
+    """Tiene solo le partite fra squadre NBA (toglie amichevoli con squadre estere, All-Star, ecc.).
+    Le squadre NBA sono quelle con almeno 100 partite nei dati; se i dati sono pochi non filtra."""
+    cont = Counter()
+    for g in partite:
+        for t in g.get("T") or []:
+            cont[t.get("t")] += 1
+    nba = {k for k, c in cont.items() if c >= 100}
+    if len(nba) < 20:
+        return partite, 0
+    ok = [g for g in partite if all(t.get("t") in nba for t in (g.get("T") or []))]
+    return ok, len(partite) - len(ok)
+
+
 def main():
     nomi = {}
     for fn in ("giocatori.json", "giocatori_recenti.json"):
@@ -87,7 +101,8 @@ def main():
             nomi.update(json.load(open(os.path.join(ROOT, fn), encoding="utf-8")))
         except (OSError, ValueError):
             pass
-    partite = leggi_partite()
+    partite, n_non_nba = filtra_nba(leggi_partite())
+    tipi_gara = Counter(str(g.get("st")) for g in partite)
     os.makedirs(OUT, exist_ok=True)
     # passata 1: per ogni (stagione, giocatore) la lista (numero partita, squadra) in cui ha giocato davvero
     giocato = defaultdict(list)
@@ -107,7 +122,7 @@ def main():
     righe_mese = defaultdict(list)
     righe_sq = []
     motivi, tipi_ct = Counter(), Counter()
-    n_dnp = n_righe = n_senza_label = n_valutati = n_assenze = n_lunghe = n_nuove = n_uscito_tagliate = 0
+    n_dnp = n_righe = n_senza_label = n_valutati = n_assenze = n_lunghe = n_nuove = n_uscito_tagliate = n_pre = 0
     distr = Counter()
     for n_gara, g in enumerate(partite):
         labels = g.get("L") or []
@@ -118,6 +133,13 @@ def main():
             continue
         d = g.get("d", "1970-01-01")
         st = stagione(d)
+        tp = g.get("st")
+        if tp in (1, "1"):  # amichevole di preseason: minuti non rappresentativi, fuori dalla storia e dalle assenze
+            sq_ = [t.get("t") for t in g.get("T") or []]
+            for i, sq in enumerate(sq_):
+                righe_sq.append([d, g["e"], sq, sq_[1 - i] if len(sq_) == 2 else "", 1 if sq == g.get("h") else 0, 0, "", "", "", "", "", "", tp])
+            n_pre += 1
+            continue
         if st != stato_stag:  # nuova stagione: si riparte da zero
             stato_stag, n_partite_sq, giocatori = st, Counter(), {}
         squadre = g.get("T") or []
@@ -194,9 +216,9 @@ def main():
                 distr[n_ass] += 1
             if valutata:
                 righe_sq.append([d, g["e"], sq, opp, casa, 1, n_ass, round(persi, 1), n_new, round(persi_nuovi, 1),
-                                 n_ass - n_new, round(persi - persi_nuovi, 1)])
+                                 n_ass - n_new, round(persi - persi_nuovi, 1), tp])
             else:
-                righe_sq.append([d, g["e"], sq, opp, casa, 0, "", "", "", "", "", ""])
+                righe_sq.append([d, g["e"], sq, opp, casa, 0, "", "", "", "", "", "", tp])
             # aggiorna la storia
             for pid, m in gioc.items():
                 s = giocatori[pid]
@@ -213,7 +235,7 @@ def main():
     with open(os.path.join(OUT, "partite_squadra.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["data", "event", "squadra", "avversario", "casa", "valutata", "assenti_rotazione", "min_medi_persi",
-                    "nuove_assenze", "minuti_persi_nuovi", "assenze_in_corso", "minuti_persi_noti"])
+                    "nuove_assenze", "minuti_persi_nuovi", "assenze_in_corso", "minuti_persi_noti", "tipo_partita"])
         w.writerows(righe_sq)
     with open(os.path.join(OUT, "riepilogo.md"), "w", encoding="utf-8") as fh:
         tot = max(1, n_valutati)
@@ -221,6 +243,8 @@ def main():
         fh.write("Generato: %s UTC\n\n" % datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M"))
         fh.write("- Partite lette: %d (senza colonna MIN, scartate: %d)\n" % (len(partite), n_senza_label))
         fh.write("- Squadra-partita valutate (>= %d partite di storia nella stagione): %d\n" % (MIN_STORIA, n_valutati))
+        fh.write("- Partite escluse perche' con squadre non NBA (amichevoli estere, All-Star): %d. Partite di preseason fuori da storia e assenze: %d\n" % (n_non_nba, n_pre))
+        fh.write("- Tipo di partita (campo ESPN 'st': 1 preseason, 2 stagione regolare, 3 playoff; None = non indicato): %s\n" % dict(tipi_gara))
         fh.write("- Righe giocatore lette: %d, segnate 'non gioca' da ESPN: %d\n" % (n_righe, n_dnp))
         fh.write("- Assenze di rotazione dedotte: %d, di cui oltre 10 partite consecutive: %d, di cui nuove (giocava la partita prima): %d\n" % (n_assenze, n_lunghe, n_nuove))
         fh.write("- Righe scartate perche' giocatore 'uscito' (oltre le prime %d partite di assenza): %d\n" % (MAX_PARTITE_USCITO, n_uscito_tagliate))

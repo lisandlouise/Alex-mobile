@@ -28,12 +28,14 @@ jobs:
       - name: Allena
         run: |
           mkdir -p data/props
-          python modello_punti.py allena --box /tmp/box_giocatori.csv --squadre data/espn/assenze/partite_squadra.csv --mercato /tmp/mercato_storico.csv --out data/props/modello.pkl
+          python modello_punti.py allena --stat punti --box /tmp/box_giocatori.csv --squadre data/espn/assenze/partite_squadra.csv --mercato /tmp/mercato_storico.csv --out data/props/modello.pkl
+          python modello_punti.py allena --stat rimbalzi --box /tmp/box_giocatori.csv --squadre data/espn/assenze/partite_squadra.csv --mercato /tmp/mercato_storico.csv --out data/props/modello_rimbalzi.pkl
+          python modello_punti.py allena --stat assist --box /tmp/box_giocatori.csv --squadre data/espn/assenze/partite_squadra.csv --mercato /tmp/mercato_storico.csv --out data/props/modello_assist.pkl
       - name: Salva il modello
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add data/props/modello.pkl
+          git add data/props/modello.pkl data/props/modello_rimbalzi.pkl data/props/modello_assist.pkl
           if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
           git commit -m "Modello props riallenato"
           for i in 1 2 3 4 5; do

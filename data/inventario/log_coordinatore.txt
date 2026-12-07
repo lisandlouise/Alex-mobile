@@ -40,3 +40,24 @@
 [2026-12-07 18:24:56] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-07 18:29:57] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 390 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 390 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1770 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
 [2026-12-07 18:29:57] props: codice 0 in 0s - 
+[2026-12-07 18:34:19] salvato: rapido
+[2026-12-07 18:35:00] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 385 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 385 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1765 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 18:35:00] props: codice 0 in 0s - 
+[2026-12-07 18:35:01] pinnapi: codice 0 in 1s - 2026-12-07T18:35:01Z: partite NBA 6, cambiate 4, richieste oggi 45/95
+[2026-12-07 18:35:04] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 18:35:05] espn_infortuni: codice 0 in 0s - Infortuni: 92 giocatori, 3 righe nuove (cambi)
+[2026-12-07 18:35:05] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-07T18:35:05Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-07 18:40:05] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 380 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 380 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1760 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 18:40:06] props: codice 0 in 0s - 
+[2026-12-07 18:45:06] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 375 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 375 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1755 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 18:45:06] props: codice 0 in 0s - 
+[2026-12-07 18:45:10] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 18:50:11] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 370 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 370 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1750 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 18:50:11] props: codice 0 in 0s - 
+[2026-12-07 18:50:12] pinnapi: codice 0 in 1s - 2026-12-07T18:50:12Z: partite NBA 6, cambiate 2, richieste oggi 46/95
+[2026-12-07 18:55:13] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 365 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 365 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1745 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 18:55:13] props: codice 0 in 0s - 
+[2026-12-07 18:55:21] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 18:55:21] espn_infortuni: codice 0 in 0s - Infortuni: 91 giocatori, 0 righe nuove (cambi)
+[2026-12-07 19:00:22] totale: codice 0 in 1s -   Chicago Bulls - Brooklyn Nets (fra 360 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 360 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1740 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 19:00:22] props: codice 0 in 0s - 

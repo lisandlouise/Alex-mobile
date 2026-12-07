@@ -1,0 +1,43 @@
+name: Allena modello props
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: props-allena
+  cancel-in-progress: false
+
+jobs:
+  allena:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Librerie
+        run: pip install -q pandas numpy scipy scikit-learn
+      - name: Prepara i dati (box score, mercato storico)
+        run: |
+          python props_dati.py box --out /tmp/box_giocatori.csv
+          python props_dati.py mercato --out /tmp/mercato_storico.csv
+      - name: Allena
+        run: |
+          mkdir -p data/props
+          python modello_punti.py allena --box /tmp/box_giocatori.csv --squadre data/espn/assenze/partite_squadra.csv --mercato /tmp/mercato_storico.csv --out data/props/modello.pkl
+      - name: Salva il modello
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/props/modello.pkl
+          if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
+          git commit -m "Modello props riallenato"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 10
+          done
+          exit 1

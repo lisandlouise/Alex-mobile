@@ -1,0 +1,22 @@
+[2026-12-07 17:34:04] avvio, durata massima 335 minuti
+[2026-12-07 17:34:05] totale: codice 0 in 1s -   Toronto Raptors - Charlotte Hornets (fra 416 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Brooklyn Nets (fra 446 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 446 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 17:34:09] props: codice 0 in 4s - box: 11298 righe -> /tmp/tmpbzrxho2p/box_giocatori.csv | oggi: 4 partite, 8 squadre, 75 giocatori OUT | props (serata): codice 0 - 83 giocatori scritti in data/props/liste/lista_2026-12-07_1734Z.csv
+[2026-12-07 17:34:10] pinnapi: codice 0 in 1s - 2026-12-07T17:34:10Z: partite NBA 6, cambiate 4, richieste oggi 41/95
+[2026-12-07 17:34:14] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 17:34:14] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 0 righe nuove (cambi)
+[2026-12-07 17:34:16] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-07 17:34:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-07T17:34:16Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-07 17:39:17] totale: codice 0 in 1s -   Toronto Raptors - Charlotte Hornets (fra 411 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Brooklyn Nets (fra 441 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 441 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 17:39:17] props: codice 0 in 0s - 
+[2026-12-07 17:44:18] totale: codice 0 in 1s -   Toronto Raptors - Charlotte Hornets (fra 406 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Brooklyn Nets (fra 436 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 436 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 17:44:18] props: codice 0 in 0s - 
+[2026-12-07 17:44:21] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 17:49:21] totale: codice 0 in 1s -   Toronto Raptors - Charlotte Hornets (fra 401 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Brooklyn Nets (fra 431 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 431 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 17:49:21] props: codice 0 in 0s - 
+[2026-12-07 17:49:22] pinnapi: codice 0 in 1s - 2026-12-07T17:49:22Z: partite NBA 6, cambiate 5, richieste oggi 42/95
+[2026-12-07 17:54:23] totale: codice 0 in 1s -   Toronto Raptors - Charlotte Hornets (fra 396 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Brooklyn Nets (fra 426 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 426 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 17:54:23] props: codice 0 in 0s - 
+[2026-12-07 17:54:27] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 17:54:27] espn_infortuni: codice 0 in 0s - Infortuni: 98 giocatori, 11 righe nuove (cambi)
+[2026-12-07 17:59:27] totale: codice 0 in 1s -   Toronto Raptors - Charlotte Hornets (fra 391 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Brooklyn Nets (fra 421 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - Golden State Warriors (fra 421 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 17:59:28] props: codice 0 in 0s - 

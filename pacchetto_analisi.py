@@ -13,11 +13,11 @@ COLONNE = ["data", "event", "squadra", "avversario", "casa", "pid", "nome", "tit
            "tiri_liberi_tentati", "palle_perse", "plus_minus", "tipo_partita"]
 LEGGIMI = """PACCHETTO ANALISI ESPN - generato {ora} UTC
 
-box_giocatori.csv   Box score per giocatore (solo partite fra squadre NBA; colonna tipo_partita: 1 preseason, 2 regolare, 3 playoff), una riga per giocatore e partita (anche chi non gioca, con non_gioca=1).
+box_giocatori.csv   Box score per giocatore (solo partite fra squadre NBA; colonna tipo_partita: 1 preseason, 2 regolare, 3 playoff, 5 play-in), una riga per giocatore e partita (anche chi non gioca, con non_gioca=1: include chi e' in lista ma ha 0 minuti).
                     casa=1 se la squadra gioca in casa. minuti, punti, rimbalzi, assist, triple (fatte/tentate), tiri_tentati
                     (dal campo, triple comprese), tiri_liberi_tentati, palle_perse, plus_minus. Celle vuote = ESPN non da' il dato.
 partite_squadra.csv Una riga per squadra e partita. valutata=0 nelle prime 5 partite di stagione e in tutta la preseason (assenze non calcolate).
-                    tipo_partita: 1 preseason, 2 stagione regolare, 3 playoff (campo ESPN; vuoto = non indicato).
+                    tipo_partita: 1 preseason, 2 stagione regolare, 3 playoff, 5 play-in (campo ESPN).
                     assenti_rotazione / min_medi_persi = assenti di rotazione totali e minuti medi che portavano.
                     nuove_assenze / minuti_persi_nuovi = assenti oggi che avevano giocato la partita precedente della squadra.
                     assenze_in_corso / minuti_persi_noti = gli altri (assenti da piu' di una partita).
@@ -27,6 +27,10 @@ assenze/AAAA-MM.csv Una riga per giocatore di rotazione assente. nuova_assenza=1
 stato_box.json      Giorni di box score scaricati (array 'fatti'). Mancano pochi giorni con partite rinviate.
 
 REGOLE
+- motivo_dnp (box) c'e' solo per chi non ha giocato. 'COACH'S DECISION' e' l'etichetta predefinita di ESPN per quasi tutti i
+  non-giocatori: non e' una scelta tecnica verificata. Per questo tipo_motivo=scelta_tecnica nelle assenze di rotazione e' poco affidabile.
+- tipo_partita: 1 preseason, 2 stagione regolare, 3 playoff, 5 play-in.
+- Nelle partite di preseason del 2021 ci sono pochi box score incompleti (squadre con meno di 150 minuti totali): la preseason va comunque ignorata.
 - La preseason non entra nel calcolo delle assenze (minuti non rappresentativi); amichevoli con squadre estere e All-Star sono escluse.
 - Rotazione = primi 8 per minuti medi (minimo 15) nelle ultime 10 partite GIOCATE con la squadra nella stessa stagione.
 - Sono assenze DEDOTTE dai box score, non infortuni ufficiali. Il motivo di ESPN c'e' solo in circa il 30% dei casi.
@@ -83,9 +87,12 @@ def main():
             casa = 1 if sq == g.get("h") else 0
             for r in t.get("r", []):
                 pid, tit, nog, mot, vals = r[0], r[1], r[2], r[3], r[4:]
+                if not nog and minuti(v(vals, "MIN")) == 0:
+                    nog = 1  # in lista ma senza minuti: non ha giocato
                 if nog:
                     mins = pts = reb = ast = tf = tt = fga = fta = to = pm = ""
                 else:
+                    mot = ""  # ESPN scrive 'COACH'S DECISION' di default anche per chi ha giocato: lo ignoriamo
                     mins, pts, reb, ast, to, pm = minuti(v(vals, "MIN")), num(v(vals, "PTS")), num(v(vals, "REB")), num(v(vals, "AST")), num(v(vals, "TO")), num(str(v(vals, "+/-")).replace("+", ""))
                     tf, tt = coppia(v(vals, "3PT"))
                     fga = coppia(v(vals, "FG"))[1]

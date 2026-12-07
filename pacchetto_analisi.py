@@ -5,18 +5,19 @@ Contenuto: partite_squadra.csv, assenze/AAAA-MM.csv, box_giocatori.csv (box scor
 Va eseguito DOPO ricostruisci_assenze.py.
 """
 import csv, datetime, glob, io, json, os, zipfile
-from ricostruisci_assenze import ROOT, OUT, leggi_partite, minuti
+from ricostruisci_assenze import ROOT, OUT, leggi_partite, filtra_nba, minuti
 
 ZIP = os.path.join(ROOT, "pacchetto_analisi.zip")
 COLONNE = ["data", "event", "squadra", "avversario", "casa", "pid", "nome", "titolare", "non_gioca", "motivo_dnp",
            "minuti", "punti", "rimbalzi", "assist", "triple_fatte", "triple_tentate", "tiri_tentati",
-           "tiri_liberi_tentati", "palle_perse", "plus_minus"]
+           "tiri_liberi_tentati", "palle_perse", "plus_minus", "tipo_partita"]
 LEGGIMI = """PACCHETTO ANALISI ESPN - generato {ora} UTC
 
-box_giocatori.csv   Box score per giocatore, una riga per giocatore e partita (anche chi non gioca, con non_gioca=1).
+box_giocatori.csv   Box score per giocatore (solo partite fra squadre NBA; colonna tipo_partita: 1 preseason, 2 regolare, 3 playoff), una riga per giocatore e partita (anche chi non gioca, con non_gioca=1).
                     casa=1 se la squadra gioca in casa. minuti, punti, rimbalzi, assist, triple (fatte/tentate), tiri_tentati
                     (dal campo, triple comprese), tiri_liberi_tentati, palle_perse, plus_minus. Celle vuote = ESPN non da' il dato.
-partite_squadra.csv Una riga per squadra e partita. valutata=0 nelle prime 5 partite di stagione (assenze non calcolate).
+partite_squadra.csv Una riga per squadra e partita. valutata=0 nelle prime 5 partite di stagione e in tutta la preseason (assenze non calcolate).
+                    tipo_partita: 1 preseason, 2 stagione regolare, 3 playoff (campo ESPN; vuoto = non indicato).
                     assenti_rotazione / min_medi_persi = assenti di rotazione totali e minuti medi che portavano.
                     nuove_assenze / minuti_persi_nuovi = assenti oggi che avevano giocato la partita precedente della squadra.
                     assenze_in_corso / minuti_persi_noti = gli altri (assenti da piu' di una partita).
@@ -26,6 +27,7 @@ assenze/AAAA-MM.csv Una riga per giocatore di rotazione assente. nuova_assenza=1
 stato_box.json      Giorni di box score scaricati (array 'fatti'). Mancano pochi giorni con partite rinviate.
 
 REGOLE
+- La preseason non entra nel calcolo delle assenze (minuti non rappresentativi); amichevoli con squadre estere e All-Star sono escluse.
 - Rotazione = primi 8 per minuti medi (minimo 15) nelle ultime 10 partite GIOCATE con la squadra nella stessa stagione.
 - Sono assenze DEDOTTE dai box score, non infortuni ufficiali. Il motivo di ESPN c'e' solo in circa il 30% dei casi.
 - tipo_motivo: infortunio, malattia, riposo, sospeso, scelta_tecnica, personale, non_con_squadra, non_vestito, altro,
@@ -65,7 +67,8 @@ def main():
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(COLONNE)
     n = 0
-    for g in leggi_partite():
+    partite, _ = filtra_nba(leggi_partite())
+    for g in partite:
         L = g.get("L") or []
         ix = {k: L.index(k) for k in ("MIN", "PTS", "FG", "3PT", "FT", "REB", "AST", "TO", "+/-") if k in L}
 
@@ -88,7 +91,7 @@ def main():
                     fga = coppia(v(vals, "FG"))[1]
                     fta = coppia(v(vals, "FT"))[1]
                 w.writerow([g.get("d"), g.get("e"), sq, opp, casa, pid, nomi.get(pid, ""), tit, nog, mot,
-                            mins, pts, reb, ast, tf, tt, fga, fta, to, pm])
+                            mins, pts, reb, ast, tf, tt, fga, fta, to, pm, g.get("st")])
                 n += 1
     ora = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M")
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:

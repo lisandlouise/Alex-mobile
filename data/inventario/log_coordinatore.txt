@@ -166,3 +166,24 @@
 [2026-12-07 21:32:40] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 207 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1587 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1737 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
 [2026-12-07 21:32:40] props: codice 0 in 0s - 
 [2026-12-07 21:34:22] salvato: diretta
+[2026-12-07 21:35:24] salvato: rapido
+[2026-12-07 21:35:44] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-07T21:35:44Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-07 21:37:45] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 202 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1582 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1732 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 21:37:45] props: codice 0 in 0s - 
+[2026-12-07 21:37:46] pinnapi: codice 0 in 1s - 2026-12-07T21:37:46Z: partite NBA 6, cambiate 2, richieste oggi 57/95
+[2026-12-07 21:37:55] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 21:37:55] espn_infortuni: codice 0 in 0s - Infortuni: 92 giocatori, 0 righe nuove (cambi)
+[2026-12-07 21:42:56] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 197 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1577 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1727 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 21:42:56] props: codice 0 in 0s - 
+[2026-12-07 21:47:56] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 192 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1572 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1722 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 21:47:57] props: codice 0 in 0s - 
+[2026-12-07 21:47:59] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 21:53:00] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 187 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1567 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1717 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 21:53:00] props: codice 0 in 0s - 
+[2026-12-07 21:53:02] pinnapi: codice 0 in 2s - 2026-12-07T21:53:02Z: partite NBA 6, cambiate 0, richieste oggi 58/95
+[2026-12-07 21:58:03] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 182 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1562 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1712 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 21:58:03] props: codice 0 in 0s - 
+[2026-12-07 21:58:07] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 145} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-07 21:58:07] espn_infortuni: codice 0 in 0s - Infortuni: 92 giocatori, 0 righe nuove (cambi)
+[2026-12-07 22:03:08] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 177 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1557 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 1707 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 0, nuove quote 0, completate 0
+[2026-12-07 22:03:08] props: codice 0 in 0s - 

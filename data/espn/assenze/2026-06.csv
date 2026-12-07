@@ -1,0 +1,6 @@
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata
+2026-06-03,401859963,SA,NY,1,4397654,Adam Flagler,15.3,non_in_box,,,ignoto,10,2025-10-10
+2026-06-05,401859964,SA,NY,1,4397654,Adam Flagler,15.3,non_in_box,,,ignoto,11,2025-10-10
+2026-06-08,401859965,SA,NY,0,4397654,Adam Flagler,15.3,non_in_box,,,ignoto,12,2025-10-10
+2026-06-10,401859966,SA,NY,0,4397654,Adam Flagler,15.3,non_in_box,,,ignoto,13,2025-10-10
+2026-06-13,401859967,SA,NY,1,4397654,Adam Flagler,15.3,non_in_box,,,ignoto,14,2025-10-10

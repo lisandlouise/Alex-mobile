@@ -7,6 +7,8 @@
   Registro giocate finte  ogni 30 min (registra dopo le 08:00 italiane, completa le righe a partita finita)
   Registro 'totale con assenze' ogni 5 min la sera (registra le soglie 40/70, quote a -60 e -15 minuti, completa a partita finita)
   Lista props punti       ogni 5 min controlla; gira alle 18:00 italiane e 1 ora prima della prima partita
+  Bot Telegram props      ogni 5 min la sera (UTC 12-05), ogni 15 min altrimenti: invia la lista, legge le quote, esiti e riepilogo;
+                          se ha scritto qualcosa (lascia il file data/props/bot_da_salvare) si salva data/props subito
 Salva nel repository: Pinnacle/ESPN ogni 30 min, Diretta ogni 2 ore, tutto a fine corsa.
 Non ferma mai il ciclo per un errore. Solo libreria standard."""
 import collections, datetime, os, pathlib, subprocess, sys, time, traceback
@@ -43,12 +45,14 @@ TASKS = [
     # nome, comando, durata massima (s), intervallo (s) in funzione dell'ora UTC
     ("totale", [PY, "registro_totale.py"], 240, lambda h: 300 if (h >= 12 or h <= 5) else 1800),
     ("props", [PY, "props_task.py"], 1200, lambda h: 300 if (h >= 12 or h <= 5) else 3600),
+    ("bot_props", [PY, "bot/bot_props.py"], 120, lambda h: 300 if (h >= 12 or h <= 5) else 900),
     ("pinnapi", [PY, "collect_pinnapi.py"], 240, lambda h: 900 if (h >= 15 or h <= 4) else 3600),
     ("diretta", [PY, "scripts/collect_diretta_nba.py", "--mode", "update", "--max-minutes", "8"], 720, lambda h: 600 if (h >= 16 or h <= 5) else 3600),
     ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
     ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 10800),
     ("registro", [PY, "registro.py"], 300, lambda h: 1800),
 ]
+BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")
 SAVES = [
     ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
     ("diretta", ["data/diretta_nba"], 7200),
@@ -107,6 +111,12 @@ def main():
             tail = " | ".join([l for l in out.strip().split("\n") if l.strip()][-4:])[:400]
             log("%s: codice %s in %.0fs - %s" % (name, rc, time.time() - t0, tail))
             due[name] = time.time() + every(utc_h())
+            if name == "bot_props" and BOT_FLAG.exists():
+                try:
+                    BOT_FLAG.unlink()
+                except OSError:
+                    pass
+                save(["data/props"], "bot props")
         for name, paths, every in SAVES:
             if time.time() - saved[name] >= every:
                 save(paths, name)

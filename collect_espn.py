@@ -66,6 +66,18 @@ def append_lines(p, rows):
 
 
 # ---------------------------------------------------------------- infortuni
+def athlete_id(ath):
+    """Codice ESPN del giocatore (quello dei box score): athlete.id se c'e', altrimenti dal link della scheda (/id/NNN/).
+    NON si usa it.get("id"): e' il codice dell'infortunio, non del giocatore."""
+    if ath.get("id"):
+        return str(ath["id"])
+    for l in ath.get("links") or []:
+        m = re.search(r"/id/(\d+)", l.get("href") or "")
+        if m:
+            return m.group(1)
+    return ""
+
+
 def flatten_injuries(d):
     """{athleteId: record} dal rapporto ESPN (tollerante sulla struttura)."""
     out = {}
@@ -73,7 +85,7 @@ def flatten_injuries(d):
         tname = team.get("displayName") or team.get("name")
         for it in team.get("injuries", []) or []:
             ath = it.get("athlete") or {}
-            aid = str(ath.get("id") or it.get("id") or "")
+            aid = athlete_id(ath)
             if not aid:
                 continue
             det = it.get("details") or {}

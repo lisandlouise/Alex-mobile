@@ -1,0 +1,35 @@
+name: Ricostruisci assenze
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: assenze
+  cancel-in-progress: false
+
+jobs:
+  assenze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ricostruisci le assenze dai box score
+        run: python ricostruisci_assenze.py
+      - name: Salva i risultati
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/espn/assenze
+          if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
+          git commit -m "Assenze ricostruite dai box score"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 10
+          done
+          exit 1

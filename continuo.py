@@ -5,9 +5,11 @@
   Infortuni ESPN          ogni 20 min (UTC 12-04), ogni ora altrimenti
   Box score ESPN recenti  ogni 3 ore
   Registro giocate finte  ogni 30 min (registra dopo le 08:00 italiane, completa le righe a partita finita)
+  Registro 'totale con assenze' ogni 5 min la sera (registra le soglie 40/70, quote a -60 e -15 minuti, completa a partita finita)
+  Lista props punti       ogni 5 min controlla; gira alle 18:00 italiane e 1 ora prima della prima partita
 Salva nel repository: Pinnacle/ESPN ogni 30 min, Diretta ogni 2 ore, tutto a fine corsa.
 Non ferma mai il ciclo per un errore. Solo libreria standard."""
-import datetime, os, pathlib, subprocess, sys, time, traceback
+import collections, datetime, os, pathlib, subprocess, sys, time, traceback
 
 PY = sys.executable
 MAX_MIN = float(os.environ.get("MAX_MIN", "335"))
@@ -19,12 +21,28 @@ def utc_h():
     return datetime.datetime.now(datetime.timezone.utc).hour
 
 
+DIARIO = collections.deque(maxlen=300)
+DIARIO_FILE = pathlib.Path("data/inventario/log_coordinatore.txt")
+
+
 def log(m):
-    print("[%s] %s" % (datetime.datetime.now(datetime.timezone.utc).strftime("%H:%M:%S"), m), flush=True)
+    riga = "[%s] %s" % (datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S"), m)
+    print(riga, flush=True)
+    DIARIO.append(riga)
+
+
+def scrivi_diario():
+    try:
+        DIARIO_FILE.parent.mkdir(parents=True, exist_ok=True)
+        DIARIO_FILE.write_text("\n".join(DIARIO) + "\n", encoding="utf-8")
+    except Exception:
+        pass
 
 
 TASKS = [
     # nome, comando, durata massima (s), intervallo (s) in funzione dell'ora UTC
+    ("totale", [PY, "registro_totale.py"], 240, lambda h: 300 if (h >= 12 or h <= 5) else 1800),
+    ("props", [PY, "props_task.py"], 1200, lambda h: 300 if (h >= 12 or h <= 5) else 3600),
     ("pinnapi", [PY, "collect_pinnapi.py"], 240, lambda h: 900 if (h >= 15 or h <= 4) else 3600),
     ("diretta", [PY, "scripts/collect_diretta_nba.py", "--mode", "update", "--max-minutes", "8"], 720, lambda h: 600 if (h >= 16 or h <= 5) else 3600),
     ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
@@ -32,7 +50,7 @@ TASKS = [
     ("registro", [PY, "registro.py"], 300, lambda h: 1800),
 ]
 SAVES = [
-    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/registro"], 1800),
+    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
     ("diretta", ["data/diretta_nba"], 7200),
 ]
 
@@ -46,6 +64,7 @@ def sh(cmd, timeout=300):
 
 
 def save(paths, label):
+    scrivi_diario()
     sh(["git", "config", "user.name", "github-actions[bot]"])
     sh(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
     present = [p for p in paths if pathlib.Path(p).exists()]
@@ -94,7 +113,7 @@ def main():
                 saved[name] = time.time()
         time.sleep(TICK)
     log("fine del tempo: salvataggio finale")
-    save(["data/pinnapi", "data/espn", "data/diretta_nba"], "finale")
+    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/registro", "data/props"], "finale")
 
 
 if __name__ == "__main__":

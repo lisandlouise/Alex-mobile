@@ -2,7 +2,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-01,401360585,NO,DET,0,3062679,Josh Hart,35.6,non_in_box,,,ignoto,1,2022-01-31,1
 2022-02-01,401360587,WSH,MIL,0,6580,Bradley Beal,36.0,non_in_box,,,uscito,1,2022-01-29,1
 2022-02-01,401360587,MIL,WSH,1,3438,George Hill,24.5,non_in_box,,,ignoto,2,2022-01-28,0
-2022-02-01,401360587,MIL,WSH,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,50,2021-10-19,0
 2022-02-01,401360588,CHI,ORL,1,4066421,Lonzo Ball,33.4,non_in_box,,LEFT KNEE,infortunio,10,2022-01-14,0
 2022-02-01,401360588,CHI,ORL,1,4431687,Patrick Williams,24.8,non_in_box,,,ignoto,37,2021-10-28,0
 2022-02-01,401360589,MIN,DEN,1,3136776,D'Angelo Russell,30.1,non_in_box,,,ignoto,3,2022-01-27,0
@@ -18,6 +17,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-01,401360603,MIA,TOR,0,3012,Kyle Lowry,33.0,non_in_box,,,ignoto,9,2022-01-15,0
 2022-02-01,401360603,MIA,TOR,0,3074213,Omer Yurtseven,25.3,non_in_box,,COACH'S DECISION,scelta_tecnica,3,2022-01-26,0
 2022-02-01,401360603,TOR,MIA,1,2578240,Khem Birch,18.4,non_in_box,,,ignoto,6,2022-01-14,0
+2022-02-02,401360592,ORL,IND,0,4066221,Hassani Gravett,21.5,non_in_box,,,uscito,1,2022-01-03,0
 2022-02-02,401360592,IND,ORL,1,3155942,Domantas Sabonis,37.1,non_in_box,,,ignoto,2,2022-01-29,0
 2022-02-02,401360592,IND,ORL,1,2566769,Malcolm Brogdon,29.8,non_in_box,,,ignoto,8,2022-01-19,0
 2022-02-02,401360592,IND,ORL,1,4278031,Oshae Brissett,21.6,DNP,SORE RIGHT ANKLE,SORE RIGHT ANKLE,infortunio,2,2022-01-29,0
@@ -80,7 +80,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-04,401360608,IND,CHI,1,2566769,Malcolm Brogdon,29.8,non_in_box,,,ignoto,9,2022-01-19,0
 2022-02-04,401360608,IND,CHI,1,2530530,T.J. McConnell,21.2,non_in_box,,,ignoto,17,2021-12-01,0
 2022-02-04,401360609,ATL,TOR,0,3428,Danilo Gallinari,25.6,non_in_box,,,ignoto,1,2022-02-03,1
-2022-02-04,401360609,TOR,ATL,1,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,3,2021-11-13,0
+2022-02-04,401360609,TOR,ATL,1,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,3,2021-11-13,0
 2022-02-04,401360610,PHI,DAL,0,3929325,Furkan Korkmaz,29.2,non_in_box,,,ignoto,3,2022-01-29,0
 2022-02-04,401360610,PHI,DAL,0,3915195,Shake Milton,24.0,non_in_box,,,ignoto,16,2022-01-03,0
 2022-02-04,401360610,DAL,PHI,1,3102531,Kristaps Porzingis,27.8,non_in_box,,,scambiato,3,2022-01-29,0
@@ -105,14 +105,13 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-04,401360614,POR,OKC,1,2595516,Norman Powell,35.8,non_in_box,,,scambiato,1,2022-02-02,1
 2022-02-04,401360614,POR,OKC,1,2580365,Larry Nance Jr.,30.4,DNP,RIGHT KNEE INFLAMMATION,RIGHT KNEE INFLAMMATION,scambiato,16,2022-01-05,0
 2022-02-05,401360615,MEM,ORL,0,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,14,2022-01-08,0
-2022-02-05,401360615,ORL,MEM,1,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,1,2022-01-09,0
+2022-02-05,401360615,ORL,MEM,1,4066221,Hassani Gravett,21.5,non_in_box,,,uscito,2,2022-01-03,0
 2022-02-05,401360616,MIA,CHA,0,4065778,Max Strus,27.4,non_in_box,,,ignoto,1,2022-02-03,1
 2022-02-05,401360617,PHX,WSH,0,3064230,Cameron Payne,20.2,non_in_box,,RIGHT WRIST SPRAIN,infortunio,7,2022-01-22,0
 2022-02-05,401360617,WSH,PHX,1,6580,Bradley Beal,36.0,non_in_box,,,uscito,3,2022-01-29,0
 2022-02-05,401360618,NY,LAL,0,3456,Derrick Rose,27.7,non_in_box,,RIGHT ANKLE SORENESS,infortunio,24,2021-12-16,0
 2022-02-05,401360618,LAL,NY,1,1975,Carmelo Anthony,24.4,non_in_box,,,ignoto,1,2022-02-03,1
 2022-02-05,401360619,MIL,POR,0,3438,George Hill,24.5,non_in_box,,,ignoto,3,2022-01-28,0
-2022-02-05,401360619,MIL,POR,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,51,2021-10-19,0
 2022-02-05,401360619,POR,MIL,1,2490620,Robert Covington,35.9,non_in_box,,,scambiato,2,2022-02-02,0
 2022-02-05,401360619,POR,MIL,1,2595516,Norman Powell,35.8,non_in_box,,,scambiato,2,2022-02-02,0
 2022-02-05,401360619,POR,MIL,1,2580365,Larry Nance Jr.,30.4,non_in_box,,RIGHT KNEE INFLAMMATION,scambiato,17,2022-01-05,0
@@ -138,7 +137,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-06,401360624,IND,CLE,0,2530530,T.J. McConnell,21.2,non_in_box,,,ignoto,18,2021-12-01,0
 2022-02-06,401360624,CLE,IND,1,4396907,Darius Garland,35.8,non_in_box,,,ignoto,4,2022-01-30,0
 2022-02-06,401360624,CLE,IND,1,4066336,Lauri Markkanen,30.8,non_in_box,,,ignoto,7,2022-01-22,0
-2022-02-06,401360625,ORL,BOS,1,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,2,2022-01-09,0
+2022-02-06,401360625,ORL,BOS,1,4066221,Hassani Gravett,21.5,non_in_box,,,uscito,3,2022-01-03,0
 2022-02-06,401360626,DAL,ATL,1,3102531,Kristaps Porzingis,27.8,non_in_box,,,scambiato,4,2022-01-29,0
 2022-02-06,401360626,DAL,ATL,1,2960236,Maxi Kleber,25.3,DNP,LEFT KNEE,LEFT KNEE,infortunio,2,2022-02-02,0
 2022-02-06,401360626,DAL,ATL,1,6448,Brandon Knight,18.3,non_in_box,,,ignoto,6,2021-12-27,0
@@ -147,9 +146,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-06,401360627,HOU,NO,1,2451037,Daniel Theis,21.3,DNP,COACH'S DECISION,COACH'S DECISION,scambiato,6,2022-01-14,0
 2022-02-06,401360628,MIL,LAC,0,3135045,Grayson Allen,27.5,non_in_box,,,ignoto,1,2022-02-05,1
 2022-02-06,401360628,MIL,LAC,0,3438,George Hill,24.5,non_in_box,,,ignoto,4,2022-01-28,0
-2022-02-06,401360628,MIL,LAC,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,52,2021-10-19,0
 2022-02-06,401360628,LAC,MIL,1,4251,Paul George,36.8,non_in_box,,,ignoto,23,2021-12-22,0
-2022-02-07,401360629,TOR,CHA,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,4,2021-11-13,0
+2022-02-07,401360629,TOR,CHA,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,4,2021-11-13,0
 2022-02-07,401360629,CHA,TOR,1,3138161,Cody Martin,27.7,non_in_box,,,ignoto,1,2022-02-05,1
 2022-02-07,401360630,MIA,WSH,0,4395725,Tyler Herro,32.9,non_in_box,,,ignoto,1,2022-02-05,1
 2022-02-07,401360631,PHX,CHI,0,3064230,Cameron Payne,20.2,non_in_box,,RIGHT WRIST SPRAIN,infortunio,8,2022-01-22,0
@@ -191,9 +189,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-08,401360640,NY,DEN,0,2991280,Nerlens Noel,21.6,non_in_box,,,uscito,1,2022-02-07,1
 2022-02-08,401360640,DEN,NY,1,6617,Austin Rivers,22.4,non_in_box,,,ignoto,1,2022-02-06,1
 2022-02-08,401360641,MIL,LAL,0,3438,George Hill,24.5,non_in_box,,,ignoto,5,2022-01-28,0
-2022-02-08,401360641,MIL,LAL,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,53,2021-10-19,0
 2022-02-08,401360641,LAL,MIL,1,1975,Carmelo Anthony,24.4,non_in_box,,,ignoto,2,2022-02-03,0
-2022-02-08,401360642,ORL,POR,0,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,3,2022-01-09,0
 2022-02-08,401360642,POR,ORL,1,2490149,CJ McCollum,35.9,non_in_box,,,scambiato,1,2022-02-05,1
 2022-02-08,401360642,POR,ORL,1,2580365,Larry Nance Jr.,30.4,non_in_box,,RIGHT KNEE INFLAMMATION,scambiato,18,2022-01-05,0
 2022-02-08,401360642,POR,ORL,1,2528353,Tony Snell,20.1,non_in_box,,,scambiato,1,2022-02-05,1
@@ -207,7 +203,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-09,401360645,CHI,CHA,0,4431687,Patrick Williams,24.8,non_in_box,,,ignoto,42,2021-10-28,0
 2022-02-09,401360645,CHA,CHI,1,4249,Gordon Hayward,28.7,non_in_box,,,ignoto,1,2022-02-07,1
 2022-02-09,401360645,CHA,CHI,1,3138161,Cody Martin,27.7,non_in_box,,,ignoto,2,2022-02-05,0
-2022-02-09,401360646,TOR,OKC,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,5,2021-11-13,0
+2022-02-09,401360646,TOR,OKC,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,5,2021-11-13,0
 2022-02-09,401360646,OKC,TOR,1,4278073,Shai Gilgeous-Alexander,33.0,non_in_box,,,ignoto,6,2022-01-28,0
 2022-02-09,401360646,OKC,TOR,1,4432813,Jeremiah Robinson-Earl,25.0,non_in_box,,SPRAINED RIGHT FOOT,infortunio,6,2022-01-28,0
 2022-02-09,401360646,OKC,TOR,1,4397183,Aaron Wiggins,23.8,non_in_box,,,ignoto,4,2022-02-02,0
@@ -235,13 +231,13 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-10,401360652,NO,MIA,1,4278039,Nickeil Alexander-Walker,24.5,non_in_box,,,scambiato,2,2022-02-06,0
 2022-02-10,401360652,NO,MIA,1,2999409,Willy Hernangomez,21.1,non_in_box,,,ignoto,4,2022-02-01,0
 2022-02-10,401360653,TOR,HOU,0,2991230,Fred VanVleet,40.7,non_in_box,,,ignoto,1,2022-02-09,1
-2022-02-10,401360653,TOR,HOU,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,6,2021-11-13,0
+2022-02-10,401360653,TOR,HOU,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,6,2021-11-13,0
 2022-02-10,401360653,HOU,TOR,1,3431,Eric Gordon,30.6,DNP,LEFT HEEL,LEFT HEEL,altro,3,2022-02-04,0
 2022-02-10,401360653,HOU,TOR,1,2451037,Daniel Theis,21.3,non_in_box,,COACH'S DECISION,scambiato,8,2022-01-14,0
 2022-02-10,401360654,LAC,DAL,0,4251,Paul George,36.8,non_in_box,,,ignoto,25,2021-12-22,0
 2022-02-10,401360654,DAL,LAC,1,3102531,Kristaps Porzingis,27.8,non_in_box,,,scambiato,6,2022-01-29,0
 2022-02-10,401360655,MIL,PHX,0,3438,George Hill,24.5,non_in_box,,,ignoto,6,2022-01-28,0
-2022-02-10,401360655,MIL,PHX,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,54,2021-10-19,0
+2022-02-10,401360655,MIL,PHX,0,3934673,Donte DiVincenzo,21.7,non_in_box,,,scambiato,1,2022-02-08,1
 2022-02-10,401360655,PHX,MIL,1,3064230,Cameron Payne,20.2,DNP,RIGHT WRIST SPRAIN,RIGHT WRIST SPRAIN,infortunio,10,2022-01-22,0
 2022-02-10,401360656,NY,GS,0,4395625,RJ Barrett,35.8,non_in_box,,,ignoto,1,2022-02-08,1
 2022-02-10,401360656,NY,GS,0,3456,Derrick Rose,27.7,non_in_box,,RIGHT ANKLE SORENESS,infortunio,27,2021-12-16,0
@@ -265,7 +261,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-11,401360661,BOS,DEN,1,3032979,Dennis Schroder,18.7,non_in_box,,,scambiato,1,2022-02-08,1
 2022-02-11,401360662,CHI,MIN,1,4066421,Lonzo Ball,33.4,non_in_box,,LEFT KNEE,infortunio,16,2022-01-14,0
 2022-02-11,401360662,CHI,MIN,1,4431687,Patrick Williams,24.8,non_in_box,,,ignoto,43,2021-10-28,0
-2022-02-11,401360663,ORL,UTAH,0,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,4,2022-01-09,0
+2022-02-11,401360663,ORL,UTAH,0,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,1,2022-01-09,0
 2022-02-11,401360663,UTAH,ORL,1,3032976,Rudy Gobert,34.0,non_in_box,,,ignoto,9,2022-01-23,0
 2022-02-12,401360664,NY,POR,0,4395625,RJ Barrett,35.8,non_in_box,,,ignoto,2,2022-02-08,0
 2022-02-12,401360664,NY,POR,0,3456,Derrick Rose,27.7,non_in_box,,RIGHT ANKLE SORENESS,infortunio,28,2021-12-16,0
@@ -282,7 +278,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-12,401360668,PHI,CLE,1,2326307,Seth Curry,34.8,non_in_box,,,scambiato,2,2022-02-08,0
 2022-02-12,401360669,DEN,TOR,0,3059310,Monte Morris,29.9,non_in_box,,,ignoto,2,2022-02-08,0
 2022-02-12,401360669,DEN,TOR,0,4431690,Zeke Nnaji,21.7,non_in_box,,,ignoto,1,2022-02-11,1
-2022-02-12,401360669,TOR,DEN,1,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,7,2021-11-13,0
+2022-02-12,401360669,TOR,DEN,1,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,7,2021-11-13,0
 2022-02-12,401360670,BKN,MIA,0,3992,James Harden,37.2,non_in_box,,LEFT HAMSTRING,scambiato,5,2022-02-02,0
 2022-02-12,401360670,BKN,MIA,0,3202,Kevin Durant,35.2,non_in_box,,,ignoto,14,2022-01-15,0
 2022-02-12,401360670,BKN,MIA,0,2983,LaMarcus Aldridge,20.8,non_in_box,,,ignoto,7,2022-01-29,0
@@ -297,7 +293,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-12,401360672,DAL,LAC,1,6448,Brandon Knight,18.3,non_in_box,,,ignoto,8,2021-12-27,0
 2022-02-12,401360673,LAL,GS,0,1975,Carmelo Anthony,24.4,non_in_box,,,ignoto,4,2022-02-03,0
 2022-02-12,401360673,GS,LAL,1,6589,Draymond Green,32.4,non_in_box,,,ignoto,20,2022-01-05,0
-2022-02-12,401360674,ORL,PHX,0,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,5,2022-01-09,0
+2022-02-12,401360674,ORL,PHX,0,2488945,Tim Frazier,19.9,non_in_box,,,scambiato,2,2022-01-09,0
 2022-02-12,401360674,PHX,ORL,1,3064230,Cameron Payne,20.2,non_in_box,,RIGHT WRIST SPRAIN,infortunio,11,2022-01-22,0
 2022-02-13,401360675,ATL,BOS,0,3908845,John Collins,27.7,non_in_box,,,ignoto,1,2022-02-11,1
 2022-02-13,401360675,BOS,ATL,1,2581190,Josh Richardson,21.1,non_in_box,,,scambiato,2,2022-02-08,0
@@ -326,8 +322,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-14,401360681,MIL,POR,1,3032977,Giannis Antetokounmpo,32.1,non_in_box,,,ignoto,1,2022-02-10,1
 2022-02-14,401360681,MIL,POR,1,3438,George Hill,24.5,non_in_box,,,ignoto,7,2022-01-28,0
 2022-02-14,401360681,MIL,POR,1,2578239,Pat Connaughton,24.3,non_in_box,,,ignoto,1,2022-02-10,1
-2022-02-14,401360681,MIL,POR,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,55,2021-10-19,0
-2022-02-14,401360682,TOR,NO,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,8,2021-11-13,0
+2022-02-14,401360681,MIL,POR,1,2530572,Langston Galloway,16.3,non_in_box,,,uscito,1,2022-01-10,0
+2022-02-14,401360682,TOR,NO,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,8,2021-11-13,0
 2022-02-14,401360683,DEN,ORL,1,3059310,Monte Morris,29.9,non_in_box,,,ignoto,3,2022-02-08,0
 2022-02-14,401360683,DEN,ORL,1,4431690,Zeke Nnaji,21.7,non_in_box,,,ignoto,2,2022-02-11,0
 2022-02-14,401360684,HOU,UTAH,0,2451037,Daniel Theis,21.3,non_in_box,,COACH'S DECISION,scambiato,9,2022-01-14,0
@@ -346,7 +342,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-15,401360689,IND,MIL,0,2530530,T.J. McConnell,21.2,non_in_box,,RIGHT WRIST INJURY,infortunio,22,2021-12-01,0
 2022-02-15,401360689,MIL,IND,1,3438,George Hill,24.5,non_in_box,,,ignoto,8,2022-01-28,0
 2022-02-15,401360689,MIL,IND,1,2578239,Pat Connaughton,24.3,non_in_box,,,ignoto,2,2022-02-10,0
-2022-02-15,401360689,MIL,IND,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,56,2021-10-19,0
+2022-02-15,401360689,MIL,IND,1,2530572,Langston Galloway,16.3,non_in_box,,,uscito,2,2022-01-10,0
 2022-02-15,401360690,CHA,MIN,0,4249,Gordon Hayward,28.7,non_in_box,,,ignoto,4,2022-02-07,0
 2022-02-15,401360690,CHA,MIN,0,3138161,Cody Martin,27.7,non_in_box,,,ignoto,5,2022-02-05,0
 2022-02-15,401360691,MEM,NO,0,4279888,Ja Morant,34.6,non_in_box,,,ignoto,1,2022-02-12,1
@@ -378,7 +374,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-16,401360698,POR,MEM,0,4065697,Dennis Smith Jr.,16.6,non_in_box,,,uscito,3,2022-02-09,0
 2022-02-16,401360698,MEM,POR,1,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,19,2022-01-08,0
 2022-02-16,401360699,TOR,MIN,0,2991230,Fred VanVleet,39.5,non_in_box,,,ignoto,1,2022-02-14,1
-2022-02-16,401360699,TOR,MIN,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,9,2021-11-13,0
+2022-02-16,401360699,TOR,MIN,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,9,2021-11-13,0
 2022-02-16,401360700,SA,OKC,0,2530276,Tyler Johnson,17.7,non_in_box,,,uscito,3,2022-01-10,0
 2022-02-16,401360700,OKC,SA,1,4397020,Luguentz Dort,34.5,non_in_box,,,uscito,2,2022-02-12,0
 2022-02-16,401360700,OKC,SA,1,4278073,Shai Gilgeous-Alexander,33.0,non_in_box,,,ignoto,10,2022-01-28,0
@@ -400,7 +396,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-17,401360706,MIL,PHI,1,3135045,Grayson Allen,26.4,non_in_box,,,ignoto,1,2022-02-15,1
 2022-02-17,401360706,MIL,PHI,1,3438,George Hill,24.5,non_in_box,,,ignoto,9,2022-01-28,0
 2022-02-17,401360706,MIL,PHI,1,2578239,Pat Connaughton,24.3,non_in_box,,,ignoto,3,2022-02-10,0
-2022-02-17,401360706,MIL,PHI,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,57,2021-10-19,0
+2022-02-17,401360706,MIL,PHI,1,2530572,Langston Galloway,16.3,non_in_box,,,uscito,3,2022-01-10,0
 2022-02-17,401360707,HOU,LAC,0,3431,Eric Gordon,31.2,non_in_box,,,ignoto,1,2022-02-16,1
 2022-02-17,401360707,HOU,LAC,0,4397140,Kevin Porter Jr.,30.2,non_in_box,,,ignoto,2,2022-02-14,0
 2022-02-17,401360707,LAC,HOU,1,4251,Paul George,36.8,non_in_box,,,ignoto,29,2021-12-22,0
@@ -409,6 +405,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-17,401401136,BKN,WSH,1,3992,James Harden,37.2,non_in_box,,LEFT HAMSTRING,scambiato,8,2022-02-02,0
 2022-02-17,401401136,BKN,WSH,1,3202,Kevin Durant,35.2,non_in_box,,,ignoto,17,2022-01-15,0
 2022-02-17,401401136,BKN,WSH,1,3999,James Johnson,23.4,DNP,SORE RIGHT WRIST,SORE RIGHT WRIST,infortunio,1,2022-02-16,1
+2022-02-24,401360708,CLE,DET,0,4396907,Darius Garland,35.3,non_in_box,,,ignoto,1,2022-02-15,1
 2022-02-24,401360708,CLE,DET,0,2991043,Caris LeVert,31.2,non_in_box,,,ignoto,1,2022-02-15,1
 2022-02-24,401360708,DET,CLE,1,4065651,Frank Jackson,21.9,DNP,BACK INJURY,BACK INJURY,infortunio,3,2022-02-11,0
 2022-02-24,401360709,BKN,BOS,1,6442,Kyrie Irving,37.2,non_in_box,,,ignoto,4,2022-02-12,0
@@ -417,22 +414,19 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-24,401360710,ATL,CHI,0,3908845,John Collins,27.7,non_in_box,,,ignoto,4,2022-02-11,0
 2022-02-24,401360710,CHI,ATL,1,4066421,Lonzo Ball,33.4,non_in_box,,LEFT KNEE,infortunio,20,2022-01-14,0
 2022-02-24,401360710,CHI,ATL,1,4431687,Patrick Williams,24.8,non_in_box,,,ignoto,47,2021-10-28,0
-2022-02-24,401360710,CHI,ATL,1,2991350,Alex Caruso,24.1,non_in_box,,,ignoto,1,2022-01-21,0
 2022-02-24,401360711,MEM,MIN,0,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,20,2022-01-08,0
+2022-02-24,401360712,PHX,OKC,0,2779,Chris Paul,34.2,non_in_box,,,ignoto,1,2022-02-16,1
 2022-02-24,401360712,PHX,OKC,0,3064230,Cameron Payne,20.2,non_in_box,,RIGHT WRIST SPRAIN,infortunio,14,2022-01-22,0
-2022-02-24,401360712,PHX,OKC,0,6427,Bismack Biyombo,17.6,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,3,2022-02-12,0
 2022-02-24,401360712,OKC,PHX,1,4397020,Luguentz Dort,34.5,non_in_box,,,uscito,3,2022-02-12,0
 2022-02-24,401360712,OKC,PHX,1,3133626,Kenrich Williams,26.0,non_in_box,,,uscito,2,2022-02-14,0
 2022-02-24,401360712,OKC,PHX,1,4432813,Jeremiah Robinson-Earl,25.0,non_in_box,,SPRAINED RIGHT FOOT,infortunio,11,2022-01-28,0
 2022-02-24,401360713,GS,POR,0,6589,Draymond Green,32.4,non_in_box,,,ignoto,23,2022-01-05,0
-2022-02-24,401360713,GS,POR,0,2386,Andre Iguodala,19.5,non_in_box,,,ignoto,1,2022-02-07,0
 2022-02-24,401360713,POR,GS,1,3102530,Jusuf Nurkic,31.5,non_in_box,,,uscito,1,2022-02-16,1
 2022-02-24,401360713,POR,GS,1,2580365,Larry Nance Jr.,30.4,non_in_box,,RIGHT KNEE INFLAMMATION,scambiato,23,2022-01-05,0
 2022-02-24,401360714,DEN,SAC,0,4431690,Zeke Nnaji,21.7,non_in_box,,,ignoto,4,2022-02-11,0
 2022-02-24,401360714,SAC,DEN,1,3914283,Chimezie Metu,22.1,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-02-16,1
 2022-02-25,401360715,TOR,CHA,0,3934719,OG Anunoby,35.1,non_in_box,,,ignoto,1,2022-02-16,1
-2022-02-25,401360715,TOR,CHA,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,10,2021-11-13,0
-2022-02-25,401360715,TOR,CHA,0,3136491,D.J. Wilson,16.0,non_in_box,,,ignoto,1,2022-01-07,0
+2022-02-25,401360715,TOR,CHA,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,10,2021-11-13,0
 2022-02-25,401360715,CHA,TOR,1,4249,Gordon Hayward,28.7,non_in_box,,,ignoto,6,2022-02-07,0
 2022-02-25,401360716,OKC,IND,0,4871145,Josh Giddey,33.6,non_in_box,,,uscito,1,2022-02-24,1
 2022-02-25,401360716,OKC,IND,0,3133626,Kenrich Williams,26.0,non_in_box,,,uscito,3,2022-02-14,0
@@ -444,36 +438,35 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-25,401360719,NY,MIA,1,4397014,Quentin Grimes,26.6,0_min,,,ignoto,1,2022-02-16,1
 2022-02-25,401360719,NY,MIA,1,6479,Kemba Walker,22.4,non_in_box,,,uscito,1,2022-02-16,1
 2022-02-25,401360720,MIN,PHI,1,3907822,Malik Beasley,19.8,DNP,NON-COVID ILLNESS,NON-COVID ILLNESS,malattia,1,2022-02-24,1
+2022-02-25,401360721,PHX,NO,1,2779,Chris Paul,34.2,non_in_box,,,ignoto,2,2022-02-16,0
 2022-02-25,401360721,PHX,NO,1,3064230,Cameron Payne,20.2,non_in_box,,RIGHT WRIST SPRAIN,infortunio,15,2022-01-22,0
 2022-02-25,401360722,DAL,UTAH,0,6448,Brandon Knight,18.3,non_in_box,,,ignoto,11,2021-12-27,0
-2022-02-25,401360722,UTAH,DAL,1,3005,Rudy Gay,20.0,non_in_box,,,ignoto,1,2022-02-04,0
 2022-02-25,401360723,LAC,LAL,0,4251,Paul George,36.8,non_in_box,,,ignoto,30,2021-12-22,0
 2022-02-25,401360723,LAC,LAL,0,2595516,Norman Powell,27.0,non_in_box,,,ignoto,5,2022-02-10,0
 2022-02-25,401360723,LAL,LAC,1,6583,Anthony Davis,34.3,non_in_box,,,ignoto,1,2022-02-16,1
 2022-02-25,401360723,LAL,LAC,1,4240,Avery Bradley,23.4,non_in_box,,,ignoto,2,2022-02-12,0
 2022-02-26,401360724,DET,BOS,1,4065651,Frank Jackson,21.9,DNP,BACK SPASMS,BACK SPASMS,infortunio,4,2022-02-11,0
 2022-02-26,401360725,TOR,ATL,0,3934719,OG Anunoby,35.1,non_in_box,,,ignoto,2,2022-02-16,0
-2022-02-26,401360725,TOR,ATL,0,3423,Goran Dragic,18.2,non_in_box,,COACH'S DECISION,scambiato,11,2021-11-13,0
+2022-02-26,401360725,TOR,ATL,0,3423,Goran Dragic,18.0,non_in_box,,COACH'S DECISION,scambiato,11,2021-11-13,0
 2022-02-26,401360725,ATL,TOR,1,3908845,John Collins,27.7,non_in_box,,,ignoto,5,2022-02-11,0
+2022-02-26,401360726,CLE,WSH,1,4396907,Darius Garland,35.3,non_in_box,,,ignoto,2,2022-02-15,0
 2022-02-26,401360726,CLE,WSH,1,2991043,Caris LeVert,31.2,non_in_box,,,ignoto,2,2022-02-15,0
-2022-02-26,401360726,CLE,WSH,1,3026,Rajon Rondo,22.1,non_in_box,,,ignoto,1,2022-02-24,1
+2022-02-26,401360727,SA,MIA,0,3907497,Dejounte Murray,36.5,non_in_box,,,ignoto,1,2022-02-25,1
 2022-02-26,401360727,SA,MIA,0,4395723,Keldon Johnson,34.3,non_in_box,,,ignoto,1,2022-02-25,1
 2022-02-26,401360727,SA,MIA,0,3134908,Jakob Poeltl,29.8,non_in_box,,,ignoto,1,2022-02-25,1
 2022-02-26,401360727,MIA,SA,1,4065778,Max Strus,22.9,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-02-25,1
 2022-02-26,401360728,MEM,CHI,0,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,21,2022-01-08,0
 2022-02-26,401360728,CHI,MEM,1,4066421,Lonzo Ball,33.4,non_in_box,,LEFT KNEE,infortunio,21,2022-01-14,0
 2022-02-26,401360728,CHI,MEM,1,4431687,Patrick Williams,24.8,non_in_box,,,ignoto,48,2021-10-28,0
-2022-02-26,401360728,CHI,MEM,1,2991350,Alex Caruso,24.1,non_in_box,,,ignoto,2,2022-01-21,0
 2022-02-26,401360729,BKN,MIL,0,3202,Kevin Durant,35.2,non_in_box,,,ignoto,19,2022-01-15,0
 2022-02-26,401360729,MIL,BKN,1,3438,George Hill,24.5,non_in_box,,,ignoto,10,2022-01-28,0
 2022-02-26,401360729,MIL,BKN,1,2578239,Pat Connaughton,24.3,non_in_box,,,ignoto,4,2022-02-10,0
-2022-02-26,401360729,MIL,BKN,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,58,2021-10-19,0
-2022-02-26,401360729,MIL,BKN,1,3129951,Elijah Bryant,19.8,non_in_box,,,uscito,2,2021-10-13,0
 2022-02-26,401360730,SAC,DEN,0,3914283,Chimezie Metu,22.1,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2022-02-16,0
 2022-02-26,401360730,DEN,SAC,1,4431690,Zeke Nnaji,21.7,non_in_box,,,ignoto,5,2022-02-11,0
 2022-02-27,401360731,NY,PHI,1,3456,Derrick Rose,27.7,non_in_box,,RIGHT ANKLE SORENESS,infortunio,32,2021-12-16,0
 2022-02-27,401360731,NY,PHI,1,4397014,Quentin Grimes,26.6,non_in_box,,,ignoto,2,2022-02-16,0
 2022-02-27,401360731,NY,PHI,1,6479,Kemba Walker,22.4,non_in_box,,,uscito,2,2022-02-16,0
+2022-02-27,401360732,PHX,UTAH,1,2779,Chris Paul,34.2,non_in_box,,,ignoto,3,2022-02-16,0
 2022-02-27,401360732,PHX,UTAH,1,3064230,Cameron Payne,20.2,non_in_box,,RIGHT WRIST SPRAIN,infortunio,16,2022-01-22,0
 2022-02-27,401360733,BOS,IND,0,3213,Al Horford,28.0,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-02-26,1
 2022-02-27,401360733,IND,BOS,1,4244,Lance Stephenson,21.3,non_in_box,,,ignoto,1,2022-02-25,1
@@ -483,34 +476,29 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-02-27,401360735,LAC,HOU,0,4251,Paul George,36.8,non_in_box,,,ignoto,31,2021-12-22,0
 2022-02-27,401360735,LAC,HOU,0,2595516,Norman Powell,27.0,non_in_box,,,ignoto,6,2022-02-10,0
 2022-02-27,401360735,HOU,LAC,1,4397140,Kevin Porter Jr.,29.2,non_in_box,,,ignoto,1,2022-02-25,1
-2022-02-27,401360736,DAL,GS,0,6448,Brandon Knight,18.3,non_in_box,,,ignoto,12,2021-12-27,0
 2022-02-27,401360736,GS,DAL,1,6589,Draymond Green,32.4,non_in_box,,,ignoto,24,2022-01-05,0
 2022-02-27,401360736,GS,DAL,1,6475,Klay Thompson,27.6,non_in_box,,,ignoto,1,2022-02-24,1
-2022-02-27,401360736,GS,DAL,1,2386,Andre Iguodala,19.5,non_in_box,,,ignoto,2,2022-02-07,0
 2022-02-27,401360737,DEN,POR,0,4431690,Zeke Nnaji,21.7,non_in_box,,,ignoto,6,2022-02-11,0
-2022-02-27,401360737,DEN,POR,0,4592492,Bones Hyland,20.1,0_min,,,ignoto,1,2022-02-26,1
 2022-02-27,401360737,POR,DEN,1,3102530,Jusuf Nurkic,31.5,non_in_box,,,uscito,2,2022-02-16,0
 2022-02-27,401360737,POR,DEN,1,2580365,Larry Nance Jr.,30.4,non_in_box,,RIGHT KNEE INFLAMMATION,scambiato,24,2022-01-05,0
 2022-02-27,401360737,POR,DEN,1,3135047,Justise Winslow,30.0,non_in_box,,,ignoto,1,2022-02-24,1
 2022-02-27,401360738,LAL,NO,1,6583,Anthony Davis,34.3,non_in_box,,,ignoto,2,2022-02-16,0
 2022-02-27,401360738,LAL,NO,1,4240,Avery Bradley,23.4,non_in_box,,,ignoto,3,2022-02-12,0
+2022-02-28,401360545,TOR,BKN,0,2991230,Fred VanVleet,36.3,DNP,SORE RIGHT KNEE,SORE RIGHT KNEE,infortunio,1,2022-02-26,1
 2022-02-28,401360545,TOR,BKN,0,3934719,OG Anunoby,35.1,non_in_box,,,ignoto,3,2022-02-16,0
 2022-02-28,401360545,BKN,TOR,1,6442,Kyrie Irving,37.3,non_in_box,,,ignoto,1,2022-02-26,1
 2022-02-28,401360545,BKN,TOR,1,3202,Kevin Durant,35.2,non_in_box,,,ignoto,20,2022-01-15,0
+2022-02-28,401360739,CLE,MIN,1,4396907,Darius Garland,35.3,non_in_box,,,ignoto,3,2022-02-15,0
 2022-02-28,401360739,CLE,MIN,1,2991043,Caris LeVert,31.2,non_in_box,,,ignoto,3,2022-02-15,0
-2022-02-28,401360739,CLE,MIN,1,3026,Rajon Rondo,22.1,non_in_box,,,ignoto,2,2022-02-24,0
 2022-02-28,401360740,IND,ORL,0,2566769,Malcolm Brogdon,28.3,DNP,ACHILLES,ACHILLES,infortunio,1,2022-02-27,1
 2022-02-28,401360740,IND,ORL,0,4244,Lance Stephenson,21.3,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,2,2022-02-25,0
 2022-02-28,401360741,CHI,MIA,0,4066421,Lonzo Ball,33.4,non_in_box,,LEFT KNEE,infortunio,22,2022-01-14,0
 2022-02-28,401360741,CHI,MIA,0,4431687,Patrick Williams,24.8,non_in_box,,,ignoto,49,2021-10-28,0
-2022-02-28,401360741,CHI,MIA,0,2991350,Alex Caruso,24.1,non_in_box,,,ignoto,3,2022-01-21,0
 2022-02-28,401360741,MIA,CHI,1,3012,Kyle Lowry,34.8,non_in_box,,,ignoto,1,2022-02-26,1
 2022-02-28,401360742,MEM,SA,1,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,22,2022-01-08,0
 2022-02-28,401360743,CHA,MIL,0,4249,Gordon Hayward,28.7,non_in_box,,,ignoto,8,2022-02-07,0
 2022-02-28,401360743,MIL,CHA,1,3438,George Hill,24.5,non_in_box,,,ignoto,11,2022-01-28,0
 2022-02-28,401360743,MIL,CHA,1,2578239,Pat Connaughton,24.3,non_in_box,,,ignoto,5,2022-02-10,0
-2022-02-28,401360743,MIL,CHA,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,59,2021-10-19,0
-2022-02-28,401360743,MIL,CHA,1,3129951,Elijah Bryant,19.8,non_in_box,,,uscito,3,2021-10-13,0
 2022-02-28,401360744,SAC,OKC,0,6591,Maurice Harkless,23.9,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-02-26,1
 2022-02-28,401360744,OKC,SAC,1,4871145,Josh Giddey,33.6,non_in_box,,,uscito,2,2022-02-24,0
 2022-02-28,401360744,OKC,SAC,1,4432813,Jeremiah Robinson-Earl,25.0,non_in_box,,SPRAINED RIGHT FOOT,infortunio,13,2022-01-28,0

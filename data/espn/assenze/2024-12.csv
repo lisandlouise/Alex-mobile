@@ -1,23 +1,21 @@
 data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
-2024-12-01,401704871,ORL,BKN,0,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,17,2024-10-30,0
+2024-12-01,401704871,ORL,BKN,0,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,17,2024-10-30,0
 2024-12-01,401704871,BKN,ORL,1,4432174,Cam Thomas,33.0,non_in_box,,,ignoto,3,2024-11-25,0
 2024-12-01,401704871,BKN,ORL,1,2578185,Dorian Finney-Smith,28.9,non_in_box,,LEFT ANKLE SPRAIN,infortunio,2,2024-11-27,0
 2024-12-01,401704872,IND,MEM,0,4433076,Ben Sheppard,24.0,DNP,LEFT OBLIQUE,LEFT OBLIQUE,infortunio,8,2024-11-17,0
-2024-12-01,401704872,IND,MEM,0,4396909,Aaron Nesmith,20.8,non_in_box,,LEFT ANKLE SPRAIN,infortunio,15,2024-11-01,0
+2024-12-01,401704872,IND,MEM,0,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,15,2024-11-01,0
 2024-12-01,401704872,MEM,IND,1,4600663,Zach Edey,21.7,non_in_box,,,ignoto,6,2024-11-17,0
 2024-12-01,401704873,BOS,CLE,0,3917376,Jaylen Brown,36.7,non_in_box,,,ignoto,1,2024-11-29,1
 2024-12-01,401704873,BOS,CLE,0,3078576,Derrick White,35.1,non_in_box,,,ignoto,1,2024-11-29,1
 2024-12-01,401704873,BOS,CLE,0,4397424,Neemias Queta,21.7,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-11-29,1
 2024-12-01,401704873,CLE,BOS,1,3912848,Dean Wade,22.0,non_in_box,,,ignoto,6,2024-11-17,0
 2024-12-01,401704874,NO,NY,0,3913176,Brandon Ingram,34.2,non_in_box,,,ignoto,4,2024-11-22,0
-2024-12-01,401704874,NO,NY,0,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,12,2024-11-06,0
+2024-12-01,401704874,NO,NY,0,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,12,2024-11-06,0
+2024-12-01,401704874,NO,NY,0,4277813,Herbert Jones,28.2,non_in_box,,,ignoto,16,2024-10-29,0
 2024-12-01,401704874,NO,NY,0,4683750,Jordan Hawkins,27.5,non_in_box,,LOW BACK SORENESS,infortunio,2,2024-11-27,0
-2024-12-01,401704874,NO,NY,0,4277869,Jose Alvarado,26.9,non_in_box,,STRAINED LEFT HAMSTRING,infortunio,10,2024-11-11,0
-2024-12-01,401704874,NY,NO,1,4431679,Precious Achiuwa,24.6,non_in_box,,,ignoto,20,2024-10-18,0
-2024-12-01,401704874,NY,NO,1,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,16,2024-10-15,0
 2024-12-01,401704875,MIA,TOR,0,2581190,Josh Richardson,18.6,DNP,ILLNESS,ILLNESS,uscito,3,2024-11-18,0
 2024-12-01,401704875,TOR,MIA,1,5106258,Gradey Dick,33.7,non_in_box,,LEFT CALF CONTUSION,infortunio,4,2024-11-24,0
-2024-12-01,401704875,TOR,MIA,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,10,2024-11-10,0
+2024-12-01,401704875,TOR,MIA,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,10,2024-11-10,0
 2024-12-01,401704876,OKC,HOU,0,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,10,2024-11-10,0
 2024-12-01,401704877,LAL,UTAH,0,4066457,Austin Reaves,33.1,non_in_box,,,ignoto,1,2024-11-29,1
 2024-12-01,401704877,LAL,UTAH,0,3136776,D'Angelo Russell,24.6,non_in_box,,,ignoto,1,2024-11-29,1
@@ -29,14 +27,14 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-01,401704878,DAL,POR,0,4278594,Naji Marshall,24.8,non_in_box,,,ignoto,1,2024-11-30,1
 2024-12-01,401704878,DAL,POR,0,4683688,Dereck Lively II,22.3,non_in_box,,,ignoto,1,2024-11-30,1
 2024-12-01,401704878,POR,DAL,1,4683678,Scoot Henderson,26.0,DNP,LEFT QUAD CONTUSION,LEFT QUAD CONTUSION,infortunio,2,2024-11-27,0
-2024-12-01,401704879,SA,SAC,0,4610139,Jeremy Sochan,27.8,non_in_box,,,ignoto,13,2024-11-04,0
+2024-12-01,401704879,SA,SAC,0,4610139,Jeremy Sochan,29.3,non_in_box,,,ignoto,13,2024-11-04,0
 2024-12-01,401704879,SAC,SA,1,4066372,Kevin Huerter,25.7,non_in_box,,,ignoto,1,2024-11-29,1
 2024-12-01,401704879,SAC,SA,1,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,3,2024-11-25,0
 2024-12-01,401704880,LAC,DEN,1,4397140,Kevin Porter Jr.,21.0,non_in_box,,,ignoto,1,2024-11-29,1
 2024-12-02,401704881,NO,ATL,0,3913176,Brandon Ingram,34.2,DNP,TENDINITIS,TENDINITIS,altro,5,2024-11-22,0
-2024-12-02,401704881,NO,ATL,0,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,13,2024-11-06,0
+2024-12-02,401704881,NO,ATL,0,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,13,2024-11-06,0
+2024-12-02,401704881,NO,ATL,0,4277813,Herbert Jones,28.2,non_in_box,,,ignoto,17,2024-10-29,0
 2024-12-02,401704881,NO,ATL,0,4683750,Jordan Hawkins,27.5,non_in_box,,LOW BACK SORENESS,infortunio,3,2024-11-27,0
-2024-12-02,401704881,NO,ATL,0,4277869,Jose Alvarado,26.9,non_in_box,,STRAINED LEFT HAMSTRING,infortunio,11,2024-11-11,0
 2024-12-02,401704882,MIA,BOS,0,6430,Jimmy Butler III,31.3,DNP,SORE RIGHT KNEE,SORE RIGHT KNEE,infortunio,1,2024-12-01,1
 2024-12-02,401704882,BOS,MIA,1,3995,Jrue Holiday,32.4,non_in_box,,,ignoto,1,2024-12-01,1
 2024-12-02,401704882,BOS,MIA,1,3213,Al Horford,29.4,non_in_box,,,ignoto,1,2024-12-01,1
@@ -53,17 +51,18 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-03,401703419,PHI,CHA,0,3059318,Joel Embiid,31.2,non_in_box,,LEFT KNEE INJURY MANAGEMENT,infortunio,5,2024-11-20,0
 2024-12-03,401703419,CHA,PHI,1,4432816,LaMelo Ball,35.4,non_in_box,,,ignoto,3,2024-11-27,0
 2024-12-03,401703419,CHA,PHI,1,4066383,Miles Bridges,29.9,non_in_box,,,ignoto,7,2024-11-19,0
+2024-12-03,401703419,CHA,PHI,1,4432819,Tre Mann,23.3,non_in_box,,,uscito,3,2024-11-21,0
 2024-12-03,401703420,WSH,CLE,0,3134907,Kyle Kuzma,27.7,non_in_box,,,ignoto,2,2024-11-27,0
 2024-12-03,401703420,CLE,WSH,1,4065733,Ty Jerome,21.7,non_in_box,,,ignoto,1,2024-12-01,1
-2024-12-03,401703422,ORL,NY,0,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,18,2024-10-30,0
+2024-12-03,401703422,ORL,NY,0,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,18,2024-10-30,0
 2024-12-03,401703422,ORL,NY,0,4348700,Goga Bitadze,26.0,DNP,SPRAINED RIGHT ANKLE,SPRAINED RIGHT ANKLE,infortunio,1,2024-12-01,1
-2024-12-03,401703422,NY,ORL,1,4431679,Precious Achiuwa,24.6,non_in_box,,,ignoto,21,2024-10-18,0
-2024-12-03,401703422,NY,ORL,1,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,17,2024-10-15,0
 2024-12-03,401703423,IND,TOR,0,4433076,Ben Sheppard,24.0,DNP,LEFT OBLIQUE,LEFT OBLIQUE,infortunio,9,2024-11-17,0
+2024-12-03,401703423,IND,TOR,0,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,16,2024-11-01,0
 2024-12-03,401703423,TOR,IND,1,5106258,Gradey Dick,33.7,non_in_box,,LEFT CALF CONTUSION,infortunio,5,2024-11-24,0
-2024-12-03,401703423,TOR,IND,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,11,2024-11-10,0
+2024-12-03,401703423,TOR,IND,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,11,2024-11-10,0
 2024-12-03,401703424,UTAH,OKC,0,2528426,Jordan Clarkson,26.3,non_in_box,,,ignoto,5,2024-11-23,0
 2024-12-03,401703424,UTAH,OKC,0,4684793,Kyle Filipowski,21.2,DNP,LEFT LEG INJURY,LEFT LEG INJURY,infortunio,6,2024-11-21,0
+2024-12-03,401703424,UTAH,OKC,0,4066399,Micah Potter,20.0,non_in_box,,,ignoto,1,2024-12-01,1
 2024-12-03,401703424,OKC,UTAH,1,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,11,2024-11-10,0
 2024-12-03,401703425,MEM,DAL,0,4600663,Zach Edey,21.7,non_in_box,,,ignoto,7,2024-11-17,0
 2024-12-03,401703425,DAL,MEM,1,4278594,Naji Marshall,24.8,non_in_box,,,ignoto,2,2024-11-30,0
@@ -76,14 +75,15 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-03,401703429,LAC,POR,1,4397140,Kevin Porter Jr.,21.0,non_in_box,,,ignoto,2,2024-11-29,0
 2024-12-04,401704885,BOS,DET,1,4065648,Jayson Tatum,36.7,non_in_box,,,ignoto,1,2024-12-02,1
 2024-12-04,401704885,BOS,DET,1,3995,Jrue Holiday,32.4,non_in_box,,,ignoto,2,2024-12-01,0
-2024-12-04,401704886,IND,BKN,0,4395712,Andrew Nembhard,24.3,DNP,LEFT KNEE,LEFT KNEE,infortunio,1,2024-12-03,1
+2024-12-04,401704886,IND,BKN,0,4395712,Andrew Nembhard,24.4,DNP,LEFT KNEE,LEFT KNEE,infortunio,1,2024-12-03,1
 2024-12-04,401704886,IND,BKN,0,4433076,Ben Sheppard,24.0,DNP,LEFT OBLIQUE,LEFT OBLIQUE,infortunio,10,2024-11-17,0
+2024-12-04,401704886,IND,BKN,0,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,17,2024-11-01,0
 2024-12-04,401704886,BKN,IND,1,4432174,Cam Thomas,33.0,non_in_box,,,ignoto,5,2024-11-25,0
 2024-12-04,401704886,BKN,IND,1,2578185,Dorian Finney-Smith,28.9,non_in_box,,LEFT ANKLE SPRAIN,infortunio,4,2024-11-27,0
 2024-12-04,401704886,BKN,IND,1,4433137,Ziaire Williams,23.1,non_in_box,,,ignoto,2,2024-12-01,0
 2024-12-04,401704887,LAL,MIA,0,4066457,Austin Reaves,33.1,non_in_box,,,ignoto,3,2024-11-29,0
 2024-12-04,401704887,MIA,LAL,1,4997528,Nikola Jovic,16.1,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-11-24,0
-2024-12-04,401704888,ORL,PHI,0,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,19,2024-10-30,0
+2024-12-04,401704888,ORL,PHI,0,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,19,2024-10-30,0
 2024-12-04,401704888,PHI,ORL,1,3059318,Joel Embiid,31.2,non_in_box,,LEFT KNEE INJURY MANAGEMENT,infortunio,6,2024-11-20,0
 2024-12-04,401704888,PHI,ORL,1,4251,Paul George,29.5,non_in_box,,,ignoto,1,2024-12-03,1
 2024-12-04,401704888,PHI,ORL,1,3012,Kyle Lowry,23.7,non_in_box,,,ignoto,1,2024-12-03,1
@@ -95,29 +95,30 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-05,401704892,WSH,DAL,1,5174563,Kyshawn George,23.9,non_in_box,,,ignoto,1,2024-12-03,1
 2024-12-05,401704893,CHA,NY,0,4432816,LaMelo Ball,35.4,non_in_box,,,ignoto,4,2024-11-27,0
 2024-12-05,401704893,CHA,NY,0,4066383,Miles Bridges,29.9,non_in_box,,,ignoto,8,2024-11-19,0
-2024-12-05,401704893,NY,CHA,1,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,18,2024-10-15,0
+2024-12-05,401704893,NY,CHA,1,3064230,Cameron Payne,20.0,DNP,LEFT ELBOW,LEFT ELBOW,infortunio,1,2024-12-03,1
 2024-12-05,401704894,OKC,TOR,0,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,12,2024-11-10,0
 2024-12-05,401704894,TOR,OKC,1,3134908,Jakob Poeltl,33.6,non_in_box,,,ignoto,1,2024-12-03,1
-2024-12-05,401704894,TOR,OKC,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,12,2024-11-10,0
+2024-12-05,401704894,TOR,OKC,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,12,2024-11-10,0
 2024-12-05,401704895,SAC,MEM,0,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,5,2024-11-25,0
 2024-12-05,401704895,MEM,SAC,1,4600663,Zach Edey,21.7,non_in_box,,,ignoto,8,2024-11-17,0
 2024-12-05,401704896,PHX,NO,0,3202,Kevin Durant,34.3,non_in_box,,,ignoto,1,2024-12-03,1
 2024-12-05,401704896,PHX,NO,0,3102530,Jusuf Nurkic,25.2,non_in_box,,,ignoto,3,2024-11-27,0
-2024-12-05,401704896,NO,PHX,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,14,2024-11-06,0
+2024-12-05,401704896,NO,PHX,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,14,2024-11-06,0
 2024-12-05,401704896,NO,PHX,1,4683750,Jordan Hawkins,27.5,non_in_box,,LOW BACK SORENESS,infortunio,4,2024-11-27,0
 2024-12-05,401704897,CHI,SA,0,4395651,Coby White,31.3,non_in_box,,,ignoto,2,2024-11-29,0
 2024-12-05,401704897,CHI,SA,0,4431687,Patrick Williams,29.0,non_in_box,,,ignoto,8,2024-11-18,0
-2024-12-05,401704897,CHI,SA,0,4066421,Lonzo Ball,16.1,non_in_box,,,ignoto,1,2024-12-02,1
+2024-12-05,401704897,CHI,SA,0,4066421,Lonzo Ball,16.3,non_in_box,,,ignoto,1,2024-12-02,1
 2024-12-05,401704897,SA,CHI,1,5104157,Victor Wembanyama,34.0,non_in_box,,,ignoto,1,2024-12-03,1
 2024-12-05,401704898,HOU,GS,0,4433192,Tari Eason,22.9,non_in_box,,,ignoto,1,2024-12-03,1
 2024-12-05,401704898,GS,HOU,1,3975,Stephen Curry,32.0,non_in_box,,,ignoto,1,2024-12-03,1
 2024-12-05,401704898,GS,HOU,1,6589,Draymond Green,30.2,non_in_box,,,ignoto,2,2024-11-30,0
 2024-12-05,401704898,GS,HOU,1,4066317,Lindy Waters III,18.7,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-11-30,0
-2024-12-06,401704899,ORL,PHI,0,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,20,2024-10-30,0
+2024-12-06,401704899,ORL,PHI,0,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,20,2024-10-30,0
 2024-12-06,401704899,PHI,ORL,1,3059318,Joel Embiid,31.2,non_in_box,,LEFT KNEE INJURY MANAGEMENT,infortunio,7,2024-11-20,0
 2024-12-06,401704900,LAL,ATL,0,4066457,Austin Reaves,33.1,non_in_box,,,ignoto,4,2024-11-29,0
 2024-12-06,401704901,BOS,MIL,1,3102531,Kristaps Porzingis,27.2,non_in_box,,,ignoto,1,2024-12-04,1
 2024-12-06,401704902,IND,CHI,0,4433076,Ben Sheppard,24.0,DNP,LEFT OBLIQUE,LEFT OBLIQUE,infortunio,11,2024-11-17,0
+2024-12-06,401704902,IND,CHI,0,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,18,2024-11-01,0
 2024-12-06,401704902,CHI,IND,1,4431687,Patrick Williams,29.0,non_in_box,,,ignoto,9,2024-11-18,0
 2024-12-06,401704903,SAC,SA,0,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,6,2024-11-25,0
 2024-12-06,401704903,SA,SAC,1,5104157,Victor Wembanyama,34.0,non_in_box,,,ignoto,2,2024-12-03,0
@@ -129,7 +130,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-07,401704906,CLE,CHA,0,4432822,Isaac Okoro,21.5,non_in_box,,,ignoto,1,2024-12-05,1
 2024-12-07,401704906,CHA,CLE,1,4432816,LaMelo Ball,35.4,non_in_box,,,ignoto,5,2024-11-27,0
 2024-12-07,401704906,CHA,CLE,1,4066383,Miles Bridges,29.9,non_in_box,,,ignoto,9,2024-11-19,0
-2024-12-07,401704906,CHA,CLE,1,4278076,Nick Richards,24.8,non_in_box,,,ignoto,1,2024-12-05,1
+2024-12-07,401704906,CHA,CLE,1,4278076,Nick Richards,27.1,non_in_box,,,ignoto,1,2024-12-05,1
 2024-12-07,401704906,CHA,CLE,1,4433249,Moussa Diabate,24.1,non_in_box,,,ignoto,1,2024-12-05,1
 2024-12-07,401704906,CHA,CLE,1,5211176,Tidjane Salaun,21.3,non_in_box,,,ignoto,1,2024-12-05,1
 2024-12-07,401704907,DEN,WSH,0,3936299,Jamal Murray,36.6,non_in_box,,,ignoto,1,2024-12-05,1
@@ -140,12 +141,12 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-07,401704907,WSH,DEN,1,5174563,Kyshawn George,23.9,non_in_box,,,ignoto,2,2024-12-03,0
 2024-12-07,401704907,WSH,DEN,1,2566769,Malcolm Brogdon,23.8,DNP,LEFT HAMSTRING,LEFT HAMSTRING,infortunio,1,2024-12-05,1
 2024-12-07,401704908,OKC,NO,0,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,13,2024-11-10,0
-2024-12-07,401704908,NO,OKC,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,15,2024-11-06,0
+2024-12-07,401704908,NO,OKC,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,15,2024-11-06,0
 2024-12-07,401704908,NO,OKC,1,4683750,Jordan Hawkins,27.5,non_in_box,,LOW BACK SORENESS,infortunio,5,2024-11-27,0
 2024-12-07,401704909,NY,DET,1,3136195,Karl-Anthony Towns,33.6,DNP,RIGHT KNEE TENDINITIS,RIGHT KNEE TENDINITIS,infortunio,1,2024-12-05,1
-2024-12-07,401704909,NY,DET,1,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,19,2024-10-15,0
+2024-12-07,401704909,NY,DET,1,3064230,Cameron Payne,20.0,DNP,LEFT ELBOW,LEFT ELBOW,infortunio,2,2024-12-03,0
 2024-12-07,401704910,DAL,TOR,0,4278594,Naji Marshall,24.8,non_in_box,,,ignoto,4,2024-11-30,0
-2024-12-07,401704910,TOR,DAL,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,13,2024-11-10,0
+2024-12-07,401704910,TOR,DAL,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,13,2024-11-10,0
 2024-12-07,401704911,MEM,BOS,0,4600663,Zach Edey,21.7,non_in_box,,,ignoto,9,2024-11-17,0
 2024-12-07,401704911,BOS,MEM,1,3213,Al Horford,30.8,non_in_box,,,ignoto,1,2024-12-06,1
 2024-12-07,401704912,PHX,MIA,0,3202,Kevin Durant,34.3,non_in_box,,,ignoto,2,2024-12-03,0
@@ -158,6 +159,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-08,401704915,CHA,IND,0,4066383,Miles Bridges,29.9,non_in_box,,,ignoto,10,2024-11-19,0
 2024-12-08,401704915,CHA,IND,0,4433249,Moussa Diabate,24.1,non_in_box,,,ignoto,2,2024-12-05,0
 2024-12-08,401704915,IND,CHA,1,4433076,Ben Sheppard,24.0,non_in_box,,LEFT OBLIQUE,infortunio,12,2024-11-17,0
+2024-12-08,401704915,IND,CHA,1,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,19,2024-11-01,0
 2024-12-08,401704916,DEN,ATL,0,3936299,Jamal Murray,36.6,non_in_box,,,ignoto,2,2024-12-05,0
 2024-12-08,401704916,ATL,DEN,1,4701230,Jalen Johnson,36.1,DNP,RIGHT SHOULDER SORENESS,RIGHT SHOULDER SORENESS,infortunio,1,2024-12-06,1
 2024-12-08,401704916,ATL,DEN,1,3037789,Bogdan Bogdanovic,25.3,DNP,LEFT QUAD CONTUSION,LEFT QUAD CONTUSION,infortunio,1,2024-12-06,1
@@ -165,8 +167,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-08,401704917,MIA,CLE,1,4601025,Pelle Larsson,16.5,DNP,RIGHT ANKLE SPRAIN,RIGHT ANKLE SPRAIN,infortunio,2,2024-12-04,0
 2024-12-08,401704918,PHX,ORL,0,3202,Kevin Durant,34.3,non_in_box,,,ignoto,3,2024-12-03,0
 2024-12-08,401704918,PHX,ORL,0,3102530,Jusuf Nurkic,25.2,non_in_box,,,ignoto,5,2024-11-27,0
+2024-12-08,401704918,ORL,PHX,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,21,2024-10-30,0
 2024-12-08,401704918,ORL,PHX,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,1,2024-12-06,1
-2024-12-08,401704918,ORL,PHX,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,21,2024-10-30,0
 2024-12-08,401704919,MEM,WSH,0,4066320,Desmond Bane,29.2,non_in_box,,,ignoto,1,2024-12-07,1
 2024-12-08,401704919,MEM,WSH,0,4279888,Ja Morant,28.9,non_in_box,,,ignoto,1,2024-12-07,1
 2024-12-08,401704919,MEM,WSH,0,4600663,Zach Edey,21.7,non_in_box,,,ignoto,10,2024-11-17,0
@@ -176,7 +178,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-08,401704919,WSH,MEM,1,5174563,Kyshawn George,23.9,non_in_box,,,ignoto,3,2024-12-03,0
 2024-12-08,401704919,WSH,MEM,1,2566769,Malcolm Brogdon,23.8,non_in_box,,LEFT HAMSTRING,infortunio,2,2024-12-05,0
 2024-12-08,401704920,NO,SA,0,3913176,Brandon Ingram,33.5,non_in_box,,,uscito,1,2024-12-07,1
-2024-12-08,401704920,NO,SA,0,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,16,2024-11-06,0
+2024-12-08,401704920,NO,SA,0,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,16,2024-11-06,0
 2024-12-08,401704920,NO,SA,0,4683750,Jordan Hawkins,27.5,non_in_box,,LOW BACK SORENESS,infortunio,6,2024-11-27,0
 2024-12-08,401704921,GS,MIN,1,3059319,Andrew Wiggins,30.6,non_in_box,,,ignoto,1,2024-12-06,1
 2024-12-08,401704921,GS,MIN,1,4431684,Trayce Jackson-Davis,17.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-06,1
@@ -189,23 +191,21 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-08,401704923,SAC,UTAH,1,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,7,2024-11-25,0
 2024-12-08,401704924,LAL,POR,1,1966,LeBron James,34.7,non_in_box,,,ignoto,1,2024-12-06,1
 2024-12-08,401704924,LAL,POR,1,4066457,Austin Reaves,33.1,non_in_box,,,ignoto,5,2024-11-29,0
-2024-12-09,401704925,NY,TOR,0,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,20,2024-10-15,0
-2024-12-09,401704925,TOR,NY,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,14,2024-11-10,0
+2024-12-09,401704925,TOR,NY,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,14,2024-11-10,0
+2024-12-10,401734902,ORL,MIL,0,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,22,2024-10-30,0
 2024-12-10,401734902,ORL,MIL,0,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,2,2024-12-06,0
-2024-12-10,401734902,ORL,MIL,0,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,22,2024-10-30,0
 2024-12-10,401734903,DAL,OKC,0,4278078,P.J. Washington,34.4,non_in_box,,,ignoto,1,2024-12-07,1
 2024-12-10,401734903,OKC,DAL,1,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,14,2024-11-10,0
-2024-12-11,401734904,NY,ATL,1,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,21,2024-10-15,0
 2024-12-11,401734905,GS,HOU,0,3059319,Andrew Wiggins,30.6,non_in_box,,,ignoto,2,2024-12-06,0
 2024-12-12,401736799,DET,BOS,0,4433621,Jalen Duren,23.4,non_in_box,,,ignoto,1,2024-12-07,1
 2024-12-12,401736799,BOS,DET,1,4065648,Jayson Tatum,37.0,DNP,INJURY/ILLNESS,INJURY/ILLNESS,malattia,1,2024-12-07,1
 2024-12-12,401736799,BOS,DET,1,4065804,Sam Hauser,23.3,non_in_box,,,ignoto,1,2024-12-07,1
 2024-12-12,401736800,TOR,MIA,0,4433134,Scottie Barnes,33.1,non_in_box,,,ignoto,1,2024-12-09,1
-2024-12-12,401736800,TOR,MIA,0,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,15,2024-11-10,0
+2024-12-12,401736800,TOR,MIA,0,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,15,2024-11-10,0
 2024-12-12,401736800,MIA,TOR,1,4601025,Pelle Larsson,16.5,DNP,DID NOT DRESS - INJURY/ILLNESS,DID NOT DRESS - INJURY/ILLNESS,non_vestito,3,2024-12-04,0
 2024-12-12,401736801,SAC,NO,0,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,8,2024-11-25,0
 2024-12-12,401736801,NO,SAC,1,3913176,Brandon Ingram,33.5,non_in_box,,,uscito,2,2024-12-07,0
-2024-12-12,401736801,NO,SAC,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,17,2024-11-06,0
+2024-12-12,401736801,NO,SAC,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,17,2024-11-06,0
 2024-12-12,401736801,NO,SAC,1,4683750,Jordan Hawkins,27.5,DNP,BACK INJURY,BACK INJURY,infortunio,7,2024-11-27,0
 2024-12-13,401736802,WSH,CLE,0,3134907,Kyle Kuzma,27.7,non_in_box,,,ignoto,6,2024-11-27,0
 2024-12-13,401736802,WSH,CLE,0,4280151,Corey Kispert,25.8,DNP,SPRAINED LEFT ANKLE,SPRAINED LEFT ANKLE,infortunio,4,2024-12-03,0
@@ -213,6 +213,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-13,401736802,WSH,CLE,0,2566769,Malcolm Brogdon,23.8,non_in_box,,LEFT HAMSTRING,infortunio,3,2024-12-05,0
 2024-12-13,401736802,CLE,WSH,1,4432158,Evan Mobley,30.7,non_in_box,,,ignoto,1,2024-12-08,1
 2024-12-13,401736803,IND,PHI,0,4433076,Ben Sheppard,24.0,DNP,STRAINED OBLIQUE,STRAINED OBLIQUE,infortunio,13,2024-11-17,0
+2024-12-13,401736803,IND,PHI,0,4396909,Aaron Nesmith,22.7,DNP,SPRAINED LEFT ANKLE,SPRAINED LEFT ANKLE,infortunio,20,2024-11-01,0
 2024-12-13,401736803,PHI,IND,1,3138160,Caleb Martin,23.9,non_in_box,,,ignoto,1,2024-12-08,1
 2024-12-13,401736803,PHI,IND,1,3012,Kyle Lowry,21.1,DNP,LOW BACK MUSCLE SPASMS,LOW BACK MUSCLE SPASMS,infortunio,1,2024-12-08,1
 2024-12-13,401736804,LAL,MIN,0,1966,LeBron James,34.7,non_in_box,,,ignoto,2,2024-12-06,0
@@ -223,14 +224,16 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-13,401736806,CHI,CHA,1,6478,Nikola Vucevic,31.1,non_in_box,,,ignoto,1,2024-12-08,1
 2024-12-13,401736807,LAC,DEN,0,3936099,Derrick Jones Jr.,23.8,non_in_box,,,ignoto,1,2024-12-08,1
 2024-12-13,401736808,PHX,UTAH,0,6580,Bradley Beal,32.3,non_in_box,,,ignoto,1,2024-12-08,1
+2024-12-13,401736808,UTAH,PHX,1,4066399,Micah Potter,20.2,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-08,1
 2024-12-13,401736809,SA,POR,0,4845367,Stephon Castle,31.5,non_in_box,,,ignoto,1,2024-12-08,1
 2024-12-13,401736809,SA,POR,0,4395723,Keldon Johnson,23.3,non_in_box,,,ignoto,1,2024-12-08,1
 2024-12-13,401736809,POR,SA,1,4278129,Deandre Ayton,29.4,DNP,INJURY/ILLNESS,INJURY/ILLNESS,malattia,1,2024-12-08,1
 2024-12-14,401734907,OKC,HOU,1,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,15,2024-11-10,0
 2024-12-15,401736810,NO,IND,0,3913176,Brandon Ingram,33.5,non_in_box,,,uscito,3,2024-12-07,0
-2024-12-15,401736810,NO,IND,0,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,18,2024-11-06,0
+2024-12-15,401736810,NO,IND,0,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,18,2024-11-06,0
 2024-12-15,401736810,NO,IND,0,4683750,Jordan Hawkins,27.5,DNP,BACK,BACK,infortunio,8,2024-11-27,0
 2024-12-15,401736810,IND,NO,1,4433076,Ben Sheppard,24.0,DNP,LEFT OBLIQUE,LEFT OBLIQUE,infortunio,14,2024-11-17,0
+2024-12-15,401736810,IND,NO,1,4396909,Aaron Nesmith,22.7,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,21,2024-11-01,0
 2024-12-15,401736811,BOS,WSH,0,3213,Al Horford,29.7,DNP,REST,REST,riposo,1,2024-12-12,1
 2024-12-15,401736811,WSH,BOS,1,3134907,Kyle Kuzma,27.7,non_in_box,,,ignoto,7,2024-11-27,0
 2024-12-15,401736811,WSH,BOS,1,4280151,Corey Kispert,25.8,non_in_box,,SPRAINED LEFT ANKLE,infortunio,5,2024-12-03,0
@@ -239,9 +242,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-15,401736812,SA,MIN,1,4395723,Keldon Johnson,23.3,non_in_box,,,ignoto,2,2024-12-08,0
 2024-12-15,401736813,POR,PHX,0,4278129,Deandre Ayton,29.4,DNP,ILLNESS,ILLNESS,malattia,2,2024-12-08,0
 2024-12-15,401736813,PHX,POR,1,6580,Bradley Beal,32.3,non_in_box,,,ignoto,2,2024-12-08,0
-2024-12-15,401737902,NY,ORL,0,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,22,2024-10-15,0
+2024-12-15,401737902,ORL,NY,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,23,2024-10-30,0
 2024-12-15,401737902,ORL,NY,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,3,2024-12-06,0
-2024-12-15,401737902,ORL,NY,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,23,2024-10-30,0
 2024-12-15,401737912,DAL,GS,0,4278594,Naji Marshall,25.5,non_in_box,,,ignoto,1,2024-12-10,1
 2024-12-16,401736815,PHI,CHA,0,4683778,Jared McCain,31.7,non_in_box,,,uscito,1,2024-12-13,1
 2024-12-16,401736815,PHI,CHA,0,3059318,Joel Embiid,29.2,non_in_box,,,ignoto,1,2024-12-13,1
@@ -250,7 +252,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-16,401736816,DET,MIA,1,4433218,Jaden Ivey,27.4,DNP,LEFT KNEE,LEFT KNEE,infortunio,1,2024-12-12,1
 2024-12-16,401736817,CHI,TOR,0,3064440,Zach LaVine,32.4,non_in_box,,,ignoto,1,2024-12-13,1
 2024-12-16,401736817,TOR,CHI,1,4433134,Scottie Barnes,33.1,non_in_box,,,ignoto,2,2024-12-09,0
-2024-12-16,401736817,TOR,CHI,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,16,2024-11-10,0
+2024-12-16,401736817,TOR,CHI,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,16,2024-11-10,0
 2024-12-16,401736818,BKN,CLE,1,4432174,Cam Thomas,33.0,non_in_box,,,ignoto,8,2024-11-25,0
 2024-12-16,401736818,BKN,CLE,1,3032979,Dennis Schroder,32.3,non_in_box,,,scambiato,1,2024-12-13,1
 2024-12-16,401736818,BKN,CLE,1,4433137,Ziaire Williams,23.1,DNP,LEFT KNEE SPRAIN,LEFT KNEE SPRAIN,infortunio,5,2024-12-01,0
@@ -258,6 +260,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-16,401736819,SAC,DEN,1,4594327,Keegan Murray,35.2,non_in_box,,,ignoto,1,2024-12-12,1
 2024-12-16,401736819,SAC,DEN,1,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,9,2024-11-25,0
 2024-12-16,401736819,SAC,DEN,1,4066372,Kevin Huerter,21.6,non_in_box,,,ignoto,1,2024-12-12,1
+2024-12-16,401736820,UTAH,LAC,0,4066399,Micah Potter,20.2,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-12-08,0
 2024-12-16,401736820,LAC,UTAH,1,3936099,Derrick Jones Jr.,23.8,non_in_box,,,ignoto,2,2024-12-08,0
 2024-12-17,401734908,MIL,OKC,0,6609,Khris Middleton,21.2,non_in_box,,,ignoto,1,2024-12-14,1
 2024-12-17,401734908,OKC,MIL,1,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,16,2024-11-10,0
@@ -265,8 +268,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-19,401704926,DET,UTAH,1,4433218,Jaden Ivey,27.4,DNP,INFLAMED LEFT KNEE,INFLAMED LEFT KNEE,infortunio,2,2024-12-12,0
 2024-12-19,401704926,DET,UTAH,1,4432810,Isaiah Stewart,19.8,non_in_box,,,ignoto,1,2024-12-16,1
 2024-12-19,401704927,OKC,ORL,0,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,17,2024-11-10,0
+2024-12-19,401704927,ORL,OKC,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,24,2024-10-30,0
 2024-12-19,401704927,ORL,OKC,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,4,2024-12-06,0
-2024-12-19,401704927,ORL,OKC,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,24,2024-10-30,0
 2024-12-19,401704928,CHA,WSH,0,4433287,Brandon Miller,36.2,non_in_box,,,ignoto,1,2024-12-16,1
 2024-12-19,401704928,WSH,CHA,1,3134907,Kyle Kuzma,27.7,non_in_box,,,ignoto,8,2024-11-27,0
 2024-12-19,401704929,CHI,BOS,0,4871145,Josh Giddey,26.1,non_in_box,,,ignoto,1,2024-12-16,1
@@ -276,14 +279,14 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-19,401704930,TOR,BKN,1,4395625,RJ Barrett,34.7,DNP,ILLNESS,ILLNESS,malattia,1,2024-12-16,1
 2024-12-19,401704930,TOR,BKN,1,3134908,Jakob Poeltl,31.3,non_in_box,,,ignoto,1,2024-12-16,1
 2024-12-19,401704930,TOR,BKN,1,4278053,Davion Mitchell,23.2,non_in_box,,,ignoto,1,2024-12-16,1
-2024-12-19,401704930,TOR,BKN,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,17,2024-11-10,0
-2024-12-19,401704931,NO,HOU,0,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,19,2024-11-06,0
+2024-12-19,401704930,TOR,BKN,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,17,2024-11-10,0
+2024-12-19,401704931,NO,HOU,0,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,19,2024-11-06,0
 2024-12-19,401704931,HOU,NO,1,4433192,Tari Eason,23.0,non_in_box,,,ignoto,1,2024-12-14,1
 2024-12-19,401704932,MEM,GS,1,2990992,Marcus Smart,23.1,non_in_box,,,ignoto,1,2024-12-15,1
 2024-12-19,401704933,NY,MIN,0,3062679,Josh Hart,35.7,non_in_box,,,ignoto,1,2024-12-15,1
-2024-12-19,401704933,NY,MIN,0,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,23,2024-10-15,0
 2024-12-19,401704934,DAL,LAC,1,6442,Kyrie Irving,36.3,non_in_box,,,ignoto,1,2024-12-15,1
 2024-12-19,401704934,DAL,LAC,1,3945274,Luka Doncic,36.1,non_in_box,,,ignoto,1,2024-12-15,1
+2024-12-19,401704935,IND,PHX,0,4396909,Aaron Nesmith,22.7,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,22,2024-11-01,0
 2024-12-19,401704936,ATL,SA,0,4431680,Onyeka Okongwu,24.0,non_in_box,,,ignoto,1,2024-12-14,1
 2024-12-19,401704938,SAC,LAL,1,3136196,Trey Lyles,23.0,non_in_box,,,ignoto,10,2024-11-25,0
 2024-12-20,401704939,CHA,PHI,0,4433287,Brandon Miller,36.2,non_in_box,,,ignoto,2,2024-12-16,0
@@ -294,9 +297,9 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-20,401704940,CLE,MIL,1,4432822,Isaac Okoro,22.1,non_in_box,,,ignoto,1,2024-12-16,1
 2024-12-20,401704941,OKC,MIA,0,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,18,2024-11-10,0
 2024-12-21,401704943,MIA,ORL,0,6430,Jimmy Butler III,30.8,DNP,NOT WITH TEAM,NOT WITH TEAM,non_con_squadra,1,2024-12-20,1
+2024-12-21,401704943,ORL,MIA,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,25,2024-10-30,0
 2024-12-21,401704943,ORL,MIA,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,5,2024-12-06,0
 2024-12-21,401704943,ORL,MIA,1,4432165,Jalen Suggs,31.3,DNP,RIGHT ANKLE SPRAIN,RIGHT ANKLE SPRAIN,infortunio,1,2024-12-19,1
-2024-12-21,401704943,ORL,MIA,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,25,2024-10-30,0
 2024-12-21,401704944,MEM,ATL,0,4279888,Ja Morant,27.6,non_in_box,,,ignoto,1,2024-12-19,1
 2024-12-21,401704944,ATL,MEM,1,4277905,Trae Young,36.4,non_in_box,,,ignoto,1,2024-12-19,1
 2024-12-21,401704944,ATL,MEM,1,4431680,Onyeka Okongwu,24.0,non_in_box,,,ignoto,2,2024-12-14,0
@@ -314,9 +317,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-21,401704948,MIL,WSH,1,3032977,Giannis Antetokounmpo,34.8,non_in_box,,,ignoto,1,2024-12-20,1
 2024-12-21,401704949,GS,MIN,0,6589,Draymond Green,28.4,DNP,LEFT ANKLE,LEFT ANKLE,infortunio,1,2024-12-19,1
 2024-12-21,401704949,GS,MIN,0,4066317,Lindy Waters III,20.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-19,1
-2024-12-21,401704950,NY,NO,0,3914044,Landry Shamet,22.0,non_in_box,,,ignoto,24,2024-10-15,0
-2024-12-21,401704950,NO,NY,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,20,2024-11-06,0
-2024-12-21,401704950,NO,NY,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING,LEFT HAMSTRING,infortunio,12,2024-11-11,0
+2024-12-21,401704950,NO,NY,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,20,2024-11-06,0
+2024-12-21,401704950,NO,NY,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING,LEFT HAMSTRING,infortunio,8,2024-11-11,0
 2024-12-21,401704951,DAL,LAC,1,3945274,Luka Doncic,36.1,non_in_box,,,ignoto,2,2024-12-15,0
 2024-12-21,401704953,DET,PHX,0,4432810,Isaiah Stewart,19.8,non_in_box,,,ignoto,2,2024-12-16,0
 2024-12-21,401704953,PHX,DET,1,3136193,Devin Booker,36.2,non_in_box,,,ignoto,1,2024-12-19,1
@@ -325,9 +327,10 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-22,401704954,TOR,HOU,1,4395625,RJ Barrett,34.7,DNP,ILLNESS,ILLNESS,malattia,2,2024-12-16,0
 2024-12-22,401704954,TOR,HOU,1,3134908,Jakob Poeltl,31.3,non_in_box,,,ignoto,2,2024-12-16,0
 2024-12-22,401704954,TOR,HOU,1,4278053,Davion Mitchell,23.2,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-12-16,0
-2024-12-22,401704954,TOR,HOU,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,18,2024-11-10,0
-2024-12-22,401704956,NO,DEN,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,21,2024-11-06,0
-2024-12-22,401704956,NO,DEN,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING STRAIN,LEFT HAMSTRING STRAIN,infortunio,13,2024-11-11,0
+2024-12-22,401704954,TOR,HOU,1,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,18,2024-11-10,0
+2024-12-22,401704955,IND,SAC,0,4396909,Aaron Nesmith,22.7,DNP,SPRAINED LEFT ANKLE,SPRAINED LEFT ANKLE,infortunio,23,2024-11-01,0
+2024-12-22,401704956,NO,DEN,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,21,2024-11-06,0
+2024-12-22,401704956,NO,DEN,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING STRAIN,LEFT HAMSTRING STRAIN,infortunio,9,2024-11-11,0
 2024-12-23,401704957,HOU,CHA,0,3155526,Dillon Brooks,34.5,non_in_box,,,ignoto,1,2024-12-22,1
 2024-12-23,401704957,HOU,CHA,0,4433192,Tari Eason,23.0,non_in_box,,,ignoto,3,2024-12-14,0
 2024-12-23,401704957,CHA,HOU,1,4433287,Brandon Miller,36.2,non_in_box,,,ignoto,3,2024-12-16,0
@@ -336,8 +339,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-23,401704958,CLE,UTAH,1,3912848,Dean Wade,22.3,non_in_box,,,ignoto,1,2024-12-21,1
 2024-12-23,401704958,CLE,UTAH,1,4432822,Isaac Okoro,22.1,non_in_box,,,ignoto,3,2024-12-16,0
 2024-12-23,401704959,BOS,ORL,0,4065648,Jayson Tatum,36.1,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-21,1
+2024-12-23,401704959,ORL,BOS,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,26,2024-10-30,0
 2024-12-23,401704959,ORL,BOS,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,6,2024-12-06,0
-2024-12-23,401704959,ORL,BOS,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,26,2024-10-30,0
 2024-12-23,401704961,ATL,MIN,1,3037789,Bogdan Bogdanovic,26.2,DNP,LEFT LEG INJURY,LEFT LEG INJURY,infortunio,1,2024-12-21,1
 2024-12-23,401704961,ATL,MIN,1,4431680,Onyeka Okongwu,24.0,non_in_box,,,ignoto,3,2024-12-14,0
 2024-12-23,401704962,BKN,MIA,0,4432174,Cam Thomas,33.0,non_in_box,,,ignoto,11,2024-11-25,0
@@ -345,7 +348,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-23,401704962,MIA,BKN,1,6430,Jimmy Butler III,30.8,DNP,STOMACH ILLNESS,STOMACH ILLNESS,malattia,2,2024-12-20,0
 2024-12-23,401704962,MIA,BKN,1,3074752,Terry Rozier,26.0,DNP,LEFT KNEE INFLAMMATION,LEFT KNEE INFLAMMATION,infortunio,1,2024-12-21,1
 2024-12-23,401704963,TOR,NY,0,3134908,Jakob Poeltl,31.3,non_in_box,,,ignoto,3,2024-12-16,0
-2024-12-23,401704963,TOR,NY,0,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,19,2024-11-10,0
+2024-12-23,401704963,TOR,NY,0,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,19,2024-11-10,0
 2024-12-23,401704964,MIL,CHI,0,6606,Damian Lillard,36.9,non_in_box,,,ignoto,3,2024-12-17,0
 2024-12-23,401704964,MIL,CHI,0,3032977,Giannis Antetokounmpo,34.8,non_in_box,,,ignoto,2,2024-12-20,0
 2024-12-23,401704964,CHI,MIL,1,4871145,Josh Giddey,26.1,non_in_box,,,ignoto,3,2024-12-16,0
@@ -358,9 +361,9 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-23,401704968,PHX,DEN,0,3136193,Devin Booker,36.2,non_in_box,,,ignoto,2,2024-12-19,0
 2024-12-23,401704968,PHX,DEN,0,3135045,Grayson Allen,26.6,non_in_box,,,ignoto,1,2024-12-21,1
 2024-12-23,401704968,DEN,PHX,1,3936299,Jamal Murray,36.0,non_in_box,,,ignoto,1,2024-12-22,1
+2024-12-23,401704969,IND,GS,0,4396909,Aaron Nesmith,22.7,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,24,2024-11-01,0
 2024-12-23,401704969,GS,IND,1,4066317,Lindy Waters III,20.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-12-19,0
 2024-12-23,401704970,DET,LAL,0,4432810,Isaiah Stewart,19.8,non_in_box,,,ignoto,3,2024-12-16,0
-2024-12-25,401704971,NY,SA,1,3914044,Landry Shamet,17.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-23,1
 2024-12-25,401704973,PHI,BOS,0,4431828,KJ Martin,24.8,non_in_box,,,scambiato,1,2024-12-23,1
 2024-12-25,401704973,PHI,BOS,0,4701234,Ricky Council IV,17.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-21,0
 2024-12-25,401704973,BOS,PHI,1,3995,Jrue Holiday,30.3,non_in_box,,,ignoto,1,2024-12-23,1
@@ -370,11 +373,11 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-25,401704975,PHX,DEN,1,3135045,Grayson Allen,26.6,non_in_box,,,ignoto,2,2024-12-21,0
 2024-12-26,401704976,OKC,IND,0,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,20,2024-11-10,0
 2024-12-26,401704976,OKC,IND,0,2991350,Alex Caruso,20.6,non_in_box,,,ignoto,1,2024-12-23,1
-2024-12-26,401704976,IND,OKC,1,4396909,Aaron Nesmith,20.8,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,16,2024-11-01,0
+2024-12-26,401704976,IND,OKC,1,4396909,Aaron Nesmith,22.7,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,25,2024-11-01,0
 2024-12-26,401704977,MIA,ORL,0,6430,Jimmy Butler III,30.8,DNP,RETURN TO COMPETITION RECONDITIONING,RETURN TO COMPETITION RECONDITIONING,infortunio,3,2024-12-20,0
 2024-12-26,401704977,MIA,ORL,0,4066993,Dru Smith,24.1,non_in_box,,,uscito,1,2024-12-23,1
+2024-12-26,401704977,ORL,MIA,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,27,2024-10-30,0
 2024-12-26,401704977,ORL,MIA,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,7,2024-12-06,0
-2024-12-26,401704977,ORL,MIA,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,27,2024-10-30,0
 2024-12-26,401704978,WSH,CHA,1,3134907,Kyle Kuzma,27.7,non_in_box,,,ignoto,11,2024-11-27,0
 2024-12-26,401704979,CHI,ATL,0,4397002,Ayo Dosunmu,34.0,DNP,RIGHT ACHILLES TENDINITIS,RIGHT ACHILLES TENDINITIS,infortunio,1,2024-12-23,1
 2024-12-26,401704979,CHI,ATL,0,4871145,Josh Giddey,26.1,non_in_box,,,ignoto,4,2024-12-16,0
@@ -382,8 +385,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-26,401704979,ATL,CHI,1,3037789,Bogdan Bogdanovic,26.2,non_in_box,,LEFT LEG INJURY,infortunio,2,2024-12-21,0
 2024-12-26,401704979,ATL,CHI,1,4431680,Onyeka Okongwu,24.0,non_in_box,,,ignoto,4,2024-12-14,0
 2024-12-26,401704980,TOR,MEM,0,3134908,Jakob Poeltl,31.3,non_in_box,,,ignoto,4,2024-12-16,0
-2024-12-26,401704980,TOR,MEM,0,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,20,2024-11-10,0
 2024-12-26,401704980,TOR,MEM,0,4684272,Ja'Kobe Walter,22.7,non_in_box,,,ignoto,1,2024-12-23,1
+2024-12-26,401704980,TOR,MEM,0,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,20,2024-11-10,0
 2024-12-26,401704980,MEM,TOR,1,2990992,Marcus Smart,22.1,non_in_box,,,ignoto,2,2024-12-21,0
 2024-12-26,401704981,BKN,MIL,0,4432174,Cam Thomas,33.0,non_in_box,,,ignoto,12,2024-11-25,0
 2024-12-26,401704981,BKN,MIL,0,2578185,Dorian Finney-Smith,29.1,DNP,LEFT CALF CONTUSION,LEFT CALF CONTUSION,infortunio,3,2024-12-19,0
@@ -391,17 +394,18 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-26,401704981,MIL,BKN,1,3032977,Giannis Antetokounmpo,34.8,non_in_box,,,ignoto,3,2024-12-20,0
 2024-12-26,401704982,HOU,NO,0,3155526,Dillon Brooks,34.5,DNP,RIGHT ANKLE SORENESS,RIGHT ANKLE SORENESS,infortunio,2,2024-12-22,0
 2024-12-26,401704982,HOU,NO,0,4433192,Tari Eason,23.0,DNP,LEFT LEG INJURY,LEFT LEG INJURY,infortunio,4,2024-12-14,0
-2024-12-26,401704982,NO,HOU,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,22,2024-11-06,0
-2024-12-26,401704982,NO,HOU,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING STRAIN,LEFT HAMSTRING STRAIN,infortunio,14,2024-11-11,0
+2024-12-26,401704982,NO,HOU,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,22,2024-11-06,0
+2024-12-26,401704982,NO,HOU,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING STRAIN,LEFT HAMSTRING STRAIN,infortunio,10,2024-11-11,0
 2024-12-26,401704983,UTAH,POR,0,3908845,John Collins,33.3,non_in_box,,,ignoto,2,2024-12-21,0
 2024-12-26,401704983,UTAH,POR,0,4433627,Keyonte George,32.0,non_in_box,,,ignoto,3,2024-12-19,0
 2024-12-26,401704983,UTAH,POR,0,2528426,Jordan Clarkson,27.3,non_in_box,,,ignoto,1,2024-12-23,1
+2024-12-26,401704983,UTAH,POR,0,4066399,Micah Potter,18.4,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-23,1
 2024-12-26,401704984,DET,SAC,0,4432810,Isaiah Stewart,19.8,non_in_box,,,ignoto,4,2024-12-16,0
 2024-12-26,401704984,SAC,DET,1,3155942,Domantas Sabonis,34.7,non_in_box,,,ignoto,1,2024-12-22,1
+2024-12-27,401704985,ORL,NY,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,28,2024-10-30,0
 2024-12-27,401704985,ORL,NY,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,8,2024-12-06,0
-2024-12-27,401704985,ORL,NY,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,28,2024-10-30,0
 2024-12-27,401704986,IND,BOS,0,4395712,Andrew Nembhard,26.2,non_in_box,,,ignoto,1,2024-12-26,1
-2024-12-27,401704986,IND,BOS,0,4396909,Aaron Nesmith,20.8,non_in_box,,LEFT ANKLE SPRAIN,infortunio,17,2024-11-01,0
+2024-12-27,401704986,IND,BOS,0,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,26,2024-11-01,0
 2024-12-27,401704986,BOS,IND,1,3995,Jrue Holiday,30.3,DNP,RIGHT SHOULDER,RIGHT SHOULDER,infortunio,2,2024-12-23,0
 2024-12-27,401704986,BOS,IND,1,3102531,Kristaps Porzingis,27.6,non_in_box,,,ignoto,1,2024-12-25,1
 2024-12-27,401704987,BKN,SA,1,3138196,Cameron Johnson,33.7,DNP,RIGHT HIP CONTUSION,RIGHT HIP CONTUSION,infortunio,1,2024-12-26,1
@@ -411,8 +415,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-27,401704988,HOU,MIN,1,4433192,Tari Eason,23.0,DNP,LEFT LEG INJURY,LEFT LEG INJURY,infortunio,5,2024-12-14,0
 2024-12-27,401704989,MEM,NO,0,2990992,Marcus Smart,22.1,non_in_box,,,ignoto,3,2024-12-21,0
 2024-12-27,401704989,MEM,NO,0,4593125,Santi Aldama,22.0,non_in_box,,,ignoto,1,2024-12-26,1
-2024-12-27,401704989,NO,MEM,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,23,2024-11-06,0
-2024-12-27,401704989,NO,MEM,1,4277869,Jose Alvarado,26.9,non_in_box,,LEFT HAMSTRING STRAIN,infortunio,15,2024-11-11,0
+2024-12-27,401704989,NO,MEM,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,23,2024-11-06,0
+2024-12-27,401704989,NO,MEM,1,4277869,Jose Alvarado,26.9,non_in_box,,LEFT HAMSTRING STRAIN,infortunio,11,2024-11-11,0
 2024-12-27,401704990,CLE,DEN,0,4432822,Isaac Okoro,22.1,non_in_box,,,ignoto,4,2024-12-16,0
 2024-12-27,401704990,DEN,CLE,1,3064290,Aaron Gordon,27.6,non_in_box,,,ignoto,1,2024-12-25,1
 2024-12-27,401704991,DAL,PHX,0,3945274,Luka Doncic,32.8,non_in_box,,,scambiato,1,2024-12-25,1
@@ -446,7 +450,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-28,401704999,PHI,UTAH,0,4431828,KJ Martin,24.8,DNP,"STRESS REACTION, LEFT FOOT","STRESS REACTION, LEFT FOOT",scambiato,2,2024-12-23,0
 2024-12-28,401704999,UTAH,PHI,1,3908845,John Collins,33.3,non_in_box,,,ignoto,3,2024-12-21,0
 2024-12-28,401704999,UTAH,PHI,1,4433627,Keyonte George,32.0,non_in_box,,,ignoto,4,2024-12-19,0
-2024-12-28,401704999,UTAH,PHI,1,3133602,Svi Mykhailiuk,18.1,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-26,1
+2024-12-28,401704999,UTAH,PHI,1,3133602,Svi Mykhailiuk,18.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-12-26,1
 2024-12-28,401705000,DAL,POR,0,3945274,Luka Doncic,32.8,non_in_box,,,scambiato,2,2024-12-25,0
 2024-12-28,401705000,DAL,POR,0,4278078,P.J. Washington,32.4,DNP,SUSPENDED BY LEAGUE,SUSPENDED BY LEAGUE,sospeso,1,2024-12-27,1
 2024-12-28,401705000,DAL,POR,0,4683688,Dereck Lively II,26.4,non_in_box,,,ignoto,2,2024-12-25,0
@@ -456,15 +460,15 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-28,401705001,LAL,SAC,1,1966,LeBron James,34.7,non_in_box,,,ignoto,1,2024-12-25,1
 2024-12-29,401705002,BKN,ORL,0,2578185,Dorian Finney-Smith,28.9,non_in_box,,,scambiato,1,2024-12-27,1
 2024-12-29,401705002,BKN,ORL,0,3915195,Shake Milton,24.3,non_in_box,,,scambiato,1,2024-12-27,1
+2024-12-29,401705002,ORL,BKN,1,4432573,Paolo Banchero,36.4,non_in_box,,,ignoto,29,2024-10-30,0
 2024-12-29,401705002,ORL,BKN,1,4566434,Franz Wagner,36.0,non_in_box,,,ignoto,9,2024-12-06,0
-2024-12-29,401705002,ORL,BKN,1,4432573,Paolo Banchero,30.6,non_in_box,,,ignoto,29,2024-10-30,0
 2024-12-29,401705002,ORL,BKN,1,4712849,Anthony Black,24.2,DNP,BACK SPASMS,BACK SPASMS,infortunio,1,2024-12-27,1
-2024-12-29,401705003,IND,BOS,0,4396909,Aaron Nesmith,20.8,non_in_box,,LEFT ANKLE SPRAIN,infortunio,18,2024-11-01,0
+2024-12-29,401705003,IND,BOS,0,4396909,Aaron Nesmith,22.7,non_in_box,,LEFT ANKLE SPRAIN,infortunio,27,2024-11-01,0
 2024-12-29,401705003,BOS,IND,1,3995,Jrue Holiday,30.3,DNP,RIGHT SHOULDER,RIGHT SHOULDER,infortunio,3,2024-12-23,0
 2024-12-29,401705003,BOS,IND,1,3102531,Kristaps Porzingis,27.6,non_in_box,,,ignoto,2,2024-12-25,0
 2024-12-29,401705004,ATL,TOR,0,4869342,Dyson Daniels,33.4,non_in_box,,,ignoto,2,2024-12-26,0
 2024-12-29,401705004,ATL,TOR,0,3037789,Bogdan Bogdanovic,26.2,DNP,LEFT LEG INJURY,LEFT LEG INJURY,infortunio,4,2024-12-21,0
-2024-12-29,401705004,TOR,ATL,1,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,21,2024-11-10,0
+2024-12-29,401705004,TOR,ATL,1,4278053,Davion Mitchell,22.5,non_in_box,,,ignoto,1,2024-12-26,1
 2024-12-29,401705005,MIA,HOU,0,6430,Jimmy Butler III,30.8,DNP,RETURN TO COMPETITION RECONDITIONING,RETURN TO COMPETITION RECONDITIONING,infortunio,5,2024-12-20,0
 2024-12-29,401705005,MIA,HOU,0,3157465,Duncan Robinson,26.5,DNP,INFLAMED RIGHT FOOT,INFLAMED RIGHT FOOT,infortunio,1,2024-12-28,1
 2024-12-29,401705005,MIA,HOU,0,4066993,Dru Smith,24.1,non_in_box,,,uscito,3,2024-12-23,0
@@ -481,11 +485,11 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-30,401705008,CHA,CHI,1,4432816,LaMelo Ball,33.7,non_in_box,,,ignoto,2,2024-12-26,0
 2024-12-30,401705008,CHA,CHI,1,3138161,Cody Martin,27.7,non_in_box,,,ignoto,2,2024-12-26,0
 2024-12-30,401705009,WSH,NY,1,4277956,Jordan Poole,34.0,non_in_box,,,ignoto,2,2024-12-26,0
-2024-12-30,401705010,NO,LAC,1,4395628,Zion Williamson,27.8,non_in_box,,LEFT HAMSTRING,infortunio,24,2024-11-06,0
-2024-12-30,401705010,NO,LAC,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING STRAIN,LEFT HAMSTRING STRAIN,infortunio,16,2024-11-11,0
+2024-12-30,401705010,NO,LAC,1,4395628,Zion Williamson,31.0,non_in_box,,LEFT HAMSTRING,infortunio,24,2024-11-06,0
+2024-12-30,401705010,NO,LAC,1,4277869,Jose Alvarado,26.9,DNP,LEFT HAMSTRING STRAIN,LEFT HAMSTRING STRAIN,infortunio,12,2024-11-11,0
 2024-12-30,401705011,DEN,UTAH,0,3064290,Aaron Gordon,27.6,non_in_box,,,ignoto,3,2024-12-25,0
 2024-12-30,401705011,UTAH,DEN,1,3908845,John Collins,33.3,non_in_box,,,ignoto,4,2024-12-21,0
-2024-12-30,401705011,UTAH,DEN,1,3133602,Svi Mykhailiuk,18.1,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-12-26,0
+2024-12-30,401705011,UTAH,DEN,1,3133602,Svi Mykhailiuk,18.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-12-26,0
 2024-12-30,401705012,CLE,GS,0,4432822,Isaac Okoro,22.1,non_in_box,,,ignoto,5,2024-12-16,0
 2024-12-30,401705012,GS,CLE,1,4709138,Brandin Podziemski,22.9,non_in_box,,,ignoto,1,2024-12-28,1
 2024-12-30,401705013,PHI,POR,0,4431828,KJ Martin,24.8,non_in_box,,"STRESS REACTION, LEFT FOOT",scambiato,3,2024-12-23,0
@@ -498,9 +502,9 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-12-30,401705014,DAL,SAC,0,4278594,Naji Marshall,22.4,DNP,SUSPENDED BY LEAGUE,SUSPENDED BY LEAGUE,sospeso,2,2024-12-27,0
 2024-12-31,401705015,TOR,BOS,0,4395625,RJ Barrett,33.8,non_in_box,,,ignoto,1,2024-12-29,1
 2024-12-31,401705015,TOR,BOS,0,5106258,Gradey Dick,29.7,non_in_box,,,ignoto,1,2024-12-29,1
-2024-12-31,401705015,TOR,BOS,0,4395724,Immanuel Quickley,22.8,non_in_box,,LEFT ELBOW,infortunio,22,2024-11-10,0
+2024-12-31,401705015,TOR,BOS,0,4395724,Immanuel Quickley,22.3,non_in_box,,LEFT ELBOW,infortunio,21,2024-11-10,0
 2024-12-31,401705015,BOS,TOR,1,3102531,Kristaps Porzingis,27.6,non_in_box,,,ignoto,3,2024-12-25,0
-2024-12-31,401705016,IND,MIL,1,4396909,Aaron Nesmith,20.8,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,19,2024-11-01,0
+2024-12-31,401705016,IND,MIL,1,4396909,Aaron Nesmith,22.7,DNP,LEFT ANKLE SPRAIN,LEFT ANKLE SPRAIN,infortunio,28,2024-11-01,0
 2024-12-31,401705017,LAC,SA,0,3907823,Terance Mann,19.8,non_in_box,,,ignoto,2,2024-12-03,0
 2024-12-31,401705018,OKC,MIN,1,4433255,Chet Holmgren,26.5,non_in_box,,,ignoto,23,2024-11-10,0
 2024-12-31,401705018,OKC,MIN,1,2991350,Alex Caruso,20.6,non_in_box,,,ignoto,4,2024-12-23,0

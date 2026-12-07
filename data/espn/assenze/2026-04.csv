@@ -28,9 +28,9 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-01,401810967,UTAH,DEN,1,4397449,Elijah Harkless,31.0,DNP,COACH'S DECISION,COACH'S DECISION,uscito,2,2026-03-28,0
 2026-04-01,401810968,GS,SA,1,4997536,Gui Santos,31.3,DNP,RIGHT PELVIC CONTUSION,RIGHT PELVIC CONTUSION,infortunio,1,2026-03-29,1
 2026-04-01,401810968,GS,SA,1,4432171,Moses Moody,31.1,DNP,LEFT PATELLA TENDON SURGERY,LEFT PATELLA TENDON SURGERY,infortunio,4,2026-03-23,0
+2026-04-01,401810968,GS,SA,1,3975,Stephen Curry,29.0,non_in_box,,,ignoto,26,2026-01-30,0
 2026-04-01,401810968,GS,SA,1,3213,Al Horford,25.8,non_in_box,,NOT WITH TEAM,non_con_squadra,10,2026-03-13,0
 2026-04-01,401810968,GS,SA,1,4066436,De'Anthony Melton,24.8,DNP,LEFT THUMB,LEFT THUMB,infortunio,1,2026-03-29,1
-2026-04-01,401810968,GS,SA,1,3102531,Kristaps Porzingis,23.9,non_in_box,,,ignoto,1,2026-03-29,1
 2026-04-02,401810970,MIN,DET,0,4594268,Anthony Edwards,34.1,non_in_box,,,ignoto,1,2026-03-30,1
 2026-04-02,401810970,MIN,DET,0,4431671,Jaden McDaniels,30.5,non_in_box,,,ignoto,3,2026-03-25,0
 2026-04-02,401810970,DET,MIN,1,4432166,Cade Cunningham,31.3,non_in_box,,,ignoto,9,2026-03-17,0
@@ -39,6 +39,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-02,401810971,OKC,LAL,1,2991350,Alex Caruso,19.1,non_in_box,,,ignoto,1,2026-03-30,1
 2026-04-02,401810972,CLE,GS,0,4683747,Jaylon Tyson,25.6,non_in_box,,,ignoto,7,2026-03-19,0
 2026-04-02,401810972,GS,CLE,1,4432171,Moses Moody,31.1,non_in_box,,LEFT PATELLA TENDON SURGERY,infortunio,5,2026-03-23,0
+2026-04-02,401810972,GS,CLE,1,3975,Stephen Curry,29.0,non_in_box,,,ignoto,27,2026-01-30,0
 2026-04-02,401810972,GS,CLE,1,3213,Al Horford,25.8,non_in_box,,NOT WITH TEAM,non_con_squadra,11,2026-03-13,0
 2026-04-02,401810973,NO,POR,0,4997538,Karlo Matkovic,18.7,non_in_box,,,uscito,1,2026-03-29,1
 2026-04-02,401810973,POR,NO,1,2991070,Jerami Grant,31.1,DNP,RIGHT CALF STRAIN,RIGHT CALF STRAIN,infortunio,3,2026-03-27,0
@@ -47,7 +48,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-03,401810975,IND,CHA,0,5106060,Jarace Walker,30.0,non_in_box,,COACH'S DECISION,scelta_tecnica,3,2026-03-27,0
 2026-04-03,401810975,IND,CHA,0,4396909,Aaron Nesmith,30.0,DNP,CERVICAL STRAIN,CERVICAL STRAIN,infortunio,3,2026-03-27,0
 2026-04-03,401810975,IND,CHA,0,4395712,Andrew Nembhard,29.7,non_in_box,,LOWER BACK INJURY MANAGEMENT,infortunio,2,2026-03-29,0
-2026-04-03,401810975,IND,CHA,0,4398207,Jalen Slawson,20.0,non_in_box,,,ignoto,1,2026-04-01,1
+2026-04-03,401810975,IND,CHA,0,4398207,Jalen Slawson,21.6,non_in_box,,,ignoto,1,2026-04-01,1
 2026-04-03,401810975,CHA,IND,1,4433249,Moussa Diabate,26.5,non_in_box,,,ignoto,1,2026-04-02,1
 2026-04-03,401810975,CHA,IND,1,4066218,Grant Williams,18.9,DNP,RIGHT KNEE INJURY MANAGEMENT,RIGHT KNEE INJURY MANAGEMENT,infortunio,1,2026-04-02,1
 2026-04-03,401810976,MIN,PHI,0,4431671,Jaden McDaniels,30.5,non_in_box,,,ignoto,4,2026-03-25,0
@@ -60,7 +61,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-03,401810980,TOR,MEM,0,4395724,Immanuel Quickley,31.9,non_in_box,,,ignoto,7,2026-03-22,0
 2026-04-03,401810980,MEM,TOR,1,4600663,Zach Edey,25.9,non_in_box,,LEFT ANKLE,infortunio,53,2025-12-07,0
 2026-04-03,401810980,MEM,TOR,1,4896372,Walter Clayton Jr.,25.1,DNP,LEFT HIP DISCOMFORT,LEFT HIP DISCOMFORT,infortunio,1,2026-04-01,1
-2026-04-03,401810980,MEM,TOR,1,5112087,Jaylen Wells,25.0,non_in_box,,RIGHT GREAT TOE SPRAIN,infortunio,4,2026-03-23,0
+2026-04-03,401810980,MEM,TOR,1,5112087,Jaylen Wells,25.0,non_in_box,,RIGHT GREAT TOE SPRAIN,infortunio,2,2026-03-23,0
 2026-04-03,401810981,BOS,MIL,0,6478,Nikola Vucevic,20.8,non_in_box,,,ignoto,14,2026-03-06,0
 2026-04-03,401810981,MIL,BOS,1,4591725,Ryan Rollins,31.0,non_in_box,,,ignoto,2,2026-03-31,0
 2026-04-03,401810981,MIL,BOS,1,3064482,Bobby Portis,25.0,non_in_box,,LEFT WRIST SPRAIN,infortunio,6,2026-03-23,0
@@ -127,7 +128,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-06,401811000,MEM,CLE,1,5099752,Rayan Rupert,30.4,non_in_box,,,ignoto,1,2026-04-05,1
 2026-04-06,401811000,MEM,CLE,1,4683934,Jahmai Mashack,26.7,non_in_box,,,ignoto,2,2026-04-03,0
 2026-04-06,401811000,MEM,CLE,1,4600663,Zach Edey,25.9,non_in_box,,LEFT ANKLE,infortunio,55,2025-12-07,0
-2026-04-06,401811000,MEM,CLE,1,5112087,Jaylen Wells,25.0,DNP,RIGHT TOE,RIGHT TOE,infortunio,5,2026-03-23,0
+2026-04-06,401811000,MEM,CLE,1,5112087,Jaylen Wells,25.0,DNP,RIGHT TOE,RIGHT TOE,infortunio,3,2026-03-23,0
 2026-04-06,401811002,POR,DEN,0,2991070,Jerami Grant,31.1,non_in_box,,RIGHT CALF STRAIN,infortunio,4,2026-03-27,0
 2026-04-06,401811002,POR,DEN,0,4914336,Shaedon Sharpe,30.3,DNP,DID NOT DRESS,DID NOT DRESS,non_vestito,27,2026-02-06,0
 2026-04-06,401811002,DEN,POR,1,4576087,Peyton Watson,27.2,non_in_box,,,uscito,2,2026-04-01,0
@@ -220,6 +221,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-09,401811025,LAL,GS,0,2990992,Marcus Smart,31.5,non_in_box,,RIGHT ANKLE INJURY,infortunio,9,2026-03-21,0
 2026-04-09,401811025,GS,LAL,1,4432171,Moses Moody,31.1,non_in_box,,LEFT PATELLA TENDON SURGERY,infortunio,8,2026-03-23,0
 2026-04-09,401811025,GS,LAL,1,4997536,Gui Santos,30.9,DNP,RIGHT PELVIC CONTUSION,RIGHT PELVIC CONTUSION,infortunio,2,2026-04-05,0
+2026-04-09,401811025,GS,LAL,1,3975,Stephen Curry,28.3,non_in_box,,,ignoto,1,2026-04-07,1
 2026-04-09,401811025,GS,LAL,1,3213,Al Horford,25.8,non_in_box,,NOT WITH TEAM,non_con_squadra,14,2026-03-13,0
 2026-04-09,401811025,GS,LAL,1,3102531,Kristaps Porzingis,24.7,non_in_box,,RIGHT KNEE SORENESS,infortunio,2,2026-04-05,0
 2026-04-10,401811027,MIA,WSH,0,4395725,Tyler Herro,33.5,DNP,RIGHT FOOT,RIGHT FOOT,infortunio,1,2026-04-09,1
@@ -274,7 +276,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-10,401811037,OKC,DEN,0,4900671,Ajay Mitchell,22.8,DNP,LEFT ANKLE,LEFT ANKLE,infortunio,1,2026-04-08,1
 2026-04-10,401811037,OKC,DEN,0,4683692,Cason Wallace,22.1,DNP,LEFT TOE,LEFT TOE,infortunio,1,2026-04-08,1
 2026-04-10,401811037,OKC,DEN,0,4222252,Isaiah Hartenstein,20.2,non_in_box,,,ignoto,1,2026-04-08,1
-2026-04-10,401811037,OKC,DEN,0,4702099,Zack Austin,17.2,non_in_box,,COACH'S DECISION,uscito,2,2025-10-11,0
+2026-04-10,401811037,OKC,DEN,0,4395702,Isaiah Joe,17.2,DNP,LEFT KNEE SORENESS,LEFT KNEE SORENESS,infortunio,1,2026-04-08,1
 2026-04-10,401811037,DEN,OKC,1,3936299,Jamal Murray,37.9,non_in_box,,,ignoto,1,2026-04-08,1
 2026-04-10,401811037,DEN,OKC,1,3112335,Nikola Jokic,37.1,non_in_box,,,ignoto,1,2026-04-08,1
 2026-04-10,401811037,DEN,OKC,1,4431767,Christian Braun,31.1,DNP,INJURY MANAGEMENT,INJURY MANAGEMENT,infortunio,1,2026-04-08,1
@@ -366,7 +368,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2026-04-12,401811051,OKC,PHX,1,4900671,Ajay Mitchell,22.8,DNP,LEFT ANKLE,LEFT ANKLE,infortunio,2,2026-04-08,0
 2026-04-12,401811051,OKC,PHX,1,4683692,Cason Wallace,22.1,DNP,SORE LEFT TOE,SORE LEFT TOE,infortunio,2,2026-04-08,0
 2026-04-12,401811051,OKC,PHX,1,4222252,Isaiah Hartenstein,20.2,non_in_box,,,ignoto,2,2026-04-08,0
-2026-04-12,401811051,OKC,PHX,1,4702099,Zack Austin,17.2,non_in_box,,COACH'S DECISION,uscito,3,2025-10-11,0
+2026-04-12,401811051,OKC,PHX,1,4395702,Isaiah Joe,17.2,DNP,LEFT KNEE SORENESS,LEFT KNEE SORENESS,infortunio,2,2026-04-08,0
 2026-04-12,401811052,DEN,SA,0,3936299,Jamal Murray,37.9,non_in_box,,,ignoto,2,2026-04-08,0
 2026-04-12,401811052,DEN,SA,0,4431767,Christian Braun,31.1,non_in_box,,INJURY MANAGEMENT,infortunio,2,2026-04-08,0
 2026-04-12,401811052,DEN,SA,0,3138196,Cameron Johnson,30.7,non_in_box,,RIGHT ANKLE INJURY,infortunio,2,2026-04-08,0

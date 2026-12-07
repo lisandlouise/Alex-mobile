@@ -1,62 +1,64 @@
 # Assenze dedotte dai box score ESPN (versione 3)
 
-Generato: 2026-12-07 09:58 UTC
+Generato: 2026-12-07 10:10 UTC
 
-- Partite lette: 7371 (senza colonna MIN, scartate: 0)
-- Squadra-partita valutate (>= 5 partite di storia nella stagione): 13797
-- Righe giocatore lette: 197587, segnate 'non gioca' da ESPN: 36744
-- Assenze di rotazione dedotte: 19358, di cui oltre 10 partite consecutive: 2797, di cui nuove (giocava la partita prima): 6369
-- Righe scartate perche' giocatore 'uscito' (oltre le prime 3 partite di assenza): 241
+- Partite lette: 7336 (senza colonna MIN, scartate: 0)
+- Squadra-partita valutate (>= 5 partite di storia nella stagione): 12982
+- Partite escluse perche' con squadre non NBA (amichevoli estere, All-Star): 35. Partite di preseason fuori da storia e assenze: 395
+- Tipo di partita (campo ESPN 'st': 1 preseason, 2 stagione regolare, 3 playoff; None = non indicato): {'1': 395, '2': 6489, '5': 30, '3': 422}
+- Righe giocatore lette: 181715, segnate 'non gioca' da ESPN: 33065
+- Assenze di rotazione dedotte: 18345, di cui oltre 10 partite consecutive: 2604, di cui nuove (giocava la partita prima): 6085
+- Righe scartate perche' giocatore 'uscito' (oltre le prime 3 partite di assenza): 236
 - Rotazione: primi 8 per minuti medi, minimo 15, ultime 10 partite GIOCATE, almeno 3 partite con la squadra
 
 ## Squadra-partita per numero di assenti di rotazione
-- 0 assenti: 3339 (24.2%)
-- 1 assenti: 4875 (35.3%)
-- 2 assenti: 3331 (24.1%)
-- 3 assenti: 1528 (11.1%)
-- 4 assenti: 490 (3.6%)
-- 5 assenti: 157 (1.1%)
-- 6 assenti: 52 (0.4%)
-- 7 assenti: 20 (0.1%)
-- 8 assenti: 5 (0.0%)
+- 0 assenti: 3085 (23.8%)
+- 1 assenti: 4627 (35.6%)
+- 2 assenti: 3109 (23.9%)
+- 3 assenti: 1466 (11.3%)
+- 4 assenti: 472 (3.6%)
+- 5 assenti: 152 (1.2%)
+- 6 assenti: 47 (0.4%)
+- 7 assenti: 20 (0.2%)
+- 8 assenti: 4 (0.0%)
 
 ## Tipo di motivo (assenze di rotazione; 'ignoto' = ESPN non scrive nulla)
-- ignoto: 11729 (60.6%)
-- infortunio: 4081 (21.1%)
-- scelta_tecnica: 1131 (5.8%)
-- uscito: 961 (5.0%)
-- scambiato: 732 (3.8%)
-- malattia: 297 (1.5%)
-- sospeso: 155 (0.8%)
-- altro: 111 (0.6%)
-- riposo: 68 (0.4%)
-- non_con_squadra: 50 (0.3%)
+- ignoto: 11329 (61.8%)
+- infortunio: 3852 (21.0%)
+- uscito: 952 (5.2%)
+- scelta_tecnica: 903 (4.9%)
+- scambiato: 609 (3.3%)
+- malattia: 291 (1.6%)
+- sospeso: 154 (0.8%)
+- altro: 101 (0.6%)
+- riposo: 67 (0.4%)
+- non_con_squadra: 49 (0.3%)
 - personale: 24 (0.1%)
-- non_vestito: 19 (0.1%)
+- non_vestito: 14 (0.1%)
 
 ## Motivi scritti da ESPN per chi non gioca (primi 25)
-- COACH'S DECISION: 31141
-- LEFT ANKLE SPRAIN: 191
-- NOT WITH TEAM: 187
-- REST: 171
-- RIGHT ANKLE SPRAIN: 171
-- ILLNESS: 163
-- SUSPENDED BY LEAGUE: 156
-- INJURY/ILLNESS: 145
-- DID NOT DRESS: 105
-- SPRAINED LEFT ANKLE: 95
-- RIGHT FOOT: 94
-- SPRAINED RIGHT ANKLE: 92
-- LEFT HAMSTRING STRAIN: 86
-- RIGHT KNEE INJURY: 73
-- RIGHT KNEE SORENESS: 72
-- NON-COVID ILLNESS: 71
-- LEFT KNEE SORENESS: 67
-- LEFT KNEE: 63
-- RIGHT ANKLE INJURY: 62
-- PERSONAL: 57
-- BACK SPASMS: 56
-- RETURN TO COMPETITION RECONDITIONING: 50
-- RIGHT CALF STRAIN: 48
-- LEFT FOOT: 48
-- LEFT TOE: 46
+- COACH'S DECISION: 28309
+- LEFT ANKLE SPRAIN: 168
+- RIGHT ANKLE SPRAIN: 158
+- SUSPENDED BY LEAGUE: 155
+- ILLNESS: 154
+- INJURY/ILLNESS: 133
+- REST: 94
+- NOT WITH TEAM: 85
+- LEFT HAMSTRING STRAIN: 81
+- SPRAINED RIGHT ANKLE: 81
+- SPRAINED LEFT ANKLE: 77
+- RIGHT FOOT: 76
+- RIGHT KNEE SORENESS: 66
+- NON-COVID ILLNESS: 66
+- LEFT KNEE SORENESS: 64
+- RIGHT ANKLE INJURY: 60
+- RIGHT KNEE INJURY: 59
+- LEFT KNEE: 59
+- BACK SPASMS: 53
+- RIGHT CALF STRAIN: 44
+- LEFT FOOT: 44
+- LOWER BACK SORENESS: 44
+- LEFT TOE: 44
+- LEFT KNEE INJURY MANAGEMENT: 43
+- PERSONAL: 40

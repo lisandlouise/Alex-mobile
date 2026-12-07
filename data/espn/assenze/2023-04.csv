@@ -4,7 +4,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-01,401469317,LAC,NO,0,3431,Eric Gordon,25.9,non_in_box,,,ignoto,1,2023-03-31,1
 2023-04-01,401469317,LAC,NO,0,6462,Marcus Morris Sr.,24.7,non_in_box,,,ignoto,4,2023-03-25,0
 2023-04-02,401469318,TOR,CHA,0,4277843,Gary Trent Jr.,27.1,non_in_box,,RIGHT ELBOW,infortunio,6,2023-03-19,0
-2023-04-02,401469318,TOR,CHA,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,38,2022-11-14,0
+2023-04-02,401469318,TOR,CHA,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,35,2022-11-14,0
 2023-04-02,401469318,CHA,TOR,1,3074752,Terry Rozier,33.3,non_in_box,,RIGHT FOOT,infortunio,5,2023-03-23,0
 2023-04-02,401469318,CHA,TOR,1,4249,Gordon Hayward,31.7,non_in_box,,,uscito,3,2023-03-26,0
 2023-04-02,401469318,CHA,TOR,1,4278078,P.J. Washington,31.1,non_in_box,,,uscito,1,2023-03-31,1
@@ -33,7 +33,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-02,401469330,GS,DEN,0,3059319,Andrew Wiggins,33.3,non_in_box,,,ignoto,22,2023-02-13,0
 2023-04-02,401469330,DEN,GS,1,3112335,Nikola Jokic,35.5,non_in_box,,,ignoto,3,2023-03-27,0
 2023-04-04,401469331,TOR,CHA,0,4277843,Gary Trent Jr.,27.1,non_in_box,,RIGHT ELBOW,infortunio,7,2023-03-19,0
-2023-04-04,401469331,TOR,CHA,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,39,2022-11-14,0
+2023-04-04,401469331,TOR,CHA,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,36,2022-11-14,0
 2023-04-04,401469331,CHA,TOR,1,3074752,Terry Rozier,33.3,non_in_box,,RIGHT FOOT,infortunio,6,2023-03-23,0
 2023-04-04,401469331,CHA,TOR,1,4278078,P.J. Washington,31.1,non_in_box,,,uscito,2,2023-03-31,0
 2023-04-04,401469331,CHA,TOR,1,4065697,Dennis Smith Jr.,27.8,non_in_box,,RIGHT TOE,infortunio,4,2023-03-26,0
@@ -87,7 +87,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-05,401469346,WSH,ATL,0,3059310,Monte Morris,24.5,non_in_box,,,uscito,3,2023-03-31,0
 2023-04-05,401469346,ATL,WSH,1,4065732,De'Andre Hunter,33.1,non_in_box,,,ignoto,4,2023-03-28,0
 2023-04-05,401469346,ATL,WSH,1,3037789,Bogdan Bogdanovic,26.4,non_in_box,,,ignoto,1,2023-04-04,1
-2023-04-05,401469347,TOR,BOS,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,40,2022-11-14,0
+2023-04-05,401469347,TOR,BOS,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,37,2022-11-14,0
 2023-04-05,401469347,BOS,TOR,1,4065648,Jayson Tatum,35.7,non_in_box,,,ignoto,1,2023-04-04,1
 2023-04-05,401469347,BOS,TOR,1,2990992,Marcus Smart,30.2,non_in_box,,,ignoto,1,2023-04-04,1
 2023-04-05,401469347,BOS,TOR,1,3213,Al Horford,28.4,non_in_box,,,ignoto,1,2023-04-04,1
@@ -147,7 +147,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-07,401469360,PHI,ATL,0,3059318,Joel Embiid,32.8,non_in_box,,,ignoto,1,2023-04-06,1
 2023-04-07,401469360,PHI,ATL,0,4066436,De'Anthony Melton,28.6,non_in_box,,,ignoto,1,2023-04-06,1
 2023-04-07,401469360,PHI,ATL,0,3033,P.J. Tucker,24.0,non_in_box,,,ignoto,1,2023-04-06,1
-2023-04-07,401469361,TOR,BOS,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,41,2022-11-14,0
+2023-04-07,401469361,TOR,BOS,0,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,38,2022-11-14,0
 2023-04-07,401469361,BOS,TOR,1,3917376,Jaylen Brown,34.4,non_in_box,,,ignoto,1,2023-04-05,1
 2023-04-07,401469361,BOS,TOR,1,2990992,Marcus Smart,30.2,non_in_box,,,ignoto,2,2023-04-04,0
 2023-04-07,401469361,BOS,TOR,1,2566769,Malcolm Brogdon,28.4,non_in_box,,,ignoto,1,2023-04-05,1
@@ -173,6 +173,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-07,401469365,DAL,CHI,1,4432811,Josh Green,26.4,non_in_box,,,uscito,1,2023-04-05,1
 2023-04-07,401469365,DAL,CHI,1,2960236,Maxi Kleber,24.7,non_in_box,,,uscito,1,2023-04-05,1
 2023-04-07,401469365,DAL,CHI,1,3058254,Christian Wood,22.3,non_in_box,,,uscito,1,2023-04-05,1
+2023-04-07,401469365,DAL,CHI,1,6479,Kemba Walker,16.0,non_in_box,,,uscito,3,2023-01-05,0
 2023-04-07,401469366,GS,SAC,0,3059319,Andrew Wiggins,33.3,non_in_box,,,ignoto,24,2023-02-13,0
 2023-04-07,401469366,SAC,GS,1,3155942,Domantas Sabonis,35.7,non_in_box,,,ignoto,1,2023-04-05,1
 2023-04-07,401469366,SAC,GS,1,4066259,De'Aaron Fox,30.1,non_in_box,,,ignoto,1,2023-04-05,1
@@ -243,7 +244,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-09,401469376,TOR,MIL,1,3149673,Pascal Siakam,36.7,non_in_box,,,ignoto,1,2023-04-07,1
 2023-04-09,401469376,TOR,MIL,1,2991230,Fred VanVleet,35.6,non_in_box,,,ignoto,1,2023-04-07,1
 2023-04-09,401469376,TOR,MIL,1,3934719,OG Anunoby,35.0,non_in_box,,,ignoto,1,2023-04-07,1
-2023-04-09,401469376,TOR,MIL,1,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,42,2022-11-14,0
+2023-04-09,401469376,TOR,MIL,1,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,39,2022-11-14,0
 2023-04-09,401469377,HOU,WSH,0,4397140,Kevin Porter Jr.,36.0,non_in_box,,,uscito,1,2023-04-07,1
 2023-04-09,401469377,HOU,WSH,0,3136777,Jae'Sean Tate,22.8,non_in_box,,SORE LEFT KNEE,infortunio,11,2023-03-19,0
 2023-04-09,401469377,WSH,HOU,1,4278049,Daniel Gafford,25.7,DNP,COACH'S DECISION,COACH'S DECISION,uscito,1,2023-04-07,1
@@ -296,7 +297,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2023-04-09,401469385,POR,GS,1,2991274,Shaquille Harrison,23.8,non_in_box,,,scambiato,1,2023-04-08,1
 2023-04-11,401539672,MIN,LAL,0,3032976,Rudy Gobert,31.6,non_in_box,,,ignoto,1,2023-04-09,1
 2023-04-11,401539672,MIN,LAL,0,4431671,Jaden McDaniels,28.5,non_in_box,,,uscito,1,2023-04-09,1
-2023-04-12,401539673,TOR,CHI,1,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,43,2022-11-14,0
+2023-04-12,401539673,TOR,CHI,1,2594922,Otto Porter Jr.,18.4,non_in_box,,LEFT FOOT,infortunio,40,2022-11-14,0
 2023-04-12,401539674,OKC,NO,0,4432819,Tre Mann,15.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2023-04-09,1
 2023-04-12,401539674,NO,OKC,1,2580365,Larry Nance Jr.,19.6,non_in_box,,,uscito,1,2023-04-09,1
 2023-04-14,401539675,MIA,CHI,1,2527963,Victor Oladipo,21.5,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2023-04-11,1

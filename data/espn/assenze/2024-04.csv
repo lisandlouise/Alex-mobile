@@ -10,6 +10,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-01,401585718,POR,ORL,0,4351851,Anfernee Simons,36.1,non_in_box,,LEFT KNEE TENDINITIS,infortunio,5,2024-03-22,0
 2024-04-01,401585718,POR,ORL,0,4431736,Toumani Camara,29.2,non_in_box,,,uscito,2,2024-03-27,0
 2024-04-01,401585718,POR,ORL,0,3907498,Matisse Thybulle,20.9,DNP,RIGHT ANKLE INJURY,RIGHT ANKLE INJURY,infortunio,1,2024-03-29,1
+2024-04-01,401585719,ATL,CHI,0,4277905,Trae Young,37.0,non_in_box,,FINGER INJURY,infortunio,19,2024-02-23,0
 2024-04-01,401585719,CHI,ATL,1,2596112,Javonte Green,17.0,non_in_box,,,ignoto,1,2024-03-31,1
 2024-04-01,401585720,NO,PHX,1,3913176,Brandon Ingram,30.6,non_in_box,,,ignoto,6,2024-03-21,0
 2024-04-01,401585720,NO,PHX,1,4277869,Jose Alvarado,20.6,non_in_box,,INJURY/ILLNESS,malattia,3,2024-03-26,0
@@ -17,7 +18,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-02,401585721,OKC,PHI,0,4593803,Jalen Williams,30.4,non_in_box,,,ignoto,1,2024-03-31,1
 2024-04-02,401585721,PHI,OKC,1,4431678,Tyrese Maxey,38.0,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2024-03-29,0
 2024-04-02,401585721,PHI,OKC,1,4066436,De'Anthony Melton,24.1,non_in_box,,,ignoto,9,2024-02-27,0
-2024-04-02,401585722,LAL,TOR,0,3137259,Gabe Vincent,23.0,non_in_box,,,ignoto,1,2024-03-31,1
+2024-04-02,401585722,LAL,TOR,0,3137259,Gabe Vincent,23.7,non_in_box,,,ignoto,1,2024-03-31,1
 2024-04-02,401585722,TOR,LAL,1,4277843,Gary Trent Jr.,32.9,DNP,REST,REST,riposo,1,2024-03-31,1
 2024-04-02,401585722,TOR,LAL,1,4397018,Ochai Agbaji,27.2,non_in_box,,,ignoto,2,2024-03-27,0
 2024-04-02,401585723,MIL,WSH,0,6606,Damian Lillard,37.7,non_in_box,,,ignoto,2,2024-03-28,0
@@ -27,12 +28,12 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-02,401585723,WSH,MIL,1,2993370,Richaun Holmes,24.1,DNP,LEFT TOE,LEFT TOE,infortunio,3,2024-03-27,0
 2024-04-02,401585724,NY,MIA,0,3934719,OG Anunoby,36.1,non_in_box,,,ignoto,8,2024-03-16,0
 2024-04-02,401585724,MIA,NY,1,4395725,Tyler Herro,32.5,non_in_box,,RIGHT FOOT TENDINITIS,infortunio,19,2024-02-23,0
-2024-04-02,401585726,MIN,HOU,1,3136195,Karl-Anthony Towns,33.3,non_in_box,,,ignoto,13,2024-03-04,0
+2024-04-02,401585726,MIN,HOU,1,3136195,Karl-Anthony Towns,30.6,non_in_box,,,ignoto,13,2024-03-04,0
 2024-04-02,401585727,SA,DEN,0,4395630,Devin Vassell,37.3,non_in_box,,,uscito,2,2024-03-29,0
 2024-04-02,401585727,SA,DEN,0,4610139,Jeremy Sochan,30.1,non_in_box,,,uscito,2,2024-03-29,0
 2024-04-02,401585727,SA,DEN,0,4395723,Keldon Johnson,29.7,non_in_box,,,ignoto,2,2024-03-29,0
 2024-04-02,401585727,DEN,SA,1,3936299,Jamal Murray,36.0,non_in_box,,,ignoto,6,2024-03-21,0
-2024-04-02,401585728,CLE,UTAH,0,3908809,Donovan Mitchell,33.6,non_in_box,,,ignoto,1,2024-03-31,1
+2024-04-02,401585728,CLE,UTAH,0,3908809,Donovan Mitchell,34.2,non_in_box,,,ignoto,1,2024-03-31,1
 2024-04-02,401585728,CLE,UTAH,0,4432822,Isaac Okoro,30.2,DNP,RIGHT TOE,RIGHT TOE,infortunio,2,2024-03-29,0
 2024-04-02,401585728,UTAH,CLE,1,4066336,Lauri Markkanen,34.7,non_in_box,,,uscito,3,2024-03-27,0
 2024-04-02,401585728,UTAH,CLE,1,2528426,Jordan Clarkson,32.8,DNP,BACK,BACK,infortunio,4,2024-03-25,0
@@ -53,6 +54,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-03,401585731,WSH,LAL,1,4277848,Marvin Bagley III,23.8,non_in_box,,,uscito,1,2024-04-02,1
 2024-04-03,401585732,DET,ATL,0,4432166,Cade Cunningham,31.3,DNP,LEFT KNEE INJURY MANAGEMENT,LEFT KNEE INJURY MANAGEMENT,infortunio,1,2024-04-01,1
 2024-04-03,401585732,DET,ATL,0,3899664,Simone Fontecchio,30.7,non_in_box,,LEFT GREAT TOE HYPEREXTENSION,infortunio,9,2024-03-17,0
+2024-04-03,401585732,ATL,DET,1,4277905,Trae Young,37.0,non_in_box,,FINGER INJURY,infortunio,20,2024-02-23,0
 2024-04-03,401585733,OKC,BOS,0,4278073,Shai Gilgeous-Alexander,34.1,non_in_box,,,ignoto,2,2024-03-31,0
 2024-04-03,401585733,OKC,BOS,0,4593803,Jalen Williams,30.4,non_in_box,,,ignoto,2,2024-03-31,0
 2024-04-03,401585734,IND,BKN,0,3133628,Myles Turner,25.6,non_in_box,,,ignoto,1,2024-04-01,1
@@ -68,7 +70,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-03,401585736,TOR,MIN,0,2489663,Kelly Olynyk,28.8,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-04-02,1
 2024-04-03,401585736,TOR,MIN,0,4065670,Bruce Brown,27.7,DNP,RIGHT KNEE INJURY,RIGHT KNEE INJURY,infortunio,1,2024-04-02,1
 2024-04-03,401585736,TOR,MIN,0,4397018,Ochai Agbaji,27.2,non_in_box,,,ignoto,3,2024-03-27,0
-2024-04-03,401585736,MIN,TOR,1,3136195,Karl-Anthony Towns,33.3,non_in_box,,,ignoto,14,2024-03-04,0
+2024-04-03,401585736,MIN,TOR,1,3136195,Karl-Anthony Towns,30.6,non_in_box,,,ignoto,14,2024-03-04,0
 2024-04-03,401585736,MIN,TOR,1,3195,Mike Conley,29.1,non_in_box,,,ignoto,1,2024-04-02,1
 2024-04-03,401585737,NO,ORL,1,3913176,Brandon Ingram,30.6,non_in_box,,,ignoto,7,2024-03-21,0
 2024-04-03,401585737,NO,ORL,1,4277869,Jose Alvarado,20.6,non_in_box,,INJURY/ILLNESS,malattia,4,2024-03-26,0
@@ -82,6 +84,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-04,401585741,GS,HOU,0,4433247,Jonathan Kuminga,30.6,non_in_box,,,ignoto,5,2024-03-26,0
 2024-04-04,401585742,DEN,LAC,0,3936299,Jamal Murray,36.0,non_in_box,,,ignoto,7,2024-03-21,0
 2024-04-04,401585742,LAC,DEN,1,6450,Kawhi Leonard,34.7,non_in_box,,,ignoto,2,2024-03-31,0
+2024-04-04,401585752,ATL,DAL,0,4277905,Trae Young,37.0,non_in_box,,FINGER INJURY,infortunio,21,2024-02-23,0
 2024-04-04,401585752,DAL,ATL,1,4432811,Josh Green,23.1,non_in_box,,SPRAINED RIGHT ANKLE,infortunio,9,2024-03-14,0
 2024-04-05,401585725,GS,DAL,0,4433247,Jonathan Kuminga,30.6,DNP,TENDINITIS,TENDINITIS,altro,6,2024-03-26,0
 2024-04-05,401585725,GS,DAL,0,3059319,Andrew Wiggins,27.9,non_in_box,,,ignoto,1,2024-04-04,1
@@ -115,7 +118,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-05,401585751,NO,SA,1,4395628,Zion Williamson,33.5,DNP,LEFT FINGER,LEFT FINGER,infortunio,1,2024-04-03,1
 2024-04-05,401585751,NO,SA,1,3913176,Brandon Ingram,30.6,non_in_box,,,ignoto,8,2024-03-21,0
 2024-04-05,401585751,NO,SA,1,4277869,Jose Alvarado,20.6,non_in_box,,INJURY/ILLNESS,malattia,5,2024-03-26,0
-2024-04-05,401585753,MIN,PHX,0,3136195,Karl-Anthony Towns,33.3,non_in_box,,,ignoto,15,2024-03-04,0
+2024-04-05,401585753,MIN,PHX,0,3136195,Karl-Anthony Towns,30.6,non_in_box,,,ignoto,15,2024-03-04,0
 2024-04-05,401585754,UTAH,LAC,0,2528426,Jordan Clarkson,32.8,non_in_box,,BACK,infortunio,5,2024-03-25,0
 2024-04-05,401585754,UTAH,LAC,0,3908845,John Collins,27.1,non_in_box,,BACK SPASMS,infortunio,3,2024-03-29,0
 2024-04-05,401585754,UTAH,LAC,0,4433136,Walker Kessler,23.4,non_in_box,,,uscito,1,2024-04-02,1
@@ -135,9 +138,10 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-06,401585757,MEM,PHI,1,4592691,Jake LaRavia,29.5,non_in_box,,,ignoto,1,2024-04-05,1
 2024-04-06,401585757,MEM,PHI,1,3913174,Luke Kennard,28.2,DNP,SORE LEFT KNEE,SORE LEFT KNEE,infortunio,2,2024-04-03,0
 2024-04-06,401585757,MEM,PHI,1,4433137,Ziaire Williams,27.0,DNP,LOWER BACK INJURY,LOWER BACK INJURY,infortunio,9,2024-03-02,0
+2024-04-06,401585758,ATL,DEN,0,4277905,Trae Young,37.0,non_in_box,,FINGER INJURY,infortunio,22,2024-02-23,0
 2024-04-06,401585758,DEN,ATL,1,3064290,Aaron Gordon,32.8,non_in_box,,,ignoto,1,2024-04-04,1
 2024-04-07,401585759,DAL,HOU,1,4432811,Josh Green,23.1,non_in_box,,SPRAINED RIGHT ANKLE,infortunio,11,2024-03-14,0
-2024-04-07,401585760,CLE,LAC,0,3908809,Donovan Mitchell,34.6,non_in_box,,,ignoto,1,2024-04-06,1
+2024-04-07,401585760,CLE,LAC,0,3908809,Donovan Mitchell,35.0,non_in_box,,,ignoto,1,2024-04-06,1
 2024-04-07,401585760,LAC,CLE,1,6450,Kawhi Leonard,34.7,non_in_box,,,ignoto,4,2024-03-31,0
 2024-04-07,401585762,POR,BOS,0,4351851,Anfernee Simons,36.1,non_in_box,,RIGHT KNEE TENDINITIS,infortunio,8,2024-03-22,0
 2024-04-07,401585762,POR,BOS,0,3907498,Matisse Thybulle,20.9,DNP,RIGHT ANKLE INJURY,RIGHT ANKLE INJURY,infortunio,3,2024-03-29,0
@@ -165,9 +169,9 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-07,401585770,UTAH,GS,0,2991139,Kris Dunn,22.0,non_in_box,,,uscito,1,2024-04-05,1
 2024-04-07,401585770,GS,UTAH,1,3975,Stephen Curry,31.8,non_in_box,,,ignoto,1,2024-04-05,1
 2024-04-07,401585770,GS,UTAH,1,3059319,Andrew Wiggins,27.9,non_in_box,,,ignoto,2,2024-04-04,0
-2024-04-07,401585771,MIN,LAL,0,3136195,Karl-Anthony Towns,33.3,non_in_box,,,ignoto,16,2024-03-04,0
+2024-04-07,401585771,MIN,LAL,0,3136195,Karl-Anthony Towns,30.6,non_in_box,,,ignoto,16,2024-03-04,0
 2024-04-07,401585771,LAL,MIN,1,1966,LeBron James,35.1,non_in_box,,,ignoto,1,2024-04-06,1
-2024-04-07,401585771,LAL,MIN,1,3137259,Gabe Vincent,21.5,non_in_box,,,ignoto,1,2024-04-06,1
+2024-04-07,401585771,LAL,MIN,1,3137259,Gabe Vincent,21.2,non_in_box,,,ignoto,1,2024-04-06,1
 2024-04-09,401585772,DAL,CHA,0,4432811,Josh Green,23.1,non_in_box,,SPRAINED RIGHT ANKLE,infortunio,12,2024-03-14,0
 2024-04-09,401585773,DET,PHI,0,4432166,Cade Cunningham,31.3,DNP,LEFT KNEE INJURY MANAGEMENT,LEFT KNEE INJURY MANAGEMENT,infortunio,4,2024-04-01,0
 2024-04-09,401585773,DET,PHI,0,3899664,Simone Fontecchio,30.7,non_in_box,,LEFT GREAT TOE HYPEREXTENSION,infortunio,12,2024-03-17,0
@@ -178,6 +182,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-09,401585774,TOR,IND,1,5106258,Gradey Dick,31.0,DNP,RIGHT GROIN,RIGHT GROIN,infortunio,1,2024-04-07,1
 2024-04-09,401585775,MIA,ATL,0,3074752,Terry Rozier,30.5,non_in_box,,,uscito,1,2024-04-07,1
 2024-04-09,401585775,MIA,ATL,0,3157465,Duncan Robinson,26.7,non_in_box,,,ignoto,1,2024-04-07,1
+2024-04-09,401585775,ATL,MIA,1,4277905,Trae Young,37.0,non_in_box,,FINGER INJURY,infortunio,23,2024-02-23,0
 2024-04-09,401585776,BOS,MIL,0,3102531,Kristaps Porzingis,29.3,non_in_box,,,ignoto,1,2024-04-07,1
 2024-04-09,401585776,BOS,MIL,0,3213,Al Horford,28.2,DNP,LEFT TOE,LEFT TOE,infortunio,1,2024-04-07,1
 2024-04-09,401585777,NY,CHI,0,4431679,Precious Achiuwa,18.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-04-07,1
@@ -194,7 +199,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-09,401585780,WSH,MIN,0,3134907,Kyle Kuzma,36.6,non_in_box,,,uscito,3,2024-04-03,0
 2024-04-09,401585780,WSH,MIN,0,3135046,Tyus Jones,31.3,DNP,BACK INJURY,BACK INJURY,infortunio,14,2024-03-14,0
 2024-04-09,401585780,WSH,MIN,0,5104155,Bilal Coulibaly,28.9,non_in_box,,RIGHT WRIST INJURY,infortunio,13,2024-03-16,0
-2024-04-09,401585780,MIN,WSH,1,3136195,Karl-Anthony Towns,33.3,non_in_box,,,ignoto,17,2024-03-04,0
+2024-04-09,401585780,MIN,WSH,1,3136195,Karl-Anthony Towns,30.6,non_in_box,,,ignoto,17,2024-03-04,0
 2024-04-09,401585782,DEN,UTAH,0,3064290,Aaron Gordon,32.8,non_in_box,,,ignoto,2,2024-04-04,0
 2024-04-09,401585782,UTAH,DEN,1,2528426,Jordan Clarkson,32.8,non_in_box,,BACK,infortunio,7,2024-03-25,0
 2024-04-09,401585782,UTAH,DEN,1,4277811,Collin Sexton,31.9,non_in_box,,,uscito,1,2024-04-07,1
@@ -231,7 +236,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2024-04-10,401585791,SA,OKC,0,4395723,Keldon Johnson,29.3,non_in_box,,,uscito,2,2024-04-07,0
 2024-04-10,401585791,SA,OKC,0,3893016,Cedi Osman,17.5,non_in_box,,,uscito,2,2024-04-02,0
 2024-04-10,401585791,OKC,SA,1,4397020,Luguentz Dort,30.1,non_in_box,,,ignoto,1,2024-04-09,1
-2024-04-10,401585792,MIN,DEN,0,3136195,Karl-Anthony Towns,33.3,non_in_box,,,ignoto,18,2024-03-04,0
+2024-04-10,401585792,MIN,DEN,0,3136195,Karl-Anthony Towns,30.6,non_in_box,,,ignoto,18,2024-03-04,0
 2024-04-10,401585793,PHX,LAC,0,3914285,Drew Eubanks,16.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2024-04-09,1
 2024-04-10,401585793,LAC,PHX,1,6450,Kawhi Leonard,34.7,non_in_box,,,ignoto,6,2024-03-31,0
 2024-04-10,401585793,LAC,PHX,1,4251,Paul George,34.6,non_in_box,,,ignoto,1,2024-04-09,1

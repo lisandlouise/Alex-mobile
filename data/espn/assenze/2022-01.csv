@@ -2,7 +2,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-01,401360358,NO,MIL,0,3913176,Brandon Ingram,35.4,non_in_box,,,ignoto,2,2021-12-26,0
 2022-01-01,401360358,NO,MIL,0,6477,Jonas Valanciunas,31.5,non_in_box,,,ignoto,1,2021-12-28,1
 2022-01-01,401360358,MIL,NO,1,6609,Khris Middleton,32.3,non_in_box,,,ignoto,1,2021-12-30,1
-2022-01-01,401360358,MIL,NO,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,37,2021-10-19,0
+2022-01-01,401360358,MIL,NO,1,3056602,Semi Ojeleye,19.9,non_in_box,,COACH'S DECISION,scelta_tecnica,4,2021-12-23,0
 2022-01-01,401360359,SA,DET,0,3907497,Dejounte Murray,33.1,non_in_box,,,ignoto,4,2021-12-23,0
 2022-01-01,401360359,SA,DET,0,2528588,Doug McDermott,23.5,non_in_box,,,ignoto,1,2021-12-31,1
 2022-01-01,401360359,SA,DET,0,4277890,Lonnie Walker IV,23.0,non_in_box,,,ignoto,1,2021-12-31,1
@@ -24,7 +24,8 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-01,401360361,LAC,BKN,0,3913174,Luke Kennard,31.4,non_in_box,,,ignoto,1,2021-12-31,1
 2022-01-01,401360361,LAC,BKN,0,4017837,Ivica Zubac,26.1,non_in_box,,,ignoto,2,2021-12-29,0
 2022-01-01,401360361,LAC,BKN,0,3416,Nicolas Batum,24.4,non_in_box,,,ignoto,4,2021-12-26,0
-2022-01-01,401360361,BKN,LAC,1,4397107,David Duke Jr.,23.4,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,4,2021-12-18,0
+2022-01-01,401360361,BKN,LAC,1,4397107,David Duke Jr.,27.4,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,4,2021-12-18,0
+2022-01-01,401360361,BKN,LAC,1,4397693,Kessler Edwards,25.6,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,4,2021-12-18,0
 2022-01-01,401360361,BKN,LAC,1,4432174,Cam Thomas,23.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2021-12-30,1
 2022-01-01,401360362,DEN,HOU,0,3059310,Monte Morris,30.8,non_in_box,,,ignoto,2,2021-12-26,0
 2022-01-01,401360362,DEN,HOU,0,3209,Jeff Green,27.0,non_in_box,,,ignoto,1,2021-12-28,1
@@ -62,7 +63,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-02,401360369,OKC,DAL,1,4397020,Luguentz Dort,32.3,non_in_box,,,ignoto,1,2021-12-31,1
 2022-01-02,401360369,OKC,DAL,1,4423545,Darius Bazley,24.8,non_in_box,,,ignoto,5,2021-12-23,0
 2022-01-02,401360369,OKC,DAL,1,4432813,Jeremiah Robinson-Earl,23.1,non_in_box,,,ignoto,4,2021-12-26,0
-2022-01-02,401360369,OKC,DAL,1,4432819,Tre Mann,18.9,non_in_box,,HEALTH & SAFETY PROTOCOLS,malattia,5,2021-12-23,0
+2022-01-02,401360369,OKC,DAL,1,3058030,Paul Watson,19.0,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2021-12-31,1
 2022-01-02,401360370,MIN,LAL,0,3136776,D'Angelo Russell,36.3,non_in_box,,,ignoto,4,2021-12-23,0
 2022-01-02,401360370,MIN,LAL,0,3136195,Karl-Anthony Towns,34.5,non_in_box,,,ignoto,5,2021-12-21,0
 2022-01-02,401360370,MIN,LAL,0,4260,Greg Monroe,21.0,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2021-12-31,1
@@ -78,6 +79,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-03,401360373,MEM,BKN,0,2993874,Kyle Anderson,23.7,non_in_box,,,ignoto,1,2021-12-31,1
 2022-01-03,401360373,MEM,BKN,0,4066436,De'Anthony Melton,22.8,non_in_box,,,ignoto,5,2021-12-23,0
 2022-01-03,401360373,BKN,MEM,1,2983,LaMarcus Aldridge,27.5,non_in_box,,,ignoto,1,2022-01-01,1
+2022-01-03,401360373,BKN,MEM,1,4397693,Kessler Edwards,25.6,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,5,2021-12-18,0
 2022-01-03,401360374,ORL,CHI,0,4432809,Cole Anthony,34.3,non_in_box,,COACH'S DECISION,scelta_tecnica,5,2021-12-23,0
 2022-01-03,401360374,ORL,CHI,0,4432165,Jalen Suggs,26.5,non_in_box,,,ignoto,16,2021-11-29,0
 2022-01-03,401360374,ORL,CHI,0,4278052,Chuma Okeke,25.0,non_in_box,,,ignoto,5,2021-12-23,0
@@ -87,7 +89,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-03,401360375,DET,MIL,0,2991070,Jerami Grant,34.1,non_in_box,,,ignoto,10,2021-12-10,0
 2022-01-03,401360375,DET,MIL,0,4432810,Isaiah Stewart,29.5,non_in_box,,,ignoto,5,2021-12-21,0
 2022-01-03,401360375,DET,MIL,0,4431686,Cassius Stanley,27.3,non_in_box,,,ignoto,1,2022-01-01,1
-2022-01-03,401360375,MIL,DET,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,38,2021-10-19,0
+2022-01-03,401360375,MIL,DET,1,4277883,Jordan Nwora,20.4,non_in_box,,,ignoto,1,2022-01-01,1
 2022-01-03,401360377,DEN,DAL,0,3059310,Monte Morris,30.8,non_in_box,,,ignoto,3,2021-12-26,0
 2022-01-03,401360377,DEN,DAL,0,3209,Jeff Green,27.0,non_in_box,,,ignoto,2,2021-12-28,0
 2022-01-03,401360377,DAL,DEN,1,3102531,Kristaps Porzingis,30.5,non_in_box,,,ignoto,2,2021-12-31,0
@@ -144,8 +146,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-05,401360388,WSH,HOU,1,2991055,Montrezl Harrell,22.9,non_in_box,,,ignoto,5,2021-12-26,0
 2022-01-05,401360389,SA,BOS,0,2528588,Doug McDermott,23.5,non_in_box,,,ignoto,3,2021-12-31,0
 2022-01-05,401360389,SA,BOS,0,4277890,Lonnie Walker IV,23.0,non_in_box,,,ignoto,3,2021-12-31,0
-2022-01-05,401360390,BKN,IND,0,4065670,Bruce Brown,23.0,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-01-03,1
-2022-01-05,401360390,BKN,IND,0,4432174,Cam Thomas,22.7,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-01-03,1
+2022-01-05,401360390,BKN,IND,0,4397693,Kessler Edwards,25.6,non_in_box,,COACH'S DECISION,scelta_tecnica,6,2021-12-18,0
 2022-01-05,401360390,IND,BKN,1,2991043,Caris LeVert,35.3,non_in_box,,,ignoto,3,2021-12-31,0
 2022-01-05,401360390,IND,BKN,1,2566769,Malcolm Brogdon,32.9,non_in_box,,,ignoto,7,2021-12-21,0
 2022-01-05,401360390,IND,BKN,1,4592402,Chris Duarte,26.9,non_in_box,,,ignoto,4,2021-12-29,0
@@ -155,7 +156,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-05,401360392,MIL,TOR,1,3032977,Giannis Antetokounmpo,32.2,non_in_box,,,ignoto,1,2022-01-03,1
 2022-01-05,401360392,MIL,TOR,1,3135045,Grayson Allen,27.8,non_in_box,,,ignoto,1,2022-01-03,1
 2022-01-05,401360392,MIL,TOR,1,2578239,Pat Connaughton,26.5,non_in_box,,,ignoto,1,2022-01-03,1
-2022-01-05,401360392,MIL,TOR,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,39,2021-10-19,0
 2022-01-05,401360392,MIL,TOR,1,3438,George Hill,23.0,non_in_box,,,ignoto,1,2022-01-03,1
 2022-01-05,401360393,OKC,MIN,0,4397020,Luguentz Dort,32.3,non_in_box,,,ignoto,2,2021-12-31,0
 2022-01-05,401360394,UTAH,DEN,0,3032976,Rudy Gobert,33.9,non_in_box,,,ignoto,1,2022-01-03,1
@@ -199,7 +199,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-07,401360402,MIL,BKN,0,3995,Jrue Holiday,35.1,non_in_box,,,ignoto,1,2022-01-05,1
 2022-01-07,401360402,MIL,BKN,0,3135045,Grayson Allen,27.8,non_in_box,,,ignoto,2,2022-01-03,0
 2022-01-07,401360402,MIL,BKN,0,2578239,Pat Connaughton,26.5,non_in_box,,,ignoto,2,2022-01-03,0
-2022-01-07,401360402,MIL,BKN,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,40,2021-10-19,0
+2022-01-07,401360402,MIL,BKN,0,3438,George Hill,23.0,non_in_box,,,ignoto,2,2022-01-03,0
 2022-01-07,401360403,UTAH,TOR,0,3908809,Donovan Mitchell,35.1,non_in_box,,,ignoto,1,2022-01-05,1
 2022-01-07,401360403,UTAH,TOR,0,3032976,Rudy Gobert,33.9,non_in_box,,,ignoto,2,2022-01-03,0
 2022-01-07,401360403,UTAH,TOR,0,2583632,Royce O'Neale,32.0,DNP,RIGHT PATELLAR TENDONITIS,RIGHT PATELLAR TENDONITIS,infortunio,1,2022-01-05,1
@@ -234,7 +234,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-08,401360411,MIL,CHA,0,3995,Jrue Holiday,35.1,non_in_box,,,ignoto,2,2022-01-05,0
 2022-01-08,401360411,MIL,CHA,0,3135045,Grayson Allen,27.8,non_in_box,,,ignoto,3,2022-01-03,0
 2022-01-08,401360411,MIL,CHA,0,2578239,Pat Connaughton,26.5,non_in_box,,,ignoto,3,2022-01-03,0
-2022-01-08,401360411,MIL,CHA,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,41,2021-10-19,0
+2022-01-08,401360411,MIL,CHA,0,3438,George Hill,23.0,non_in_box,,,ignoto,3,2022-01-03,0
 2022-01-08,401360412,ORL,DET,0,4277847,Wendell Carter Jr.,29.4,DNP,SORE LEFT HAMSTRING,SORE LEFT HAMSTRING,infortunio,1,2022-01-05,1
 2022-01-08,401360412,ORL,DET,0,4432165,Jalen Suggs,26.5,non_in_box,,,ignoto,18,2021-11-29,0
 2022-01-08,401360412,DET,ORL,1,2991070,Jerami Grant,34.1,non_in_box,,,ignoto,13,2021-12-10,0
@@ -268,7 +268,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-09,401360421,SA,BKN,0,4395630,Devin Vassell,26.6,non_in_box,,,ignoto,2,2022-01-05,0
 2022-01-09,401360421,SA,BKN,0,2528588,Doug McDermott,23.5,non_in_box,,,ignoto,5,2021-12-31,0
 2022-01-09,401360421,BKN,SA,1,2983,LaMarcus Aldridge,24.3,non_in_box,,,ignoto,1,2022-01-07,1
-2022-01-09,401360421,BKN,SA,1,4065670,Bruce Brown,21.5,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-01-07,1
 2022-01-09,401360422,CHI,DAL,0,2596112,Javonte Green,27.5,non_in_box,,,ignoto,4,2021-12-31,0
 2022-01-09,401360422,CHI,DAL,0,2991350,Alex Caruso,25.7,non_in_box,,,ignoto,8,2021-12-20,0
 2022-01-09,401360422,DAL,CHI,1,3102531,Kristaps Porzingis,30.5,non_in_box,,,ignoto,5,2021-12-31,0
@@ -285,7 +284,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-09,401360425,LAL,MEM,1,6583,Anthony Davis,36.4,non_in_box,,"MCL SPRAIN, LEFT KNEE",infortunio,11,2021-12-17,0
 2022-01-10,401360426,MIL,CHA,0,3995,Jrue Holiday,35.1,non_in_box,,,ignoto,3,2022-01-05,0
 2022-01-10,401360426,MIL,CHA,0,3135045,Grayson Allen,27.8,non_in_box,,,ignoto,4,2022-01-03,0
-2022-01-10,401360426,MIL,CHA,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,42,2021-10-19,0
+2022-01-10,401360426,MIL,CHA,0,3438,George Hill,23.0,non_in_box,,,ignoto,4,2022-01-03,0
 2022-01-10,401360426,CHA,MIL,1,3133603,Kelly Oubre Jr.,25.5,non_in_box,,,ignoto,1,2022-01-08,1
 2022-01-10,401360427,UTAH,DET,0,3032976,Rudy Gobert,33.9,non_in_box,,,ignoto,4,2022-01-03,0
 2022-01-10,401360427,UTAH,DET,0,2968436,Joe Ingles,27.0,non_in_box,,,ignoto,4,2022-01-03,0
@@ -310,7 +309,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-10,401360530,HOU,PHI,1,3431,Eric Gordon,27.3,non_in_box,,,ignoto,1,2022-01-09,1
 2022-01-10,401401133,BKN,POR,0,3992,James Harden,39.1,non_in_box,,,ignoto,1,2022-01-09,1
 2022-01-10,401401133,BKN,POR,0,2983,LaMarcus Aldridge,24.3,non_in_box,,,ignoto,2,2022-01-07,0
-2022-01-10,401401133,BKN,POR,0,4065670,Bruce Brown,21.5,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2022-01-07,0
+2022-01-10,401401133,BKN,POR,0,4065670,Bruce Brown,21.5,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-01-07,0
 2022-01-10,401401133,POR,BKN,1,2595516,Norman Powell,37.5,non_in_box,,,ignoto,2,2022-01-07,0
 2022-01-10,401401133,POR,BKN,1,2490149,CJ McCollum,36.5,non_in_box,,,ignoto,16,2021-12-04,0
 2022-01-10,401401133,POR,BKN,1,2580365,Larry Nance Jr.,30.4,non_in_box,,,scambiato,3,2022-01-05,0
@@ -361,7 +360,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-12,401360445,SAC,LAL,1,2993370,Richaun Holmes,24.1,non_in_box,,,ignoto,7,2021-12-31,0
 2022-01-13,401360446,GS,MIL,0,6589,Draymond Green,32.4,non_in_box,,,ignoto,4,2022-01-05,0
 2022-01-13,401360446,MIL,GS,1,3995,Jrue Holiday,35.1,non_in_box,,,ignoto,4,2022-01-05,0
-2022-01-13,401360446,MIL,GS,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,43,2021-10-19,0
 2022-01-13,401360447,MIN,MEM,0,4278541,Jaylen Nowell,20.6,non_in_box,,,ignoto,1,2022-01-11,1
 2022-01-13,401360447,MEM,MIN,1,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,3,2022-01-08,0
 2022-01-13,401360447,MEM,MIN,1,2991235,Steven Adams,27.1,non_in_box,,,ignoto,4,2022-01-06,0
@@ -403,7 +401,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-15,401360460,TOR,MIL,0,4433134,Scottie Barnes,34.8,DNP,RIGHT KNEE INJURY,RIGHT KNEE INJURY,infortunio,1,2022-01-14,1
 2022-01-15,401360460,TOR,MIL,0,4277843,Gary Trent Jr.,33.1,non_in_box,,LEFT ANKLE,infortunio,4,2022-01-07,0
 2022-01-15,401360460,MIL,TOR,1,3995,Jrue Holiday,35.1,non_in_box,,,ignoto,5,2022-01-05,0
-2022-01-15,401360460,MIL,TOR,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,44,2021-10-19,0
 2022-01-15,401360461,POR,WSH,0,2595516,Norman Powell,37.5,non_in_box,,,ignoto,4,2022-01-07,0
 2022-01-15,401360461,POR,WSH,0,2490149,CJ McCollum,36.5,non_in_box,,,ignoto,18,2021-12-04,0
 2022-01-15,401360461,POR,WSH,0,2580365,Larry Nance Jr.,30.4,non_in_box,,,scambiato,5,2022-01-05,0
@@ -465,7 +462,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-17,401360478,LAC,IND,1,4251,Paul George,36.8,non_in_box,,,ignoto,13,2021-12-22,0
 2022-01-17,401360478,LAC,IND,1,3913174,Luke Kennard,31.4,non_in_box,,HEALTH & SAFETY PROTOCOLS,malattia,9,2021-12-31,0
 2022-01-17,401360479,MIL,ATL,0,3995,Jrue Holiday,35.1,non_in_box,,,ignoto,6,2022-01-05,0
-2022-01-17,401360479,MIL,ATL,0,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,45,2021-10-19,0
 2022-01-17,401360479,ATL,MIL,1,3102529,Clint Capela,28.8,non_in_box,,,ignoto,5,2022-01-07,0
 2022-01-17,401360479,ATL,MIL,1,3037789,Bogdan Bogdanovic,27.6,non_in_box,,,ignoto,2,2022-01-14,0
 2022-01-17,401360480,POR,ORL,0,2595516,Norman Powell,37.5,non_in_box,,,ignoto,5,2022-01-07,0
@@ -509,7 +505,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-19,401360493,MEM,MIL,0,3155526,Dillon Brooks,30.1,non_in_box,,,ignoto,6,2022-01-08,0
 2022-01-19,401360493,MEM,MIL,0,2993874,Kyle Anderson,23.9,non_in_box,,,ignoto,1,2022-01-17,1
 2022-01-19,401360493,MEM,MIL,0,3135046,Tyus Jones,21.3,non_in_box,,,ignoto,1,2022-01-17,1
-2022-01-19,401360493,MIL,MEM,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,46,2021-10-19,0
 2022-01-19,401360493,MIL,MEM,1,4277883,Jordan Nwora,23.6,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,1,2022-01-17,1
 2022-01-19,401360494,TOR,DAL,0,4277843,Gary Trent Jr.,33.1,non_in_box,,LEFT ANKLE,infortunio,6,2022-01-07,0
 2022-01-19,401360494,TOR,DAL,0,3133838,Yuta Watanabe,19.3,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2022-01-15,0
@@ -551,7 +546,7 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-21,401360509,CHI,MIL,0,4066421,Lonzo Ball,33.4,non_in_box,,LEFT KNEE,infortunio,4,2022-01-14,0
 2022-01-21,401360509,CHI,MIL,0,3064440,Zach LaVine,31.1,non_in_box,,,ignoto,4,2022-01-14,0
 2022-01-21,401360509,CHI,MIL,0,2596112,Javonte Green,27.5,non_in_box,,,ignoto,11,2021-12-31,0
-2022-01-21,401360509,MIL,CHI,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,47,2021-10-19,0
+2022-01-21,401360509,MIL,CHI,1,4277883,Jordan Nwora,23.6,DNP,COACH'S DECISION,COACH'S DECISION,scelta_tecnica,2,2022-01-17,0
 2022-01-21,401360510,BKN,SA,0,3202,Kevin Durant,35.2,non_in_box,,,ignoto,3,2022-01-15,0
 2022-01-21,401360510,BKN,SA,0,4278067,Nic Claxton,25.9,non_in_box,,,ignoto,6,2022-01-10,0
 2022-01-21,401360511,MEM,DEN,0,4066320,Desmond Bane,31.5,non_in_box,,,ignoto,2,2022-01-17,0
@@ -569,7 +564,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-22,401360515,SAC,MIL,0,4066259,De'Aaron Fox,34.5,DNP,LEFT ANKLE,LEFT ANKLE,infortunio,1,2022-01-19,1
 2022-01-22,401360515,MIL,SAC,1,3032977,Giannis Antetokounmpo,33.7,non_in_box,,,ignoto,1,2022-01-21,1
 2022-01-22,401360515,MIL,SAC,1,3135045,Grayson Allen,26.0,non_in_box,,,ignoto,1,2022-01-21,1
-2022-01-22,401360515,MIL,SAC,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,48,2021-10-19,0
 2022-01-22,401360516,IND,PHX,0,3155942,Domantas Sabonis,37.7,non_in_box,,,ignoto,2,2022-01-19,0
 2022-01-22,401360516,IND,PHX,0,2991043,Caris LeVert,34.9,non_in_box,,,ignoto,2,2022-01-19,0
 2022-01-22,401360516,IND,PHX,0,2566769,Malcolm Brogdon,29.8,non_in_box,,,ignoto,2,2022-01-19,0
@@ -760,7 +754,6 @@ data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_not
 2022-01-30,401360574,DAL,ORL,0,2528210,Tim Hardaway Jr.,25.4,non_in_box,,,uscito,3,2022-01-25,0
 2022-01-30,401360574,DAL,ORL,0,6448,Brandon Knight,18.3,non_in_box,,,ignoto,3,2021-12-27,0
 2022-01-30,401360575,MIL,DEN,1,3438,George Hill,24.5,non_in_box,,,ignoto,1,2022-01-28,1
-2022-01-30,401360575,MIL,DEN,1,3448,Brook Lopez,23.8,non_in_box,,BACK STIFFNESS,infortunio,49,2021-10-19,0
 2022-01-30,401360576,UTAH,MIN,0,3908809,Donovan Mitchell,35.8,non_in_box,,,ignoto,7,2022-01-17,0
 2022-01-30,401360576,UTAH,MIN,0,3032976,Rudy Gobert,34.0,non_in_box,,,ignoto,4,2022-01-23,0
 2022-01-30,401360576,MIN,UTAH,1,3136776,D'Angelo Russell,30.1,non_in_box,,,ignoto,2,2022-01-27,0

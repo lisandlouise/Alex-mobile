@@ -1,4 +1,4 @@
-"""Modello NBA per i props a gradini: punti (10+ ... 35+), rimbalzi e assist (3+, 5+, 7+, 10+, 13+).
+"""Modello NBA per i props a gradini: probabilità per ogni gradino intero (punti 5+ ... 45+, rimbalzi e assist 1+ ... 20+).
 
 Uso:
   python modello_punti.py allena  --box box_giocatori.csv --squadre partite_squadra.csv --mercato mercato_storico.csv --out modello.pkl [--stat punti|rimbalzi|assist]
@@ -14,7 +14,8 @@ File di ingresso:
                       minuti_persi_nuovi, minuti_persi_noti (calcolati dal report infortuni come nel pacchetto assenze).
   fuori_oggi.csv      pid dei giocatori dati OUT oggi (una colonna 'pid'); vengono esclusi dalla lista.
 Uscita:
-  lista_props.csv     giocatore, squadra, avversario, statistica, valore atteso ('attesi'), probabilità e quota giusta per ogni soglia.
+  lista_props.csv     giocatore, squadra, avversario, statistica, valore atteso ('attesi'), probabilità p_<gradino> per ogni
+                      gradino; quota giusta (quota_giusta_<gradino>) solo per i gradini 'classici' 10/15/20/25/30/35.
 La statistica è scritta nel modello (default 'punti' per i modelli vecchi): prevedi la legge da lì.
 """
 import argparse, pickle
@@ -24,7 +25,7 @@ from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.isotonic import IsotonicRegression
 
 SOGLIE = [10, 15, 20, 25, 30, 35]
-SOGLIE_STAT = {'punti': SOGLIE, 'rimbalzi': [3, 5, 7, 10, 13], 'assist': [3, 5, 7, 10, 13]}
+SOGLIE_STAT = {'punti': list(range(5, 46)), 'rimbalzi': list(range(1, 21)), 'assist': list(range(1, 21))}  # ogni gradino intero
 F_STAT = ['stat_ewm', 'stat_l10', 'spm', 'opp_rel_stat']   # in più per rimbalzi e assist
 F_BASE = ['minuti_ewm', 'min_l10', 'ppm', 'fga_pm', 'punti_ewm', 'pts_l10', 'start_last', 'rest', 'casa',
           'minuti_persi_nuovi', 'minuti_persi_noti', 'opp_rel']
@@ -180,9 +181,10 @@ def prevedi(a):
     for th in soglie:
         q = M['iso'][th].predict(prob_soglia(th, x.attesi.values, M['c'], M['k']))
         x[f'p_{th}'] = q.round(3)
-        x[f'quota_giusta_{th}'] = (1 / q).round(2)
+        if th in SOGLIE:
+            x[f'quota_giusta_{th}'] = (1 / q).round(2)
     cols = ['nome', 'pid', 'squadra', 'avversario', 'casa', 'stat', 'attesi', 'minuti_persi_nuovi'] + \
-           [f'{s}_{th}' for th in soglie for s in ('p', 'quota_giusta')]
+           [f'p_{th}' for th in soglie] + [f'quota_giusta_{th}' for th in soglie if th in SOGLIE]
     x[cols].sort_values('attesi', ascending=False).round({'attesi': 1}).to_csv(a.out, index=False)
     print(f'{stat}: {len(x)} giocatori scritti in {a.out}')
 

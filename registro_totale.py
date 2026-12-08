@@ -17,7 +17,7 @@ Per ogni partita NBA che inizia nelle prossime 30 ore, ad ogni esecuzione (ogni 
 Quota "migliore": fra i bookmaker italiani con la stessa linea di riferimento (linea principale di Pinnacle se presente, altrimenti
 la linea piu' comune) la quota Over piu' alta. Solo libreria standard. Esce sempre con 0.
 """
-import csv, datetime, glob, json, os, pathlib, sys, time, traceback
+import csv, datetime, glob, json, os, pathlib, re, sys, time, traceback
 from collections import Counter, deque
 from zoneinfo import ZoneInfo
 
@@ -175,8 +175,32 @@ def classifica(s):
     return "altro"
 
 
+TXT_DUBBIO = re.compile(r"questionable|doubtful|probable|game[- ]time|day[- ]to[- ]day", re.I)
+TXT_FUORI = re.compile(r"ruled out|will miss|\bout for\b|won'?t play|will not play|sidelined|surgery|inactive|out indefinitely", re.I)
+
+
+def ultimo_giocato(now):
+    """{pid: data USA dell'ultima partita in cui ha giocato (minuti > 0)} nella stagione in corso."""
+    ult = {}
+    for g in leggi_box_stagione(now):
+        L = g.get("L") or []
+        if "MIN" not in L:
+            continue
+        im = L.index("MIN")
+        d = g.get("d") or ""
+        for t in g.get("T") or []:
+            for r in t.get("r", []):
+                v = r[4:]
+                if not r[2] and len(v) > im and minuti(v[im]) > 0 and d > ult.get(str(r[0]), ""):
+                    ult[str(r[0])] = d
+    return ult
+
+
 def leggi_infortuni():
-    """({pid: 'out'|'dubbio'|'altro'}, orario lettura UTC, Counter degli stati grezzi)."""
+    """({pid: 'out'|'dubbio'|'altro'}, orario lettura UTC, Counter degli stati grezzi).
+    ESPN lascia a volte lo stato 'Out' con una nota piu' recente o diversa: due correzioni (contate in Counter con chiavi '>...'):
+      - nota che dice questionable/doubtful/probable/day-to-day e nessuna parola di assenza certa -> 'dubbio';
+      - il giocatore ha giocato DOPO la data della nota -> la nota e' superata -> 'altro'."""
     try:
         st = json.load(open(os.path.join(ESPN_DIR, "infortuni", "stato.json"), encoding="utf-8"))
     except (OSError, ValueError):
@@ -185,12 +209,30 @@ def leggi_infortuni():
         ts = json.load(open(os.path.join(ESPN_DIR, "infortuni", "timestamp_espn.json"), encoding="utf-8")).get("letto_utc")
     except (OSError, ValueError):
         ts = None
-    cls, grezzi = {}, Counter()
+    cls, grezzi, ult = {}, Counter(), None
     for pid, r in st.items():
         if r.get("gone"):
             continue
         grezzi[str(r.get("s"))] += 1
-        cls[str(pid)] = classifica(r.get("s"))
+        c = classifica(r.get("s"))
+        if c == "out":
+            nota = r.get("c") or ""
+            if TXT_DUBBIO.search(nota) and not TXT_FUORI.search(nota):
+                c = "dubbio"
+                grezzi[">dubbio per la nota"] += 1
+            else:
+                t = parse_ts(r.get("d"))
+                if t:
+                    if ult is None:
+                        try:
+                            ult = ultimo_giocato(time.time())
+                        except Exception:
+                            ult = {}
+                    d_nota = datetime.datetime.fromtimestamp(t, datetime.timezone.utc).astimezone(ET).date().isoformat()
+                    if ult.get(str(pid), "") > d_nota:
+                        c = "altro"
+                        grezzi[">ha giocato dopo la nota"] += 1
+        cls[str(pid)] = c
     return cls, ts, grezzi
 
 

@@ -1,0 +1,11 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+1,priorita,Aaron Wiggins,4397183,ATL,BOS-ATL,2026-12-09T00:00:00Z,rimbalzi,3 5 7,0.584 0.269 0.089,3.5,3.3,24.0,4253200544
+2,priorita,Dyson Daniels,4869342,ATL,BOS-ATL,2026-12-09T00:00:00Z,assist,3 5 7,0.848 0.545 0.242,5.1,5.6,24.0,4253200544
+3,priorita,Jalen Johnson,4701230,ATL,BOS-ATL,2026-12-09T00:00:00Z,punti,15 20 25,0.759 0.504 0.255,20.3,22.3,24.0,4253200544
+4,priorita,Jalen Johnson,4701230,ATL,BOS-ATL,2026-12-09T00:00:00Z,assist,3 5 7,0.880 0.599 0.363,5.3,5.9,24.0,4253200544
+5,priorita,Kingston Flemings,5149077,ATL,BOS-ATL,2026-12-09T00:00:00Z,rimbalzi,3 5 7,0.618 0.309 0.089,3.5,3.2,24.0,4253200544
+6,priorita,Nickeil Alexander-Walker,4278039,ATL,BOS-ATL,2026-12-09T00:00:00Z,assist,3 5 7,0.444 0.148 0.036,2.7,3.1,24.0,4253200544
+7,priorita,Onyeka Okongwu,4431680,ATL,BOS-ATL,2026-12-09T00:00:00Z,rimbalzi,5 7 10,0.790 0.518 0.202,7.0,7.6,24.0,4253200544
+8,casuale,De'Aaron Fox,4066259,SA,SA-MEM,2026-12-09T02:30:00Z,punti,10 15 20,0.583 0.301 0.100,11.3,11.4,0.0,4253200544
+9,casuale,Keldon Johnson,4395723,SA,SA-MEM,2026-12-09T02:30:00Z,rimbalzi,3 5 7,0.739 0.403 0.169,4.2,4.5,0.0,4253200544
+10,casuale,Kris Murray,4594326,MEM,SA-MEM,2026-12-09T02:30:00Z,rimbalzi,3 5 7,0.701 0.357 0.136,4.0,3.6,0.0,4253200544

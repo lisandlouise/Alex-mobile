@@ -54,3 +54,26 @@
 [2026-12-08 16:57:44] pinnapi: codice 0 in 1s - 2026-12-08T16:57:44Z: partite NBA 2, cambiate 2, richieste oggi 38/95
 [2026-12-08 16:57:44] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 0 righe nuove (cambi)
 [2026-12-08 16:57:45] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T16:57:44Z UTC | registrazione: 2 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-08 16:57:47] salvato: rapido
+[2026-12-08 17:02:47] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 417 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 567 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 17:02:55] props: codice 0 in 8s - oggi: 2 partite, 4 squadre, 73 giocatori OUT | props punti (serata): codice 0 - punti: 33 giocatori scritti in /tmp/tmpc85h5yir/lista_punti.csv | props rimbalzi (serata): codice 0 - rimbalzi: 33 giocatori scritti in /tmp/tmpc85h5yir/lista_rimbalzi.csv | props assist (serata): codice 0 - assist: 33 giocatori scritti in /tmp/tmpc85h5yir/lista_assist.csv
+[2026-12-08 17:02:56] bot_props: codice 0 in 1s - bot: lista 2026-12-08_1702Z inviata: 10 righe
+[2026-12-08 17:02:58] salvato: bot props
+[2026-12-08 17:07:40] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 17:08:01] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 412 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 562 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 17:08:01] props: codice 0 in 0s - 
+[2026-12-08 17:08:02] bot_props: codice 0 in 0s - 
+[2026-12-08 17:13:02] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 407 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 557 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 17:13:03] props: codice 0 in 0s - 
+[2026-12-08 17:13:03] bot_props: codice 0 in 0s - 
+[2026-12-08 17:13:04] pinnapi: codice 0 in 1s - 2026-12-08T17:13:04Z: partite NBA 2, cambiate 1, richieste oggi 39/95
+[2026-12-08 17:17:47] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 17:17:47] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 0 righe nuove (cambi)
+[2026-12-08 17:18:08] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 402 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 552 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 17:18:08] props: codice 0 in 0s - 
+[2026-12-08 17:18:09] bot_props: codice 0 in 0s - 
+[2026-12-08 17:23:09] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 397 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 547 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 17:23:10] props: codice 0 in 0s - 
+[2026-12-08 17:23:10] bot_props: codice 0 in 0s - 
+[2026-12-08 17:27:53] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 17:27:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T17:27:53Z UTC | registrazione: 2 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

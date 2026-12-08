@@ -83,3 +83,24 @@
 [2026-12-08 13:22:32] bot_props: codice 0 in 1s - 
 [2026-12-08 13:22:32] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 0 righe nuove (cambi)
 [2026-12-08 13:22:32] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T13:22:32Z UTC | registrazione: 2 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-08 13:22:34] salvato: rapido
+[2026-12-08 13:27:34] totale: codice 0 in 0s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 632 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 782 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 13:27:35] props: codice 0 in 0s - 
+[2026-12-08 13:27:35] bot_props: codice 0 in 1s - 
+[2026-12-08 13:32:35] totale: codice 0 in 0s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 627 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 777 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 13:32:36] props: codice 0 in 0s - 
+[2026-12-08 13:32:36] bot_props: codice 0 in 1s - 
+[2026-12-08 13:37:36] totale: codice 0 in 0s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 622 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 772 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 13:37:37] props: codice 0 in 0s - 
+[2026-12-08 13:37:37] bot_props: codice 0 in 1s - 
+[2026-12-08 13:42:38] totale: codice 0 in 0s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 617 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 767 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 13:42:38] props: codice 0 in 0s - 
+[2026-12-08 13:42:38] bot_props: codice 0 in 1s - 
+[2026-12-08 13:42:38] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 0 righe nuove (cambi)
+[2026-12-08 13:47:39] totale: codice 0 in 0s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 612 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 762 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 13:47:39] props: codice 0 in 0s - 
+[2026-12-08 13:47:40] bot_props: codice 0 in 1s - 
+[2026-12-08 13:52:40] totale: codice 0 in 0s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 607 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 757 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 13:52:40] props: codice 0 in 0s - 
+[2026-12-08 13:52:41] bot_props: codice 0 in 1s - 
+[2026-12-08 13:52:41] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T13:52:41Z UTC | registrazione: 2 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

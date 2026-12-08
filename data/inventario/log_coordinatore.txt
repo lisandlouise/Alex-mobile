@@ -217,3 +217,30 @@
 [2026-12-08 03:08:41] props: codice 0 in 0s - 
 [2026-12-08 03:08:42] bot_props: codice 0 in 1s - 
 [2026-12-08 03:10:04] salvato: diretta
+[2026-12-08 03:11:06] salvato: rapido
+[2026-12-08 03:11:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T03:11:26Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-08 03:12:26] espn_infortuni: codice 0 in 1s - Infortuni: 93 giocatori, 0 righe nuove (cambi)
+[2026-12-08 03:13:27] pinnapi: codice 0 in 1s - 2026-12-08T03:13:27Z: partite NBA 2, cambiate 0, richieste oggi 13/95
+[2026-12-08 03:13:48] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 1246 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1396 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 03:13:48] props: codice 0 in 0s - 
+[2026-12-08 03:13:49] bot_props: codice 0 in 1s - 
+[2026-12-08 03:13:51] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 03:18:52] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 1241 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1391 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 03:18:52] props: codice 0 in 0s - 
+[2026-12-08 03:18:53] bot_props: codice 0 in 1s - 
+[2026-12-08 03:23:53] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 1236 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1386 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 03:23:53] props: codice 0 in 0s - 
+[2026-12-08 03:23:54] bot_props: codice 0 in 1s - 
+[2026-12-08 03:24:01] diretta: codice 0 in 7s - Quote: 2 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 137, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 03:28:42] pinnapi: codice 0 in 1s - 2026-12-08T03:28:42Z: partite NBA 2, cambiate 0, richieste oggi 14/95
+[2026-12-08 03:29:03] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 1231 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1381 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 03:29:03] props: codice 0 in 0s - 
+[2026-12-08 03:29:04] bot_props: codice 0 in 1s - 
+[2026-12-08 03:32:44] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 1 righe nuove (cambi)
+[2026-12-08 03:34:05] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 1226 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1376 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 03:34:05] props: codice 0 in 0s - 
+[2026-12-08 03:34:06] bot_props: codice 0 in 1s - 
+[2026-12-08 03:34:09] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 137, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 03:39:10] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 1221 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1371 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 03:39:10] props: codice 0 in 0s - 
+[2026-12-08 03:39:11] bot_props: codice 0 in 1s - 

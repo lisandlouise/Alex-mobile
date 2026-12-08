@@ -25,8 +25,8 @@ os.chdir(RADICE)
 import registro_totale as T  # noqa: E402
 
 # ------------------------------------------------------------------ PARAMETRI (si possono cambiare qui)
-RIGHE_TOTALI = int(os.environ.get("RIGHE_TOTALI", "10"))        # righe per lista (giocatore + statistica)
-RIGHE_CASUALI = int(os.environ.get("RIGHE_CASUALI", "3"))       # di cui scelte a caso
+RIGHE_TOTALI = int(os.environ.get("RIGHE_TOTALI", "15"))        # righe per lista (giocatore + statistica)
+RIGHE_CASUALI = int(os.environ.get("RIGHE_CASUALI", "5"))       # di cui scelte a caso
 PROB_MIN = float(os.environ.get("PROB_MIN", "0.35"))            # una riga entra se almeno un gradino della scala
 PROB_MAX = float(os.environ.get("PROB_MAX", "0.65"))            # suggerita ha probabilità in questo intervallo
 SOGLIA_VANTAGGIO = float(os.environ.get("SOGLIA_VANTAGGIO", "0.05"))  # soglia della giocata finta

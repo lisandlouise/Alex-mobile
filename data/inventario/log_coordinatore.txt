@@ -56,3 +56,29 @@
 [2026-12-08 00:06:11] props: codice 0 in 0s - 
 [2026-12-08 00:06:12] bot_props: codice 0 in 0s - 
 [2026-12-08 00:10:12] espn_infortuni: codice 0 in 0s - Infortuni: 92 giocatori, 0 righe nuove (cambi)
+[2026-12-08 00:10:15] salvato: rapido
+[2026-12-08 00:10:35] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T00:10:35Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-08 00:10:56] pinnapi: codice 0 in 1s - 2026-12-08T00:10:56Z: partite NBA 6, cambiate 4, richieste oggi 1/95
+[2026-12-08 00:11:17] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 49 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1429 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1579 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 00:11:17] props: codice 0 in 0s - 
+[2026-12-08 00:11:17] bot_props: codice 0 in 1s - 
+[2026-12-08 00:11:23] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 139, 1: 143} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 00:16:24] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 44 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1424 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1574 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 00:16:24] props: codice 0 in 0s - 
+[2026-12-08 00:16:24] bot_props: codice 0 in 1s - 
+[2026-12-08 00:21:25] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 39 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1419 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1569 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 00:21:26] props: codice 0 in 0s - 
+[2026-12-08 00:21:26] bot_props: codice 0 in 0s - 
+[2026-12-08 00:21:32] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 139, 1: 143} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 00:26:13] pinnapi: codice 0 in 1s - 2026-12-08T00:26:13Z: partite NBA 5, cambiate 3, richieste oggi 2/95
+[2026-12-08 00:26:34] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 33 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1413 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1563 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 00:26:34] props: codice 0 in 0s - 
+[2026-12-08 00:26:35] bot_props: codice 0 in 1s - 
+[2026-12-08 00:30:15] espn_infortuni: codice 0 in 0s - Infortuni: 92 giocatori, 0 righe nuove (cambi)
+[2026-12-08 00:31:36] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 28 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1408 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1558 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 00:31:36] props: codice 0 in 0s - 
+[2026-12-08 00:31:37] bot_props: codice 0 in 1s - 
+[2026-12-08 00:31:39] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 00:36:40] totale: codice 0 in 1s -   New Orleans Pelicans - Golden State Warriors (fra 23 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Boston Celtics (fra 1403 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 1553 min): minuti persi nuovi 0.0, in dubbio 57.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 00:36:41] props: codice 0 in 0s - 
+[2026-12-08 00:36:41] bot_props: codice 0 in 0s - 

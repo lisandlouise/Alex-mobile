@@ -62,3 +62,6 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-08,lista_2026-12-08_1702Z.csv,10,casuale,Kris Murray,4594326,SA-MEM,2026-12-09T02:30:00Z,bet365,rimbalzi,3,1.2,2026-12-08T20:28:02Z,0.701,-0.1588,sì,,
 2026-12-08,lista_2026-12-08_1702Z.csv,10,casuale,Kris Murray,4594326,SA-MEM,2026-12-09T02:30:00Z,bet365,rimbalzi,5,2.15,2026-12-08T20:28:02Z,0.357,-0.2325,sì,,
 2026-12-08,lista_2026-12-08_1702Z.csv,10,casuale,Kris Murray,4594326,SA-MEM,2026-12-09T02:30:00Z,bet365,rimbalzi,7,5.5,2026-12-08T20:28:02Z,0.136,-0.252,sì,,
+2026-12-08,lista_2026-12-08_1702Z.csv,7,priorita,Onyeka Okongwu,4431680,BOS-ATL,2026-12-09T00:00:00Z,bet365,rimbalzi,5,1.16,2026-12-08T20:37:08Z,0.79,-0.0836,no,,
+2026-12-08,lista_2026-12-08_1702Z.csv,7,priorita,Onyeka Okongwu,4431680,BOS-ATL,2026-12-09T00:00:00Z,bet365,rimbalzi,7,1.64,2026-12-08T20:37:08Z,0.518,-0.1505,no,,
+2026-12-08,lista_2026-12-08_1702Z.csv,7,priorita,Onyeka Okongwu,4431680,BOS-ATL,2026-12-09T00:00:00Z,bet365,rimbalzi,10,3.9,2026-12-08T20:37:08Z,0.202,-0.2122,no,,

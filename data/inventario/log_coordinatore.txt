@@ -26,3 +26,29 @@
 [2026-12-08 21:58:29] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 122 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 272 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
 [2026-12-08 21:58:30] props: codice 0 in 0s - 
 [2026-12-08 21:58:30] bot_props: codice 0 in 0s - 
+[2026-12-08 22:03:12] salvato: rapido
+[2026-12-08 22:03:33] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 116 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 266 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 22:03:33] props: codice 0 in 0s - 
+[2026-12-08 22:03:33] bot_props: codice 0 in 0s - 
+[2026-12-08 22:03:34] pinnapi: codice 0 in 1s - 2026-12-08T22:03:34Z: partite NBA 2, cambiate 2, richieste oggi 58/95
+[2026-12-08 22:03:38] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 22:03:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-08T22:03:38Z UTC | registrazione: 2 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-08 22:08:39] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 111 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 261 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 22:08:39] props: codice 0 in 0s - 
+[2026-12-08 22:08:39] bot_props: codice 0 in 0s - 
+[2026-12-08 22:13:40] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 106 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 256 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 22:13:40] props: codice 0 in 0s - 
+[2026-12-08 22:13:41] bot_props: codice 0 in 0s - 
+[2026-12-08 22:13:44] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 22:13:44] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
+[2026-12-08 22:18:45] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 101 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 251 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 22:18:45] props: codice 0 in 0s - 
+[2026-12-08 22:18:46] bot_props: codice 0 in 0s - 
+[2026-12-08 22:18:46] pinnapi: codice 0 in 1s - 2026-12-08T22:18:46Z: partite NBA 2, cambiate 2, richieste oggi 59/95
+[2026-12-08 22:23:47] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 96 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 246 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 22:23:47] props: codice 0 in 0s - 
+[2026-12-08 22:23:48] bot_props: codice 0 in 1s - 
+[2026-12-08 22:23:50] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-08 22:28:51] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Atlanta Hawks - Boston Celtics (fra 91 min): minuti persi nuovi 24.0, in dubbio 0.0 | Luguentz Dort (ATL, 24) |   Memphis Grizzlies - San Antonio Spurs (fra 241 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-08 22:28:51] props: codice 0 in 0s - 
+[2026-12-08 22:28:51] bot_props: codice 0 in 0s - 

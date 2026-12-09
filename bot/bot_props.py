@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Bot Telegram per raccogliere A MANO le quote props a gradini di bet365.it (punti 20+/25+/30+, rimbalzi e assist
 5+/7+/10+). Nessun server: il coordinatore (continuo.py) lo richiama ogni ~5 minuti la sera e ogni ~15 minuti di giorno.
+Due liste per serata: alle 18 ("sera") e a −60 minuti dalla prima partita ("notte"). Sono liste diverse; la numerazione
+della seconda prosegue dalla prima (es. 16-30), così ogni numero indica una sola riga della serata. Ogni quota salvata ha il
+campo momento = sera / notte, per confrontare le due letture o tenerle separate.
 A ogni giro:
   1. legge i messaggi arrivati (getUpdates) e salva le quote in data/props/quote_manuali.csv (una riga per gradino);
   2. se props_task.py ha appena scritto una lista nuova (data/props/liste/lista_*.csv), sceglie le righe e la invia;
@@ -30,7 +33,7 @@ RIGHE_CASUALI = int(os.environ.get("RIGHE_CASUALI", "5"))       # di cui scelte 
 PROB_MIN = float(os.environ.get("PROB_MIN", "0.35"))            # una riga entra se almeno un gradino della scala
 PROB_MAX = float(os.environ.get("PROB_MAX", "0.65"))            # suggerita ha probabilità in questo intervallo
 SOGLIA_VANTAGGIO = float(os.environ.get("SOGLIA_VANTAGGIO", "0.05"))  # soglia della giocata finta
-LISTA_NOTTURNA = os.environ.get("LISTA_NOTTURNA", "no").lower() in ("si", "sì", "yes", "1", "true")
+LISTA_NOTTURNA = os.environ.get("LISTA_NOTTURNA", "si").lower() in ("si", "sì", "yes", "1", "true")  # lista di −60 min anche di notte
 # scale tipiche di bet365: per ogni riga il bot suggerisce quella col gradino centrale più vicino al 50%
 SCALE = {"punti": [[10, 15, 20], [15, 20, 25], [20, 25, 30], [25, 30, 35], [30, 35, 40]],
          "rimbalzi": [[3, 5, 7], [5, 7, 10], [7, 10, 13], [10, 13, 15]],
@@ -52,7 +55,7 @@ UTC = datetime.timezone.utc
 COLONNA_BOX = {"punti": "PTS", "rimbalzi": "REB", "assist": "AST"}
 COLS = ["data", "lista", "numero_riga", "tipo", "giocatore", "pid", "partita", "inizio_partita_utc", "bookmaker",
         "statistica", "soglia", "quota", "orario_risposta_utc", "prob_modello", "vantaggio_lordo", "lista_superata",
-        "valore_reale", "esito"]
+        "valore_reale", "esito", "momento"]  # momento = sera (lista delle 18) o notte (lista di −60 min)
 ESEMPIO = ("Formato:\n"
            "• 1 1.30 1.95 3.40   (quote dei 3 gradini della lista)\n"
            "• 1 1.30 1.95 -   (l'ultimo gradino non c'è)\n"
@@ -101,6 +104,19 @@ def fnum(x):
         return float(str(x).replace(",", "."))
     except (ValueError, TypeError):
         return None
+
+
+def momento_di(sigla):
+    """'sera' per la lista delle 18 (calcolata fra le 8 e le 21 italiane), altrimenti 'notte'."""
+    h = roma(sigla_ts(sigla)).hour
+    return "sera" if 8 <= h < 21 else "notte"
+
+
+def riga_n(L, n):
+    for c in L["righe"]:
+        if c["n"] == n:
+            return c
+    return None
 
 
 def sigla_ts(sigla):
@@ -232,7 +248,10 @@ def data_usa(sigla):
     return datetime.datetime.fromtimestamp(sigla_ts(sigla), UTC).astimezone(T.ET).date()
 
 
-def prepara_lista(sigla, now):
+def prepara_lista(sigla, now, primo_numero=1, gia=None):
+    """gia = {(pid, statistica): minuti persi nuovi della squadra} delle liste già inviate per la stessa serata: quelle righe
+    passano in fondo, salvo che la squadra abbia avuto assenze nuove nel frattempo (allora il confronto sera/notte serve)."""
+    gia = gia or {}
     with open(LISTE / ("lista_%s.csv" % sigla), encoding="utf-8") as f:
         righe = list(csv.DictReader(f))
     d_us = data_usa(sigla)
@@ -274,18 +293,26 @@ def prepara_lista(sigla, now):
             return 0
         return abs(c["mu"] - c["media10"]) / max(c["media10"], 1.0)
 
-    ordinati = sorted(cand, key=lambda c: (0 if c["mpn"] > 0 else 1, -c["mpn"], -scarto(c)))
+    def ripetuta(c):
+        k = (c["pid"], c["stat"])
+        return k in gia and c["mpn"] <= gia[k] + 1
+
+    ordinati = sorted(cand, key=lambda c: (ripetuta(c), 0 if c["mpn"] > 0 else 1, -c["mpn"], -scarto(c)))
     n_pri = max(0, RIGHE_TOTALI - RIGHE_CASUALI)
     pri, resto = ordinati[:n_pri], ordinati[n_pri:]
     seme = int(hashlib.sha256(sigla.encode()).hexdigest()[:8], 16)
-    cas = random.Random(seme).sample(resto, min(RIGHE_CASUALI, len(resto)))
+    nuove = [c for c in resto if not ripetuta(c)]
+    cas = random.Random(seme).sample(nuove, min(RIGHE_CASUALI, len(nuove)))
+    if len(cas) < RIGHE_CASUALI:
+        altre = [c for c in resto if ripetuta(c)]
+        cas += random.Random(seme).sample(altre, min(RIGHE_CASUALI - len(cas), len(altre)))
     for c in pri:
         c["tipo"] = "priorita"
     for c in cas:
         c["tipo"] = "casuale"
     ordine_stat = list(SCALE)
     scelte = sorted(pri + cas, key=lambda c: (c["inizio"], c["partita"], c["giocatore"], ordine_stat.index(c["stat"])))
-    for i, c in enumerate(scelte, 1):
+    for i, c in enumerate(scelte, primo_numero):
         c["n"] = i
     primo = min((e["start"] for e in evs if e["start"] > now), default=None)
     with open(LISTE / ("bot_%s.csv" % sigla), "w", encoding="utf-8", newline="") as f:
@@ -296,7 +323,7 @@ def prepara_lista(sigla, now):
             w.writerow([c["n"], c["tipo"], c["giocatore"], c["pid"], c["squadra"], c["partita"], utc_iso(c["inizio"]),
                         c["stat"], " ".join(map(str, c["gradini"])), " ".join("%.3f" % p for p in c["prob"]),
                         c["mu"], c["media10"], c["mpn"], seme])
-    return {"data": d_us.isoformat(), "seme": seme, "primo": primo, "righe": scelte}
+    return {"data": d_us.isoformat(), "seme": seme, "primo": primo, "righe": scelte, "momento": momento_di(sigla)}
 
 
 def gradini_txt(c):
@@ -305,7 +332,10 @@ def gradini_txt(c):
 
 def testo_lista(sigla, L):
     t = roma(sigla_ts(sigla))
-    out = ["🏀 Lista props bet365 %s (calcolata alle %s) – %d righe" % (t.strftime("%d/%m"), t.strftime("%H:%M"), len(L["righe"]))]
+    nome = "della notte" if L.get("momento", momento_di(sigla)) == "notte" else "della sera"
+    serata = datetime.date.fromisoformat(L["data"]).strftime("%d/%m") if L.get("data") else t.strftime("%d/%m")
+    out = ["🏀 Lista props bet365 %s – serata %s (calcolata alle %s) – righe %d-%d" % (
+        nome, serata, t.strftime("%H:%M"), L["righe"][0]["n"], L["righe"][-1]["n"])]
     partita = None
     for c in L["righe"]:
         if c["partita"] != partita:
@@ -335,7 +365,10 @@ def controlla_nuove_liste(st, now):
         if now - ts > 3 * 3600:
             st["viste"][sigla] = "vecchia"
             continue
-        L = prepara_lista(sigla, now)
+        d_us = data_usa(sigla).isoformat()
+        stessa = [c for x in st["liste"].values() if x.get("data") == d_us for c in x["righe"]]
+        L = prepara_lista(sigla, now, max((c["n"] for c in stessa), default=0) + 1,
+                          {(c["pid"], c["stat"]): c.get("mpn", 0) for c in stessa})
         if not L["righe"]:
             st["viste"][sigla] = "vuota"
             log("lista %s: nessuna riga con un gradino fra %.0f%% e %.0f%%" % (sigla, PROB_MIN * 100, PROB_MAX * 100))
@@ -352,10 +385,15 @@ def controlla_nuove_liste(st, now):
             log("lista %s inviata: %d righe" % (sigla, len(L["righe"])))
 
 
-def lista_per(st, ts):
-    """Lista a cui si riferisce un messaggio scritto all'orario ts: l'ultima inviata prima di quel momento."""
-    ok = [(L["inviata"], s) for s, L in st["liste"].items() if L.get("inviata", 0) <= ts + 30]
-    return max(ok)[1] if ok else None
+def lista_per(st, ts, n=None):
+    """Lista a cui si riferisce la riga n scritta all'orario ts: la più recente, inviata prima di quel momento
+    (e nelle 18 ore precedenti), che contiene il numero n. Senza n: l'ultima inviata."""
+    ok = sorted(((L["inviata"], s) for s, L in st["liste"].items()
+                 if ts - 18 * 3600 <= L.get("inviata", 0) <= ts + 30), reverse=True)
+    for _, s in ok:
+        if n is None or riga_n(st["liste"][s], n):
+            return s
+    return ok[0][1] if ok else None
 
 
 # ------------------------------------------------------------------ 2-3. risposte e salvataggio
@@ -376,10 +414,11 @@ def leggi_quota(tok):
 
 def leggi_coppie(L, n, tok):
     """3 quote -> sui gradini suggeriti della riga; numero pari di valori -> coppie gradino-quota. None se non capito."""
-    if len(tok) == 3 and 1 <= n <= len(L["righe"]):
+    c = riga_n(L, n)
+    if len(tok) == 3 and c is not None:
         q = [leggi_quota(t) for t in tok]
         if None not in q:
-            return [(g, None if x == "manca" else x) for g, x in zip(L["righe"][n - 1]["gradini"], q)]
+            return [(g, None if x == "manca" else x) for g, x in zip(c["gradini"], q)]
     if len(tok) < 2 or len(tok) % 2:
         return None
     coppie = []
@@ -398,7 +437,19 @@ def prepara_csv():
     if QM.exists():
         with open(QM, encoding="utf-8") as f:
             righe = f.read().strip().split("\n")
-        if righe and righe[0].strip().split(",") == COLS:
+        testa = righe[0].strip().split(",") if righe else []
+        if testa == COLS:
+            return
+        if testa and set(testa) <= set(COLS):  # stesso formato con colonne in meno: le aggiunge senza perdere niente
+            vecchie = leggi_csv()
+            for r in vecchie:
+                if "momento" not in testa:
+                    try:
+                        r["momento"] = momento_di(r["lista"][6:-4])
+                    except (ValueError, KeyError):
+                        r["momento"] = ""
+            scrivi_csv(vecchie)
+            log("quote_manuali.csv: aggiunte le colonne %s" % ", ".join(c for c in COLS if c not in testa))
             return
         if len(righe) > 1:
             vecchio = PROPS / ("quote_manuali_vecchio_%d.csv" % time.time())
@@ -474,9 +525,9 @@ def registra(st, sigla, n, coppie, t_msg, now):
     """coppie = [(gradino, quota oppure None)] oppure None = scala suggerita senza quote (non c'è).
     Ritorna il testo di risposta per la riga."""
     L = st["liste"][sigla]
-    if not 1 <= n <= len(L["righe"]):
-        return "%d) non c'è nella lista (righe 1-%d)." % (n, len(L["righe"]))
-    c = L["righe"][n - 1]
+    c = riga_n(L, n)
+    if c is None:
+        return "%d) non c'è nella lista (righe %d-%d)." % (n, L["righe"][0]["n"], L["righe"][-1]["n"])
     if t_msg >= c["inizio"]:
         return "%d) %s: partita già iniziata, quote NON salvate." % (n, c["giocatore"])
     if coppie is None:
@@ -492,7 +543,7 @@ def registra(st, sigla, n, coppie, t_msg, now):
                      "soglia": g, "quota": q or "", "orario_risposta_utc": utc_iso(t_msg),
                      "prob_modello": "" if p is None else p,
                      "vantaggio_lordo": "" if vant is None else vant, "lista_superata": "sì" if sup else "no",
-                     "valore_reale": "", "esito": ""})
+                     "valore_reale": "", "esito": "", "momento": L.get("momento", momento_di(sigla))})
         if not q:
             pezzi.append("%d+ –" % g)
             continue
@@ -531,8 +582,7 @@ def gestisci_testo(st, testo, t_msg, now):
     testo = testo.strip()
     if testo.startswith("/"):
         return comando(st, testo, now)
-    sigla = lista_per(st, t_msg)
-    if not sigla:
+    if not lista_per(st, t_msg):
         return "Non c'è ancora una lista a cui riferire le quote."
     risposte, errori = [], []
     for riga in [x.strip() for x in testo.split("\n") if x.strip()]:
@@ -541,6 +591,7 @@ def gestisci_testo(st, testo, t_msg, now):
             errori.append(riga)
             continue
         n, resto = int(m.group(1)), m.group(2).strip().lower()
+        sigla = lista_per(st, t_msg, n)
         if resto in NC or resto.replace(" ", "") == "---":
             risposte.append(registra(st, sigla, n, None, t_msg, now))
             continue
@@ -659,6 +710,19 @@ def calibrazione(rows, tipo):
     return " · ".join("%d-%d%%: %d su %d" % (f, f + 10, e, n) for f, (e, n) in sorted(gruppi.items()))
 
 
+def confronto_momenti(rows):
+    """Gradini quotati sia nella lista della sera sia in quella della notte (stesso giocatore, statistica, gradino)."""
+    q = {}
+    for r in rows:
+        if r["quota"] and r.get("momento") in ("sera", "notte"):
+            q.setdefault((r["giocatore"], r["statistica"], r["soglia"]), {})[r["momento"]] = fnum(r["quota"])
+    out = []
+    for (g, s, th), d in sorted(q.items()):
+        if "sera" in d and "notte" in d:
+            out.append("%s %s %s+: %s → %s" % (g, s, th, it(d["sera"]), it(d["notte"])))
+    return out
+
+
 def riepilogo(st, now):
     loc = roma(now)
     if loc.hour < 8:
@@ -688,11 +752,20 @@ def riepilogo(st, now):
             seg = {"vinta": "✅", "persa": "❌", "rimborsata": "↩️"}.get(r["esito"], "⏳")
             pz.append("%s+ %s %s" % (r["soglia"], it(fnum(r["quota"])), seg))
         out.append("%d) %s %s %s: %s" % (n, r0["giocatore"], r0["statistica"], stato, " · ".join(pz) or "nessuna quota"))
+    confronto = confronto_momenti(sera)
+    if confronto:
+        out += ["", "Stessa riga in tutte e due le liste (quota sera → notte):"] + confronto
     with_q = lambda rr: {(r["lista"], r["numero_riga"]) for r in rr if r["quota"]}
-    out += ["", "Rendimento finto (1 unità a gradino):",
-            "• tutte – stasera %s · totale %s" % (rendimento(sera), rendimento(tutte)),
-            "• vantaggio ≥ %s – stasera %s · totale %s" % (pct(SOGLIA_VANTAGGIO), rendimento([r for r in sera if sopra(r)]),
-                                                         rendimento([r for r in tutte if sopra(r)])),
+    out += ["", "Rendimento finto (1 unità a gradino):"]
+    for mom in ("sera", "notte"):
+        s_m = [r for r in sera if r.get("momento") == mom]
+        t_m = [r for r in tutte if r.get("momento") == mom]
+        if not t_m:
+            continue
+        out += ["• lista %s, tutte – stasera %s · totale %s" % (mom, rendimento(s_m), rendimento(t_m)),
+                "• lista %s, vantaggio ≥ %s – stasera %s · totale %s" % (
+                    mom, pct(SOGLIA_VANTAGGIO), rendimento([r for r in s_m if sopra(r)]), rendimento([r for r in t_m if sopra(r)]))]
+    out += [
             "", "Raccolte in totale: %d righe giocatore-statistica, %d quote" % (
                 len(with_q(tutte)), sum(1 for r in tutte if r["quota"])),
             "", "Calibrazione (probabilità del modello → gradini entrati):",

@@ -208,3 +208,29 @@
 [2026-12-09 18:22:24] diretta: codice 0 in 1s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-09 18:22:25] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 5 righe nuove (cambi)
 [2026-12-09 18:22:25] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T18:22:25Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-09 18:22:27] salvato: rapido
+[2026-12-09 18:27:27] totale: codice 0 in 1s -   Orlando Magic - Chicago Bulls (fra 1773 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Indiana Pacers (fra 1773 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Detroit Pistons (fra 1773 min): minuti persi nuovi 0.0, in dubbio 23.2 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:27:27] props: codice 0 in 0s - 
+[2026-12-09 18:27:28] bot_props: codice 0 in 0s - 
+[2026-12-09 18:32:28] totale: codice 0 in 1s -   Philadelphia 76ers - Detroit Pistons (fra 1768 min): minuti persi nuovi 0.0, in dubbio 23.2 |   Brooklyn Nets - New Orleans Pelicans (fra 1798 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Cleveland Cavaliers (fra 1798 min): minuti persi nuovi 0.0, in dubbio 24.6 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:32:28] props: codice 0 in 0s - 
+[2026-12-09 18:32:29] bot_props: codice 0 in 0s - 
+[2026-12-09 18:32:30] diretta: codice 0 in 1s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 18:37:31] totale: codice 0 in 1s -   Philadelphia 76ers - Detroit Pistons (fra 1762 min): minuti persi nuovi 0.0, in dubbio 23.2 |   Brooklyn Nets - New Orleans Pelicans (fra 1792 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Cleveland Cavaliers (fra 1792 min): minuti persi nuovi 0.0, in dubbio 24.6 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:37:31] props: codice 0 in 0s - 
+[2026-12-09 18:37:31] bot_props: codice 0 in 0s - 
+[2026-12-09 18:37:32] pinnapi: codice 0 in 1s - 2026-12-09T18:37:32Z: partite NBA 0, cambiate 0, richieste oggi 45/95
+[2026-12-09 18:42:33] totale: codice 0 in 1s -   Philadelphia 76ers - Detroit Pistons (fra 1757 min): minuti persi nuovi 0.0, in dubbio 23.2 |   Brooklyn Nets - New Orleans Pelicans (fra 1787 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Cleveland Cavaliers (fra 1787 min): minuti persi nuovi 0.0, in dubbio 24.6 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:42:33] props: codice 0 in 0s - 
+[2026-12-09 18:42:33] bot_props: codice 0 in 0s - 
+[2026-12-09 18:42:35] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 18:42:36] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 2 righe nuove (cambi)
+[2026-12-09 18:47:36] totale: codice 0 in 1s -   Philadelphia 76ers - Detroit Pistons (fra 1752 min): minuti persi nuovi 0.0, in dubbio 23.2 |   Brooklyn Nets - New Orleans Pelicans (fra 1782 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Cleveland Cavaliers (fra 1782 min): minuti persi nuovi 0.0, in dubbio 24.6 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:47:36] props: codice 0 in 0s - 
+[2026-12-09 18:47:37] bot_props: codice 0 in 0s - 
+[2026-12-09 18:52:38] totale: codice 0 in 1s -   Philadelphia 76ers - Detroit Pistons (fra 1747 min): minuti persi nuovi 0.0, in dubbio 23.2 |   Brooklyn Nets - New Orleans Pelicans (fra 1777 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Cleveland Cavaliers (fra 1777 min): minuti persi nuovi 0.0, in dubbio 24.6 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:52:38] props: codice 0 in 0s - 
+[2026-12-09 18:52:38] bot_props: codice 0 in 0s - 
+[2026-12-09 18:52:38] pinnapi: codice 0 in 0s - 2026-12-09T18:52:38Z: partite NBA 0, cambiate 0, richieste oggi 46/95
+[2026-12-09 18:52:40] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 18:52:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T18:52:40Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

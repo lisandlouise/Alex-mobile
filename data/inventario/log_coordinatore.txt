@@ -216,3 +216,30 @@
 [2026-12-09 01:31:29] props: codice 0 in 0s - 
 [2026-12-09 01:31:30] bot_props: codice 0 in 0s - 
 [2026-12-09 01:33:12] salvato: diretta
+[2026-12-09 01:34:33] salvato: rapido
+[2026-12-09 01:34:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T01:34:53Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-09 01:35:54] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
+[2026-12-09 01:36:15] pinnapi: codice 0 in 1s - 2026-12-09T01:36:15Z: partite NBA 1, cambiate 1, richieste oggi 7/95
+[2026-12-09 01:36:35] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 53 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 01:36:36] props: codice 0 in 0s - 
+[2026-12-09 01:36:36] bot_props: codice 0 in 0s - 
+[2026-12-09 01:36:39] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 01:41:40] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 48 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 01:41:40] props: codice 0 in 0s - 
+[2026-12-09 01:41:40] bot_props: codice 0 in 0s - 
+[2026-12-09 01:46:41] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 43 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 01:46:41] props: codice 0 in 0s - 
+[2026-12-09 01:46:42] bot_props: codice 0 in 0s - 
+[2026-12-09 01:46:44] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 01:51:25] pinnapi: codice 0 in 1s - 2026-12-09T01:51:25Z: partite NBA 1, cambiate 1, richieste oggi 8/95
+[2026-12-09 01:51:46] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 38 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 01:51:46] props: codice 0 in 0s - 
+[2026-12-09 01:51:46] bot_props: codice 0 in 0s - 
+[2026-12-09 01:56:07] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 1 righe nuove (cambi)
+[2026-12-09 01:56:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 33 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 01:56:47] props: codice 0 in 0s - 
+[2026-12-09 01:56:48] bot_props: codice 0 in 0s - 
+[2026-12-09 01:56:50] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 02:01:50] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 28 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:01:51] props: codice 0 in 0s - 
+[2026-12-09 02:01:51] bot_props: codice 0 in 0s - 

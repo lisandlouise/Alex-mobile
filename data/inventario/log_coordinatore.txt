@@ -26,3 +26,29 @@
 [2026-12-09 20:21:35] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1718 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1718 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1778 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
 [2026-12-09 20:21:35] props: codice 0 in 0s - 
 [2026-12-09 20:21:36] bot_props: codice 0 in 0s - 
+[2026-12-09 20:26:18] salvato: rapido
+[2026-12-09 20:26:39] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1713 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1713 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1773 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 20:26:39] props: codice 0 in 0s - 
+[2026-12-09 20:26:39] bot_props: codice 0 in 0s - 
+[2026-12-09 20:26:40] pinnapi: codice 0 in 1s - 2026-12-09T20:26:40Z: partite NBA 0, cambiate 0, richieste oggi 53/95
+[2026-12-09 20:26:47] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 20:26:47] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T20:26:47Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-09 20:31:48] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1708 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1708 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1768 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 20:31:49] props: codice 0 in 0s - 
+[2026-12-09 20:31:49] bot_props: codice 0 in 0s - 
+[2026-12-09 20:36:50] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1703 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1703 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1763 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 20:36:50] props: codice 0 in 0s - 
+[2026-12-09 20:36:51] bot_props: codice 0 in 0s - 
+[2026-12-09 20:36:54] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 20:36:54] espn_infortuni: codice 0 in 0s - Infortuni: 95 giocatori, 1 righe nuove (cambi)
+[2026-12-09 20:41:55] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1698 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1698 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1758 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 20:41:55] props: codice 0 in 0s - 
+[2026-12-09 20:41:56] bot_props: codice 0 in 0s - 
+[2026-12-09 20:41:57] pinnapi: codice 0 in 1s - 2026-12-09T20:41:57Z: partite NBA 0, cambiate 0, richieste oggi 54/95
+[2026-12-09 20:46:58] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1693 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1693 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1753 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 20:46:58] props: codice 0 in 0s - 
+[2026-12-09 20:46:58] bot_props: codice 0 in 0s - 
+[2026-12-09 20:47:00] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 20:52:01] totale: codice 0 in 1s -   Milwaukee Bucks - Toronto Raptors (fra 1688 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1688 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Oklahoma City Thunder (fra 1748 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 20:52:02] props: codice 0 in 0s - 
+[2026-12-09 20:52:02] bot_props: codice 0 in 0s - 

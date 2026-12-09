@@ -162,3 +162,30 @@
 [2026-12-09 00:30:33] props: codice 0 in 0s - 
 [2026-12-09 00:30:34] bot_props: codice 0 in 0s - 
 [2026-12-09 00:33:16] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-09 00:34:18] salvato: rapido
+[2026-12-09 00:34:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T00:34:38Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-09 00:35:19] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
+[2026-12-09 00:35:39] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 114 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 00:35:39] props: codice 0 in 0s - 
+[2026-12-09 00:35:40] bot_props: codice 0 in 0s - 
+[2026-12-09 00:35:40] pinnapi: codice 0 in 0s - 2026-12-09T00:35:40Z: partite NBA 1, cambiate 1, richieste oggi 3/95
+[2026-12-09 00:35:46] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 00:40:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 109 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 00:40:47] props: codice 0 in 0s - 
+[2026-12-09 00:40:48] bot_props: codice 0 in 0s - 
+[2026-12-09 00:45:48] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 104 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 00:45:48] props: codice 0 in 0s - 
+[2026-12-09 00:45:49] bot_props: codice 0 in 0s - 
+[2026-12-09 00:45:52] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 00:50:52] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 99 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 00:50:53] props: codice 0 in 0s - 
+[2026-12-09 00:50:53] bot_props: codice 0 in 0s - 
+[2026-12-09 00:50:53] pinnapi: codice 0 in 0s - 2026-12-09T00:50:53Z: partite NBA 1, cambiate 1, richieste oggi 4/95
+[2026-12-09 00:55:34] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
+[2026-12-09 00:55:54] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 94 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 00:55:55] props: codice 0 in 0s - 
+[2026-12-09 00:55:55] bot_props: codice 0 in 0s - 
+[2026-12-09 00:55:57] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 01:00:58] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 89 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 01:00:58] props: codice 0 in 0s - 
+[2026-12-09 01:00:58] bot_props: codice 0 in 0s - 

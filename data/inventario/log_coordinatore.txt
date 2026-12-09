@@ -132,3 +132,26 @@
 [2026-12-09 05:35:31] totale: codice 0 in 0s - infortuni: 96 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 21, 'Suspension': 1}), lettura 2026-12-09T05:10:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
 [2026-12-09 05:35:31] props: codice 0 in 0s - 
 [2026-12-09 05:35:31] bot_props: codice 0 in 0s - 
+[2026-12-09 05:40:13] salvato: rapido
+[2026-12-09 05:40:34] totale: codice 0 in 1s - infortuni: 96 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 21, 'Suspension': 1}), lettura 2026-12-09T05:10:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 05:40:34] props: codice 0 in 0s - 
+[2026-12-09 05:40:35] bot_props: codice 0 in 0s - 
+[2026-12-09 05:40:37] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 05:40:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T05:40:37Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-09 05:45:38] totale: codice 0 in 1s - infortuni: 96 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 21, 'Suspension': 1}), lettura 2026-12-09T05:10:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 05:45:39] props: codice 0 in 0s - 
+[2026-12-09 05:45:39] bot_props: codice 0 in 0s - 
+[2026-12-09 05:50:39] totale: codice 0 in 0s - infortuni: 96 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 21, 'Suspension': 1}), lettura 2026-12-09T05:10:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 05:50:39] props: codice 0 in 0s - 
+[2026-12-09 05:50:40] bot_props: codice 0 in 0s - 
+[2026-12-09 05:50:42] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 05:55:42] totale: codice 0 in 0s - infortuni: 96 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 21, 'Suspension': 1}), lettura 2026-12-09T05:10:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 05:55:42] props: codice 0 in 0s - 
+[2026-12-09 05:55:43] bot_props: codice 0 in 0s - 
+[2026-12-09 06:00:44] totale: codice 0 in 1s - infortuni: 96 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 21, 'Suspension': 1}), lettura 2026-12-09T05:10:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 06:00:44] props: codice 0 in 0s - 
+[2026-12-09 06:00:45] bot_props: codice 0 in 0s - 
+[2026-12-09 06:00:47] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 06:09:10] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-09 06:10:31] pinnapi: codice 0 in 1s - 2026-12-09T06:10:31Z: partite NBA 0, cambiate 0, richieste oggi 22/95
+[2026-12-09 06:10:31] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 6 righe nuove (cambi)

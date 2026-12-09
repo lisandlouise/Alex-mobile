@@ -243,3 +243,29 @@
 [2026-12-09 02:01:50] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 28 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
 [2026-12-09 02:01:51] props: codice 0 in 0s - 
 [2026-12-09 02:01:51] bot_props: codice 0 in 0s - 
+[2026-12-09 02:04:53] salvato: rapido
+[2026-12-09 02:05:13] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T02:05:13Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-09 02:06:34] pinnapi: codice 0 in 1s - 2026-12-09T02:06:34Z: partite NBA 1, cambiate 1, richieste oggi 9/95
+[2026-12-09 02:06:54] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 23 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:06:54] props: codice 0 in 0s - 
+[2026-12-09 02:06:55] bot_props: codice 0 in 0s - 
+[2026-12-09 02:06:59] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 02:12:00] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 18 min): minuti persi nuovi 27.8, in dubbio 29.2 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:12:00] props: codice 0 in 0s - 
+[2026-12-09 02:12:00] bot_props: codice 0 in 0s - 
+[2026-12-09 02:16:21] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 2 righe nuove (cambi)
+[2026-12-09 02:17:01] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 13 min): minuti persi nuovi 27.8, in dubbio 0.0 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:17:02] props: codice 0 in 0s - 
+[2026-12-09 02:17:02] bot_props: codice 0 in 0s - 
+[2026-12-09 02:17:05] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 02:21:46] pinnapi: codice 0 in 1s - 2026-12-09T02:21:46Z: partite NBA 1, cambiate 1, richieste oggi 10/95
+[2026-12-09 02:22:06] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 8 min): minuti persi nuovi 27.8, in dubbio 0.0 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:22:07] props: codice 0 in 0s - 
+[2026-12-09 02:22:07] bot_props: codice 0 in 0s - 
+[2026-12-09 02:27:08] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 1 |   Memphis Grizzlies - San Antonio Spurs (fra 3 min): minuti persi nuovi 27.8, in dubbio 0.0 | Ty Jerome (MEM, 28) | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:27:08] props: codice 0 in 0s - 
+[2026-12-09 02:27:09] bot_props: codice 0 in 0s - 
+[2026-12-09 02:27:11] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 02:32:12] totale: codice 0 in 1s - infortuni: 94 giocatori nel report (stati: {'Out': 74, 'Day-To-Day': 19, 'Suspension': 1}), lettura 2026-12-09T02:16:21Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-07 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 02:32:12] props: codice 0 in 0s - 
+[2026-12-09 02:32:12] bot_props: codice 0 in 0s - 

@@ -21,3 +21,8 @@
 [2026-12-09 09:45:00] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-09 09:45:00] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
 [2026-12-09 09:45:00] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T09:45:00Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-09 09:45:02] salvato: rapido
+[2026-12-09 10:00:03] bot_props: codice 0 in 0s - 
+[2026-12-09 10:15:03] totale: codice 0 in 0s - infortuni: 96 giocatori nel report (stati: {'Out': 72, 'Day-To-Day': 23, 'Suspension': 1}), lettura 2026-12-09T09:45:00Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-08 | partite nelle prossime 30 ore: 0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 10:15:04] bot_props: codice 0 in 0s - 
+[2026-12-09 10:15:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T10:15:04Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

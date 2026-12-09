@@ -234,3 +234,30 @@
 [2026-12-09 18:52:38] pinnapi: codice 0 in 0s - 2026-12-09T18:52:38Z: partite NBA 0, cambiate 0, richieste oggi 46/95
 [2026-12-09 18:52:40] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-09 18:52:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T18:52:40Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-09 18:52:42] salvato: rapido
+[2026-12-09 18:57:43] totale: codice 0 in 1s -   Philadelphia 76ers - Detroit Pistons (fra 1742 min): minuti persi nuovi 0.0, in dubbio 23.2 |   Brooklyn Nets - New Orleans Pelicans (fra 1772 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Cleveland Cavaliers (fra 1772 min): minuti persi nuovi 0.0, in dubbio 24.6 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 18:57:43] props: codice 0 in 0s - 
+[2026-12-09 18:57:43] bot_props: codice 0 in 0s - 
+[2026-12-09 19:02:44] totale: codice 0 in 1s -   Miami Heat - Cleveland Cavaliers (fra 1767 min): minuti persi nuovi 0.0, in dubbio 24.6 |   Milwaukee Bucks - Toronto Raptors (fra 1797 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1797 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 19:02:44] props: codice 0 in 0s - 
+[2026-12-09 19:02:44] bot_props: codice 0 in 0s - 
+[2026-12-09 19:02:46] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 19:02:46] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
+[2026-12-09 19:07:47] totale: codice 0 in 1s -   Miami Heat - Cleveland Cavaliers (fra 1762 min): minuti persi nuovi 0.0, in dubbio 24.6 |   Milwaukee Bucks - Toronto Raptors (fra 1792 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1792 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 19:07:47] props: codice 0 in 0s - 
+[2026-12-09 19:07:47] bot_props: codice 0 in 0s - 
+[2026-12-09 19:07:48] pinnapi: codice 0 in 1s - 2026-12-09T19:07:48Z: partite NBA 0, cambiate 0, richieste oggi 47/95
+[2026-12-09 19:12:49] totale: codice 0 in 1s -   Miami Heat - Cleveland Cavaliers (fra 1757 min): minuti persi nuovi 0.0, in dubbio 24.6 |   Milwaukee Bucks - Toronto Raptors (fra 1787 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1787 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 19:12:49] props: codice 0 in 0s - 
+[2026-12-09 19:12:50] bot_props: codice 0 in 0s - 
+[2026-12-09 19:12:52] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 19:17:53] totale: codice 0 in 1s -   Miami Heat - Cleveland Cavaliers (fra 1752 min): minuti persi nuovi 0.0, in dubbio 24.6 |   Milwaukee Bucks - Toronto Raptors (fra 1782 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1782 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 19:17:53] props: codice 0 in 0s - 
+[2026-12-09 19:17:54] bot_props: codice 0 in 0s - 
+[2026-12-09 19:22:54] totale: codice 0 in 1s -   Miami Heat - Cleveland Cavaliers (fra 1747 min): minuti persi nuovi 0.0, in dubbio 24.6 |   Milwaukee Bucks - Toronto Raptors (fra 1777 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Portland Trail Blazers (fra 1777 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-09 19:22:54] props: codice 0 in 0s - 
+[2026-12-09 19:22:55] bot_props: codice 0 in 0s - 
+[2026-12-09 19:22:55] pinnapi: codice 0 in 1s - 2026-12-09T19:22:55Z: partite NBA 0, cambiate 0, richieste oggi 48/95
+[2026-12-09 19:22:57] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-09 19:22:57] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 1 righe nuove (cambi)
+[2026-12-09 19:22:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-09T19:22:57Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

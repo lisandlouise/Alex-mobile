@@ -241,3 +241,29 @@
 [2026-12-10 00:25:20] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1595 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1595 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1625 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
 [2026-12-10 00:25:20] props: codice 0 in 0s - 
 [2026-12-10 00:25:20] bot_props: codice 0 in 0s - 
+[2026-12-10 00:27:22] salvato: rapido
+[2026-12-10 00:28:22] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-10T00:28:22Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-10 00:30:24] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1590 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1590 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1620 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 00:30:24] props: codice 0 in 0s - 
+[2026-12-10 00:30:24] bot_props: codice 0 in 0s - 
+[2026-12-10 00:30:26] pinnapi: codice 0 in 1s - 2026-12-10T00:30:26Z: partite NBA 6, cambiate 1, richieste oggi 2/95
+[2026-12-10 00:30:32] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 00:35:33] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1584 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1614 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 00:35:34] props: codice 0 in 0s - 
+[2026-12-10 00:35:34] bot_props: codice 0 in 0s - 
+[2026-12-10 00:40:35] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1579 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1579 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1609 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 00:40:35] props: codice 0 in 0s - 
+[2026-12-10 00:40:36] bot_props: codice 0 in 0s - 
+[2026-12-10 00:40:39] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 00:40:39] espn_infortuni: codice 0 in 0s - Infortuni: 94 giocatori, 0 righe nuove (cambi)
+[2026-12-10 00:45:41] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1574 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1574 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1604 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 00:45:41] props: codice 0 in 0s - 
+[2026-12-10 00:45:41] bot_props: codice 0 in 0s - 
+[2026-12-10 00:45:42] pinnapi: codice 0 in 1s - 2026-12-10T00:45:42Z: partite NBA 6, cambiate 3, richieste oggi 3/95
+[2026-12-10 00:50:44] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1569 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1569 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1599 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 00:50:44] props: codice 0 in 0s - 
+[2026-12-10 00:50:45] bot_props: codice 0 in 0s - 
+[2026-12-10 00:50:48] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 00:55:49] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1564 min): minuti persi nuovi 0.0, in dubbio 73.2 |   Sacramento Kings - Minnesota Timberwolves (fra 1564 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 1594 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 00:55:49] props: codice 0 in 0s - 
+[2026-12-10 00:55:50] bot_props: codice 0 in 0s - 

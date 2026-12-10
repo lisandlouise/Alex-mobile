@@ -213,3 +213,26 @@
 [2026-12-10 05:31:14] props: codice 0 in 0s - 
 [2026-12-10 05:31:14] bot_props: codice 0 in 0s - 
 [2026-12-10 05:32:16] salvato: diretta
+[2026-12-10 05:33:38] salvato: rapido
+[2026-12-10 05:33:58] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-10T05:33:58Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-10 05:36:20] totale: codice 0 in 2s -   Los Angeles Lakers - Utah Jazz (fra 1284 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1284 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1314 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 05:36:20] props: codice 0 in 0s - 
+[2026-12-10 05:36:20] bot_props: codice 0 in 0s - 
+[2026-12-10 05:36:25] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 05:41:26] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1279 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1279 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1309 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 05:41:26] props: codice 0 in 0s - 
+[2026-12-10 05:41:27] bot_props: codice 0 in 0s - 
+[2026-12-10 05:46:28] totale: codice 0 in 2s -   Los Angeles Lakers - Utah Jazz (fra 1274 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1274 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1304 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 05:46:29] props: codice 0 in 0s - 
+[2026-12-10 05:46:29] bot_props: codice 0 in 0s - 
+[2026-12-10 05:46:32] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 05:51:34] totale: codice 0 in 2s -   Los Angeles Lakers - Utah Jazz (fra 1268 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1268 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1298 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 05:51:34] props: codice 0 in 0s - 
+[2026-12-10 05:51:35] bot_props: codice 0 in 1s - 
+[2026-12-10 05:56:36] totale: codice 0 in 2s -   Los Angeles Lakers - Utah Jazz (fra 1263 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1263 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1293 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 05:56:36] props: codice 0 in 0s - 
+[2026-12-10 05:56:37] bot_props: codice 0 in 0s - 
+[2026-12-10 05:56:40] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 06:01:41] totale: codice 0 in 2s -   Los Angeles Lakers - Utah Jazz (fra 1258 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1258 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1288 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 06:01:42] props: codice 0 in 0s - 
+[2026-12-10 06:01:45] bot_props: codice 0 in 4s - bot: Telegram getUpdates non riuscito: URLError

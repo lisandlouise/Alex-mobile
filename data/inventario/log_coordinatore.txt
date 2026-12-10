@@ -10,3 +10,10 @@
 [2026-12-10 07:22:53] bot_props: codice 0 in 0s - 
 [2026-12-10 07:37:54] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1162 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1162 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1192 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
 [2026-12-10 07:37:55] bot_props: codice 0 in 0s - 
+[2026-12-10 07:37:57] salvato: rapido
+[2026-12-10 07:38:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-10T07:38:17Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-10 07:52:57] bot_props: codice 0 in 0s - 
+[2026-12-10 08:07:37] props: codice 0 in 0s - 
+[2026-12-10 08:07:59] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 1132 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 1132 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1162 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 08:07:59] bot_props: codice 0 in 1s - 
+[2026-12-10 08:08:00] pinnapi: codice 0 in 1s - 2026-12-10T08:08:00Z: partite NBA 13, cambiate 8, richieste oggi 23/95

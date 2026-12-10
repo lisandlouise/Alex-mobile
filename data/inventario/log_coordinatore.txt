@@ -80,3 +80,31 @@
 [2026-12-10 19:46:17] props: codice 0 in 0s - 
 [2026-12-10 19:46:18] bot_props: codice 0 in 1s - 
 [2026-12-10 19:46:20] salvato: bot props
+[2026-12-10 19:49:42] salvato: rapido
+[2026-12-10 19:50:02] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-10T19:50:02Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-10 19:50:24] pinnapi: codice 0 in 1s - 2026-12-10T19:50:24Z: partite NBA 14, cambiate 4, richieste oggi 48/95
+[2026-12-10 19:51:25] totale: codice 0 in 2s -   Sacramento Kings - Minnesota Timberwolves (fra 429 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 459 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - San Antonio Spurs (fra 1749 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 19:51:26] props: codice 0 in 0s - 
+[2026-12-10 19:51:26] bot_props: codice 0 in 1s - 
+[2026-12-10 19:51:40] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 19:56:42] totale: codice 0 in 2s -   Sacramento Kings - Minnesota Timberwolves (fra 423 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 453 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - San Antonio Spurs (fra 1743 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 19:56:42] props: codice 0 in 0s - 
+[2026-12-10 19:56:43] bot_props: codice 0 in 1s - 
+[2026-12-10 20:01:03] espn_infortuni: codice 0 in 0s - Infortuni: 95 giocatori, 2 righe nuove (cambi)
+[2026-12-10 20:01:45] totale: codice 0 in 2s -   Sacramento Kings - Minnesota Timberwolves (fra 418 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 448 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - San Antonio Spurs (fra 1738 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 20:01:45] props: codice 0 in 0s - 
+[2026-12-10 20:01:45] bot_props: codice 0 in 1s - 
+[2026-12-10 20:01:51] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 20:05:32] pinnapi: codice 0 in 1s - 2026-12-10T20:05:32Z: partite NBA 14, cambiate 7, richieste oggi 49/95
+[2026-12-10 20:06:54] totale: codice 0 in 2s -   Sacramento Kings - Minnesota Timberwolves (fra 413 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 443 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - San Antonio Spurs (fra 1733 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 20:06:54] props: codice 0 in 0s - 
+[2026-12-10 20:06:54] bot_props: codice 0 in 1s - 
+[2026-12-10 20:11:56] totale: codice 0 in 2s -   Sacramento Kings - Minnesota Timberwolves (fra 408 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 438 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - San Antonio Spurs (fra 1728 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 20:11:56] props: codice 0 in 0s - 
+[2026-12-10 20:11:57] bot_props: codice 0 in 1s - 
+[2026-12-10 20:12:00] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 20:17:02] totale: codice 0 in 2s -   Sacramento Kings - Minnesota Timberwolves (fra 403 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Houston Rockets (fra 433 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - San Antonio Spurs (fra 1723 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 20:17:02] props: codice 0 in 0s - 
+[2026-12-10 20:17:03] bot_props: codice 0 in 1s - 
+[2026-12-10 20:17:06] salvato: bot props
+[2026-12-10 20:19:28] salvato: diretta

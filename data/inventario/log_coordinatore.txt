@@ -47,3 +47,10 @@
 [2026-12-10 10:08:25] bot_props: codice 0 in 0s - 
 [2026-12-10 10:08:26] pinnapi: codice 0 in 1s - 2026-12-10T10:08:26Z: partite NBA 13, cambiate 9, richieste oggi 25/95
 [2026-12-10 10:08:29] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-10 10:08:31] salvato: rapido
+[2026-12-10 10:09:16] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-10 10:09:16] espn_infortuni: codice 0 in 0s - Infortuni: 95 giocatori, 0 righe nuove (cambi)
+[2026-12-10 10:09:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-10T10:09:16Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-10 10:23:37] bot_props: codice 0 in 0s - 
+[2026-12-10 10:38:38] totale: codice 0 in 1s -   Los Angeles Lakers - Utah Jazz (fra 981 min): minuti persi nuovi 37.1, in dubbio 0.0 | Luka Doncic (LAL, 37) |   Sacramento Kings - Minnesota Timberwolves (fra 981 min): minuti persi nuovi 0.0, in dubbio 27.0 |   LA Clippers - Houston Rockets (fra 1011 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-10 10:38:38] bot_props: codice 0 in 0s - 

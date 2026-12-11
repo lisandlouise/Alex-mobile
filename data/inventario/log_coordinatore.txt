@@ -190,3 +190,30 @@
 [2026-12-11 20:10:03] props: codice 0 in 0s - 
 [2026-12-11 20:10:03] bot_props: codice 0 in 0s - 
 [2026-12-11 20:13:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T20:13:23Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-11 20:13:25] salvato: rapido
+[2026-12-11 20:15:06] totale: codice 0 in 1s -   Cleveland Cavaliers - Golden State Warriors (fra 1725 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1755 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1785 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:15:06] props: codice 0 in 0s - 
+[2026-12-11 20:15:06] bot_props: codice 0 in 0s - 
+[2026-12-11 20:15:07] pinnapi: codice 0 in 1s - 2026-12-11T20:15:07Z: partite NBA 1, cambiate 0, richieste oggi 53/95
+[2026-12-11 20:15:12] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 20:20:13] totale: codice 0 in 1s -   Cleveland Cavaliers - Golden State Warriors (fra 1720 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1750 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1780 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:20:13] props: codice 0 in 0s - 
+[2026-12-11 20:20:14] bot_props: codice 0 in 0s - 
+[2026-12-11 20:25:15] totale: codice 0 in 1s -   Cleveland Cavaliers - Golden State Warriors (fra 1715 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1745 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1775 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:25:15] props: codice 0 in 0s - 
+[2026-12-11 20:25:15] bot_props: codice 0 in 0s - 
+[2026-12-11 20:25:18] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 20:25:18] espn_infortuni: codice 0 in 0s - Infortuni: 88 giocatori, 3 righe nuove (cambi)
+[2026-12-11 20:30:19] totale: codice 0 in 1s -   Miami Heat - New York Knicks (fra 1740 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1770 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1800 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:30:19] props: codice 0 in 0s - 
+[2026-12-11 20:30:19] bot_props: codice 0 in 0s - 
+[2026-12-11 20:30:20] pinnapi: codice 0 in 1s - 2026-12-11T20:30:20Z: partite NBA 1, cambiate 1, richieste oggi 54/95
+[2026-12-11 20:35:22] totale: codice 0 in 1s -   Miami Heat - New York Knicks (fra 1735 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1765 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1795 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:35:22] props: codice 0 in 0s - 
+[2026-12-11 20:35:22] bot_props: codice 0 in 0s - 
+[2026-12-11 20:35:26] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 20:40:27] totale: codice 0 in 1s -   Miami Heat - New York Knicks (fra 1730 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1760 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1790 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:40:27] props: codice 0 in 0s - 
+[2026-12-11 20:40:27] bot_props: codice 0 in 0s - 
+[2026-12-11 20:42:49] salvato: diretta
+[2026-12-11 20:43:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T20:43:29Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

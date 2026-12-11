@@ -163,3 +163,30 @@
 [2026-12-11 19:39:37] bot_props: codice 0 in 0s - 
 [2026-12-11 19:42:40] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-11 19:43:20] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T19:43:20Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-11 19:43:22] salvato: rapido
+[2026-12-11 19:44:43] totale: codice 0 in 1s -   Philadelphia 76ers - Orlando Magic (fra 1725 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Cleveland Cavaliers - Golden State Warriors (fra 1755 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1785 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 19:44:43] props: codice 0 in 0s - 
+[2026-12-11 19:44:43] bot_props: codice 0 in 0s - 
+[2026-12-11 19:44:44] pinnapi: codice 0 in 1s - 2026-12-11T19:44:44Z: partite NBA 1, cambiate 1, richieste oggi 51/95
+[2026-12-11 19:44:48] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 19:44:48] espn_infortuni: codice 0 in 0s - Infortuni: 88 giocatori, 0 righe nuove (cambi)
+[2026-12-11 19:49:49] totale: codice 0 in 1s -   Philadelphia 76ers - Orlando Magic (fra 1720 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Cleveland Cavaliers - Golden State Warriors (fra 1750 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1780 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 19:49:49] props: codice 0 in 0s - 
+[2026-12-11 19:49:49] bot_props: codice 0 in 0s - 
+[2026-12-11 19:54:50] totale: codice 0 in 1s -   Philadelphia 76ers - Orlando Magic (fra 1715 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Cleveland Cavaliers - Golden State Warriors (fra 1745 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1775 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 19:54:50] props: codice 0 in 0s - 
+[2026-12-11 19:54:51] bot_props: codice 0 in 0s - 
+[2026-12-11 19:54:53] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 19:59:54] totale: codice 0 in 1s -   Philadelphia 76ers - Orlando Magic (fra 1710 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Cleveland Cavaliers - Golden State Warriors (fra 1740 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1770 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 19:59:55] props: codice 0 in 0s - 
+[2026-12-11 19:59:55] bot_props: codice 0 in 0s - 
+[2026-12-11 19:59:56] pinnapi: codice 0 in 1s - 2026-12-11T19:59:56Z: partite NBA 1, cambiate 1, richieste oggi 52/95
+[2026-12-11 20:04:57] totale: codice 0 in 1s -   Cleveland Cavaliers - Golden State Warriors (fra 1735 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1765 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1795 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:04:57] props: codice 0 in 0s - 
+[2026-12-11 20:04:58] bot_props: codice 0 in 0s - 
+[2026-12-11 20:05:01] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 20:05:01] espn_infortuni: codice 0 in 0s - Infortuni: 88 giocatori, 3 righe nuove (cambi)
+[2026-12-11 20:10:02] totale: codice 0 in 1s -   Cleveland Cavaliers - Golden State Warriors (fra 1730 min): minuti persi nuovi 0.0, in dubbio 21.8 |   Miami Heat - New York Knicks (fra 1760 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Minnesota Timberwolves (fra 1790 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 20:10:03] props: codice 0 in 0s - 
+[2026-12-11 20:10:03] bot_props: codice 0 in 0s - 
+[2026-12-11 20:13:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T20:13:23Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

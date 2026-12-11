@@ -116,9 +116,9 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-10,lista_2026-12-10_1701Z.csv,3,casuale,Sam Merrill,4066757,CLE-MIA,2026-12-11T00:30:00Z,bet365,assist,3,2.95,2026-12-10T19:42:38Z,0.357,0.0532,no,1,persa,sera
 2026-12-10,lista_2026-12-10_1701Z.csv,3,casuale,Sam Merrill,4066757,CLE-MIA,2026-12-11T00:30:00Z,bet365,assist,5,10.5,2026-12-10T19:42:38Z,0.089,-0.0655,no,1,persa,sera
 2026-12-10,lista_2026-12-10_1701Z.csv,3,casuale,Sam Merrill,4066757,CLE-MIA,2026-12-11T00:30:00Z,bet365,assist,7,26.0,2026-12-10T19:42:38Z,0.013,-0.662,no,1,persa,sera
-2026-12-10,lista_2026-12-10_1701Z.csv,4,casuale,Zion Williamson,4395628,NO-BKN,2026-12-11T00:30:00Z,bet365,punti,20,1.52,2026-12-10T19:42:38Z,0.65,-0.012,no,,,sera
-2026-12-10,lista_2026-12-10_1701Z.csv,4,casuale,Zion Williamson,4395628,NO-BKN,2026-12-11T00:30:00Z,bet365,punti,25,2.55,2026-12-10T19:42:38Z,0.408,0.0404,no,,,sera
-2026-12-10,lista_2026-12-10_1701Z.csv,4,casuale,Zion Williamson,4395628,NO-BKN,2026-12-11T00:30:00Z,bet365,punti,30,5.5,2026-12-10T19:42:38Z,0.177,-0.0265,no,,,sera
+2026-12-10,lista_2026-12-10_1701Z.csv,4,casuale,Zion Williamson,4395628,NO-BKN,2026-12-11T00:30:00Z,bet365,punti,20,1.52,2026-12-10T19:42:38Z,0.65,-0.012,no,31,vinta,sera
+2026-12-10,lista_2026-12-10_1701Z.csv,4,casuale,Zion Williamson,4395628,NO-BKN,2026-12-11T00:30:00Z,bet365,punti,25,2.55,2026-12-10T19:42:38Z,0.408,0.0404,no,31,vinta,sera
+2026-12-10,lista_2026-12-10_1701Z.csv,4,casuale,Zion Williamson,4395628,NO-BKN,2026-12-11T00:30:00Z,bet365,punti,30,5.5,2026-12-10T19:42:38Z,0.177,-0.0265,no,31,vinta,sera
 2026-12-10,lista_2026-12-10_1701Z.csv,6,priorita,Austin Reaves,4066457,UTAH-LAL,2026-12-11T03:00:00Z,bet365,rimbalzi,3,1.2,2026-12-10T20:13:12Z,0.76,-0.088,no,,,sera
 2026-12-10,lista_2026-12-10_1701Z.csv,6,priorita,Austin Reaves,4066457,UTAH-LAL,2026-12-11T03:00:00Z,bet365,rimbalzi,5,2.1,2026-12-10T20:13:12Z,0.432,-0.0928,no,,,sera
 2026-12-10,lista_2026-12-10_1701Z.csv,6,priorita,Austin Reaves,4066457,UTAH-LAL,2026-12-11T03:00:00Z,bet365,rimbalzi,7,5.5,2026-12-10T20:13:12Z,0.175,-0.0375,no,,,sera
@@ -182,9 +182,9 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-10,lista_2026-12-10_2256Z.csv,26,casuale,Peyton Watson,4576087,CLE-MIA,2026-12-11T00:30:00Z,bet365,rimbalzi,3,1.22,2026-12-10T23:50:56Z,0.739,-0.0984,sì,4,vinta,notte
 2026-12-10,lista_2026-12-10_2256Z.csv,26,casuale,Peyton Watson,4576087,CLE-MIA,2026-12-11T00:30:00Z,bet365,rimbalzi,5,2.1,2026-12-10T23:50:56Z,0.372,-0.2188,sì,4,persa,notte
 2026-12-10,lista_2026-12-10_2256Z.csv,26,casuale,Peyton Watson,4576087,CLE-MIA,2026-12-11T00:30:00Z,bet365,rimbalzi,7,5.0,2026-12-10T23:50:56Z,0.141,-0.295,sì,4,persa,notte
-2026-12-10,lista_2026-12-10_2256Z.csv,27,casuale,RJ Barrett,4395625,TOR-MIL,2026-12-11T01:00:00Z,bet365,rimbalzi,5,1.86,2026-12-10T23:50:56Z,0.738,0.3727,no,,,notte
-2026-12-10,lista_2026-12-10_2256Z.csv,27,casuale,RJ Barrett,4395625,TOR-MIL,2026-12-11T01:00:00Z,bet365,rimbalzi,7,3.9,2026-12-10T23:50:56Z,0.467,0.8213,no,,,notte
-2026-12-10,lista_2026-12-10_2256Z.csv,27,casuale,RJ Barrett,4395625,TOR-MIL,2026-12-11T01:00:00Z,bet365,rimbalzi,10,13.0,2026-12-10T23:50:56Z,0.19,1.47,no,,,notte
+2026-12-10,lista_2026-12-10_2256Z.csv,27,casuale,RJ Barrett,4395625,TOR-MIL,2026-12-11T01:00:00Z,bet365,rimbalzi,5,1.86,2026-12-10T23:50:56Z,0.738,0.3727,no,3,persa,notte
+2026-12-10,lista_2026-12-10_2256Z.csv,27,casuale,RJ Barrett,4395625,TOR-MIL,2026-12-11T01:00:00Z,bet365,rimbalzi,7,3.9,2026-12-10T23:50:56Z,0.467,0.8213,no,3,persa,notte
+2026-12-10,lista_2026-12-10_2256Z.csv,27,casuale,RJ Barrett,4395625,TOR-MIL,2026-12-11T01:00:00Z,bet365,rimbalzi,10,13.0,2026-12-10T23:50:56Z,0.19,1.47,no,3,persa,notte
 2026-12-10,lista_2026-12-10_2256Z.csv,28,priorita,Austin Reaves,4066457,UTAH-LAL,2026-12-11T03:00:00Z,bet365,punti,20,1.09,2026-12-10T23:50:56Z,0.709,-0.2272,no,,,notte
 2026-12-10,lista_2026-12-10_2256Z.csv,28,priorita,Austin Reaves,4066457,UTAH-LAL,2026-12-11T03:00:00Z,bet365,punti,25,1.32,2026-12-10T23:50:56Z,0.496,-0.3453,no,,,notte
 2026-12-10,lista_2026-12-10_2256Z.csv,28,priorita,Austin Reaves,4066457,UTAH-LAL,2026-12-11T03:00:00Z,bet365,punti,30,1.89,2026-12-10T23:50:56Z,0.261,-0.5067,no,,,notte

@@ -55,3 +55,30 @@
 [2026-12-11 17:38:12] props: codice 0 in 0s - 
 [2026-12-11 17:38:12] bot_props: codice 0 in 0s - 
 [2026-12-11 17:42:33] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T17:42:32Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-11 17:42:34] salvato: rapido
+[2026-12-11 17:43:15] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Boston Celtics - San Antonio Spurs (fra 437 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) |   Memphis Grizzlies - Milwaukee Bucks (fra 1697 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 17:43:15] props: codice 0 in 0s - 
+[2026-12-11 17:43:16] bot_props: codice 0 in 0s - 
+[2026-12-11 17:43:16] pinnapi: codice 0 in 1s - 2026-12-11T17:43:16Z: partite NBA 1, cambiate 0, richieste oggi 43/95
+[2026-12-11 17:43:19] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 17:43:19] espn_infortuni: codice 0 in 0s - Infortuni: 87 giocatori, 0 righe nuove (cambi)
+[2026-12-11 17:48:20] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Boston Celtics - San Antonio Spurs (fra 432 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) |   Memphis Grizzlies - Milwaukee Bucks (fra 1692 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 17:48:20] props: codice 0 in 0s - 
+[2026-12-11 17:48:20] bot_props: codice 0 in 0s - 
+[2026-12-11 17:53:21] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Boston Celtics - San Antonio Spurs (fra 427 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) |   Memphis Grizzlies - Milwaukee Bucks (fra 1687 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 17:53:21] props: codice 0 in 0s - 
+[2026-12-11 17:53:21] bot_props: codice 0 in 0s - 
+[2026-12-11 17:53:23] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 17:58:24] totale: codice 0 in 1s - partite nelle prossime 30 ore: 2 |   Boston Celtics - San Antonio Spurs (fra 422 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) |   Memphis Grizzlies - Milwaukee Bucks (fra 1682 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 17:58:24] props: codice 0 in 0s - 
+[2026-12-11 17:58:25] bot_props: codice 0 in 0s - 
+[2026-12-11 17:58:26] pinnapi: codice 0 in 1s - 2026-12-11T17:58:26Z: partite NBA 1, cambiate 1, richieste oggi 44/95
+[2026-12-11 18:03:26] totale: codice 0 in 1s -   Boston Celtics - San Antonio Spurs (fra 417 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) |   Memphis Grizzlies - Milwaukee Bucks (fra 1677 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Charlotte Hornets (fra 1797 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 18:03:26] props: codice 0 in 0s - 
+[2026-12-11 18:03:27] bot_props: codice 0 in 0s - 
+[2026-12-11 18:03:29] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 18:03:29] espn_infortuni: codice 0 in 0s - Infortuni: 87 giocatori, 1 righe nuove (cambi)
+[2026-12-11 18:08:30] totale: codice 0 in 1s -   Boston Celtics - San Antonio Spurs (fra 412 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) |   Memphis Grizzlies - Milwaukee Bucks (fra 1672 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Charlotte Hornets (fra 1792 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 18:08:30] props: codice 0 in 0s - 
+[2026-12-11 18:08:30] bot_props: codice 0 in 0s - 
+[2026-12-11 18:12:50] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T18:12:50Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

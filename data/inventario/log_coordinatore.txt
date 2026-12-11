@@ -109,3 +109,30 @@
 [2026-12-11 18:38:52] bot_props: codice 0 in 0s - 
 [2026-12-11 18:42:34] salvato: diretta
 [2026-12-11 18:42:54] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T18:42:54Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-11 18:42:56] salvato: rapido
+[2026-12-11 18:43:57] totale: codice 0 in 1s -   Memphis Grizzlies - Milwaukee Bucks (fra 1636 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Charlotte Hornets (fra 1756 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Orlando Magic (fra 1786 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 18:43:57] props: codice 0 in 0s - 
+[2026-12-11 18:43:57] bot_props: codice 0 in 0s - 
+[2026-12-11 18:43:58] pinnapi: codice 0 in 1s - 2026-12-11T18:43:58Z: partite NBA 1, cambiate 1, richieste oggi 47/95
+[2026-12-11 18:44:01] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 18:44:01] espn_infortuni: codice 0 in 0s - Infortuni: 88 giocatori, 1 righe nuove (cambi)
+[2026-12-11 18:49:01] totale: codice 0 in 1s -   Memphis Grizzlies - Milwaukee Bucks (fra 1631 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Charlotte Hornets (fra 1751 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Orlando Magic (fra 1781 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 18:49:02] props: codice 0 in 0s - 
+[2026-12-11 18:49:02] bot_props: codice 0 in 0s - 
+[2026-12-11 18:54:03] totale: codice 0 in 1s -   Memphis Grizzlies - Milwaukee Bucks (fra 1626 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Charlotte Hornets (fra 1746 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Orlando Magic (fra 1776 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 18:54:03] props: codice 0 in 0s - 
+[2026-12-11 18:54:03] bot_props: codice 0 in 0s - 
+[2026-12-11 18:54:06] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 18:59:07] totale: codice 0 in 1s -   Memphis Grizzlies - Milwaukee Bucks (fra 1621 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Washington Wizards - Charlotte Hornets (fra 1741 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Orlando Magic (fra 1771 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 18:59:07] props: codice 0 in 0s - 
+[2026-12-11 18:59:07] bot_props: codice 0 in 0s - 
+[2026-12-11 18:59:09] pinnapi: codice 0 in 1s - 2026-12-11T18:59:09Z: partite NBA 1, cambiate 0, richieste oggi 48/95
+[2026-12-11 19:04:10] totale: codice 0 in 1s -   Washington Wizards - Charlotte Hornets (fra 1736 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Orlando Magic (fra 1766 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Cleveland Cavaliers - Golden State Warriors (fra 1796 min): minuti persi nuovi 0.0, in dubbio 21.8 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 19:04:10] props: codice 0 in 0s - 
+[2026-12-11 19:04:10] bot_props: codice 0 in 0s - 
+[2026-12-11 19:04:13] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 19:04:13] espn_infortuni: codice 0 in 0s - Infortuni: 88 giocatori, 4 righe nuove (cambi)
+[2026-12-11 19:09:14] totale: codice 0 in 1s -   Washington Wizards - Charlotte Hornets (fra 1731 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Philadelphia 76ers - Orlando Magic (fra 1761 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Cleveland Cavaliers - Golden State Warriors (fra 1791 min): minuti persi nuovi 0.0, in dubbio 21.8 | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 19:09:14] props: codice 0 in 0s - 
+[2026-12-11 19:09:14] bot_props: codice 0 in 0s - 
+[2026-12-11 19:13:15] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T19:13:14Z UTC | registrazione: 1 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

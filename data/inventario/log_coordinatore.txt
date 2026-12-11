@@ -243,3 +243,29 @@
 [2026-12-11 04:25:24] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1235 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
 [2026-12-11 04:25:24] props: codice 0 in 0s - 
 [2026-12-11 04:25:25] bot_props: codice 0 in 1s - 
+[2026-12-11 04:26:47] salvato: rapido
+[2026-12-11 04:27:07] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T04:27:07Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-11 04:28:47] pinnapi: codice 0 in 0s - 2026-12-11T04:28:47Z: partite NBA 0, cambiate 0, richieste oggi 18/95
+[2026-12-11 04:30:28] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1230 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 04:30:28] props: codice 0 in 0s - 
+[2026-12-11 04:30:28] bot_props: codice 0 in 1s - 
+[2026-12-11 04:30:31] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 125, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 04:35:32] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1224 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 04:35:32] props: codice 0 in 0s - 
+[2026-12-11 04:35:33] bot_props: codice 0 in 1s - 
+[2026-12-11 04:37:53] espn_infortuni: codice 0 in 0s - Infortuni: 87 giocatori, 9 righe nuove (cambi)
+[2026-12-11 04:40:34] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1219 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 04:40:34] props: codice 0 in 0s - 
+[2026-12-11 04:40:34] bot_props: codice 0 in 1s - 
+[2026-12-11 04:40:40] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 125} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 04:44:00] pinnapi: codice 0 in 0s - 2026-12-11T04:44:00Z: partite NBA 0, cambiate 0, richieste oggi 19/95
+[2026-12-11 04:45:41] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1214 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 04:45:41] props: codice 0 in 0s - 
+[2026-12-11 04:45:41] bot_props: codice 0 in 0s - 
+[2026-12-11 04:50:42] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1209 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 04:50:42] props: codice 0 in 0s - 
+[2026-12-11 04:50:43] bot_props: codice 0 in 1s - 
+[2026-12-11 04:50:45] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-11 04:55:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1204 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 04:55:46] props: codice 0 in 0s - 
+[2026-12-11 04:55:46] bot_props: codice 0 in 1s - 

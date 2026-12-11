@@ -34,3 +34,8 @@
 [2026-12-11 06:16:16] bot_props: codice 0 in 0s - 
 [2026-12-11 06:30:56] pinnapi: codice 0 in 0s - 2026-12-11T06:30:56Z: partite NBA 0, cambiate 0, richieste oggi 23/95
 [2026-12-11 06:30:56] espn_infortuni: codice 0 in 0s - Infortuni: 87 giocatori, 10 righe nuove (cambi)
+[2026-12-11 06:30:58] salvato: rapido
+[2026-12-11 06:31:18] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-10 | partite nelle prossime 30 ore: 1 |   Boston Celtics - San Antonio Spurs (fra 1109 min): minuti persi nuovi 22.5, in dubbio 62.2 | Keldon Johnson (SA, 22) | righe totali 1, nuove quote 0, completate 0
+[2026-12-11 06:31:19] bot_props: codice 0 in 0s - 
+[2026-12-11 06:31:19] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-11T06:31:19Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-11 06:46:19] bot_props: codice 0 in 0s - 

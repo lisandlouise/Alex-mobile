@@ -24,3 +24,29 @@
 [2026-12-12 15:30:40] totale: codice 0 in 1s -   Portland Trail Blazers - Atlanta Hawks (fra 689 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Boston Celtics (fra 1709 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1739 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
 [2026-12-12 15:30:40] props: codice 0 in 0s - 
 [2026-12-12 15:30:40] bot_props: codice 0 in 0s - 
+[2026-12-12 15:35:22] salvato: rapido
+[2026-12-12 15:35:44] totale: codice 0 in 1s -   Portland Trail Blazers - Atlanta Hawks (fra 684 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Boston Celtics (fra 1704 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1734 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 15:35:44] props: codice 0 in 0s - 
+[2026-12-12 15:35:44] bot_props: codice 0 in 0s - 
+[2026-12-12 15:35:45] pinnapi: codice 0 in 1s - 2026-12-12T15:35:45Z: partite NBA 1, cambiate 0, richieste oggi 34/95
+[2026-12-12 15:35:46] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T15:35:45Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-12 15:40:47] totale: codice 0 in 1s -   Portland Trail Blazers - Atlanta Hawks (fra 679 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Boston Celtics (fra 1699 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1729 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 15:40:47] props: codice 0 in 0s - 
+[2026-12-12 15:40:47] bot_props: codice 0 in 0s - 
+[2026-12-12 15:45:49] totale: codice 0 in 1s -   Portland Trail Blazers - Atlanta Hawks (fra 674 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Boston Celtics (fra 1694 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1724 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 15:45:49] props: codice 0 in 0s - 
+[2026-12-12 15:45:49] bot_props: codice 0 in 0s - 
+[2026-12-12 15:45:50] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 0 righe nuove (cambi)
+[2026-12-12 15:50:51] totale: codice 0 in 1s -   Portland Trail Blazers - Atlanta Hawks (fra 669 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Boston Celtics (fra 1689 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1719 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 15:50:51] props: codice 0 in 0s - 
+[2026-12-12 15:50:52] bot_props: codice 0 in 0s - 
+[2026-12-12 15:50:52] pinnapi: codice 0 in 0s - 2026-12-12T15:50:52Z: partite NBA 0, cambiate 0, richieste oggi 35/95
+[2026-12-12 15:55:53] totale: codice 0 in 1s -   Portland Trail Blazers - Atlanta Hawks (fra 664 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Boston Celtics (fra 1684 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1714 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 15:55:54] props: codice 0 in 0s - 
+[2026-12-12 15:55:54] bot_props: codice 0 in 0s - 
+[2026-12-12 16:00:55] totale: codice 0 in 1s -   Brooklyn Nets - Boston Celtics (fra 1679 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1709 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1799 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:00:55] props: codice 0 in 0s - 
+[2026-12-12 16:00:56] bot_props: codice 0 in 0s - 
+[2026-12-12 16:05:50] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 16:05:51] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 0 righe nuove (cambi)
+[2026-12-12 16:05:51] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T16:05:51Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

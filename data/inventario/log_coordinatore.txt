@@ -238,3 +238,30 @@
 [2026-12-12 19:34:43] props: codice 0 in 0s - 
 [2026-12-12 19:34:44] bot_props: codice 0 in 0s - 
 [2026-12-12 19:37:24] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T19:37:24Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-12 19:37:26] salvato: rapido
+[2026-12-12 19:39:07] pinnapi: codice 0 in 1s - 2026-12-12T19:39:07Z: partite NBA 8, cambiate 4, richieste oggi 50/95
+[2026-12-12 19:39:32] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 19:39:54] totale: codice 0 in 2s -   Indiana Pacers - Detroit Pistons (fra 1580 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Houston Rockets (fra 1640 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - LA Clippers (fra 1700 min): minuti persi nuovi 0.0, in dubbio 30.1 | righe totali 2, nuove quote 0, completate 0
+[2026-12-12 19:39:54] props: codice 0 in 0s - 
+[2026-12-12 19:39:55] bot_props: codice 0 in 0s - 
+[2026-12-12 19:44:56] totale: codice 0 in 2s -   Indiana Pacers - Detroit Pistons (fra 1575 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Houston Rockets (fra 1635 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - LA Clippers (fra 1695 min): minuti persi nuovi 0.0, in dubbio 30.1 | righe totali 2, nuove quote 0, completate 0
+[2026-12-12 19:44:56] props: codice 0 in 0s - 
+[2026-12-12 19:44:57] bot_props: codice 0 in 0s - 
+[2026-12-12 19:47:17] espn_infortuni: codice 0 in 0s - Infortuni: 91 giocatori, 0 righe nuove (cambi)
+[2026-12-12 19:49:42] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 19:50:04] totale: codice 0 in 2s -   Indiana Pacers - Detroit Pistons (fra 1570 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Houston Rockets (fra 1630 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - LA Clippers (fra 1690 min): minuti persi nuovi 0.0, in dubbio 30.1 | righe totali 2, nuove quote 0, completate 0
+[2026-12-12 19:50:04] props: codice 0 in 0s - 
+[2026-12-12 19:50:05] bot_props: codice 0 in 0s - 
+[2026-12-12 19:54:26] pinnapi: codice 0 in 1s - 2026-12-12T19:54:26Z: partite NBA 8, cambiate 3, richieste oggi 51/95
+[2026-12-12 19:55:07] totale: codice 0 in 2s -   Indiana Pacers - Detroit Pistons (fra 1565 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Houston Rockets (fra 1625 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - LA Clippers (fra 1685 min): minuti persi nuovi 0.0, in dubbio 30.1 | righe totali 2, nuove quote 0, completate 0
+[2026-12-12 19:55:07] props: codice 0 in 0s - 
+[2026-12-12 19:55:08] bot_props: codice 0 in 0s - 
+[2026-12-12 19:59:52] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 20:00:14] totale: codice 0 in 2s -   Chicago Bulls - Houston Rockets (fra 1620 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - LA Clippers (fra 1680 min): minuti persi nuovi 0.0, in dubbio 30.1 |   Sacramento Kings - New Orleans Pelicans (fra 1800 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 2, nuove quote 0, completate 0
+[2026-12-12 20:00:14] props: codice 0 in 0s - 
+[2026-12-12 20:00:15] bot_props: codice 0 in 0s - 
+[2026-12-12 20:05:16] totale: codice 0 in 2s -   Chicago Bulls - Houston Rockets (fra 1615 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - LA Clippers (fra 1675 min): minuti persi nuovi 0.0, in dubbio 30.1 |   Sacramento Kings - New Orleans Pelicans (fra 1795 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 2, nuove quote 0, completate 0
+[2026-12-12 20:05:16] props: codice 0 in 0s - 
+[2026-12-12 20:05:17] bot_props: codice 0 in 0s - 
+[2026-12-12 20:07:37] espn_infortuni: codice 0 in 0s - Infortuni: 91 giocatori, 1 righe nuove (cambi)
+[2026-12-12 20:07:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T20:07:37Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

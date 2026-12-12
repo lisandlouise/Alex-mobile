@@ -81,3 +81,27 @@
 [2026-12-12 05:20:13] props: codice 0 in 0s - 
 [2026-12-12 05:20:14] bot_props: codice 0 in 1s - 
 [2026-12-12 05:24:14] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T05:24:14Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-12 05:24:15] salvato: rapido
+[2026-12-12 05:25:16] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 1235 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1265 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 1295 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 05:25:17] props: codice 0 in 0s - 
+[2026-12-12 05:25:17] bot_props: codice 0 in 1s - 
+[2026-12-12 05:25:20] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 05:30:21] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 1230 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1260 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 1290 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 05:30:21] props: codice 0 in 0s - 
+[2026-12-12 05:30:22] bot_props: codice 0 in 1s - 
+[2026-12-12 05:35:23] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 1225 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1255 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 1285 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 05:35:23] props: codice 0 in 0s - 
+[2026-12-12 05:35:24] bot_props: codice 0 in 1s - 
+[2026-12-12 05:35:28] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 05:40:29] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 1220 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1250 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 1280 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 05:40:30] props: codice 0 in 0s - 
+[2026-12-12 05:40:30] bot_props: codice 0 in 1s - 
+[2026-12-12 05:45:31] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 1214 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1244 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 1274 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 05:45:31] props: codice 0 in 0s - 
+[2026-12-12 05:45:32] bot_props: codice 0 in 1s - 
+[2026-12-12 05:45:35] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 05:50:36] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 1209 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 1239 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 1269 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 05:50:36] props: codice 0 in 0s - 
+[2026-12-12 05:50:37] bot_props: codice 0 in 1s - 
+[2026-12-12 05:53:59] salvato: diretta
+[2026-12-12 05:54:19] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T05:54:19Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0

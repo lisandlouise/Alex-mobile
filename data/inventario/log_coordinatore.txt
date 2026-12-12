@@ -102,3 +102,24 @@
 [2026-12-12 13:31:03] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-12 13:31:03] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 0 righe nuove (cambi)
 [2026-12-12 13:31:03] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T13:31:03Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-12 13:31:05] salvato: rapido
+[2026-12-12 13:31:26] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 749 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 779 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 809 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 13:31:26] props: codice 0 in 0s - 
+[2026-12-12 13:31:27] bot_props: codice 0 in 1s - 
+[2026-12-12 13:36:28] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 744 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 774 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 804 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 13:36:28] props: codice 0 in 0s - 
+[2026-12-12 13:36:29] bot_props: codice 0 in 1s - 
+[2026-12-12 13:41:30] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 739 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 769 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 799 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 13:41:30] props: codice 0 in 0s - 
+[2026-12-12 13:41:31] bot_props: codice 0 in 1s - 
+[2026-12-12 13:46:32] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 733 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 763 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 793 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 13:46:32] props: codice 0 in 0s - 
+[2026-12-12 13:46:32] bot_props: codice 0 in 1s - 
+[2026-12-12 13:51:13] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 0 righe nuove (cambi)
+[2026-12-12 13:51:34] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 728 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 758 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 788 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 13:51:34] props: codice 0 in 0s - 
+[2026-12-12 13:51:35] bot_props: codice 0 in 1s - 
+[2026-12-12 13:56:36] totale: codice 0 in 1s -   Phoenix Suns - Minnesota Timberwolves (fra 723 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - Denver Nuggets (fra 753 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Atlanta Hawks (fra 783 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 13:56:36] props: codice 0 in 0s - 
+[2026-12-12 13:56:37] bot_props: codice 0 in 1s - 
+[2026-12-12 14:01:17] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-12T14:01:17Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

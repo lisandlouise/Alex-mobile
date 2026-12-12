@@ -50,3 +50,29 @@
 [2026-12-12 16:05:50] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-12 16:05:51] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 0 righe nuove (cambi)
 [2026-12-12 16:05:51] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T16:05:51Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-12 16:05:52] salvato: rapido
+[2026-12-12 16:06:14] totale: codice 0 in 1s -   Brooklyn Nets - Boston Celtics (fra 1674 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1704 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1794 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:06:14] props: codice 0 in 0s - 
+[2026-12-12 16:06:14] bot_props: codice 0 in 0s - 
+[2026-12-12 16:06:15] pinnapi: codice 0 in 0s - 2026-12-12T16:06:15Z: partite NBA 0, cambiate 0, richieste oggi 36/95
+[2026-12-12 16:11:16] totale: codice 0 in 1s -   Brooklyn Nets - Boston Celtics (fra 1669 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1699 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1789 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:11:16] props: codice 0 in 0s - 
+[2026-12-12 16:11:17] bot_props: codice 0 in 0s - 
+[2026-12-12 16:15:59] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 16:16:21] totale: codice 0 in 1s -   Brooklyn Nets - Boston Celtics (fra 1664 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1694 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1784 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:16:21] props: codice 0 in 0s - 
+[2026-12-12 16:16:21] bot_props: codice 0 in 0s - 
+[2026-12-12 16:21:23] totale: codice 0 in 1s -   Brooklyn Nets - Boston Celtics (fra 1659 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1689 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1779 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:21:23] props: codice 0 in 0s - 
+[2026-12-12 16:21:23] bot_props: codice 0 in 0s - 
+[2026-12-12 16:21:24] pinnapi: codice 0 in 0s - 2026-12-12T16:21:24Z: partite NBA 0, cambiate 0, richieste oggi 37/95
+[2026-12-12 16:26:06] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 16:26:06] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 1 righe nuove (cambi)
+[2026-12-12 16:26:27] totale: codice 0 in 1s -   Brooklyn Nets - Boston Celtics (fra 1654 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1684 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1774 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:26:27] props: codice 0 in 0s - 
+[2026-12-12 16:26:28] bot_props: codice 0 in 0s - 
+[2026-12-12 16:31:29] totale: codice 0 in 2s -   Brooklyn Nets - Boston Celtics (fra 1649 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Toronto Raptors (fra 1679 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - Detroit Pistons (fra 1769 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 1, nuove quote 0, completate 0
+[2026-12-12 16:31:30] props: codice 0 in 0s - 
+[2026-12-12 16:31:30] bot_props: codice 0 in 0s - 
+[2026-12-12 16:36:17] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 124, 1: 125} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-12 16:36:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-12T16:36:18Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

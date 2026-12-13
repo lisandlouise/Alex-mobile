@@ -281,9 +281,9 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-12,lista_2026-12-12_1702Z.csv,13,casuale,Ayo Dosunmu,4397002,MIN-PHX,2026-12-13T02:00:00Z,bet365,punti,15,1.32,2026-12-12T23:01:40Z,0.655,-0.1354,no,23,vinta,sera
 2026-12-12,lista_2026-12-12_1702Z.csv,13,casuale,Ayo Dosunmu,4397002,MIN-PHX,2026-12-13T02:00:00Z,bet365,punti,20,2.05,2026-12-12T23:01:40Z,0.376,-0.2292,no,23,vinta,sera
 2026-12-12,lista_2026-12-12_1702Z.csv,13,casuale,Ayo Dosunmu,4397002,MIN-PHX,2026-12-13T02:00:00Z,bet365,punti,25,4.2,2026-12-12T23:01:40Z,0.145,-0.391,no,23,persa,sera
-2026-12-12,lista_2026-12-12_1702Z.csv,14,casuale,Cameron Johnson,3138196,DEN-UTAH,2026-12-13T02:30:00Z,bet365,rimbalzi,3,1.52,2026-12-12T23:01:40Z,0.517,-0.2142,no,,,sera
-2026-12-12,lista_2026-12-12_1702Z.csv,14,casuale,Cameron Johnson,3138196,DEN-UTAH,2026-12-13T02:30:00Z,bet365,rimbalzi,5,3.75,2026-12-12T23:01:40Z,0.193,-0.2762,no,,,sera
-2026-12-12,lista_2026-12-12_1702Z.csv,14,casuale,Cameron Johnson,3138196,DEN-UTAH,2026-12-13T02:30:00Z,bet365,rimbalzi,7,10.5,2026-12-12T23:01:40Z,0.063,-0.3385,no,,,sera
+2026-12-12,lista_2026-12-12_1702Z.csv,14,casuale,Cameron Johnson,3138196,DEN-UTAH,2026-12-13T02:30:00Z,bet365,rimbalzi,3,1.52,2026-12-12T23:01:40Z,0.517,-0.2142,no,5,vinta,sera
+2026-12-12,lista_2026-12-12_1702Z.csv,14,casuale,Cameron Johnson,3138196,DEN-UTAH,2026-12-13T02:30:00Z,bet365,rimbalzi,5,3.75,2026-12-12T23:01:40Z,0.193,-0.2762,no,5,vinta,sera
+2026-12-12,lista_2026-12-12_1702Z.csv,14,casuale,Cameron Johnson,3138196,DEN-UTAH,2026-12-13T02:30:00Z,bet365,rimbalzi,7,10.5,2026-12-12T23:01:40Z,0.063,-0.3385,no,5,persa,sera
 2026-12-12,lista_2026-12-12_1702Z.csv,15,casuale,Jalen Johnson,4701230,ATL-POR,2026-12-13T03:00:00Z,bet365,assist,3,1.07,2026-12-12T23:01:40Z,0.857,-0.083,no,,,sera
 2026-12-12,lista_2026-12-12_1702Z.csv,15,casuale,Jalen Johnson,4701230,ATL-POR,2026-12-13T03:00:00Z,bet365,assist,5,1.42,2026-12-12T23:01:40Z,0.545,-0.2261,no,,,sera
 2026-12-12,lista_2026-12-12_1702Z.csv,15,casuale,Jalen Johnson,4701230,ATL-POR,2026-12-13T03:00:00Z,bet365,assist,7,1.95,2026-12-12T23:01:40Z,0.242,-0.5281,no,,,sera

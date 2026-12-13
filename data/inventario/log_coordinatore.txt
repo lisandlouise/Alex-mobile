@@ -28,3 +28,28 @@
 [2026-12-13 19:29:46] bot_props: codice 0 in 1s - 
 [2026-12-13 19:34:27] pinnapi: codice 0 in 1s - 2026-12-13T19:34:27Z: partite NBA 6, cambiate 6, richieste oggi 49/95
 [2026-12-13 19:34:27] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T19:34:27Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-13 19:34:29] salvato: rapido
+[2026-12-13 19:34:51] totale: codice 0 in 2s -   Dallas Mavericks - Milwaukee Bucks (fra 1765 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 1765 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 1795 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 6, nuove quote 0, completate 0
+[2026-12-13 19:34:51] props: codice 0 in 0s - 
+[2026-12-13 19:34:52] bot_props: codice 0 in 1s - 
+[2026-12-13 19:35:03] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 19:40:04] totale: codice 0 in 2s -   Dallas Mavericks - Milwaukee Bucks (fra 1760 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 1760 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 1790 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 6, nuove quote 42, completate 0
+[2026-12-13 19:40:05] props: codice 0 in 0s - 
+[2026-12-13 19:40:05] bot_props: codice 0 in 1s - 
+[2026-12-13 19:44:45] espn_infortuni: codice 0 in 0s - Infortuni: 95 giocatori, 2 righe nuove (cambi)
+[2026-12-13 19:45:07] totale: codice 0 in 2s -   Dallas Mavericks - Milwaukee Bucks (fra 1755 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 1755 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 1785 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 21, completate 0
+[2026-12-13 19:45:07] props: codice 0 in 0s - 
+[2026-12-13 19:45:08] bot_props: codice 0 in 1s - 
+[2026-12-13 19:45:17] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 19:49:38] pinnapi: codice 0 in 1s - 2026-12-13T19:49:38Z: partite NBA 6, cambiate 4, richieste oggi 50/95
+[2026-12-13 19:50:19] totale: codice 0 in 2s -   Dallas Mavericks - Milwaukee Bucks (fra 1750 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 1750 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 1780 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 19:50:20] props: codice 0 in 0s - 
+[2026-12-13 19:50:20] bot_props: codice 0 in 1s - 
+[2026-12-13 19:55:22] totale: codice 0 in 2s -   Dallas Mavericks - Milwaukee Bucks (fra 1745 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 1745 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 1775 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 19:55:22] props: codice 0 in 0s - 
+[2026-12-13 19:55:23] bot_props: codice 0 in 1s - 
+[2026-12-13 19:55:32] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 20:00:34] totale: codice 0 in 2s -   Houston Rockets - New York Knicks (fra 1769 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Atlanta Hawks (fra 1799 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1799 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 20:00:34] props: codice 0 in 0s - 
+[2026-12-13 20:00:34] bot_props: codice 0 in 1s - 
+[2026-12-13 20:04:35] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T20:04:34Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

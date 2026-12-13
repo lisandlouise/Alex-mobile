@@ -80,3 +80,30 @@
 [2026-12-13 03:43:31] props: codice 0 in 0s - 
 [2026-12-13 03:43:31] bot_props: codice 0 in 1s - 
 [2026-12-13 03:47:31] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T03:47:31Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-13 03:47:33] salvato: rapido
+[2026-12-13 03:48:34] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 1151 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 1211 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 1331 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 03:48:34] props: codice 0 in 0s - 
+[2026-12-13 03:48:35] bot_props: codice 0 in 1s - 
+[2026-12-13 03:48:36] pinnapi: codice 0 in 1s - 2026-12-13T03:48:36Z: partite NBA 5, cambiate 0, richieste oggi 16/95
+[2026-12-13 03:48:39] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 03:53:40] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 1146 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 1206 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 1326 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 03:53:40] props: codice 0 in 0s - 
+[2026-12-13 03:53:42] bot_props: codice 0 in 2s - 
+[2026-12-13 03:58:43] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 1141 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 1201 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 1321 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 03:58:43] props: codice 0 in 0s - 
+[2026-12-13 03:58:44] bot_props: codice 0 in 1s - 
+[2026-12-13 03:58:47] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 03:58:47] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 0 righe nuove (cambi)
+[2026-12-13 04:03:48] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 1136 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 1196 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 1316 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 04:03:48] props: codice 0 in 0s - 
+[2026-12-13 04:03:48] bot_props: codice 0 in 1s - 
+[2026-12-13 04:03:50] pinnapi: codice 0 in 1s - 2026-12-13T04:03:50Z: partite NBA 5, cambiate 0, richieste oggi 17/95
+[2026-12-13 04:08:50] totale: codice 0 in 1s -   San Antonio Spurs - LA Clippers (fra 1191 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 1311 min): minuti persi nuovi 0.0, in dubbio 34.8 |   completata Miami Heat - New York Knicks soglia 40: totale 202, esito perso, CLV -0.1804 (ok) | righe totali 2, nuove quote 0, completate 1
+[2026-12-13 04:08:51] props: codice 0 in 0s - 
+[2026-12-13 04:08:51] bot_props: codice 0 in 1s - 
+[2026-12-13 04:09:01] diretta: codice 0 in 10s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 04:14:02] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 1126 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 1186 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 1306 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 04:14:02] props: codice 0 in 0s - 
+[2026-12-13 04:14:03] bot_props: codice 0 in 1s - 
+[2026-12-13 04:17:05] salvato: diretta
+[2026-12-13 04:17:45] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T04:17:45Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0

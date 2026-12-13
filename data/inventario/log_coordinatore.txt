@@ -117,3 +117,29 @@
 [2026-12-13 15:55:17] bot_props: codice 0 in 1s - 
 [2026-12-13 15:59:19] pinnapi: codice 0 in 1s - 2026-12-13T15:59:19Z: partite NBA 6, cambiate 3, richieste oggi 34/95
 [2026-12-13 15:59:39] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T15:59:39Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-13 15:59:41] salvato: rapido
+[2026-12-13 16:00:22] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 420 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 480 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 600 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 16:00:22] props: codice 0 in 0s - 
+[2026-12-13 16:00:22] bot_props: codice 0 in 1s - 
+[2026-12-13 16:05:23] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 415 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 475 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 595 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 16:05:23] props: codice 0 in 0s - 
+[2026-12-13 16:05:24] bot_props: codice 0 in 1s - 
+[2026-12-13 16:09:44] espn_infortuni: codice 0 in 0s - Infortuni: 92 giocatori, 3 righe nuove (cambi)
+[2026-12-13 16:10:25] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 410 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 470 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 590 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 16:10:25] props: codice 0 in 0s - 
+[2026-12-13 16:10:27] bot_props: codice 0 in 2s - 
+[2026-12-13 16:14:28] pinnapi: codice 0 in 1s - 2026-12-13T16:14:28Z: partite NBA 6, cambiate 4, richieste oggi 35/95
+[2026-12-13 16:15:29] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 405 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 465 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 585 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 16:15:29] props: codice 0 in 0s - 
+[2026-12-13 16:15:30] bot_props: codice 0 in 1s - 
+[2026-12-13 16:20:31] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 399 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 459 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 579 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 16:20:31] props: codice 0 in 0s - 
+[2026-12-13 16:20:33] bot_props: codice 0 in 2s - 
+[2026-12-13 16:25:34] totale: codice 0 in 1s -   Chicago Bulls - Houston Rockets (fra 394 min): minuti persi nuovi 29.8, in dubbio 0.0 | Norman Powell (CHI, 30) |   San Antonio Spurs - LA Clippers (fra 454 min): minuti persi nuovi 30.1, in dubbio 63.2 | De'Aaron Fox (SA, 30) |   Sacramento Kings - New Orleans Pelicans (fra 574 min): minuti persi nuovi 0.0, in dubbio 34.8 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 16:25:34] props: codice 0 in 0s - 
+[2026-12-13 16:25:34] bot_props: codice 0 in 1s - 
+[2026-12-13 16:28:57] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-13 16:29:38] pinnapi: codice 0 in 1s - 2026-12-13T16:29:38Z: partite NBA 6, cambiate 4, richieste oggi 36/95
+[2026-12-13 16:29:55] diretta: codice 0 in 18s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 16:29:55] espn_infortuni: codice 0 in 0s - Infortuni: 93 giocatori, 3 righe nuove (cambi)
+[2026-12-13 16:29:56] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T16:29:55Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

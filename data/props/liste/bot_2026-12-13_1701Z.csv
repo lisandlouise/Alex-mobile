@@ -1,0 +1,16 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+1,casuale,Paul George,4251,BOS,BOS-BKN,2026-12-13T20:00:00Z,rimbalzi,3 5 7,0.849 0.554 0.269,5.0,5.2,29.8,53205834
+2,casuale,Ivica Zubac,4017837,IND,DET-IND,2026-12-13T22:00:00Z,rimbalzi,7 10 13,0.872 0.593 0.321,10.5,11.4,0.0,53205834
+3,casuale,Darius Garland,4396907,LAC,LAC-SA,2026-12-14T00:00:00Z,assist,5 7 10,0.700 0.485 0.134,6.4,6.5,0.0,53205834
+4,priorita,Devin Vassell,4395630,SA,LAC-SA,2026-12-14T00:00:00Z,punti,10 15 20,0.706 0.397 0.182,13.6,12.7,30.1,53205834
+5,priorita,Devin Vassell,4395630,SA,LAC-SA,2026-12-14T00:00:00Z,rimbalzi,3 5 7,0.760 0.403 0.169,4.2,3.8,30.1,53205834
+6,priorita,Dylan Harper,5037871,SA,LAC-SA,2026-12-14T00:00:00Z,rimbalzi,3 5 7,0.760 0.465 0.186,4.5,4.3,30.1,53205834
+7,priorita,Julian Champagnie,4592479,SA,LAC-SA,2026-12-14T00:00:00Z,rimbalzi,3 5 7,0.792 0.512 0.225,4.8,5.2,30.1,53205834
+8,priorita,Julian Champagnie,4592479,SA,LAC-SA,2026-12-14T00:00:00Z,assist,3 5 7,0.357 0.080 0.013,2.1,2.3,30.1,53205834
+9,priorita,Stephon Castle,4845367,SA,LAC-SA,2026-12-14T00:00:00Z,rimbalzi,3 5 7,0.866 0.620 0.323,5.7,6.0,30.1,53205834
+10,priorita,Stephon Castle,4845367,SA,LAC-SA,2026-12-14T00:00:00Z,assist,5 7 10,0.757 0.496 0.153,6.9,7.7,30.1,53205834
+11,priorita,Victor Wembanyama,5104157,SA,LAC-SA,2026-12-14T00:00:00Z,punti,25 30 35,0.732 0.447 0.231,30.6,35.5,30.1,53205834
+12,priorita,Victor Wembanyama,5104157,SA,LAC-SA,2026-12-14T00:00:00Z,rimbalzi,10 13 15,0.719 0.438 0.245,12.7,13.4,30.1,53205834
+13,priorita,Victor Wembanyama,5104157,SA,LAC-SA,2026-12-14T00:00:00Z,assist,3 5 7,0.589 0.239 0.071,3.3,2.5,30.1,53205834
+14,casuale,Darius Acuff Jr.,5142620,SAC,NO-SAC,2026-12-14T02:00:00Z,rimbalzi,3 5 7,0.760 0.412 0.169,4.2,3.8,0.0,53205834
+15,casuale,Jalen Green,4437244,NO,NO-SAC,2026-12-14T02:00:00Z,punti,10 15 20,0.697 0.379 0.150,12.9,15.3,0.0,53205834

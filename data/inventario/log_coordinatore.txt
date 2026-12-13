@@ -189,3 +189,31 @@
 [2026-12-13 22:33:49] props: codice 0 in 0s - 
 [2026-12-13 22:33:50] bot_props: codice 0 in 1s - 
 [2026-12-13 22:35:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T22:35:30Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-13 22:35:32] salvato: rapido
+[2026-12-13 22:37:33] pinnapi: codice 0 in 1s - 2026-12-13T22:37:33Z: partite NBA 3, cambiate 3, richieste oggi 61/95
+[2026-12-13 22:38:54] totale: codice 0 in 2s -   Phoenix Suns - Atlanta Hawks (fra 1641 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1641 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 22:38:55] props: codice 0 in 0s - 
+[2026-12-13 22:38:55] bot_props: codice 0 in 1s - 
+[2026-12-13 22:39:06] diretta: codice 0 in 10s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 142, 1: 131} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 22:44:08] totale: codice 0 in 2s -   Phoenix Suns - Atlanta Hawks (fra 1636 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1636 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 22:44:08] props: codice 0 in 0s - 
+[2026-12-13 22:44:08] bot_props: codice 0 in 1s - 
+[2026-12-13 22:45:49] espn_infortuni: codice 0 in 0s - Infortuni: 97 giocatori, 6 righe nuove (cambi)
+[2026-12-13 22:49:10] totale: codice 0 in 2s -   Phoenix Suns - Atlanta Hawks (fra 1631 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1631 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 22:49:10] props: codice 0 in 0s - 
+[2026-12-13 22:49:11] bot_props: codice 0 in 1s - 
+[2026-12-13 22:49:17] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 142, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 22:52:38] pinnapi: codice 0 in 1s - 2026-12-13T22:52:38Z: partite NBA 3, cambiate 3, richieste oggi 62/95
+[2026-12-13 22:54:20] totale: codice 0 in 2s -   Phoenix Suns - Atlanta Hawks (fra 1626 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1626 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1686 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 22:54:20] props: codice 0 in 0s - 
+[2026-12-13 22:54:20] bot_props: codice 0 in 1s - 
+[2026-12-13 22:59:22] totale: codice 0 in 2s -   Phoenix Suns - Atlanta Hawks (fra 1621 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1621 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1681 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 22:59:22] props: codice 0 in 0s - 
+[2026-12-13 22:59:23] bot_props: codice 0 in 1s - 
+[2026-12-13 22:59:26] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 142, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 23:04:27] totale: codice 0 in 2s -   Phoenix Suns - Atlanta Hawks (fra 1616 min): minuti persi nuovi 0.0, in dubbio 31.6 |   Utah Jazz - Minnesota Timberwolves (fra 1616 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1676 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 7, nuove quote 0, completate 0
+[2026-12-13 23:04:27] props: codice 0 in 0s - 
+[2026-12-13 23:04:28] bot_props: codice 0 in 1s - 
+[2026-12-13 23:04:30] salvato: diretta
+[2026-12-13 23:05:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T23:05:30Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-13 23:05:50] espn_infortuni: codice 0 in 0s - Infortuni: 97 giocatori, 0 righe nuove (cambi)

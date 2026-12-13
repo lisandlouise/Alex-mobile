@@ -222,3 +222,29 @@
 [2026-12-13 17:57:05] props: codice 0 in 0s - 
 [2026-12-13 17:57:06] bot_props: codice 0 in 1s - 
 [2026-12-13 18:00:06] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T18:00:06Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0
+[2026-12-13 18:00:08] salvato: rapido
+[2026-12-13 18:00:49] pinnapi: codice 0 in 1s - 2026-12-13T18:00:49Z: partite NBA 6, cambiate 1, richieste oggi 42/95
+[2026-12-13 18:01:34] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 18:02:15] totale: codice 0 in 1s -   Charlotte Hornets - Toronto Raptors (fra 1798 min): minuti persi nuovi 0.0, in dubbio 25.0 |   Detroit Pistons - Brooklyn Nets (fra 1798 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Orlando Magic - Philadelphia 76ers (fra 1798 min): minuti persi nuovi 0.0, in dubbio 33.9 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 18:02:15] props: codice 0 in 0s - 
+[2026-12-13 18:02:16] bot_props: codice 0 in 1s - 
+[2026-12-13 18:07:17] totale: codice 0 in 1s -   Charlotte Hornets - Toronto Raptors (fra 1793 min): minuti persi nuovi 0.0, in dubbio 25.0 |   Detroit Pistons - Brooklyn Nets (fra 1793 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Orlando Magic - Philadelphia 76ers (fra 1793 min): minuti persi nuovi 0.0, in dubbio 33.9 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 18:07:17] props: codice 0 in 0s - 
+[2026-12-13 18:07:18] bot_props: codice 0 in 1s - 
+[2026-12-13 18:10:58] espn_infortuni: codice 0 in 0s - Infortuni: 94 giocatori, 1 righe nuove (cambi)
+[2026-12-13 18:11:49] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 18:12:31] totale: codice 0 in 1s -   Charlotte Hornets - Toronto Raptors (fra 1788 min): minuti persi nuovi 0.0, in dubbio 25.0 |   Detroit Pistons - Brooklyn Nets (fra 1788 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Orlando Magic - Philadelphia 76ers (fra 1788 min): minuti persi nuovi 0.0, in dubbio 33.9 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 18:12:31] props: codice 0 in 0s - 
+[2026-12-13 18:12:31] bot_props: codice 0 in 1s - 
+[2026-12-13 18:15:52] pinnapi: codice 0 in 1s - 2026-12-13T18:15:52Z: partite NBA 6, cambiate 3, richieste oggi 43/95
+[2026-12-13 18:17:34] totale: codice 0 in 1s -   Charlotte Hornets - Toronto Raptors (fra 1782 min): minuti persi nuovi 0.0, in dubbio 25.0 |   Detroit Pistons - Brooklyn Nets (fra 1782 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Orlando Magic - Philadelphia 76ers (fra 1782 min): minuti persi nuovi 0.0, in dubbio 33.9 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 18:17:34] props: codice 0 in 0s - 
+[2026-12-13 18:17:34] bot_props: codice 0 in 1s - 
+[2026-12-13 18:21:57] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-13 18:22:39] totale: codice 0 in 1s -   Charlotte Hornets - Toronto Raptors (fra 1777 min): minuti persi nuovi 0.0, in dubbio 25.0 |   Detroit Pistons - Brooklyn Nets (fra 1777 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Orlando Magic - Philadelphia 76ers (fra 1777 min): minuti persi nuovi 0.0, in dubbio 33.9 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 18:22:39] props: codice 0 in 0s - 
+[2026-12-13 18:22:40] bot_props: codice 0 in 1s - 
+[2026-12-13 18:27:41] totale: codice 0 in 1s -   Charlotte Hornets - Toronto Raptors (fra 1772 min): minuti persi nuovi 0.0, in dubbio 25.0 |   Detroit Pistons - Brooklyn Nets (fra 1772 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Orlando Magic - Philadelphia 76ers (fra 1772 min): minuti persi nuovi 0.0, in dubbio 33.9 | righe totali 2, nuove quote 0, completate 0
+[2026-12-13 18:27:41] props: codice 0 in 0s - 
+[2026-12-13 18:27:42] bot_props: codice 0 in 1s - 
+[2026-12-13 18:30:22] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-13T18:30:22Z UTC | registrazione: 6 partite oggi, 0 con la regola | righe totali 0, nuove 0, completate 0

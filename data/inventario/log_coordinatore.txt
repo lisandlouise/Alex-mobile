@@ -135,3 +135,30 @@
 [2026-12-14 03:07:42] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1372 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1372 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1432 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
 [2026-12-14 03:07:42] props: codice 0 in 0s - 
 [2026-12-14 03:07:42] bot_props: codice 0 in 1s - 
+[2026-12-14 03:10:44] salvato: rapido
+[2026-12-14 03:11:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-14T03:11:04Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 0, nuove 0, completate 0
+[2026-12-14 03:12:05] pinnapi: codice 0 in 1s - 2026-12-14T03:12:05Z: partite NBA 2, cambiate 1, richieste oggi 13/95
+[2026-12-14 03:12:46] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1367 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1367 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1427 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 03:12:46] props: codice 0 in 0s - 
+[2026-12-14 03:12:47] bot_props: codice 0 in 1s - 
+[2026-12-14 03:12:50] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-14 03:17:51] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1362 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1362 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1422 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 03:17:51] props: codice 0 in 0s - 
+[2026-12-14 03:17:52] bot_props: codice 0 in 1s - 
+[2026-12-14 03:22:53] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1357 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1357 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1417 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 03:22:53] props: codice 0 in 0s - 
+[2026-12-14 03:22:54] bot_props: codice 0 in 1s - 
+[2026-12-14 03:22:58] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 125} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-14 03:22:58] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 2 righe nuove (cambi)
+[2026-12-14 03:27:19] pinnapi: codice 0 in 1s - 2026-12-14T03:27:19Z: partite NBA 2, cambiate 0, richieste oggi 14/95
+[2026-12-14 03:28:00] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1352 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1352 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1412 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 03:28:00] props: codice 0 in 0s - 
+[2026-12-14 03:28:01] bot_props: codice 0 in 1s - 
+[2026-12-14 03:33:02] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1347 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1347 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1407 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 03:33:02] props: codice 0 in 0s - 
+[2026-12-14 03:33:02] bot_props: codice 0 in 1s - 
+[2026-12-14 03:33:08] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 125} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-14 03:38:09] totale: codice 0 in 1s -   Phoenix Suns - Atlanta Hawks (fra 1342 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 1342 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - New Orleans Pelicans (fra 1402 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 03:38:09] props: codice 0 in 0s - 
+[2026-12-14 03:38:10] bot_props: codice 0 in 1s - 
+[2026-12-14 03:40:13] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 2 partite nuove, chiamate 6, errori 0

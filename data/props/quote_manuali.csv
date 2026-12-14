@@ -311,9 +311,9 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-12,lista_2026-12-12_2056Z.csv,29,priorita,Ryan Conwell,5107157,NY-MIA,2026-12-13T01:30:00Z,bet365,rimbalzi,3,2.2,2026-12-12T23:01:40Z,0.394,-0.1332,no,4,vinta,notte
 2026-12-12,lista_2026-12-12_2056Z.csv,29,priorita,Ryan Conwell,5107157,NY-MIA,2026-12-13T01:30:00Z,bet365,rimbalzi,5,7.25,2026-12-12T23:01:40Z,0.118,-0.1445,no,4,persa,notte
 2026-12-12,lista_2026-12-12_2056Z.csv,29,priorita,Ryan Conwell,5107157,NY-MIA,2026-12-13T01:30:00Z,bet365,rimbalzi,7,18.0,2026-12-12T23:01:40Z,0.02,-0.64,no,4,persa,notte
-2026-12-13,lista_2026-12-13_1701Z.csv,1,casuale,Paul George,4251,BOS-BKN,2026-12-13T20:00:00Z,bet365,rimbalzi,3,1.12,2026-12-13T18:39:51Z,0.849,-0.0491,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,1,casuale,Paul George,4251,BOS-BKN,2026-12-13T20:00:00Z,bet365,rimbalzi,5,1.76,2026-12-13T18:39:51Z,0.554,-0.025,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,1,casuale,Paul George,4251,BOS-BKN,2026-12-13T20:00:00Z,bet365,rimbalzi,7,4.0,2026-12-13T18:39:51Z,0.269,0.076,no,,,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,1,casuale,Paul George,4251,BOS-BKN,2026-12-13T20:00:00Z,bet365,rimbalzi,3,1.12,2026-12-13T18:39:51Z,0.849,-0.0491,no,,rimborsata,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,1,casuale,Paul George,4251,BOS-BKN,2026-12-13T20:00:00Z,bet365,rimbalzi,5,1.76,2026-12-13T18:39:51Z,0.554,-0.025,no,,rimborsata,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,1,casuale,Paul George,4251,BOS-BKN,2026-12-13T20:00:00Z,bet365,rimbalzi,7,4.0,2026-12-13T18:39:51Z,0.269,0.076,no,,rimborsata,sera
 2026-12-13,lista_2026-12-13_1701Z.csv,2,casuale,Ivica Zubac,4017837,DET-IND,2026-12-13T22:00:00Z,bet365,rimbalzi,7,1.11,2026-12-13T18:39:51Z,0.872,-0.0321,no,,,sera
 2026-12-13,lista_2026-12-13_1701Z.csv,2,casuale,Ivica Zubac,4017837,DET-IND,2026-12-13T22:00:00Z,bet365,rimbalzi,10,1.5,2026-12-13T18:39:51Z,0.593,-0.1105,no,,,sera
 2026-12-13,lista_2026-12-13_1701Z.csv,2,casuale,Ivica Zubac,4017837,DET-IND,2026-12-13T22:00:00Z,bet365,rimbalzi,13,2.6,2026-12-13T18:39:51Z,0.321,-0.1654,no,,,sera

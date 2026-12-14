@@ -712,8 +712,25 @@ def snapshot_due(g, now):
     if not snaps:
         return True
     gap = (now - snaps[-1][0]) / 60.0
-    need = 360 if h > 24 else 120 if h > 6 else 45 if h > 1 else 12
-    return gap >= need
+    return gap >= intervallo_minimo(h, now)
+
+
+def intervallo_minimo(h, now):
+    """Minuti minimi fra due fotografie della stessa partita, con h = ore all'inizio. Nelle 6 ore prima dell'inizio, fra le 18:00
+    e le 04:00 italiane, una fotografia ogni ~10 minuti (serve a misurare i ritardi dei book rispetto a Pinnacle); la soglia e'
+    8 minuti perche' il coordinatore ripassa ogni ~5 minuti. Negli altri momenti restano le cadenze larghe."""
+    if h > 24:
+        return 360
+    if h > 6:
+        return 120
+    try:
+        from zoneinfo import ZoneInfo
+        ore = datetime.datetime.fromtimestamp(now, ZoneInfo("Europe/Rome")).hour
+    except Exception:
+        ore = datetime.datetime.fromtimestamp(now, datetime.timezone.utc).hour + 1
+    if ore >= 18 or ore < 4:
+        return 8
+    return 45 if h > 1 else 12
 
 
 def run_update(args):

@@ -34,7 +34,7 @@ ET = ZoneInfo("America/New_York")
 SCORE = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?limit=100&dates="
 SOGLIE = (40, 70)
 FINESTRA, ROTAZIONE, MIN_MEDI, MIN_GIOCATE = 10, 8, 15.0, 3
-ORIZZONTE = 30 * 3600
+ORIZZONTE = 12 * 3600  # si registrano solo le partite che iniziano entro 12 ore
 MOMENTI = {"t60": (45, 75), "t15": (5, 25)}  # minuti prima dell'inizio (finestre larghe: il coordinatore fa un giro ogni qualche minuto)
 BOOK = {"1119": "Admiralbet", "1185": "DAZN Bet", "1273": "Marathonbet", "159": "Sisal", "188": "GoldBet", "199": "SNAI",
         "322": "Eurobet", "335": "Lottomatica", "372": "WilliamHill", "419": "bet365.it", "467": "Planetwin365",
@@ -46,7 +46,9 @@ COLS = ["id", "data_us", "inizio_utc", "casa", "ospite", "partita", "soglia", "o
         "t60_min_persi", "t60_best_linea", "t60_best_quota", "t15_min_persi", "t15_best_linea", "t15_best_quota",
         "stato", "chiusura_pin_linea", "chiusura_pin_over", "chiusura_pin_under", "chiusura_pin_prob_over", "ora_pin_chiusura_utc",
         "ultima_diretta_linea_best_book", "ultima_diretta_quota_best_book", "ora_ultima_diretta_utc",
-        "punti_totali", "esito_over", "profitto", "clv", "clv_nota", "clv_stesso_book"]
+        "punti_totali", "esito_over", "profitto", "clv", "clv_nota", "clv_stesso_book",
+        "ult_min_persi", "ora_ult_valutazione_utc",
+        "fin_book", "fin_linea", "fin_quota", "fin_fonte", "fin_ora_utc", "fin_min_persi", "esito_fin", "profitto_fin"]
 QCOLS = ["id_riga", "momento", "ora_utc", "min_a_inizio", "minuti_persi_nuovi", "bookmaker_id", "bookmaker", "linea", "quota_over", "quota_under",
          "ora_rilevazione_utc", "fonte"]
 R = []
@@ -97,6 +99,19 @@ def partite_prossime(now):
                 ids.add(e["id"])
                 evs.append(e)
     return sorted(evs, key=lambda e: e["start"])
+
+
+def squadre_in_attesa(now):
+    """Squadre con una partita GIA' INIZIATA (ultime 10 ore) il cui box score non e' ancora nei dati: non si sa chi ha giocato,
+    quindi le assenze 'nuove' non si possono calcolare rispetto all'ultima partita giocata. Per loro non si registra."""
+    d0 = datetime.datetime.fromtimestamp(now, datetime.timezone.utc).astimezone(ET).date()
+    ids = {str(g.get("e")) for g in leggi_box_stagione(now)}
+    att = set()
+    for k in (-1, 0, 1):
+        for e in espn_giorno(d0 + datetime.timedelta(days=k)) or []:
+            if e["state"] in ("in", "post") and now - 10 * 3600 < e["start"] < now and e["id"] not in ids:
+                att.update((e["ha"], e["aa"]))
+    return att
 
 
 # ------------------------------------------------------------------ rotazione e assenze
@@ -390,57 +405,77 @@ def nuova_riga(e, soglia, now, v, ts_report, did, live, pin):
     return row
 
 
+def cattura_momento(row, rid, mom, now, mancano, min_persi, e, did, qhave, qrows):
+    """Salva le quote (Diretta e Pinnacle) di un momento (t60/t15) e i valori nella riga. Ritorna True se salvate."""
+    live = live_ultima(did, now)
+    pin = pin_totali(e["home"], e["away"], e["start"], now)
+    if not (live or pin):
+        return False
+    libri = libri_it(live)
+    pm = pin_principale(pin)
+    b = scegli_migliore(libri, pm[0] if pm else fnum(row.get("linea_rif")))
+    qrows += righe_quote(rid, mom, now, mancano, min_persi, libri, live, pin)
+    qhave.add((rid, mom))
+    row[mom + "_min_persi"] = round(min_persi, 1)
+    if b:
+        row[mom + "_best_linea"], row[mom + "_best_quota"] = b[1], b[2]
+    return True
+
+
 def registra(now, prova=False):
     evs = partite_prossime(now)
     inj, ts_report, grezzi = leggi_infortuni()
     log("infortuni: %d giocatori nel report (stati: %s), lettura %s" % (len(inj), dict(grezzi), iso(ts_report) if ts_report else "n/d"))
     rot = stato_rotazione(now)
     log("rotazione: %d squadre, partita piu' recente nei box %s" % (len(rot), max([r["ultima"] or "" for r in rot.values()] or [""])))
+    attesa = squadre_in_attesa(now)
+    if attesa:
+        log("squadre con una partita iniziata e box non ancora disponibile: %s" % ", ".join(sorted(attesa)))
     rows = load_csv(CSV)
     have = {r["id"]: r for r in rows}
     qrows = []
     qhave = {(r["id_riga"], r["momento"]) for r in load_csv(QCSV)}
-    log("partite nelle prossime 30 ore: %d" % len(evs))
+    log("partite nelle prossime %d ore: %d" % (ORIZZONTE // 3600, len(evs)))
     for e in evs:
         tag = "%s - %s" % (e["home"], e["away"])
         v = valuta(e, rot, inj)
         if v is None:
             log("  %s: squadre senza dati box, salto" % tag)
             continue
+        in_att = sorted(s for s in (e["ha"], e["aa"]) if s in attesa)
         mancano = (e["start"] - now) / 60.0
-        log("  %s (fra %.0f min): minuti persi nuovi %.1f, in dubbio %.1f%s" % (tag, mancano, v["nuovi"], v["dubbi"],
-            " | " + v["tx_nuovi"] if v["tx_nuovi"] else ""))
+        log("  %s (fra %.0f min): minuti persi nuovi %.1f, in dubbio %.1f%s%s" % (tag, mancano, v["nuovi"], v["dubbi"],
+            " | " + v["tx_nuovi"] if v["tx_nuovi"] else "",
+            " | IN ATTESA del box di %s: niente nuove registrazioni" % "/".join(in_att) if in_att else ""))
         did = diretta_id(e["home"], e["away"], e["start"])
-        live = pin = None
         for soglia in SOGLIE:
             rid = "%s_%d" % (e["id"], soglia)
             row = have.get(rid)
-            if v["nuovi"] > soglia and row is None:
-                live = live or live_ultima(did, now)
-                pin = pin or pin_totali(e["home"], e["away"], e["start"], now)
-                row = nuova_riga(e, soglia, now, v, ts_report, did, live, pin)
-                have[rid] = row
-                rows.append(row)
-                qrows += righe_quote(rid, "registrazione", now, mancano, v["nuovi"], libri_it(live), live, pin) if live or pin else []
-                qhave.add((rid, "registrazione"))
-                log("    REGISTRO soglia %d: %d book, migliore %s %s @ %s, Pinnacle %s" % (soglia, row["n_book"], row.get("best_book", "-"),
-                    row.get("best_linea", "-"), row.get("best_quota_over", "-"), row.get("pin_linea", "n/d")))
-            elif row and row["stato"] == "aperta" and v["nuovi"] > soglia:
-                for mom, (lo, hi) in MOMENTI.items():
-                    if lo <= mancano <= hi and (rid, mom) not in qhave:
-                        live = live or live_ultima(did, now)
-                        pin = pin or pin_totali(e["home"], e["away"], e["start"], now)
-                        if not (live or pin):
-                            continue
-                        libri = libri_it(live)
-                        pm = pin_principale(pin)
-                        b = scegli_migliore(libri, pm[0] if pm else fnum(row.get("linea_rif")))
-                        qrows += righe_quote(rid, mom, now, mancano, v["nuovi"], libri, live, pin)
-                        qhave.add((rid, mom))
-                        row[mom + "_min_persi"] = round(v["nuovi"], 1)
-                        if b:
-                            row[mom + "_best_linea"], row[mom + "_best_quota"] = b[1], b[2]
-                        log("    %s soglia %d: quote salvate (%d book)" % (mom, soglia, len(libri)))
+            if row is None:
+                if v["nuovi"] > soglia and not in_att:
+                    live = live_ultima(did, now)
+                    pin = pin_totali(e["home"], e["away"], e["start"], now)
+                    row = nuova_riga(e, soglia, now, v, ts_report, did, live, pin)
+                    row["ult_min_persi"], row["ora_ult_valutazione_utc"] = round(v["nuovi"], 1), iso(now)
+                    have[rid] = row
+                    rows.append(row)
+                    qrows += righe_quote(rid, "registrazione", now, mancano, v["nuovi"], libri_it(live), live, pin) if live or pin else []
+                    qhave.add((rid, "registrazione"))
+                    log("    REGISTRO soglia %d: %d book, migliore %s %s @ %s, Pinnacle %s" % (soglia, row["n_book"], row.get("best_book", "-"),
+                        row.get("best_linea", "-"), row.get("best_quota_over", "-"), row.get("pin_linea", "n/d")))
+                else:
+                    continue
+            if row["stato"] != "aperta":
+                continue
+            if not in_att:  # ultima valutazione delle assenze prima dell'inizio (serve per la riga 'finale')
+                row["ult_min_persi"], row["ora_ult_valutazione_utc"] = round(v["nuovi"], 1), iso(now)
+            mp = fnum(row.get("ult_min_persi")) or fnum(row.get("minuti_persi_nuovi")) or 0.0
+            # t60 / t15: sempre, anche se la soglia era gia' superata alla registrazione e anche se ora la somma e' scesa
+            # (min_persi del momento e' nella riga: chi analizza filtra)
+            for mom, (lo, hi) in MOMENTI.items():
+                if lo <= mancano <= hi and (rid, mom) not in qhave:
+                    if cattura_momento(row, rid, mom, now, mancano, mp, e, did, qhave, qrows):
+                        log("    %s soglia %d: quote salvate (minuti persi %.1f)" % (mom, soglia, mp))
     if prova:
         return rows, qrows
     if qrows:
@@ -450,8 +485,42 @@ def registra(now, prova=False):
 
 
 # ------------------------------------------------------------------ completamento
+def calcola_fin(r, tot, start, qora):
+    """Riga 'finale': la quota Over all'ULTIMA linea prima dell'inizio. Fonte: il momento t15 se salvato, altrimenti l'ultima
+    rilevazione Diretta prima dell'inizio. L'esito della regola si valuta su questa (esito_fin / profitto_fin); il CLV e' solo informativo."""
+    fin = None
+    ql, qq = fnum(r.get("t15_best_linea")), fnum(r.get("t15_best_quota"))
+    if ql is not None and qq:
+        fin = (r.get("best_book") or "", ql, qq, "t15", qora.get((r["id"], "t15"), ""))
+        mp = r.get("t15_min_persi")
+    else:
+        last = live_ultima(r.get("diretta_id"), start)
+        if last:
+            pin = pin_totali(r["casa"], r["ospite"], start, start)
+            pm = pin_principale(pin)
+            b = scegli_migliore(libri_it(last), pm[0] if pm else fnum(r.get("linea_rif")))
+            if b:
+                fin = (BOOK.get(b[0], b[0]), b[1], b[2], "ultima_diretta", iso(last[0]))
+        mp = r.get("ult_min_persi") or r.get("minuti_persi_nuovi")
+    if not fin:
+        r["fin_fonte"] = "senza_quote"
+        return
+    r["fin_book"], r["fin_linea"], r["fin_quota"], r["fin_fonte"], r["fin_ora_utc"] = fin
+    r["fin_min_persi"] = mp
+    esito = "vinto" if tot > fin[1] else ("perso" if tot < fin[1] else "rimborso")
+    r["esito_fin"] = esito
+    r["profitto_fin"] = r4(fin[2] - 1 if esito == "vinto" else (-1.0 if esito == "perso" else 0.0))
+
+
 def completa(rows, now):
     cache, cambiate = {}, 0
+    qora = {(x["id_riga"], x["momento"]): x["ora_utc"] for x in load_csv(QCSV)}
+    for r in rows:  # righe gia' chiuse prima dell'introduzione della riga 'finale': si ricalcola
+        if r.get("stato") == "chiusa" and not r.get("fin_fonte") and r.get("punti_totali") not in (None, ""):
+            st0 = parse_ts(r["inizio_utc"])
+            if st0:
+                calcola_fin(r, float(r["punti_totali"]), st0, qora)
+                cambiate += 1
     for r in rows:
         if r.get("stato") != "aperta":
             continue
@@ -497,6 +566,7 @@ def completa(rows, now):
                         r["clv_stesso_book"] = r4(q / fnum(v[3]) - 1)
             else:
                 r["clv_nota"] = "senza_quote_registrate"
+            calcola_fin(r, tot, start, qora)
             r["stato"] = "chiusa"
             cambiate += 1
             log("  completata %s soglia %s: totale %d, esito %s, CLV %s (%s)" % (r["partita"], r["soglia"], tot, r.get("esito_over", "n/d"), r.get("clv") or "n/d", r.get("clv_nota", "")))

@@ -47,9 +47,9 @@ TASKS = [
     ("props", [PY, "props_task.py"], 1200, lambda h: 300 if (h >= 12 or h <= 5) else 3600),
     ("bot_props", [PY, "bot/bot_props.py"], 120, lambda h: 300 if (h >= 12 or h <= 5) else 900),
     ("pinnapi", [PY, "collect_pinnapi.py"], 240, lambda h: 900 if (h >= 15 or h <= 4) else 3600),
-    ("diretta", [PY, "scripts/collect_diretta_nba.py", "--mode", "update", "--max-minutes", "8"], 720, lambda h: 600 if (h >= 16 or h <= 5) else 3600),
+    ("diretta", [PY, "scripts/collect_diretta_nba.py", "--mode", "update", "--max-minutes", "8"], 720, lambda h: 240 if (h >= 17 or h <= 2) else 600 if (h >= 16 or h <= 5) else 3600),
     ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
-    ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 10800),
+    ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 3600 if (h >= 12 or h <= 5) else 10800),
     ("registro", [PY, "registro.py"], 300, lambda h: 1800),
 ]
 BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")

@@ -75,3 +75,24 @@
 [2026-12-14 13:52:28] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 132, 1: 125} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-14 13:52:28] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
 [2026-12-14 13:52:28] registro: codice 0 in 0s -   Boston Celtics - Washington Wizards: gia' registrata |   Chicago Bulls - Miami Heat: gia' registrata |   Houston Rockets - New York Knicks: gia' registrata | righe totali 3, nuove 0, completate 0
+[2026-12-14 13:52:30] salvato: rapido
+[2026-12-14 13:52:52] totale: codice 0 in 2s -   Dallas Mavericks - Milwaukee Bucks (fra 667 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 667 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 697 min): minuti persi nuovi 0.0, in dubbio 36.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 13:52:52] bot_props: codice 0 in 0s - 
+[2026-12-14 13:57:32] props: codice 0 in 0s - 
+[2026-12-14 13:57:54] totale: codice 0 in 1s -   Dallas Mavericks - Milwaukee Bucks (fra 662 min): minuti persi nuovi 0.0, in dubbio 32.0 |   Memphis Grizzlies - Golden State Warriors (fra 662 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - New York Knicks (fra 692 min): minuti persi nuovi 0.0, in dubbio 36.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 13:57:54] bot_props: codice 0 in 0s - 
+[2026-12-14 14:02:34] props: codice 0 in 0s - 
+[2026-12-14 14:02:56] totale: codice 0 in 2s -   Houston Rockets - New York Knicks (fra 687 min): minuti persi nuovi 0.0, in dubbio 36.0 |   Phoenix Suns - Atlanta Hawks (fra 717 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 717 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 14:02:56] bot_props: codice 0 in 0s - 
+[2026-12-14 14:07:36] props: codice 0 in 0s - 
+[2026-12-14 14:07:58] totale: codice 0 in 2s -   Houston Rockets - New York Knicks (fra 682 min): minuti persi nuovi 0.0, in dubbio 36.0 |   Phoenix Suns - Atlanta Hawks (fra 712 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 712 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 14:07:58] bot_props: codice 0 in 0s - 
+[2026-12-14 14:12:39] props: codice 0 in 1s - 
+[2026-12-14 14:12:39] espn_infortuni: codice 0 in 0s - Infortuni: 96 giocatori, 0 righe nuove (cambi)
+[2026-12-14 14:13:01] totale: codice 0 in 2s -   Houston Rockets - New York Knicks (fra 677 min): minuti persi nuovi 0.0, in dubbio 36.0 |   Phoenix Suns - Atlanta Hawks (fra 707 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 707 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 14:13:02] bot_props: codice 0 in 1s - 
+[2026-12-14 14:17:42] props: codice 0 in 0s - 
+[2026-12-14 14:18:03] totale: codice 0 in 2s -   Houston Rockets - New York Knicks (fra 672 min): minuti persi nuovi 0.0, in dubbio 36.0 |   Phoenix Suns - Atlanta Hawks (fra 702 min): minuti persi nuovi 31.6, in dubbio 20.6 | Jalen Johnson (ATL, 32) |   Utah Jazz - Minnesota Timberwolves (fra 702 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 8, nuove quote 0, completate 0
+[2026-12-14 14:18:04] bot_props: codice 0 in 0s - 
+[2026-12-14 14:22:44] props: codice 0 in 0s - 
+[2026-12-14 14:22:44] registro: codice 0 in 0s -   Boston Celtics - Washington Wizards: gia' registrata |   Chicago Bulls - Miami Heat: gia' registrata |   Houston Rockets - New York Knicks: gia' registrata | righe totali 3, nuove 0, completate 0

@@ -350,12 +350,12 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-13,lista_2026-12-13_1701Z.csv,13,priorita,Victor Wembanyama,5104157,LAC-SA,2026-12-14T00:00:00Z,bet365,assist,3,1.52,2026-12-13T18:39:51Z,0.589,-0.1047,no,8,vinta,sera
 2026-12-13,lista_2026-12-13_1701Z.csv,13,priorita,Victor Wembanyama,5104157,LAC-SA,2026-12-14T00:00:00Z,bet365,assist,5,3.7,2026-12-13T18:39:51Z,0.239,-0.1157,no,8,vinta,sera
 2026-12-13,lista_2026-12-13_1701Z.csv,13,priorita,Victor Wembanyama,5104157,LAC-SA,2026-12-14T00:00:00Z,bet365,assist,7,11.0,2026-12-13T18:39:51Z,0.071,-0.219,no,8,vinta,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,14,casuale,Darius Acuff Jr.,5142620,NO-SAC,2026-12-14T02:00:00Z,bet365,rimbalzi,3,1.47,2026-12-13T18:39:51Z,0.76,0.1172,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,14,casuale,Darius Acuff Jr.,5142620,NO-SAC,2026-12-14T02:00:00Z,bet365,rimbalzi,5,3.5,2026-12-13T18:39:51Z,0.412,0.442,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,14,casuale,Darius Acuff Jr.,5142620,NO-SAC,2026-12-14T02:00:00Z,bet365,rimbalzi,7,10.0,2026-12-13T18:39:51Z,0.169,0.69,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,15,casuale,Jalen Green,4437244,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,10,1.22,2026-12-13T18:39:51Z,0.697,-0.1497,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,15,casuale,Jalen Green,4437244,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,15,1.89,2026-12-13T18:39:51Z,0.379,-0.2837,no,,,sera
-2026-12-13,lista_2026-12-13_1701Z.csv,15,casuale,Jalen Green,4437244,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,20,3.8,2026-12-13T18:39:51Z,0.15,-0.43,no,,,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,14,casuale,Darius Acuff Jr.,5142620,NO-SAC,2026-12-14T02:00:00Z,bet365,rimbalzi,3,1.47,2026-12-13T18:39:51Z,0.76,0.1172,no,5,vinta,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,14,casuale,Darius Acuff Jr.,5142620,NO-SAC,2026-12-14T02:00:00Z,bet365,rimbalzi,5,3.5,2026-12-13T18:39:51Z,0.412,0.442,no,5,vinta,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,14,casuale,Darius Acuff Jr.,5142620,NO-SAC,2026-12-14T02:00:00Z,bet365,rimbalzi,7,10.0,2026-12-13T18:39:51Z,0.169,0.69,no,5,persa,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,15,casuale,Jalen Green,4437244,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,10,1.22,2026-12-13T18:39:51Z,0.697,-0.1497,no,4,persa,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,15,casuale,Jalen Green,4437244,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,15,1.89,2026-12-13T18:39:51Z,0.379,-0.2837,no,4,persa,sera
+2026-12-13,lista_2026-12-13_1701Z.csv,15,casuale,Jalen Green,4437244,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,20,3.8,2026-12-13T18:39:51Z,0.15,-0.43,no,4,persa,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,19,casuale,Isaiah Joe,4395702,DET-IND,2026-12-13T22:00:00Z,bet365,rimbalzi,3,1.38,2026-12-13T21:34:31Z,0.564,-0.2217,no,3,vinta,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,19,casuale,Isaiah Joe,4395702,DET-IND,2026-12-13T22:00:00Z,bet365,rimbalzi,5,2.95,2026-12-13T21:34:31Z,0.206,-0.3923,no,3,persa,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,19,casuale,Isaiah Joe,4395702,DET-IND,2026-12-13T22:00:00Z,bet365,rimbalzi,7,9.0,2026-12-13T21:34:31Z,0.063,-0.433,no,3,persa,sera
@@ -389,6 +389,6 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-13,lista_2026-12-13_1858Z.csv,29,priorita,Stephon Castle,4845367,LAC-SA,2026-12-14T00:00:00Z,bet365,punti,15,1.2,2026-12-13T21:34:31Z,0.759,-0.0892,no,17,vinta,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,29,priorita,Stephon Castle,4845367,LAC-SA,2026-12-14T00:00:00Z,bet365,punti,20,1.64,2026-12-13T21:34:31Z,0.504,-0.1734,no,17,persa,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,29,priorita,Stephon Castle,4845367,LAC-SA,2026-12-14T00:00:00Z,bet365,punti,25,2.55,2026-12-13T21:34:31Z,0.255,-0.3498,no,17,persa,sera
-2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,10,1.2,2026-12-13T21:34:31Z,0.835,0.002,no,,,sera
-2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,15,1.83,2026-12-13T21:34:31Z,0.572,0.0468,no,,,sera
-2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,20,3.6,2026-12-13T21:34:31Z,0.268,-0.0352,no,,,sera
+2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,10,1.2,2026-12-13T21:34:31Z,0.835,0.002,no,12,vinta,sera
+2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,15,1.83,2026-12-13T21:34:31Z,0.572,0.0468,no,12,persa,sera
+2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,20,3.6,2026-12-13T21:34:31Z,0.268,-0.0352,no,12,persa,sera

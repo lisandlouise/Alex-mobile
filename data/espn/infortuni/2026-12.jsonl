@@ -1149,3 +1149,10 @@
 {"t":1797291806,"a":"3059318","team":"Philadelphia 76ers","n":"Joel Embiid","ev":"gone","s":"Day-To-Day"}
 {"t":1797291806,"a":"4870562","team":"Philadelphia 76ers","n":"Dominick Barlow","ev":"gone","s":"Day-To-Day"}
 {"t":1797291806,"a":"5174563","team":"Washington Wizards","n":"Kyshawn George","ev":"gone","s":"Day-To-Day"}
+{"team":"Phoenix Suns","n":"Luke Kennard","pos":"G","s":"Out","d":"2026-12-14T23:47Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Back","location":"Torso","returnDate":"2026-12-16"},"c":"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.","t":1797293033,"a":"3913174","ev":"chg"}
+{"t":1797293033,"a":"3134903","team":"Golden State Warriors","n":"Gary Payton II","ev":"gone","s":"Day-To-Day"}
+{"t":1797293033,"a":"6585","team":"New York Knicks","n":"Andre Drummond","ev":"gone","s":"Day-To-Day"}
+{"t":1797293033,"a":"3934672","team":"New York Knicks","n":"Jalen Brunson","ev":"gone","s":"Day-To-Day"}
+{"team":"Phoenix Suns","n":"Luke Kennard","pos":"G","s":"Out","d":"2026-12-15T00:07Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Back","location":"Torso","returnDate":"2026-12-16"},"c":"Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.","t":1797294252,"a":"3913174","ev":"chg"}
+{"team":"Phoenix Suns","n":"Koa Peat","pos":"F","s":"Day-To-Day","d":"2026-12-15T00:03Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Ankle","location":"Leg","detail":"Soreness","side":"Left","returnDate":"2026-12-14"},"c":"Peat is questionable for Monday's game against the Hawks due to left ankle soreness.","t":1797294252,"a":"5041953","ev":"new"}
+{"t":1797294252,"a":"6589","team":"Golden State Warriors","n":"Draymond Green","ev":"gone","s":"Day-To-Day"}

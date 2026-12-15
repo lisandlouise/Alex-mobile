@@ -85,3 +85,11 @@
 [2026-12-15 06:34:57] bot_props: codice 0 in 0s - 
 [2026-12-15 06:38:59] salvato: diretta
 [2026-12-15 06:39:22] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-15 06:39:43] salvato: rapido
+[2026-12-15 06:40:03] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T06:40:03Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-15 06:50:04] bot_props: codice 0 in 0s - 
+[2026-12-15 07:04:44] props: codice 0 in 0s - 
+[2026-12-15 07:05:04] totale: codice 0 in 1s - infortuni: 94 giocatori nel report (stati: {'Out': 66, 'Day-To-Day': 28, '>dubbio per la nota': 1}), lettura 2026-12-15T06:19:36Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 07:05:05] bot_props: codice 0 in 1s - bot: riepilogo 2026-12-14 inviato
+[2026-12-15 07:05:07] salvato: bot props
+[2026-12-15 07:09:27] pinnapi: codice 0 in 1s - 2026-12-15T07:09:27Z: partite NBA 2, cambiate 2, richieste oggi 23/95

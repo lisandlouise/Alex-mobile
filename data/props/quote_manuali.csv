@@ -476,6 +476,6 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-14,lista_2026-12-14_2257Z.csv,29,casuale,Bam Adebayo,4066261,MIA-CHI,2026-12-15T01:00:00Z,bet365,rimbalzi,7,1.18,2026-12-14T23:22:02Z,0.692,-0.1834,no,7,vinta,notte
 2026-12-14,lista_2026-12-14_2257Z.csv,29,casuale,Bam Adebayo,4066261,MIA-CHI,2026-12-15T01:00:00Z,bet365,rimbalzi,10,2.0,2026-12-14T23:22:02Z,0.451,-0.098,no,7,persa,notte
 2026-12-14,lista_2026-12-14_2257Z.csv,29,casuale,Bam Adebayo,4066261,MIA-CHI,2026-12-15T01:00:00Z,bet365,rimbalzi,13,5.0,2026-12-14T23:22:02Z,0.175,-0.125,no,7,persa,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,30,casuale,Jalen Brunson,3934672,NY-HOU,2026-12-15T01:30:00Z,bet365,rimbalzi,3,1.74,2026-12-14T23:22:02Z,0.517,-0.1004,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,30,casuale,Jalen Brunson,3934672,NY-HOU,2026-12-15T01:30:00Z,bet365,rimbalzi,5,5.5,2026-12-14T23:22:02Z,0.193,0.0615,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,30,casuale,Jalen Brunson,3934672,NY-HOU,2026-12-15T01:30:00Z,bet365,rimbalzi,7,17.0,2026-12-14T23:22:02Z,0.063,0.071,no,,,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,30,casuale,Jalen Brunson,3934672,NY-HOU,2026-12-15T01:30:00Z,bet365,rimbalzi,3,1.74,2026-12-14T23:22:02Z,0.517,-0.1004,no,3,vinta,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,30,casuale,Jalen Brunson,3934672,NY-HOU,2026-12-15T01:30:00Z,bet365,rimbalzi,5,5.5,2026-12-14T23:22:02Z,0.193,0.0615,no,3,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,30,casuale,Jalen Brunson,3934672,NY-HOU,2026-12-15T01:30:00Z,bet365,rimbalzi,7,17.0,2026-12-14T23:22:02Z,0.063,0.071,no,3,persa,notte

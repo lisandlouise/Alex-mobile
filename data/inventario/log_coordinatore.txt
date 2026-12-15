@@ -55,3 +55,29 @@
 [2026-12-15 16:50:42] bot_props: codice 0 in 0s - 
 [2026-12-15 16:50:44] pinnapi: codice 0 in 1s - 2026-12-15T16:50:44Z: partite NBA 2, cambiate 1, richieste oggi 39/95
 [2026-12-15 16:50:44] espn_infortuni: codice 0 in 0s - Infortuni: 97 giocatori, 0 righe nuove (cambi)
+[2026-12-15 16:50:46] salvato: rapido
+[2026-12-15 16:55:46] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Cleveland Cavaliers - San Antonio Spurs (fra 484 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Denver Nuggets (fra 664 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 16:55:46] props: codice 0 in 0s - 
+[2026-12-15 16:55:47] bot_props: codice 0 in 0s - 
+[2026-12-15 17:00:30] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 17:00:51] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Cleveland Cavaliers - San Antonio Spurs (fra 479 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Denver Nuggets (fra 659 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 17:00:57] props: codice 0 in 6s - oggi: 2 partite, 4 squadre, 67 giocatori OUT | props punti (serata): codice 0 - https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations |   warnings.warn( | props rimbalzi (serata): codice 0 - https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations |   warnings.warn( | props assist (serata): codice 0 - https://scikit-learn.org
+[2026-12-15 17:00:58] bot_props: codice 0 in 1s - bot: lista 2026-12-15_1700Z inviata: 15 righe
+[2026-12-15 17:01:00] salvato: bot props
+[2026-12-15 17:04:43] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 17:06:04] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Cleveland Cavaliers - San Antonio Spurs (fra 474 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Denver Nuggets (fra 654 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 17:06:04] props: codice 0 in 0s - 
+[2026-12-15 17:06:04] bot_props: codice 0 in 0s - 
+[2026-12-15 17:06:06] pinnapi: codice 0 in 1s - 2026-12-15T17:06:06Z: partite NBA 2, cambiate 2, richieste oggi 40/95
+[2026-12-15 17:08:48] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 17:10:49] espn_infortuni: codice 0 in 0s - Infortuni: 97 giocatori, 0 righe nuove (cambi)
+[2026-12-15 17:11:09] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Cleveland Cavaliers - San Antonio Spurs (fra 469 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Denver Nuggets (fra 649 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 17:11:09] props: codice 0 in 0s - 
+[2026-12-15 17:11:10] bot_props: codice 0 in 0s - 
+[2026-12-15 17:12:53] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 17:16:14] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Cleveland Cavaliers - San Antonio Spurs (fra 464 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Denver Nuggets (fra 644 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 17:16:14] props: codice 0 in 0s - 
+[2026-12-15 17:16:14] bot_props: codice 0 in 0s - 
+[2026-12-15 17:16:57] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 17:20:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T17:20:37Z UTC | registrazione: 2 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-15 17:21:01] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0

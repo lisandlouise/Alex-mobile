@@ -392,39 +392,39 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,10,1.2,2026-12-13T21:34:31Z,0.835,0.002,no,12,vinta,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,15,1.83,2026-12-13T21:34:31Z,0.572,0.0468,no,12,persa,sera
 2026-12-13,lista_2026-12-13_1858Z.csv,30,casuale,Jeremiah Fears,5144091,NO-SAC,2026-12-14T02:00:00Z,bet365,punti,20,3.6,2026-12-13T21:34:31Z,0.268,-0.0352,no,12,persa,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,1,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,10,1.31,2026-12-14T20:23:02Z,0.638,-0.1642,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,1,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,2.35,2026-12-14T20:23:02Z,0.302,-0.2903,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,1,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,5.5,2026-12-14T20:23:02Z,0.121,-0.3345,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,2,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.14,2026-12-14T20:23:02Z,0.849,-0.0321,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,2,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,1.83,2026-12-14T20:23:02Z,0.587,0.0742,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,2,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,4.0,2026-12-14T20:23:02Z,0.273,0.092,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,3,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,1.2,2026-12-14T20:23:02Z,0.759,-0.0892,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,3,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,1.68,2026-12-14T20:23:02Z,0.504,-0.1533,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,3,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,25,2.95,2026-12-14T20:23:02Z,0.255,-0.2477,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,4,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.23,2026-12-14T20:23:02Z,0.701,-0.1378,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,4,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,2.3,2026-12-14T20:23:02Z,0.357,-0.1789,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,4,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,6.0,2026-12-14T20:23:02Z,0.124,-0.256,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,5,priorita,Goga Bitadze,4348700,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,1.1,2026-12-14T20:23:02Z,0.79,-0.131,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,5,priorita,Goga Bitadze,4348700,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,1.36,2026-12-14T20:23:02Z,0.518,-0.2955,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,5,priorita,Goga Bitadze,4348700,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,10,2.55,2026-12-14T20:23:02Z,0.202,-0.4849,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,6,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,10,1.38,2026-12-14T20:23:02Z,0.613,-0.1541,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,6,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,2.5,2026-12-14T20:23:02Z,0.302,-0.245,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,6,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,6.25,2026-12-14T20:23:02Z,0.121,-0.2438,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,7,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,assist,3,1.11,2026-12-14T20:23:02Z,0.766,-0.1497,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,7,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,assist,5,1.64,2026-12-14T20:23:02Z,0.435,-0.2866,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,7,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,assist,7,3.25,2026-12-14T20:23:02Z,0.183,-0.4052,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,8,priorita,Tristan da Silva,4702382,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.22,2026-12-14T20:23:02Z,0.701,-0.1448,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,8,priorita,Tristan da Silva,4702382,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,2.2,2026-12-14T20:23:02Z,0.357,-0.2146,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,8,priorita,Tristan da Silva,4702382,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,5.5,2026-12-14T20:23:02Z,0.136,-0.252,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,9,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,10,1.5,2026-12-14T20:23:02Z,0.693,0.0395,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,9,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,3.2,2026-12-14T20:23:02Z,0.375,0.2,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,9,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,8.5,2026-12-14T20:23:02Z,0.13,0.105,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,10,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,1.44,2026-12-14T20:23:02Z,0.673,-0.0309,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,10,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,10,2.95,2026-12-14T20:23:02Z,0.382,0.1269,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,10,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,13,8.25,2026-12-14T20:23:02Z,0.173,0.4272,no,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,11,casuale,Scottie Barnes,4433134,TOR-CHA,2026-12-15T00:00:00Z,bet365,assist,5,1.43,2026-12-14T20:23:02Z,0.7,0.001,sì,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,11,casuale,Scottie Barnes,4433134,TOR-CHA,2026-12-15T00:00:00Z,bet365,assist,7,2.55,2026-12-14T20:23:02Z,0.441,0.1245,sì,,,sera
-2026-12-14,lista_2026-12-14_1700Z.csv,11,casuale,Scottie Barnes,4433134,TOR-CHA,2026-12-15T00:00:00Z,bet365,assist,10,8.5,2026-12-14T20:23:02Z,0.134,0.139,sì,,,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,1,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,10,1.31,2026-12-14T20:23:02Z,0.638,-0.1642,no,26,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,1,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,2.35,2026-12-14T20:23:02Z,0.302,-0.2903,no,26,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,1,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,5.5,2026-12-14T20:23:02Z,0.121,-0.3345,no,26,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,2,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.14,2026-12-14T20:23:02Z,0.849,-0.0321,no,3,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,2,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,1.83,2026-12-14T20:23:02Z,0.587,0.0742,no,3,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,2,priorita,Anthony Black,4712849,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,4.0,2026-12-14T20:23:02Z,0.273,0.092,no,3,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,3,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,1.2,2026-12-14T20:23:02Z,0.759,-0.0892,no,18,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,3,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,1.68,2026-12-14T20:23:02Z,0.504,-0.1533,no,18,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,3,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,25,2.95,2026-12-14T20:23:02Z,0.255,-0.2477,no,18,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,4,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.23,2026-12-14T20:23:02Z,0.701,-0.1378,no,3,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,4,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,2.3,2026-12-14T20:23:02Z,0.357,-0.1789,no,3,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,4,priorita,Desmond Bane,4066320,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,6.0,2026-12-14T20:23:02Z,0.124,-0.256,no,3,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,5,priorita,Goga Bitadze,4348700,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,1.1,2026-12-14T20:23:02Z,0.79,-0.131,no,7,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,5,priorita,Goga Bitadze,4348700,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,1.36,2026-12-14T20:23:02Z,0.518,-0.2955,no,7,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,5,priorita,Goga Bitadze,4348700,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,10,2.55,2026-12-14T20:23:02Z,0.202,-0.4849,no,7,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,6,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,10,1.38,2026-12-14T20:23:02Z,0.613,-0.1541,no,26,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,6,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,2.5,2026-12-14T20:23:02Z,0.302,-0.245,no,26,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,6,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,6.25,2026-12-14T20:23:02Z,0.121,-0.2438,no,26,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,7,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,assist,3,1.11,2026-12-14T20:23:02Z,0.766,-0.1497,no,7,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,7,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,assist,5,1.64,2026-12-14T20:23:02Z,0.435,-0.2866,no,7,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,7,priorita,Jalen Suggs,4432165,PHI-ORL,2026-12-15T00:00:00Z,bet365,assist,7,3.25,2026-12-14T20:23:02Z,0.183,-0.4052,no,7,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,8,priorita,Tristan da Silva,4702382,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.22,2026-12-14T20:23:02Z,0.701,-0.1448,no,5,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,8,priorita,Tristan da Silva,4702382,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,5,2.2,2026-12-14T20:23:02Z,0.357,-0.2146,no,5,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,8,priorita,Tristan da Silva,4702382,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,5.5,2026-12-14T20:23:02Z,0.136,-0.252,no,5,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,9,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,10,1.5,2026-12-14T20:23:02Z,0.693,0.0395,no,7,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,9,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,15,3.2,2026-12-14T20:23:02Z,0.375,0.2,no,7,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,9,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,punti,20,8.5,2026-12-14T20:23:02Z,0.13,0.105,no,7,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,10,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,7,1.44,2026-12-14T20:23:02Z,0.673,-0.0309,no,7,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,10,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,10,2.95,2026-12-14T20:23:02Z,0.382,0.1269,no,7,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,10,priorita,Wendell Carter Jr.,4277847,PHI-ORL,2026-12-15T00:00:00Z,bet365,rimbalzi,13,8.25,2026-12-14T20:23:02Z,0.173,0.4272,no,7,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,11,casuale,Scottie Barnes,4433134,TOR-CHA,2026-12-15T00:00:00Z,bet365,assist,5,1.43,2026-12-14T20:23:02Z,0.7,0.001,sì,6,vinta,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,11,casuale,Scottie Barnes,4433134,TOR-CHA,2026-12-15T00:00:00Z,bet365,assist,7,2.55,2026-12-14T20:23:02Z,0.441,0.1245,sì,6,persa,sera
+2026-12-14,lista_2026-12-14_1700Z.csv,11,casuale,Scottie Barnes,4433134,TOR-CHA,2026-12-15T00:00:00Z,bet365,assist,10,8.5,2026-12-14T20:23:02Z,0.134,0.139,sì,6,persa,sera
 2026-12-14,lista_2026-12-14_1700Z.csv,12,casuale,Brandin Podziemski,4709138,GS-MEM,2026-12-15T01:00:00Z,bet365,punti,10,1.2,2026-12-14T20:23:02Z,0.835,0.002,no,,,sera
 2026-12-14,lista_2026-12-14_1700Z.csv,12,casuale,Brandin Podziemski,4709138,GS-MEM,2026-12-15T01:00:00Z,bet365,punti,15,1.89,2026-12-14T20:23:02Z,0.572,0.0811,no,,,sera
 2026-12-14,lista_2026-12-14_1700Z.csv,12,casuale,Brandin Podziemski,4709138,GS-MEM,2026-12-15T01:00:00Z,bet365,punti,20,3.9,2026-12-14T20:23:02Z,0.307,0.1973,no,,,sera
@@ -437,15 +437,15 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-14,lista_2026-12-14_1700Z.csv,15,casuale,Kyle Kuzma,3134907,MIL-DAL,2026-12-15T01:00:00Z,bet365,punti,10,1.5,2026-12-14T20:23:02Z,0.697,0.0455,sì,,,sera
 2026-12-14,lista_2026-12-14_1700Z.csv,15,casuale,Kyle Kuzma,3134907,MIL-DAL,2026-12-15T01:00:00Z,bet365,punti,15,2.8,2026-12-14T20:23:02Z,0.379,0.0612,sì,,,sera
 2026-12-14,lista_2026-12-14_1700Z.csv,15,casuale,Kyle Kuzma,3134907,MIL-DAL,2026-12-15T01:00:00Z,bet365,punti,20,6.75,2026-12-14T20:23:02Z,0.15,0.0125,sì,,,sera
-2026-12-14,lista_2026-12-14_2257Z.csv,16,casuale,Duncan Robinson,3157465,BKN-DET,2026-12-15T00:00:00Z,bet365,punti,10,1.18,2026-12-14T23:22:02Z,0.797,-0.0595,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,16,casuale,Duncan Robinson,3157465,BKN-DET,2026-12-15T00:00:00Z,bet365,punti,15,1.8,2026-12-14T23:22:02Z,0.535,-0.037,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,16,casuale,Duncan Robinson,3157465,BKN-DET,2026-12-15T00:00:00Z,bet365,punti,20,3.55,2026-12-14T23:22:02Z,0.259,-0.0806,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,17,casuale,Isaiah Joe,4395702,BKN-DET,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.43,2026-12-14T23:22:02Z,0.517,-0.2607,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,17,casuale,Isaiah Joe,4395702,BKN-DET,2026-12-15T00:00:00Z,bet365,rimbalzi,5,3.35,2026-12-14T23:22:02Z,0.193,-0.3534,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,17,casuale,Isaiah Joe,4395702,BKN-DET,2026-12-15T00:00:00Z,bet365,rimbalzi,7,10.0,2026-12-14T23:22:02Z,0.063,-0.37,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,18,priorita,Allen Graves,5149115,TOR-CHA,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.15,2026-12-14T23:22:02Z,0.739,-0.1502,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,18,priorita,Allen Graves,5149115,TOR-CHA,2026-12-15T00:00:00Z,bet365,rimbalzi,5,1.68,2026-12-14T23:22:02Z,0.403,-0.323,no,,,notte
-2026-12-14,lista_2026-12-14_2257Z.csv,18,priorita,Allen Graves,5149115,TOR-CHA,2026-12-15T00:00:00Z,bet365,rimbalzi,7,3.2,2026-12-14T23:22:02Z,0.169,-0.4592,no,,,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,16,casuale,Duncan Robinson,3157465,BKN-DET,2026-12-15T00:00:00Z,bet365,punti,10,1.18,2026-12-14T23:22:02Z,0.797,-0.0595,no,10,vinta,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,16,casuale,Duncan Robinson,3157465,BKN-DET,2026-12-15T00:00:00Z,bet365,punti,15,1.8,2026-12-14T23:22:02Z,0.535,-0.037,no,10,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,16,casuale,Duncan Robinson,3157465,BKN-DET,2026-12-15T00:00:00Z,bet365,punti,20,3.55,2026-12-14T23:22:02Z,0.259,-0.0806,no,10,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,17,casuale,Isaiah Joe,4395702,BKN-DET,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.43,2026-12-14T23:22:02Z,0.517,-0.2607,no,4,vinta,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,17,casuale,Isaiah Joe,4395702,BKN-DET,2026-12-15T00:00:00Z,bet365,rimbalzi,5,3.35,2026-12-14T23:22:02Z,0.193,-0.3534,no,4,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,17,casuale,Isaiah Joe,4395702,BKN-DET,2026-12-15T00:00:00Z,bet365,rimbalzi,7,10.0,2026-12-14T23:22:02Z,0.063,-0.37,no,4,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,18,priorita,Allen Graves,5149115,TOR-CHA,2026-12-15T00:00:00Z,bet365,rimbalzi,3,1.15,2026-12-14T23:22:02Z,0.739,-0.1502,no,2,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,18,priorita,Allen Graves,5149115,TOR-CHA,2026-12-15T00:00:00Z,bet365,rimbalzi,5,1.68,2026-12-14T23:22:02Z,0.403,-0.323,no,2,persa,notte
+2026-12-14,lista_2026-12-14_2257Z.csv,18,priorita,Allen Graves,5149115,TOR-CHA,2026-12-15T00:00:00Z,bet365,rimbalzi,7,3.2,2026-12-14T23:22:02Z,0.169,-0.4592,no,2,persa,notte
 2026-12-14,lista_2026-12-14_2257Z.csv,20,priorita,Derrick White,3078576,WSH-BOS,2026-12-15T00:30:00Z,bet365,punti,10,1.06,2026-12-14T23:22:02Z,0.846,-0.1032,no,,,notte
 2026-12-14,lista_2026-12-14_2257Z.csv,20,priorita,Derrick White,3078576,WSH-BOS,2026-12-15T00:30:00Z,bet365,punti,15,1.37,2026-12-14T23:22:02Z,0.631,-0.1355,no,,,notte
 2026-12-14,lista_2026-12-14_2257Z.csv,20,priorita,Derrick White,3078576,WSH-BOS,2026-12-15T00:30:00Z,bet365,punti,20,2.25,2026-12-14T23:22:02Z,0.343,-0.2282,no,,,notte

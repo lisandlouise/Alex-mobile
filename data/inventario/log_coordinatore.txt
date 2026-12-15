@@ -250,3 +250,32 @@
 [2026-12-15 03:03:19] salvato: diretta
 [2026-12-15 03:04:04] espn_box: codice 0 in 5s - Box score: 4 giorni letti, 4 partite nuove, chiamate 8, errori 0
 [2026-12-15 03:04:44] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T03:04:44Z UTC | registrazione: prima delle 08:00 italiane, salto |   completata Boston Celtics - Washington Wizards: 134-103, vinta 0, CLV 0.3046 | righe totali 3, nuove 0, completate 1
+[2026-12-15 03:04:46] salvato: rapido
+[2026-12-15 03:05:46] espn_infortuni: codice 0 in 0s - Infortuni: 91 giocatori, 5 righe nuove (cambi)
+[2026-12-15 03:06:07] pinnapi: codice 0 in 1s - 2026-12-15T03:06:07Z: partite NBA 1, cambiate 1, richieste oggi 13/95
+[2026-12-15 03:07:28] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: ATL, CHI, DAL, GS, HOU, MEM, MIA, MIL, MIN, NY, PHX, UTAH | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 03:07:29] props: codice 0 in 0s - 
+[2026-12-15 03:07:29] bot_props: codice 0 in 1s - bot: esiti completati: 42 righe
+[2026-12-15 03:07:31] salvato: bot props
+[2026-12-15 03:12:16] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 140, 1: 128} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 03:12:37] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: ATL, CHI, DAL, GS, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, PHX, UTAH | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 03:12:37] props: codice 0 in 0s - 
+[2026-12-15 03:12:38] bot_props: codice 0 in 1s - 
+[2026-12-15 03:17:39] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: ATL, CHI, DAL, GS, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, PHX, UTAH | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 03:17:40] props: codice 0 in 0s - 
+[2026-12-15 03:17:40] bot_props: codice 0 in 1s - 
+[2026-12-15 03:21:21] pinnapi: codice 0 in 1s - 2026-12-15T03:21:21Z: partite NBA 2, cambiate 2, richieste oggi 14/95
+[2026-12-15 03:22:24] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 03:22:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: ATL, CHI, DAL, GS, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, PHX, UTAH | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 03:22:45] props: codice 0 in 0s - 
+[2026-12-15 03:22:46] bot_props: codice 0 in 1s - 
+[2026-12-15 03:26:06] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 2 righe nuove (cambi)
+[2026-12-15 03:27:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: ATL, CHI, DAL, GS, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, PHX, UTAH | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 03:27:48] props: codice 0 in 0s - 
+[2026-12-15 03:27:48] bot_props: codice 0 in 1s - 
+[2026-12-15 03:32:31] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 03:32:53] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, CHI, DAL, GS, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, PHX, UTAH | partite nelle prossime 12 ore: 0 |   completata Dallas Mavericks - Milwaukee Bucks soglia 40: totale 223, esito perso, CLV -0.025 (ok) | righe totali 10, nuove quote 0, completate 1
+[2026-12-15 03:32:53] props: codice 0 in 0s - 
+[2026-12-15 03:32:54] bot_props: codice 0 in 1s - bot: esiti completati: 24 righe
+[2026-12-15 03:32:55] salvato: bot props
+[2026-12-15 03:34:56] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T03:34:55Z UTC | registrazione: prima delle 08:00 italiane, salto |   completata Chicago Bulls - Miami Heat: 120-125, vinta 1, CLV -0.0084 | righe totali 3, nuove 0, completate 1

@@ -218,3 +218,35 @@
 [2026-12-15 02:31:21] bot_props: codice 0 in 1s - 
 [2026-12-15 02:33:08] diretta: codice 0 in 8s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 130} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-15 02:34:28] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T02:34:28Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-15 02:34:30] salvato: rapido
+[2026-12-15 02:35:51] pinnapi: codice 0 in 1s - 2026-12-15T02:35:51Z: partite NBA 1, cambiate 1, richieste oggi 11/95
+[2026-12-15 02:36:32] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BKN, BOS, CHA, CHI, DAL, DET, GS, HOU, MEM, MIA, MIL, MIN, NY, ORL, PHI, PHX, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Los Angeles Lakers - New Orleans Pelicans (fra 23 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 02:36:32] props: codice 0 in 0s - 
+[2026-12-15 02:36:33] bot_props: codice 0 in 1s - 
+[2026-12-15 02:37:16] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 130} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 02:41:24] diretta: codice 0 in 8s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 136, 1: 130} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 02:41:45] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BKN, BOS, CHA, CHI, DAL, DET, GS, HOU, MEM, MIA, MIL, MIN, NY, ORL, PHI, PHX, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Los Angeles Lakers - New Orleans Pelicans (fra 18 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 02:41:45] props: codice 0 in 0s - 
+[2026-12-15 02:41:46] bot_props: codice 0 in 1s - 
+[2026-12-15 02:45:31] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 138, 1: 130} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 02:45:31] espn_infortuni: codice 0 in 0s - Infortuni: 90 giocatori, 4 righe nuove (cambi)
+[2026-12-15 02:46:52] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BKN, BOS, CHA, CHI, DAL, DET, GS, HOU, MEM, MIA, MIL, MIN, NY, ORL, PHI, PHX, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Los Angeles Lakers - New Orleans Pelicans (fra 13 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 02:46:52] props: codice 0 in 0s - 
+[2026-12-15 02:46:53] bot_props: codice 0 in 1s - 
+[2026-12-15 02:49:37] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 138, 1: 130} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 02:50:58] pinnapi: codice 0 in 1s - 2026-12-15T02:50:58Z: partite NBA 1, cambiate 1, richieste oggi 12/95
+[2026-12-15 02:51:59] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BKN, BOS, CHA, CHI, DAL, DET, GS, HOU, MEM, MIA, MIL, MIN, NY, ORL, PHI, PHX, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Los Angeles Lakers - New Orleans Pelicans (fra 8 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 02:51:59] props: codice 0 in 0s - 
+[2026-12-15 02:52:00] bot_props: codice 0 in 1s - 
+[2026-12-15 02:53:44] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 138, 1: 130} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 02:57:05] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BKN, BOS, CHA, CHI, DAL, DET, GS, HOU, MEM, MIA, MIL, MIN, NY, ORL, PHI, PHX, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Los Angeles Lakers - New Orleans Pelicans (fra 3 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 02:57:05] props: codice 0 in 0s - 
+[2026-12-15 02:57:05] bot_props: codice 0 in 1s - 
+[2026-12-15 02:57:50] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 138, 1: 130} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 03:01:55] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 140, 1: 130} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 03:02:16] totale: codice 0 in 1s - partite nelle prossime 12 ore: 0 |   completata Boston Celtics - Washington Wizards soglia 40: totale 237, esito , CLV n/d (senza_quote_registrate) |   completata Boston Celtics - Washington Wizards soglia 70: totale 237, esito , CLV n/d (senza_quote_registrate) | righe totali 10, nuove quote 0, completate 2
+[2026-12-15 03:02:16] props: codice 0 in 0s - 
+[2026-12-15 03:02:17] bot_props: codice 0 in 1s - 
+[2026-12-15 03:03:19] salvato: diretta
+[2026-12-15 03:04:04] espn_box: codice 0 in 5s - Box score: 4 giorni letti, 4 partite nuove, chiamate 8, errori 0
+[2026-12-15 03:04:44] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T03:04:44Z UTC | registrazione: prima delle 08:00 italiane, salto |   completata Boston Celtics - Washington Wizards: 134-103, vinta 0, CLV 0.3046 | righe totali 3, nuove 0, completate 1

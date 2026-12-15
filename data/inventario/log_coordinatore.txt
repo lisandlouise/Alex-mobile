@@ -26,3 +26,29 @@
 [2026-12-15 05:04:02] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
 [2026-12-15 05:04:02] props: codice 0 in 0s - 
 [2026-12-15 05:04:02] bot_props: codice 0 in 0s - 
+[2026-12-15 05:08:44] salvato: rapido
+[2026-12-15 05:09:05] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 05:09:05] props: codice 0 in 0s - 
+[2026-12-15 05:09:05] bot_props: codice 0 in 0s - 
+[2026-12-15 05:09:06] pinnapi: codice 0 in 1s - 2026-12-15T05:09:06Z: partite NBA 2, cambiate 1, richieste oggi 21/95
+[2026-12-15 05:09:10] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 05:09:10] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-15T05:09:10Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-15 05:14:10] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 05:14:10] props: codice 0 in 0s - 
+[2026-12-15 05:14:11] bot_props: codice 0 in 0s - 
+[2026-12-15 05:19:11] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 05:19:11] props: codice 0 in 0s - 
+[2026-12-15 05:19:12] bot_props: codice 0 in 0s - 
+[2026-12-15 05:19:16] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 128} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 05:19:16] espn_infortuni: codice 0 in 0s - Infortuni: 94 giocatori, 2 righe nuove (cambi)
+[2026-12-15 05:24:17] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 05:24:17] props: codice 0 in 0s - 
+[2026-12-15 05:24:17] bot_props: codice 0 in 0s - 
+[2026-12-15 05:29:18] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 05:29:18] props: codice 0 in 0s - 
+[2026-12-15 05:29:18] bot_props: codice 0 in 0s - 
+[2026-12-15 05:29:20] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-15 05:34:21] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | squadre con una partita iniziata e box non ancora disponibile: LAL, NO | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-15 05:34:21] props: codice 0 in 0s - 
+[2026-12-15 05:34:22] bot_props: codice 0 in 0s - 
+[2026-12-15 05:39:05] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0

@@ -159,3 +159,11 @@
 [2026-12-16 06:00:07] bot_props: codice 0 in 3s - 
 [2026-12-16 06:02:50] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-16 06:02:50] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T06:02:50Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-16 06:02:51] salvato: rapido
+[2026-12-16 06:03:12] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 2 righe nuove (cambi)
+[2026-12-16 06:03:52] pinnapi: codice 0 in 1s - 2026-12-16T06:03:52Z: partite NBA 13, cambiate 7, richieste oggi 22/95
+[2026-12-16 06:05:17] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 135} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 06:15:18] bot_props: codice 0 in 1s - 
+[2026-12-16 06:30:18] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 06:30:19] bot_props: codice 0 in 0s - 
+[2026-12-16 06:32:59] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T06:32:59Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0

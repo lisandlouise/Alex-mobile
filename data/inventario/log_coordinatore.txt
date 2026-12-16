@@ -155,3 +155,33 @@
 [2026-12-16 17:14:52] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 4 righe nuove (cambi)
 [2026-12-16 17:14:54] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-16 17:15:15] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T17:15:15Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 17:15:17] salvato: rapido
+[2026-12-16 17:17:38] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 462 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 492 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 552 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 17:17:39] props: codice 0 in 0s - 
+[2026-12-16 17:17:42] bot_props: codice 0 in 3s - 
+[2026-12-16 17:18:07] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:22:10] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:22:52] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 457 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 487 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 547 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 17:22:52] props: codice 0 in 0s - 
+[2026-12-16 17:22:53] bot_props: codice 0 in 1s - 
+[2026-12-16 17:26:17] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:27:58] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 452 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 482 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 542 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 17:27:59] props: codice 0 in 0s - 
+[2026-12-16 17:28:00] bot_props: codice 0 in 2s - 
+[2026-12-16 17:30:01] pinnapi: codice 0 in 0s - 2026-12-16T17:30:01Z: partite NBA 13, cambiate 9, richieste oggi 41/95
+[2026-12-16 17:30:23] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:33:05] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 447 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 477 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 537 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 17:33:05] props: codice 0 in 0s - 
+[2026-12-16 17:33:06] bot_props: codice 0 in 1s - 
+[2026-12-16 17:34:29] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:35:09] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 5 righe nuove (cambi)
+[2026-12-16 17:38:11] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 442 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 472 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 532 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 17:38:11] props: codice 0 in 0s - 
+[2026-12-16 17:38:12] bot_props: codice 0 in 1s - bot: Telegram getUpdates non riuscito: URLError
+[2026-12-16 17:38:35] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:42:38] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 17:43:20] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 437 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 467 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 527 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 17:43:20] props: codice 0 in 0s - 
+[2026-12-16 17:43:21] bot_props: codice 0 in 1s - 
+[2026-12-16 17:45:02] pinnapi: codice 0 in 1s - 2026-12-16T17:45:02Z: partite NBA 13, cambiate 10, richieste oggi 42/95
+[2026-12-16 17:45:22] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T17:45:22Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

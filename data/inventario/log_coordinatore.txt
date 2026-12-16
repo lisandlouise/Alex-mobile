@@ -120,3 +120,24 @@
 [2026-12-16 13:40:06] diretta: codice 0 in 28s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 12, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 13, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-16 13:40:06] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
 [2026-12-16 13:40:06] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T13:40:06Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 13:40:08] salvato: rapido
+[2026-12-16 13:44:28] props: codice 0 in 0s - 
+[2026-12-16 13:44:50] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 675 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 675 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 705 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 13:44:51] bot_props: codice 0 in 1s - 
+[2026-12-16 13:49:31] props: codice 0 in 0s - 
+[2026-12-16 13:49:53] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 670 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 670 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 700 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 13:49:54] bot_props: codice 0 in 1s - 
+[2026-12-16 13:54:34] props: codice 0 in 0s - 
+[2026-12-16 13:54:56] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 665 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 665 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 695 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 13:54:56] bot_props: codice 0 in 1s - 
+[2026-12-16 13:59:37] props: codice 0 in 0s - 
+[2026-12-16 13:59:58] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 660 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 660 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 690 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 13:59:59] bot_props: codice 0 in 1s - 
+[2026-12-16 14:00:19] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
+[2026-12-16 14:04:39] props: codice 0 in 0s - 
+[2026-12-16 14:05:01] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 685 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:05:02] bot_props: codice 0 in 1s - 
+[2026-12-16 14:09:42] props: codice 0 in 0s - 
+[2026-12-16 14:10:04] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 680 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:10:04] bot_props: codice 0 in 1s - 
+[2026-12-16 14:10:24] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T14:10:24Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

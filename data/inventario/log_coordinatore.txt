@@ -75,3 +75,24 @@
 [2026-12-16 12:39:23] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 346, 1: 135} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-16 12:39:23] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
 [2026-12-16 12:39:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T12:39:23Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 12:39:25] salvato: rapido
+[2026-12-16 12:43:45] props: codice 0 in 0s - 
+[2026-12-16 12:44:06] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 676 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 706 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:44:07] bot_props: codice 0 in 1s - 
+[2026-12-16 12:48:47] props: codice 0 in 0s - 
+[2026-12-16 12:49:09] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 671 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 701 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:49:09] bot_props: codice 0 in 1s - 
+[2026-12-16 12:53:49] props: codice 0 in 0s - 
+[2026-12-16 12:54:11] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 666 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 696 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:54:11] bot_props: codice 0 in 1s - 
+[2026-12-16 12:58:51] props: codice 0 in 0s - 
+[2026-12-16 12:59:13] totale: codice 0 in 2s -   Orlando Magic - Cleveland Cavaliers (fra 661 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 691 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:59:14] bot_props: codice 0 in 1s - 
+[2026-12-16 12:59:34] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
+[2026-12-16 13:03:54] props: codice 0 in 0s - 
+[2026-12-16 13:04:16] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 13:04:16] bot_props: codice 0 in 1s - 
+[2026-12-16 13:08:57] props: codice 0 in 0s - 
+[2026-12-16 13:09:18] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 13:09:19] bot_props: codice 0 in 1s - 
+[2026-12-16 13:09:39] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T13:09:39Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

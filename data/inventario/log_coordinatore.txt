@@ -49,3 +49,26 @@
 [2026-12-16 15:13:55] espn_infortuni: codice 0 in 1s - Infortuni: 100 giocatori, 3 righe nuove (cambi)
 [2026-12-16 15:13:57] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-16 15:13:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T15:13:57Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 15:13:59] salvato: rapido
+[2026-12-16 15:14:41] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 585 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 615 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 675 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:14:41] props: codice 0 in 0s - 
+[2026-12-16 15:14:46] bot_props: codice 0 in 5s - 
+[2026-12-16 15:19:48] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 580 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 610 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 670 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:19:48] props: codice 0 in 0s - 
+[2026-12-16 15:19:49] bot_props: codice 0 in 1s - 
+[2026-12-16 15:24:50] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 575 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 605 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 665 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:24:50] props: codice 0 in 0s - 
+[2026-12-16 15:24:54] bot_props: codice 0 in 4s - 
+[2026-12-16 15:28:35] pinnapi: codice 0 in 1s - 2026-12-16T15:28:35Z: partite NBA 13, cambiate 6, richieste oggi 33/95
+[2026-12-16 15:29:57] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 570 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 600 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 660 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:29:59] props: codice 0 in 1s - 
+[2026-12-16 15:30:11] bot_props: codice 0 in 12s - bot: Telegram getUpdates non riuscito: URLError
+[2026-12-16 15:34:11] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 4 righe nuove (cambi)
+[2026-12-16 15:35:13] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 565 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 595 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:35:13] props: codice 0 in 0s - 
+[2026-12-16 15:35:14] bot_props: codice 0 in 1s - 
+[2026-12-16 15:40:16] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 560 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 590 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:40:16] props: codice 0 in 0s - 
+[2026-12-16 15:40:18] bot_props: codice 0 in 2s - bot: Telegram getUpdates non riuscito: URLError
+[2026-12-16 15:43:38] pinnapi: codice 0 in 1s - 2026-12-16T15:43:38Z: partite NBA 13, cambiate 7, richieste oggi 34/95
+[2026-12-16 15:43:59] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-16T15:43:58Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

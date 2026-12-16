@@ -26,3 +26,13 @@
 [2026-12-16 10:07:56] totale: codice 0 in 0s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T09:38:13Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
 [2026-12-16 10:07:57] bot_props: codice 0 in 1s - 
 [2026-12-16 10:08:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T10:08:17Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 10:08:19] salvato: rapido
+[2026-12-16 10:22:59] bot_props: codice 0 in 1s - 
+[2026-12-16 10:37:42] salvato: diretta
+[2026-12-16 10:38:02] totale: codice 0 in 0s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T09:38:13Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 10:38:02] props: codice 0 in 0s - 
+[2026-12-16 10:38:03] bot_props: codice 0 in 1s - 
+[2026-12-16 10:38:04] pinnapi: codice 0 in 1s - 2026-12-16T10:38:04Z: partite NBA 13, cambiate 3, richieste oggi 27/95
+[2026-12-16 10:38:30] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 10:38:30] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
+[2026-12-16 10:38:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T10:38:30Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

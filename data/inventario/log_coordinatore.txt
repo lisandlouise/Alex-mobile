@@ -56,3 +56,22 @@
 [2026-12-16 12:08:34] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 711 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 711 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
 [2026-12-16 12:08:35] bot_props: codice 0 in 1s - 
 [2026-12-16 12:09:15] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T12:09:15Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 12:09:17] salvato: rapido
+[2026-12-16 12:13:38] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 706 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 706 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:13:39] bot_props: codice 0 in 1s - 
+[2026-12-16 12:18:40] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 701 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 701 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:18:40] bot_props: codice 0 in 1s - 
+[2026-12-16 12:23:42] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 696 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 696 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:23:42] bot_props: codice 0 in 1s - 
+[2026-12-16 12:28:43] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 691 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 691 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:28:44] bot_props: codice 0 in 1s - 
+[2026-12-16 12:33:45] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 686 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 716 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:33:46] bot_props: codice 0 in 1s - 
+[2026-12-16 12:37:48] salvato: diretta
+[2026-12-16 12:38:28] props: codice 0 in 0s - 
+[2026-12-16 12:38:29] pinnapi: codice 0 in 1s - 2026-12-16T12:38:29Z: partite NBA 13, cambiate 13, richieste oggi 29/95
+[2026-12-16 12:38:51] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 681 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 711 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 12:38:51] bot_props: codice 0 in 1s - 
+[2026-12-16 12:39:23] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 346, 1: 135} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 12:39:23] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
+[2026-12-16 12:39:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T12:39:23Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

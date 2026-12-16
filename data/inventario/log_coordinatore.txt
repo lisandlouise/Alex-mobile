@@ -26,3 +26,29 @@
 [2026-12-16 03:27:11] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 33 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
 [2026-12-16 03:27:11] props: codice 0 in 0s - 
 [2026-12-16 03:27:12] bot_props: codice 0 in 0s - 
+[2026-12-16 03:31:54] salvato: rapido
+[2026-12-16 03:32:15] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 28 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 03:32:15] props: codice 0 in 0s - 
+[2026-12-16 03:32:15] bot_props: codice 0 in 0s - 
+[2026-12-16 03:32:16] pinnapi: codice 0 in 1s - 2026-12-16T03:32:16Z: partite NBA 11, cambiate 2, richieste oggi 15/95
+[2026-12-16 03:32:21] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 126, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 03:32:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T03:32:21Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-16 03:37:21] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 23 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 03:37:22] props: codice 0 in 0s - 
+[2026-12-16 03:37:22] bot_props: codice 0 in 0s - 
+[2026-12-16 03:42:23] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 18 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 03:42:23] props: codice 0 in 0s - 
+[2026-12-16 03:42:23] bot_props: codice 0 in 0s - 
+[2026-12-16 03:42:26] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 03:42:26] espn_infortuni: codice 0 in 0s - Infortuni: 100 giocatori, 2 righe nuove (cambi)
+[2026-12-16 03:47:27] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 13 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 03:47:27] props: codice 0 in 0s - 
+[2026-12-16 03:47:28] bot_props: codice 0 in 0s - 
+[2026-12-16 03:47:29] pinnapi: codice 0 in 1s - 2026-12-16T03:47:29Z: partite NBA 12, cambiate 4, richieste oggi 16/95
+[2026-12-16 03:52:29] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 8 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 03:52:30] props: codice 0 in 0s - 
+[2026-12-16 03:52:30] bot_props: codice 0 in 0s - 
+[2026-12-16 03:52:35] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 03:57:36] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 2 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 03:57:36] props: codice 0 in 0s - 
+[2026-12-16 03:57:36] bot_props: codice 0 in 0s - 

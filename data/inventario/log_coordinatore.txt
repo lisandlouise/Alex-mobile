@@ -52,3 +52,32 @@
 [2026-12-16 03:57:36] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 2 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
 [2026-12-16 03:57:36] props: codice 0 in 0s - 
 [2026-12-16 03:57:36] bot_props: codice 0 in 0s - 
+[2026-12-16 04:01:58] salvato: rapido
+[2026-12-16 04:02:21] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-16 04:02:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T04:02:21Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-16 04:02:41] totale: codice 0 in 1s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T03:42:26Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:02:42] props: codice 0 in 0s - 
+[2026-12-16 04:02:42] bot_props: codice 0 in 0s - bot: esiti completati: 15 righe
+[2026-12-16 04:02:44] salvato: bot props
+[2026-12-16 04:02:44] pinnapi: codice 0 in 1s - 2026-12-16T04:02:44Z: partite NBA 12, cambiate 3, richieste oggi 17/95
+[2026-12-16 04:02:49] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 04:02:50] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
+[2026-12-16 04:07:50] totale: codice 0 in 1s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T04:02:50Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:07:50] props: codice 0 in 0s - 
+[2026-12-16 04:07:51] bot_props: codice 0 in 0s - 
+[2026-12-16 04:12:51] totale: codice 0 in 1s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T04:02:50Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:12:52] props: codice 0 in 0s - 
+[2026-12-16 04:12:57] bot_props: codice 0 in 6s - 
+[2026-12-16 04:13:08] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 128, 1: 137} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 04:17:49] pinnapi: codice 0 in 1s - 2026-12-16T04:17:49Z: partite NBA 11, cambiate 4, richieste oggi 18/95
+[2026-12-16 04:18:10] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:18:10] props: codice 0 in 0s - 
+[2026-12-16 04:18:14] bot_props: codice 0 in 5s - 
+[2026-12-16 04:22:55] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
+[2026-12-16 04:23:15] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:23:15] props: codice 0 in 0s - 
+[2026-12-16 04:23:19] bot_props: codice 0 in 4s - 
+[2026-12-16 04:23:22] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 04:28:23] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:28:23] props: codice 0 in 0s - 
+[2026-12-16 04:28:24] bot_props: codice 0 in 1s - bot: Telegram getUpdates non riuscito: URLError

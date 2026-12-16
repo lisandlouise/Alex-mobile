@@ -24,3 +24,28 @@
 [2026-12-16 14:38:55] props: codice 0 in 0s - 
 [2026-12-16 14:39:00] bot_props: codice 0 in 5s - 
 [2026-12-16 14:43:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T14:43:40Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 14:43:42] salvato: rapido
+[2026-12-16 14:44:04] totale: codice 0 in 1s -   Oklahoma City Thunder - Sacramento Kings (fra 616 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 646 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:44:04] props: codice 0 in 0s - 
+[2026-12-16 14:44:06] bot_props: codice 0 in 2s - 
+[2026-12-16 14:49:11] totale: codice 0 in 6s -   Oklahoma City Thunder - Sacramento Kings (fra 611 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 641 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:49:11] props: codice 0 in 0s - 
+[2026-12-16 14:49:13] bot_props: codice 0 in 2s - 
+[2026-12-16 14:53:53] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 2 righe nuove (cambi)
+[2026-12-16 14:54:15] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 606 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 636 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:54:15] props: codice 0 in 0s - 
+[2026-12-16 14:54:16] bot_props: codice 0 in 1s - 
+[2026-12-16 14:59:18] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 601 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 631 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:59:18] props: codice 0 in 0s - 
+[2026-12-16 14:59:19] bot_props: codice 0 in 1s - 
+[2026-12-16 15:04:20] totale: codice 0 in 1s -   Oklahoma City Thunder - Sacramento Kings (fra 596 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 626 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 686 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:04:20] props: codice 0 in 0s - 
+[2026-12-16 15:04:25] bot_props: codice 0 in 4s - 
+[2026-12-16 15:09:26] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 591 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 621 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 681 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 15:09:27] props: codice 0 in 0s - 
+[2026-12-16 15:09:27] bot_props: codice 0 in 1s - 
+[2026-12-16 15:13:29] pinnapi: codice 0 in 1s - 2026-12-16T15:13:29Z: partite NBA 13, cambiate 11, richieste oggi 32/95
+[2026-12-16 15:13:54] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 15:13:55] espn_infortuni: codice 0 in 1s - Infortuni: 100 giocatori, 3 righe nuove (cambi)
+[2026-12-16 15:13:57] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-16 15:13:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T15:13:57Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

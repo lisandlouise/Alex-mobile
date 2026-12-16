@@ -219,3 +219,36 @@
 [2026-12-16 00:53:16] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-16 00:56:56] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T00:56:56Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
 [2026-12-16 00:57:22] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 00:57:24] salvato: rapido
+[2026-12-16 00:58:05] pinnapi: codice 0 in 1s - 2026-12-16T00:58:05Z: partite NBA 2, cambiate 1, richieste oggi 4/95
+[2026-12-16 00:58:27] totale: codice 0 in 2s - partite nelle prossime 12 ore: 2 |   Cleveland Cavaliers - San Antonio Spurs (fra 2 min): minuti persi nuovi 0.0, in dubbio 30.7 |   Portland Trail Blazers - Denver Nuggets (fra 182 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 00:58:27] props: codice 0 in 0s - 
+[2026-12-16 00:58:27] bot_props: codice 0 in 1s - 
+[2026-12-16 01:01:39] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:03:41] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 176 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 01:03:41] props: codice 0 in 0s - 
+[2026-12-16 01:03:42] bot_props: codice 0 in 1s - 
+[2026-12-16 01:05:47] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:07:27] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 2 righe nuove (cambi)
+[2026-12-16 01:08:49] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-14 | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 171 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 01:08:49] props: codice 0 in 0s - 
+[2026-12-16 01:08:50] bot_props: codice 0 in 0s - 
+[2026-12-16 01:09:53] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:13:14] pinnapi: codice 0 in 1s - 2026-12-16T01:13:14Z: partite NBA 1, cambiate 1, richieste oggi 5/95
+[2026-12-16 01:13:56] totale: codice 0 in 2s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 166 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 01:13:56] props: codice 0 in 0s - 
+[2026-12-16 01:13:56] bot_props: codice 0 in 1s - 
+[2026-12-16 01:14:02] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 128} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:18:04] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 2: 2, 1: 126} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:19:06] totale: codice 0 in 2s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 161 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 01:19:06] props: codice 0 in 0s - 
+[2026-12-16 01:19:07] bot_props: codice 0 in 0s - 
+[2026-12-16 01:22:11] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:24:13] totale: codice 0 in 2s - squadre con una partita iniziata e box non ancora disponibile: CLE, SA | partite nelle prossime 12 ore: 1 |   Portland Trail Blazers - Denver Nuggets (fra 156 min): minuti persi nuovi 0.0, in dubbio 33.7 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 01:24:13] props: codice 0 in 0s - 
+[2026-12-16 01:24:13] bot_props: codice 0 in 1s - 
+[2026-12-16 01:26:16] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 137} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 01:26:40] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-16 01:26:42] salvato: diretta
+[2026-12-16 01:27:02] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T01:27:02Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-16 01:27:42] espn_infortuni: codice 0 in 0s - Infortuni: 100 giocatori, 0 righe nuove (cambi)

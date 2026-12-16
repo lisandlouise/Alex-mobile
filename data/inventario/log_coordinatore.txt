@@ -167,3 +167,10 @@
 [2026-12-16 06:30:18] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
 [2026-12-16 06:30:19] bot_props: codice 0 in 0s - 
 [2026-12-16 06:32:59] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T06:32:59Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-16 06:33:01] salvato: rapido
+[2026-12-16 06:45:21] bot_props: codice 0 in 0s - 
+[2026-12-16 07:00:22] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 07:00:22] props: codice 0 in 0s - 
+[2026-12-16 07:00:24] bot_props: codice 0 in 2s - 
+[2026-12-16 07:02:06] salvato: diretta
+[2026-12-16 07:03:06] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T07:03:06Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

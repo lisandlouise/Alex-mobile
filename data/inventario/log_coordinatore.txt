@@ -189,3 +189,32 @@
 [2026-12-16 22:50:49] bot_props: codice 0 in 1s - 
 [2026-12-16 22:50:52] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-16 22:50:52] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T22:50:52Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 22:51:14] salvato: rapido
+[2026-12-16 22:51:54] espn_infortuni: codice 0 in 0s - Infortuni: 103 giocatori, 2 righe nuove (cambi)
+[2026-12-16 22:52:16] pinnapi: codice 0 in 1s - 2026-12-16T22:52:16Z: partite NBA 13, cambiate 5, richieste oggi 63/95
+[2026-12-16 22:54:25] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 22:56:07] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 124 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 154 min): minuti persi nuovi 20.1, in dubbio 0.0 | Nate Ament (MIL, 20) |   Minnesota Timberwolves - Los Angeles Lakers (fra 214 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 22:56:14] props: codice 0 in 6s - oggi: 13 partite, 26 squadre, 82 giocatori OUT | props punti (pre): codice 0 - https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations |   warnings.warn( | props rimbalzi (pre): codice 0 - https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations |   warnings.warn( | props assist (pre): codice 0 - https://scikit-learn.org/stable
+[2026-12-16 22:56:15] bot_props: codice 0 in 1s - bot: lista 2026-12-16_2256Z inviata: 15 righe
+[2026-12-16 22:56:17] salvato: bot props
+[2026-12-16 22:58:57] diretta: codice 0 in 20s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 10, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 23:01:19] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 119 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 149 min): minuti persi nuovi 20.1, in dubbio 0.0 | Nate Ament (MIL, 20) |   Minnesota Timberwolves - Los Angeles Lakers (fra 209 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 23:01:19] props: codice 0 in 0s - 
+[2026-12-16 23:01:20] bot_props: codice 0 in 1s - 
+[2026-12-16 23:03:08] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 23:06:30] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 114 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 144 min): minuti persi nuovi 20.1, in dubbio 0.0 | Nate Ament (MIL, 20) |   Minnesota Timberwolves - Los Angeles Lakers (fra 204 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 23:06:30] props: codice 0 in 0s - 
+[2026-12-16 23:06:31] bot_props: codice 0 in 1s - 
+[2026-12-16 23:07:33] diretta: codice 0 in 22s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 10, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 23:07:54] pinnapi: codice 0 in 1s - 2026-12-16T23:07:54Z: partite NBA 13, cambiate 13, richieste oggi 64/95
+[2026-12-16 23:11:37] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 108 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 138 min): minuti persi nuovi 20.1, in dubbio 0.0 | Nate Ament (MIL, 20) |   Minnesota Timberwolves - Los Angeles Lakers (fra 198 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 23:11:37] props: codice 0 in 1s - 
+[2026-12-16 23:11:38] bot_props: codice 0 in 1s - 
+[2026-12-16 23:11:47] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 23:12:07] espn_infortuni: codice 0 in 0s - Infortuni: 103 giocatori, 5 righe nuove (cambi)
+[2026-12-16 23:16:07] diretta: codice 0 in 20s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 10, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 23:16:49] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 103 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 133 min): minuti persi nuovi 20.1, in dubbio 0.0 | Nate Ament (MIL, 20) |   Minnesota Timberwolves - Los Angeles Lakers (fra 193 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 23:16:50] props: codice 0 in 0s - 
+[2026-12-16 23:16:50] bot_props: codice 0 in 1s - 
+[2026-12-16 23:20:18] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 23:20:59] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T23:20:59Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0

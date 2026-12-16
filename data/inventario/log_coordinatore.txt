@@ -1,143 +1,26 @@
-[2026-12-16 08:37:26] avvio, durata massima 335 minuti
-[2026-12-16 08:37:27] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 08:37:27] props: codice 0 in 0s - 
-[2026-12-16 08:37:28] bot_props: codice 0 in 1s - 
-[2026-12-16 08:37:29] pinnapi: codice 0 in 1s - 2026-12-16T08:37:29Z: partite NBA 13, cambiate 4, richieste oggi 25/95
-[2026-12-16 08:37:32] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-16 08:37:32] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
-[2026-12-16 08:37:35] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
-[2026-12-16 08:37:35] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T08:37:35Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 08:52:36] bot_props: codice 0 in 1s - bot: esiti completati: 21 righe | bot: riepilogo 2026-12-15 inviato
-[2026-12-16 08:52:38] salvato: bot props
-[2026-12-16 09:07:39] totale: codice 0 in 1s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T08:37:32Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 09:07:40] bot_props: codice 0 in 1s - 
-[2026-12-16 09:07:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T09:07:40Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 09:07:42] salvato: rapido
-[2026-12-16 09:22:42] bot_props: codice 0 in 1s - 
-[2026-12-16 09:37:43] totale: codice 0 in 0s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T08:37:32Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 09:37:43] props: codice 0 in 0s - 
-[2026-12-16 09:37:44] bot_props: codice 0 in 1s - 
-[2026-12-16 09:37:45] pinnapi: codice 0 in 1s - 2026-12-16T09:37:45Z: partite NBA 13, cambiate 4, richieste oggi 26/95
-[2026-12-16 09:38:13] diretta: codice 0 in 28s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 12, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 13, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-16 09:38:13] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
-[2026-12-16 09:38:13] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T09:38:13Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 09:38:15] salvato: rapido
-[2026-12-16 09:52:56] bot_props: codice 0 in 1s - 
-[2026-12-16 10:07:56] totale: codice 0 in 0s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T09:38:13Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 10:07:57] bot_props: codice 0 in 1s - 
-[2026-12-16 10:08:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T10:08:17Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 10:08:19] salvato: rapido
-[2026-12-16 10:22:59] bot_props: codice 0 in 1s - 
-[2026-12-16 10:37:42] salvato: diretta
-[2026-12-16 10:38:02] totale: codice 0 in 0s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T09:38:13Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 10:38:02] props: codice 0 in 0s - 
-[2026-12-16 10:38:03] bot_props: codice 0 in 1s - 
-[2026-12-16 10:38:04] pinnapi: codice 0 in 1s - 2026-12-16T10:38:04Z: partite NBA 13, cambiate 3, richieste oggi 27/95
-[2026-12-16 10:38:30] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-16 10:38:30] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
-[2026-12-16 10:38:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T10:38:30Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 10:38:32] salvato: rapido
-[2026-12-16 10:53:13] bot_props: codice 0 in 1s - 
-[2026-12-16 11:08:13] totale: codice 0 in 1s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T10:38:30Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 11:08:14] bot_props: codice 0 in 1s - 
-[2026-12-16 11:08:34] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T11:08:34Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 11:08:36] salvato: rapido
-[2026-12-16 11:23:17] bot_props: codice 0 in 1s - 
-[2026-12-16 11:37:39] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-16 11:38:20] totale: codice 0 in 0s - infortuni: 99 giocatori nel report (stati: {'Out': 79, 'Day-To-Day': 20, '>dubbio per la nota': 5}), lettura 2026-12-16T10:38:30Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 11:38:20] props: codice 0 in 0s - 
-[2026-12-16 11:38:20] bot_props: codice 0 in 1s - 
-[2026-12-16 11:38:21] pinnapi: codice 0 in 1s - 2026-12-16T11:38:21Z: partite NBA 13, cambiate 6, richieste oggi 28/95
-[2026-12-16 11:39:10] diretta: codice 0 in 29s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 12, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 13, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-16 11:39:10] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
-[2026-12-16 11:39:10] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T11:39:10Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 11:39:12] salvato: rapido
-[2026-12-16 11:53:33] bot_props: codice 0 in 1s - 
-[2026-12-16 12:08:34] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 711 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 711 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:08:35] bot_props: codice 0 in 1s - 
-[2026-12-16 12:09:15] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T12:09:15Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 12:09:17] salvato: rapido
-[2026-12-16 12:13:38] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 706 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 706 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:13:39] bot_props: codice 0 in 1s - 
-[2026-12-16 12:18:40] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 701 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 701 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:18:40] bot_props: codice 0 in 1s - 
-[2026-12-16 12:23:42] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 696 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 696 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:23:42] bot_props: codice 0 in 1s - 
-[2026-12-16 12:28:43] totale: codice 0 in 1s -   Detroit Pistons - Phoenix Suns (fra 691 min): minuti persi nuovi 27.5, in dubbio 0.0 | Collin Gillespie (PHX, 28) |   Indiana Pacers - Golden State Warriors (fra 691 min): minuti persi nuovi 0.0, in dubbio 25.2 |   Orlando Magic - Cleveland Cavaliers (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:28:44] bot_props: codice 0 in 1s - 
-[2026-12-16 12:33:45] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 686 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 716 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:33:46] bot_props: codice 0 in 1s - 
-[2026-12-16 12:37:48] salvato: diretta
-[2026-12-16 12:38:28] props: codice 0 in 0s - 
-[2026-12-16 12:38:29] pinnapi: codice 0 in 1s - 2026-12-16T12:38:29Z: partite NBA 13, cambiate 13, richieste oggi 29/95
-[2026-12-16 12:38:51] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 681 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 711 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:38:51] bot_props: codice 0 in 1s - 
-[2026-12-16 12:39:23] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 346, 1: 135} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-16 12:39:23] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
-[2026-12-16 12:39:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T12:39:23Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 12:39:25] salvato: rapido
-[2026-12-16 12:43:45] props: codice 0 in 0s - 
-[2026-12-16 12:44:06] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 676 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 706 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:44:07] bot_props: codice 0 in 1s - 
-[2026-12-16 12:48:47] props: codice 0 in 0s - 
-[2026-12-16 12:49:09] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 671 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 701 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:49:09] bot_props: codice 0 in 1s - 
-[2026-12-16 12:53:49] props: codice 0 in 0s - 
-[2026-12-16 12:54:11] totale: codice 0 in 1s -   Orlando Magic - Cleveland Cavaliers (fra 666 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 696 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:54:11] bot_props: codice 0 in 1s - 
-[2026-12-16 12:58:51] props: codice 0 in 0s - 
-[2026-12-16 12:59:13] totale: codice 0 in 2s -   Orlando Magic - Cleveland Cavaliers (fra 661 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Brooklyn Nets - Dallas Mavericks (fra 691 min): minuti persi nuovi 0.0, in dubbio 56.3 |   Toronto Raptors - San Antonio Spurs (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 12:59:14] bot_props: codice 0 in 1s - 
-[2026-12-16 12:59:34] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
-[2026-12-16 13:03:54] props: codice 0 in 0s - 
-[2026-12-16 13:04:16] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:04:16] bot_props: codice 0 in 1s - 
-[2026-12-16 13:08:57] props: codice 0 in 0s - 
-[2026-12-16 13:09:18] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:09:19] bot_props: codice 0 in 1s - 
-[2026-12-16 13:09:39] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T13:09:39Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 13:09:41] salvato: rapido
-[2026-12-16 13:14:01] props: codice 0 in 0s - 
-[2026-12-16 13:14:23] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:14:23] bot_props: codice 0 in 1s - 
-[2026-12-16 13:19:04] props: codice 0 in 0s - 
-[2026-12-16 13:19:25] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:19:26] bot_props: codice 0 in 1s - 
-[2026-12-16 13:19:46] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
-[2026-12-16 13:24:06] props: codice 0 in 0s - 
-[2026-12-16 13:24:28] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:24:29] bot_props: codice 0 in 1s - 
-[2026-12-16 13:29:09] props: codice 0 in 0s - 
-[2026-12-16 13:29:31] totale: codice 0 in 2s -   Memphis Grizzlies - Miami Heat (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 |   New Orleans Pelicans - New York Knicks (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:29:31] bot_props: codice 0 in 1s - 
-[2026-12-16 13:34:12] props: codice 0 in 0s - 
-[2026-12-16 13:34:33] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 685 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 685 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 715 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:34:34] bot_props: codice 0 in 1s - 
-[2026-12-16 13:38:35] pinnapi: codice 0 in 1s - 2026-12-16T13:38:35Z: partite NBA 13, cambiate 13, richieste oggi 30/95
-[2026-12-16 13:39:15] props: codice 0 in 0s - 
-[2026-12-16 13:39:37] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 680 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 680 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 710 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:39:38] bot_props: codice 0 in 1s - 
-[2026-12-16 13:40:06] diretta: codice 0 in 28s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 12, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 13, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-16 13:40:06] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
-[2026-12-16 13:40:06] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T13:40:06Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
-[2026-12-16 13:40:08] salvato: rapido
-[2026-12-16 13:44:28] props: codice 0 in 0s - 
-[2026-12-16 13:44:50] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 675 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 675 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 705 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:44:51] bot_props: codice 0 in 1s - 
-[2026-12-16 13:49:31] props: codice 0 in 0s - 
-[2026-12-16 13:49:53] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 670 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 670 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 700 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:49:54] bot_props: codice 0 in 1s - 
-[2026-12-16 13:54:34] props: codice 0 in 0s - 
-[2026-12-16 13:54:56] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 665 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 665 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 695 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:54:56] bot_props: codice 0 in 1s - 
-[2026-12-16 13:59:37] props: codice 0 in 0s - 
-[2026-12-16 13:59:58] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 660 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 660 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 690 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 13:59:59] bot_props: codice 0 in 1s - 
-[2026-12-16 14:00:19] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
-[2026-12-16 14:04:39] props: codice 0 in 0s - 
-[2026-12-16 14:05:01] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 685 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 14:05:02] bot_props: codice 0 in 1s - 
-[2026-12-16 14:09:42] props: codice 0 in 0s - 
-[2026-12-16 14:10:04] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 680 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
-[2026-12-16 14:10:04] bot_props: codice 0 in 1s - 
-[2026-12-16 14:10:24] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T14:10:24Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 14:13:23] avvio, durata massima 335 minuti
+[2026-12-16 14:13:25] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 647 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 647 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 677 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:13:25] props: codice 0 in 0s - 
+[2026-12-16 14:13:26] bot_props: codice 0 in 1s - 
+[2026-12-16 14:13:27] pinnapi: codice 0 in 1s - 2026-12-16T14:13:27Z: partite NBA 13, cambiate 13, richieste oggi 31/95
+[2026-12-16 14:13:33] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 14:13:34] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 1 righe nuove (cambi)
+[2026-12-16 14:13:37] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-16 14:13:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T14:13:37Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0
+[2026-12-16 14:18:38] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 641 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 641 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 671 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:18:39] props: codice 0 in 0s - 
+[2026-12-16 14:18:39] bot_props: codice 0 in 1s - 
+[2026-12-16 14:23:41] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 636 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 636 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 666 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:23:41] props: codice 0 in 0s - 
+[2026-12-16 14:23:42] bot_props: codice 0 in 1s - bot: Telegram getUpdates non riuscito: URLError
+[2026-12-16 14:28:44] totale: codice 0 in 2s -   New Orleans Pelicans - New York Knicks (fra 631 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Sacramento Kings (fra 631 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 661 min): minuti persi nuovi 0.0, in dubbio 20.1 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:28:44] props: codice 0 in 0s - 
+[2026-12-16 14:28:49] bot_props: codice 0 in 5s - 
+[2026-12-16 14:33:51] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 626 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 656 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 716 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:33:51] props: codice 0 in 0s - 
+[2026-12-16 14:33:52] bot_props: codice 0 in 2s - 
+[2026-12-16 14:33:53] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
+[2026-12-16 14:38:55] totale: codice 0 in 2s -   Oklahoma City Thunder - Sacramento Kings (fra 621 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Houston Rockets - Milwaukee Bucks (fra 651 min): minuti persi nuovi 0.0, in dubbio 20.1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 14:38:55] props: codice 0 in 0s - 
+[2026-12-16 14:39:00] bot_props: codice 0 in 5s - 
+[2026-12-16 14:43:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T14:43:40Z UTC | registrazione: 13 partite oggi, 0 con la regola | righe totali 3, nuove 0, completate 0

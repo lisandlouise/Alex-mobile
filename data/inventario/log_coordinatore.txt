@@ -81,3 +81,30 @@
 [2026-12-16 04:28:23] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
 [2026-12-16 04:28:23] props: codice 0 in 0s - 
 [2026-12-16 04:28:24] bot_props: codice 0 in 1s - bot: Telegram getUpdates non riuscito: URLError
+[2026-12-16 04:32:06] salvato: rapido
+[2026-12-16 04:32:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-16T04:32:26Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-16 04:33:07] pinnapi: codice 0 in 1s - 2026-12-16T04:33:07Z: partite NBA 11, cambiate 4, richieste oggi 19/95
+[2026-12-16 04:33:28] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:33:28] props: codice 0 in 0s - 
+[2026-12-16 04:33:31] bot_props: codice 0 in 4s - 
+[2026-12-16 04:33:38] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 04:38:38] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:38:38] props: codice 0 in 0s - 
+[2026-12-16 04:38:39] bot_props: codice 0 in 0s - 
+[2026-12-16 04:42:59] espn_infortuni: codice 0 in 0s - Infortuni: 99 giocatori, 0 righe nuove (cambi)
+[2026-12-16 04:43:40] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:43:40] props: codice 0 in 0s - 
+[2026-12-16 04:43:41] bot_props: codice 0 in 1s - 
+[2026-12-16 04:43:44] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 04:48:24] pinnapi: codice 0 in 1s - 2026-12-16T04:48:24Z: partite NBA 11, cambiate 2, richieste oggi 20/95
+[2026-12-16 04:48:46] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:48:46] props: codice 0 in 0s - 
+[2026-12-16 04:48:46] bot_props: codice 0 in 0s - 
+[2026-12-16 04:53:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:53:47] props: codice 0 in 0s - 
+[2026-12-16 04:53:52] bot_props: codice 0 in 5s - 
+[2026-12-16 04:53:54] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-16 04:58:55] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-15 | squadre con una partita iniziata e box non ancora disponibile: DEN, POR | partite nelle prossime 12 ore: 0 | righe totali 10, nuove quote 0, completate 0
+[2026-12-16 04:58:55] props: codice 0 in 0s - 
+[2026-12-16 04:58:55] bot_props: codice 0 in 0s - 
+[2026-12-16 05:01:57] salvato: diretta

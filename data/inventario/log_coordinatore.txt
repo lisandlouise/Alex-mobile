@@ -33,3 +33,10 @@
 [2026-12-17 09:02:00] totale: codice 0 in 1s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T08:02:11Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
 [2026-12-17 09:02:00] bot_props: codice 0 in 1s - 
 [2026-12-17 09:02:01] pinnapi: codice 0 in 1s - 2026-12-17T09:02:01Z: partite NBA 3, cambiate 1, richieste oggi 25/95
+[2026-12-17 09:02:03] salvato: rapido
+[2026-12-17 09:02:30] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 09:02:31] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 1 righe nuove (cambi)
+[2026-12-17 09:02:31] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T09:02:31Z UTC | registrazione: 3 partite oggi, 1 con la regola |   Indiana Pacers - Portland Trail Blazers: gia' registrata | righe totali 4, nuove 0, completate 0
+[2026-12-17 09:17:11] bot_props: codice 0 in 0s - 
+[2026-12-17 09:32:12] totale: codice 0 in 1s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T09:02:30Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 09:32:12] bot_props: codice 0 in 0s - 

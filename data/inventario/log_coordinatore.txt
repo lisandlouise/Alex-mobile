@@ -31,3 +31,33 @@
 [2026-12-17 01:51:09] props: codice 0 in 0s - 
 [2026-12-17 01:51:10] bot_props: codice 0 in 0s - 
 [2026-12-17 01:54:13] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 01:55:35] salvato: rapido
+[2026-12-17 01:55:56] pinnapi: codice 0 in 1s - 2026-12-17T01:55:56Z: partite NBA 1, cambiate 1, richieste oggi 8/95
+[2026-12-17 01:55:56] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T01:55:56Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-17 01:56:16] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, CHA, CHI, CLE, DAL, DET, GS, HOU, IND, LAC, MEM, MIA, MIL, NO, NY, OKC, ORL, PHX, SA, SAC, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 34 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 01:56:17] props: codice 0 in 0s - 
+[2026-12-17 01:56:17] bot_props: codice 0 in 0s - 
+[2026-12-17 01:58:21] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 02:01:22] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, CHA, CHI, CLE, DAL, DET, GS, HOU, IND, LAC, MEM, MIA, MIL, NO, NY, OKC, ORL, PHX, SA, SAC, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 29 min): minuti persi nuovi 0.0, in dubbio 24.4 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 02:01:23] props: codice 0 in 0s - 
+[2026-12-17 02:01:23] bot_props: codice 0 in 0s - 
+[2026-12-17 02:02:27] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 02:05:47] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 4 righe nuove (cambi)
+[2026-12-17 02:06:28] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, CHA, CHI, CLE, DAL, DET, GS, HOU, IND, LAC, MEM, MIA, MIL, NO, NY, OKC, ORL, PHX, SA, SAC, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 24 min): minuti persi nuovi 24.4, in dubbio 0.0 | Bones Hyland (MIN, 24) | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 02:06:28] props: codice 0 in 0s - 
+[2026-12-17 02:06:29] bot_props: codice 0 in 0s - 
+[2026-12-17 02:06:38] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 02:10:40] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 02:11:01] pinnapi: codice 0 in 1s - 2026-12-17T02:11:01Z: partite NBA 1, cambiate 1, richieste oggi 9/95
+[2026-12-17 02:11:41] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, CHA, CHI, CLE, DAL, DET, GS, HOU, IND, LAC, MEM, MIA, MIL, NO, NY, OKC, ORL, PHX, SA, SAC, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 18 min): minuti persi nuovi 24.4, in dubbio 0.0 | Bones Hyland (MIN, 24) | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 02:11:41] props: codice 0 in 0s - 
+[2026-12-17 02:11:42] bot_props: codice 0 in 0s - 
+[2026-12-17 02:14:45] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 02:16:46] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, CHA, CHI, CLE, DAL, DET, GS, HOU, IND, LAC, MEM, MIA, MIL, NO, NY, OKC, ORL, PHX, SA, SAC, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 13 min): minuti persi nuovi 24.4, in dubbio 0.0 | Bones Hyland (MIN, 24) | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 02:16:46] props: codice 0 in 0s - 
+[2026-12-17 02:16:47] bot_props: codice 0 in 0s - 
+[2026-12-17 02:18:50] diretta: codice 0 in 4s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 02:21:51] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, CHA, CHI, CLE, DAL, DET, GS, HOU, IND, LAC, MEM, MIA, MIL, NO, NY, OKC, ORL, PHX, SA, SAC, TOR, UTAH, WSH | partite nelle prossime 12 ore: 1 |   Minnesota Timberwolves - Los Angeles Lakers (fra 8 min): minuti persi nuovi 24.4, in dubbio 0.0 | Bones Hyland (MIN, 24) | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 02:21:51] props: codice 0 in 0s - 
+[2026-12-17 02:21:51] bot_props: codice 0 in 0s - 
+[2026-12-17 02:22:55] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0

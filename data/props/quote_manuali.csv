@@ -521,12 +521,12 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,10,2.3,2026-12-16T22:08:37Z,0.475,0.0925,no,8,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,15,6.5,2026-12-16T22:08:37Z,0.198,0.287,no,8,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,20,17.0,2026-12-16T22:08:37Z,0.06,0.02,no,8,persa,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,10,1.14,2026-12-16T22:08:37Z,0.845,-0.0367,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,15,1.64,2026-12-16T22:08:37Z,0.627,0.0283,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,20,3.05,2026-12-16T22:08:37Z,0.343,0.0461,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,4,casuale,Noah Clowney,4712896,DAL-BKN,2026-12-17T00:30:00Z,bet365,rimbalzi,3,1.25,2026-12-16T22:08:37Z,0.618,-0.2275,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,4,casuale,Noah Clowney,4712896,DAL-BKN,2026-12-17T00:30:00Z,bet365,rimbalzi,5,2.15,2026-12-16T22:08:37Z,0.309,-0.3357,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,4,casuale,Noah Clowney,4712896,DAL-BKN,2026-12-17T00:30:00Z,bet365,rimbalzi,7,5.0,2026-12-16T22:08:37Z,0.096,-0.52,no,,,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,10,1.14,2026-12-16T22:08:37Z,0.845,-0.0367,no,21,vinta,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,15,1.64,2026-12-16T22:08:37Z,0.627,0.0283,no,21,vinta,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,20,3.05,2026-12-16T22:08:37Z,0.343,0.0461,no,21,vinta,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,4,casuale,Noah Clowney,4712896,DAL-BKN,2026-12-17T00:30:00Z,bet365,rimbalzi,3,1.25,2026-12-16T22:08:37Z,0.618,-0.2275,no,3,vinta,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,4,casuale,Noah Clowney,4712896,DAL-BKN,2026-12-17T00:30:00Z,bet365,rimbalzi,5,2.15,2026-12-16T22:08:37Z,0.309,-0.3357,no,3,persa,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,4,casuale,Noah Clowney,4712896,DAL-BKN,2026-12-17T00:30:00Z,bet365,rimbalzi,7,5.0,2026-12-16T22:08:37Z,0.096,-0.52,no,3,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,6,priorita,Brice Sensabaugh,5105839,UTAH-CHI,2026-12-17T01:00:00Z,bet365,rimbalzi,3,1.33,2026-12-16T22:08:37Z,0.739,-0.0171,no,,,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,6,priorita,Brice Sensabaugh,5105839,UTAH-CHI,2026-12-17T01:00:00Z,bet365,rimbalzi,5,2.6,2026-12-16T22:08:37Z,0.403,0.0478,no,,,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,6,priorita,Brice Sensabaugh,5105839,UTAH-CHI,2026-12-17T01:00:00Z,bet365,rimbalzi,7,7.25,2026-12-16T22:08:37Z,0.169,0.2253,no,,,sera

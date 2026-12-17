@@ -123,3 +123,33 @@
 [2026-12-17 03:23:06] bot_props: codice 0 in 1s - 
 [2026-12-17 03:24:11] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 136, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-17 03:25:33] salvato: diretta
+[2026-12-17 03:25:55] salvato: rapido
+[2026-12-17 03:26:21] espn_box: codice 0 in 6s - Box score: 4 giorni letti, 5 partite nuove, chiamate 9, errori 0
+[2026-12-17 03:26:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T03:26:21Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-17 03:26:41] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 1 righe nuove (cambi)
+[2026-12-17 03:27:01] pinnapi: codice 0 in 1s - 2026-12-17T03:27:01Z: partite NBA 1, cambiate 1, richieste oggi 14/95
+[2026-12-17 03:28:22] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:28:22] props: codice 0 in 0s - 
+[2026-12-17 03:28:23] bot_props: codice 0 in 1s - bot: esiti completati: 3 righe
+[2026-12-17 03:28:25] salvato: bot props
+[2026-12-17 03:33:25] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:33:26] props: codice 0 in 0s - 
+[2026-12-17 03:33:26] bot_props: codice 0 in 1s - bot: esiti completati: 6 righe
+[2026-12-17 03:33:28] salvato: bot props
+[2026-12-17 03:34:34] diretta: codice 0 in 6s - Quote: 2 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 137, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 03:38:35] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:38:35] props: codice 0 in 0s - 
+[2026-12-17 03:38:35] bot_props: codice 0 in 0s - 
+[2026-12-17 03:42:16] pinnapi: codice 0 in 1s - 2026-12-17T03:42:16Z: partite NBA 1, cambiate 0, richieste oggi 15/95
+[2026-12-17 03:43:37] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:43:37] props: codice 0 in 0s - 
+[2026-12-17 03:43:38] bot_props: codice 0 in 0s - 
+[2026-12-17 03:44:43] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 03:46:43] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 0 righe nuove (cambi)
+[2026-12-17 03:48:44] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:48:44] props: codice 0 in 0s - 
+[2026-12-17 03:48:44] bot_props: codice 0 in 0s - 
+[2026-12-17 03:53:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:53:45] props: codice 0 in 0s - 
+[2026-12-17 03:53:45] bot_props: codice 0 in 0s - 
+[2026-12-17 03:54:49] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0

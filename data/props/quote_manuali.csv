@@ -515,9 +515,9 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-15,lista_2026-12-15_1700Z.csv,13,priorita,Nikola Jokic,3112335,DEN-POR,2026-12-16T04:00:00Z,bet365,assist,5,1.05,2026-12-15T19:17:48Z,0.849,-0.1086,no,6,vinta,sera
 2026-12-15,lista_2026-12-15_1700Z.csv,13,priorita,Nikola Jokic,3112335,DEN-POR,2026-12-16T04:00:00Z,bet365,assist,7,1.25,2026-12-15T19:17:48Z,0.577,-0.2788,no,6,persa,sera
 2026-12-15,lista_2026-12-15_1700Z.csv,13,priorita,Nikola Jokic,3112335,DEN-POR,2026-12-16T04:00:00Z,bet365,assist,10,2.25,2026-12-15T19:17:48Z,0.207,-0.5343,no,6,persa,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,3,1.32,2026-12-16T22:08:37Z,0.643,-0.1512,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,5,2.5,2026-12-16T22:08:37Z,0.309,-0.2275,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,7,7.5,2026-12-16T22:08:37Z,0.096,-0.28,no,,,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,3,1.32,2026-12-16T22:08:37Z,0.643,-0.1512,no,3,vinta,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,5,2.5,2026-12-16T22:08:37Z,0.309,-0.2275,no,3,persa,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,7,7.5,2026-12-16T22:08:37Z,0.096,-0.28,no,3,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,10,2.3,2026-12-16T22:08:37Z,0.475,0.0925,no,8,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,15,6.5,2026-12-16T22:08:37Z,0.198,0.287,no,8,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,20,17.0,2026-12-16T22:08:37Z,0.06,0.02,no,8,persa,sera

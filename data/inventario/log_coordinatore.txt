@@ -251,3 +251,34 @@
 [2026-12-17 22:13:41] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-17 22:14:42] pinnapi: codice 0 in 1s - 2026-12-17T22:14:42Z: partite NBA 3, cambiate 2, richieste oggi 59/95
 [2026-12-17 22:14:42] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T22:14:42Z UTC | registrazione: 3 partite oggi, 1 con la regola |   Indiana Pacers - Portland Trail Blazers: gia' registrata | righe totali 4, nuove 0, completate 0
+[2026-12-17 22:14:44] salvato: rapido
+[2026-12-17 22:15:05] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 105 min): minuti persi nuovi 26.8, in dubbio 0.0 | Tyrese Haliburton (IND, 27) |   Philadelphia 76ers - Dallas Mavericks (fra 105 min): minuti persi nuovi 31.3, in dubbio 0.0 | Kyrie Irving (DAL, 31) |   Denver Nuggets - Atlanta Hawks (fra 225 min): minuti persi nuovi 0.0, in dubbio 27.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 22:15:05] props: codice 0 in 0s - 
+[2026-12-17 22:15:06] bot_props: codice 0 in 0s - 
+[2026-12-17 22:15:46] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 4 righe nuove (cambi)
+[2026-12-17 22:16:10] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:20:11] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 100 min): minuti persi nuovi 26.8, in dubbio 0.0 | Tyrese Haliburton (IND, 27) |   Philadelphia 76ers - Dallas Mavericks (fra 100 min): minuti persi nuovi 31.3, in dubbio 0.0 | Kyrie Irving (DAL, 31) |   Denver Nuggets - Atlanta Hawks (fra 220 min): minuti persi nuovi 0.0, in dubbio 27.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 22:20:11] props: codice 0 in 0s - 
+[2026-12-17 22:20:12] bot_props: codice 0 in 0s - 
+[2026-12-17 22:20:17] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:24:21] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:25:22] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 95 min): minuti persi nuovi 26.8, in dubbio 0.0 | Tyrese Haliburton (IND, 27) |   Philadelphia 76ers - Dallas Mavericks (fra 95 min): minuti persi nuovi 31.3, in dubbio 0.0 | Kyrie Irving (DAL, 31) |   Denver Nuggets - Atlanta Hawks (fra 215 min): minuti persi nuovi 0.0, in dubbio 27.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 22:25:22] props: codice 0 in 0s - 
+[2026-12-17 22:25:22] bot_props: codice 0 in 0s - 
+[2026-12-17 22:28:27] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:29:48] pinnapi: codice 0 in 1s - 2026-12-17T22:29:48Z: partite NBA 3, cambiate 2, richieste oggi 60/95
+[2026-12-17 22:30:29] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 90 min): minuti persi nuovi 26.8, in dubbio 0.0 | Tyrese Haliburton (IND, 27) |   Philadelphia 76ers - Dallas Mavericks (fra 90 min): minuti persi nuovi 31.3, in dubbio 0.0 | Kyrie Irving (DAL, 31) |   Denver Nuggets - Atlanta Hawks (fra 210 min): minuti persi nuovi 0.0, in dubbio 27.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 22:30:29] props: codice 0 in 0s - 
+[2026-12-17 22:30:30] bot_props: codice 0 in 0s - 
+[2026-12-17 22:32:33] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:35:34] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 84 min): minuti persi nuovi 26.8, in dubbio 0.0 | Tyrese Haliburton (IND, 27) |   Philadelphia 76ers - Dallas Mavericks (fra 84 min): minuti persi nuovi 31.3, in dubbio 0.0 | Kyrie Irving (DAL, 31) |   Denver Nuggets - Atlanta Hawks (fra 204 min): minuti persi nuovi 0.0, in dubbio 27.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 22:35:34] props: codice 0 in 0s - 
+[2026-12-17 22:35:35] bot_props: codice 0 in 0s - 
+[2026-12-17 22:35:55] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 16 righe nuove (cambi)
+[2026-12-17 22:36:40] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:40:41] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 79 min): minuti persi nuovi 26.8, in dubbio 0.0 | Tyrese Haliburton (IND, 27) |   Philadelphia 76ers - Dallas Mavericks (fra 79 min): minuti persi nuovi 31.3, in dubbio 0.0 | Kyrie Irving (DAL, 31) |   Denver Nuggets - Atlanta Hawks (fra 199 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, complet
+[2026-12-17 22:40:41] props: codice 0 in 0s - 
+[2026-12-17 22:40:41] bot_props: codice 0 in 0s - 
+[2026-12-17 22:40:45] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:44:51] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 22:44:51] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T22:44:51Z UTC | registrazione: 3 partite oggi, 1 con la regola |   Indiana Pacers - Portland Trail Blazers: gia' registrata | righe totali 4, nuove 0, completate 0

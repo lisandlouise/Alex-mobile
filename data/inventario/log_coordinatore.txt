@@ -153,3 +153,29 @@
 [2026-12-17 03:53:45] props: codice 0 in 0s - 
 [2026-12-17 03:53:45] bot_props: codice 0 in 0s - 
 [2026-12-17 03:54:49] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 139, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 03:56:11] salvato: rapido
+[2026-12-17 03:56:31] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T03:56:31Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-17 03:57:31] pinnapi: codice 0 in 1s - 2026-12-17T03:57:31Z: partite NBA 1, cambiate 0, richieste oggi 16/95
+[2026-12-17 03:58:52] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 03:58:52] props: codice 0 in 0s - 
+[2026-12-17 03:58:53] bot_props: codice 0 in 0s - 
+[2026-12-17 04:03:53] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 04:03:53] props: codice 0 in 0s - 
+[2026-12-17 04:03:54] bot_props: codice 0 in 1s - 
+[2026-12-17 04:05:02] diretta: codice 0 in 8s - Quote: 2 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 04:07:02] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 0 righe nuove (cambi)
+[2026-12-17 04:09:03] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 04:09:03] props: codice 0 in 0s - 
+[2026-12-17 04:09:04] bot_props: codice 0 in 1s - 
+[2026-12-17 04:12:44] pinnapi: codice 0 in 1s - 2026-12-17T04:12:44Z: partite NBA 1, cambiate 0, richieste oggi 17/95
+[2026-12-17 04:14:05] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 04:14:05] props: codice 0 in 0s - 
+[2026-12-17 04:14:06] bot_props: codice 0 in 1s - 
+[2026-12-17 04:15:11] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 04:19:12] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 04:19:12] props: codice 0 in 0s - 
+[2026-12-17 04:19:13] bot_props: codice 0 in 1s - 
+[2026-12-17 04:24:13] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: CHI, HOU, LAL, MEM, MIA, MIL, MIN, NO, NY, UTAH | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 04:24:13] props: codice 0 in 0s - 
+[2026-12-17 04:24:14] bot_props: codice 0 in 1s - 
+[2026-12-17 04:25:16] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0

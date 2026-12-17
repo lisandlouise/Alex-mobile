@@ -77,3 +77,26 @@
 [2026-12-17 12:02:49] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 717 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 717 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
 [2026-12-17 12:02:50] bot_props: codice 0 in 1s - 
 [2026-12-17 12:02:51] pinnapi: codice 0 in 1s - 2026-12-17T12:02:51Z: partite NBA 3, cambiate 1, richieste oggi 28/95
+[2026-12-17 12:02:52] salvato: rapido
+[2026-12-17 12:03:17] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 359, 1: 133} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 12:03:17] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 1 righe nuove (cambi)
+[2026-12-17 12:03:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T12:03:17Z UTC | registrazione: 3 partite oggi, 1 con la regola |   Indiana Pacers - Portland Trail Blazers: gia' registrata | righe totali 4, nuove 0, completate 0
+[2026-12-17 12:07:38] props: codice 0 in 0s - 
+[2026-12-17 12:07:59] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 712 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 712 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 12:08:03] bot_props: codice 0 in 4s - 
+[2026-12-17 12:12:43] props: codice 0 in 0s - 
+[2026-12-17 12:13:04] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 707 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 707 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 12:13:05] bot_props: codice 0 in 2s - 
+[2026-12-17 12:17:45] props: codice 0 in 0s - 
+[2026-12-17 12:18:06] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 702 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 702 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 12:18:07] bot_props: codice 0 in 1s - 
+[2026-12-17 12:22:47] props: codice 0 in 0s - 
+[2026-12-17 12:23:08] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 697 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 697 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 12:23:09] bot_props: codice 0 in 2s - 
+[2026-12-17 12:23:30] espn_infortuni: codice 0 in 0s - Infortuni: 102 giocatori, 2 righe nuove (cambi)
+[2026-12-17 12:27:50] props: codice 0 in 0s - 
+[2026-12-17 12:28:11] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 692 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 692 min): minuti persi nuovi 0.0, in dubbio 31.3 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 12:28:11] bot_props: codice 0 in 1s - 
+[2026-12-17 12:32:51] props: codice 0 in 0s - 
+[2026-12-17 12:33:12] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Indiana Pacers - Portland Trail Blazers (fra 687 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 687 min): minuti persi nuovi 0.0, in dubbio 31.3 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 12:33:13] bot_props: codice 0 in 1s - 

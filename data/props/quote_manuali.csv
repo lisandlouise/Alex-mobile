@@ -518,9 +518,9 @@ data,lista,numero_riga,tipo,giocatore,pid,partita,inizio_partita_utc,bookmaker,s
 2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,3,1.32,2026-12-16T22:08:37Z,0.643,-0.1512,no,,,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,5,2.5,2026-12-16T22:08:37Z,0.309,-0.2275,no,,,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,1,casuale,Desmond Bane,4066320,CLE-ORL,2026-12-17T00:00:00Z,bet365,rimbalzi,7,7.5,2026-12-16T22:08:37Z,0.096,-0.28,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,10,2.3,2026-12-16T22:08:37Z,0.475,0.0925,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,15,6.5,2026-12-16T22:08:37Z,0.198,0.287,no,,,sera
-2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,20,17.0,2026-12-16T22:08:37Z,0.06,0.02,no,,,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,10,2.3,2026-12-16T22:08:37Z,0.475,0.0925,no,8,persa,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,15,6.5,2026-12-16T22:08:37Z,0.198,0.287,no,8,persa,sera
+2026-12-16,lista_2026-12-16_1702Z.csv,2,casuale,Derrick Jones Jr.,3936099,LAC-CHA,2026-12-17T00:00:00Z,bet365,punti,20,17.0,2026-12-16T22:08:37Z,0.06,0.02,no,8,persa,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,10,1.14,2026-12-16T22:08:37Z,0.845,-0.0367,no,,,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,15,1.64,2026-12-16T22:08:37Z,0.627,0.0283,no,,,sera
 2026-12-16,lista_2026-12-16_1702Z.csv,3,casuale,Mikel Brown Jr.,5101761,DAL-BKN,2026-12-17T00:30:00Z,bet365,punti,20,3.05,2026-12-16T22:08:37Z,0.343,0.0461,no,,,sera

@@ -208,3 +208,30 @@
 [2026-12-17 04:54:38] props: codice 0 in 0s - 
 [2026-12-17 04:54:39] bot_props: codice 0 in 0s - 
 [2026-12-17 04:55:41] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 04:56:23] salvato: rapido
+[2026-12-17 04:56:43] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T04:56:43Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-17 04:58:24] pinnapi: codice 0 in 1s - 2026-12-17T04:58:24Z: partite NBA 1, cambiate 1, richieste oggi 20/95
+[2026-12-17 04:59:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: LAL, MIN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 04:59:45] props: codice 0 in 0s - 
+[2026-12-17 04:59:45] bot_props: codice 0 in 0s - 
+[2026-12-17 05:04:46] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: LAL, MIN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:04:46] props: codice 0 in 0s - 
+[2026-12-17 05:04:47] bot_props: codice 0 in 0s - 
+[2026-12-17 05:05:49] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 05:07:29] espn_infortuni: codice 0 in 0s - Infortuni: 101 giocatori, 0 righe nuove (cambi)
+[2026-12-17 05:09:50] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: LAL, MIN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:09:50] props: codice 0 in 0s - 
+[2026-12-17 05:09:50] bot_props: codice 0 in 0s - 
+[2026-12-17 05:13:31] pinnapi: codice 0 in 1s - 2026-12-17T05:13:31Z: partite NBA 1, cambiate 1, richieste oggi 21/95
+[2026-12-17 05:14:52] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: LAL, MIN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:14:52] props: codice 0 in 0s - 
+[2026-12-17 05:14:52] bot_props: codice 0 in 0s - 
+[2026-12-17 05:15:55] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 05:19:55] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: LAL, MIN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:19:55] props: codice 0 in 0s - 
+[2026-12-17 05:19:56] bot_props: codice 0 in 0s - 
+[2026-12-17 05:24:56] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | squadre con una partita iniziata e box non ancora disponibile: LAL, MIN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:24:56] props: codice 0 in 0s - 
+[2026-12-17 05:24:57] bot_props: codice 0 in 0s - 
+[2026-12-17 05:25:39] salvato: diretta
+[2026-12-17 05:26:03] diretta: codice 0 in 4s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0

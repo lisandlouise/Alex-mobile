@@ -70,3 +70,29 @@
 [2026-12-17 14:03:41] props: codice 0 in 0s - 
 [2026-12-17 14:03:42] bot_props: codice 0 in 1s - 
 [2026-12-17 14:08:22] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T14:08:22Z UTC | registrazione: 3 partite oggi, 1 con la regola |   Indiana Pacers - Portland Trail Blazers: gia' registrata | righe totali 4, nuove 0, completate 0
+[2026-12-17 14:08:24] salvato: rapido
+[2026-12-17 14:08:45] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 591 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 591 min): minuti persi nuovi 0.0, in dubbio 31.3 |   Denver Nuggets - Atlanta Hawks (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 14:08:45] props: codice 0 in 0s - 
+[2026-12-17 14:08:46] bot_props: codice 0 in 1s - 
+[2026-12-17 14:13:47] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 586 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 586 min): minuti persi nuovi 0.0, in dubbio 31.3 |   Denver Nuggets - Atlanta Hawks (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 14:13:47] props: codice 0 in 0s - 
+[2026-12-17 14:13:48] bot_props: codice 0 in 1s - 
+[2026-12-17 14:18:28] espn_infortuni: codice 0 in 0s - Infortuni: 102 giocatori, 1 righe nuove (cambi)
+[2026-12-17 14:18:49] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 581 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 581 min): minuti persi nuovi 0.0, in dubbio 31.3 |   Denver Nuggets - Atlanta Hawks (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 14:18:49] props: codice 0 in 0s - 
+[2026-12-17 14:18:50] bot_props: codice 0 in 1s - 
+[2026-12-17 14:23:51] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 576 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 576 min): minuti persi nuovi 0.0, in dubbio 31.3 |   Denver Nuggets - Atlanta Hawks (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 14:23:51] props: codice 0 in 0s - 
+[2026-12-17 14:23:52] bot_props: codice 0 in 1s - 
+[2026-12-17 14:28:53] totale: codice 0 in 1s -   Indiana Pacers - Portland Trail Blazers (fra 571 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 571 min): minuti persi nuovi 0.0, in dubbio 31.3 |   Denver Nuggets - Atlanta Hawks (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 14:28:53] props: codice 0 in 0s - 
+[2026-12-17 14:28:54] bot_props: codice 0 in 1s - 
+[2026-12-17 14:33:55] totale: codice 0 in 2s -   Indiana Pacers - Portland Trail Blazers (fra 566 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Philadelphia 76ers - Dallas Mavericks (fra 566 min): minuti persi nuovi 0.0, in dubbio 31.3 |   Denver Nuggets - Atlanta Hawks (fra 686 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 14:33:56] props: codice 0 in 0s - 
+[2026-12-17 14:33:56] bot_props: codice 0 in 1s - 
+[2026-12-17 14:37:18] salvato: diretta
+[2026-12-17 14:37:40] pinnapi: codice 0 in 1s - 2026-12-17T14:37:39Z: partite NBA 3, cambiate 3, richieste oggi 31/95
+[2026-12-17 14:38:11] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 14:38:15] espn_box: codice 0 in 4s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-17 14:38:35] espn_infortuni: codice 0 in 0s - Infortuni: 102 giocatori, 1 righe nuove (cambi)
+[2026-12-17 14:38:36] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-17T14:38:35Z UTC | registrazione: 3 partite oggi, 1 con la regola |   Indiana Pacers - Portland Trail Blazers: gia' registrata | righe totali 4, nuove 0, completate 0

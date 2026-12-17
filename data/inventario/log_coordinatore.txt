@@ -235,3 +235,27 @@
 [2026-12-17 05:24:57] bot_props: codice 0 in 0s - 
 [2026-12-17 05:25:39] salvato: diretta
 [2026-12-17 05:26:03] diretta: codice 0 in 4s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 05:26:44] salvato: rapido
+[2026-12-17 05:27:07] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-17 05:27:07] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-17T05:27:07Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 3, nuove 0, completate 0
+[2026-12-17 05:30:08] totale: codice 0 in 1s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T05:07:29Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:30:08] props: codice 0 in 0s - 
+[2026-12-17 05:30:08] bot_props: codice 0 in 0s - 
+[2026-12-17 05:35:09] totale: codice 0 in 1s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T05:07:29Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:35:09] props: codice 0 in 0s - 
+[2026-12-17 05:35:09] bot_props: codice 0 in 0s - 
+[2026-12-17 05:36:12] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 05:40:12] totale: codice 0 in 0s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T05:07:29Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:40:12] props: codice 0 in 0s - 
+[2026-12-17 05:40:13] bot_props: codice 0 in 0s - 
+[2026-12-17 05:45:13] totale: codice 0 in 0s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T05:07:29Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:45:13] props: codice 0 in 0s - 
+[2026-12-17 05:45:14] bot_props: codice 0 in 0s - 
+[2026-12-17 05:46:16] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-17 05:50:16] totale: codice 0 in 1s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T05:07:29Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:50:17] props: codice 0 in 0s - 
+[2026-12-17 05:50:17] bot_props: codice 0 in 0s - 
+[2026-12-17 05:55:18] totale: codice 0 in 0s - infortuni: 101 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 5, '>dubbio per la nota': 3}), lettura 2026-12-17T05:07:29Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-16 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-17 05:55:18] props: codice 0 in 0s - 
+[2026-12-17 05:55:18] bot_props: codice 0 in 0s - 
+[2026-12-17 05:56:21] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0

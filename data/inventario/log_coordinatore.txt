@@ -11,3 +11,12 @@
 [2026-12-18 11:30:40] totale: codice 0 in 1s - infortuni: 110 giocatori nel report (stati: {'Day-To-Day': 28, 'Out': 82, '>dubbio per la nota': 7}), lettura 2026-12-18T11:00:35Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
 [2026-12-18 11:30:40] bot_props: codice 0 in 0s - 
 [2026-12-18 11:30:41] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T11:30:40Z UTC | registrazione: 12 partite oggi, 0 con la regola | righe totali 4, nuove 0, completate 0
+[2026-12-18 11:30:42] salvato: rapido
+[2026-12-18 11:45:43] bot_props: codice 0 in 0s - 
+[2026-12-18 12:00:44] totale: codice 0 in 1s -   Charlotte Hornets - Oklahoma City Thunder (fra 719 min): minuti persi nuovi 30.0, in dubbio 0.0 | Coby White (CHA, 30) |   Washington Wizards - New York Knicks (fra 719 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - Golden State Warriors (fra 719 min): minuti persi nuovi 36.2, in dubbio 26.1 | Scottie Barnes (TOR, 36) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 12:00:44] props: codice 0 in 0s - 
+[2026-12-18 12:00:45] bot_props: codice 0 in 0s - 
+[2026-12-18 12:00:46] pinnapi: codice 0 in 1s - 2026-12-18T12:00:46Z: partite NBA 12, cambiate 8, richieste oggi 29/95
+[2026-12-18 12:00:59] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 338, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 12:01:00] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 1 righe nuove (cambi)
+[2026-12-18 12:01:00] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T12:01:00Z UTC | registrazione: 12 partite oggi, 0 con la regola | righe totali 4, nuove 0, completate 0

@@ -1636,3 +1636,4 @@
 {"t":1797550604,"a":"3917376","team":"Philadelphia 76ers","n":"Jaylen Brown","ev":"gone","s":"Out"}
 {"t":1797550604,"a":"3912848","team":"Philadelphia 76ers","n":"Dean Wade","ev":"gone","s":"Out"}
 {"t":1797550604,"a":"3064560","team":"San Antonio Spurs","n":"Luke Kornet","ev":"gone","s":"Day-To-Day"}
+{"team":"Phoenix Suns","n":"Koa Peat","pos":"F","s":"Out","d":"2026-12-17T23:27Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Soreness","side":"Left","returnDate":"2026-12-20"},"c":"Peat (ankle) has been ruled out for Friday's game against the Bucks.","t":1797551340,"a":"5041953","ev":"chg"}

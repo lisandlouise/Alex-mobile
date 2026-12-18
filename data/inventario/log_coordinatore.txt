@@ -64,3 +64,34 @@
 [2026-12-18 00:49:18] pinnapi: codice 0 in 1s - 2026-12-18T00:49:18Z: partite NBA 1, cambiate 1, richieste oggi 4/95
 [2026-12-18 00:49:20] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-18 00:49:20] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T00:49:20Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0
+[2026-12-18 00:49:22] salvato: rapido
+[2026-12-18 00:49:43] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
+[2026-12-18 00:50:43] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DAL, IND, PHI, POR | partite nelle prossime 12 ore: 1 |   Denver Nuggets - Atlanta Hawks (fra 69 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 00:50:43] props: codice 0 in 0s - 
+[2026-12-18 00:50:44] bot_props: codice 0 in 1s - 
+[2026-12-18 00:50:46] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 00:54:51] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 00:55:53] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DAL, IND, PHI, POR | partite nelle prossime 12 ore: 1 |   Denver Nuggets - Atlanta Hawks (fra 64 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 00:55:53] props: codice 0 in 0s - 
+[2026-12-18 00:55:54] bot_props: codice 0 in 1s - 
+[2026-12-18 00:58:57] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 01:00:58] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DAL, IND, PHI, POR | partite nelle prossime 12 ore: 1 |   Denver Nuggets - Atlanta Hawks (fra 59 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 01:00:58] props: codice 0 in 0s - 
+[2026-12-18 01:00:59] bot_props: codice 0 in 1s - 
+[2026-12-18 01:03:13] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 01:04:35] pinnapi: codice 0 in 1s - 2026-12-18T01:04:35Z: partite NBA 1, cambiate 1, richieste oggi 5/95
+[2026-12-18 01:06:16] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DAL, IND, PHI, POR | partite nelle prossime 12 ore: 1 |   Denver Nuggets - Atlanta Hawks (fra 54 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 01:06:16] props: codice 0 in 0s - 
+[2026-12-18 01:06:17] bot_props: codice 0 in 1s - 
+[2026-12-18 01:07:19] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 01:10:00] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
+[2026-12-18 01:11:21] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DAL, IND, PHI, POR | partite nelle prossime 12 ore: 1 |   Denver Nuggets - Atlanta Hawks (fra 49 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 01:11:21] props: codice 0 in 0s - 
+[2026-12-18 01:11:22] bot_props: codice 0 in 1s - 
+[2026-12-18 01:11:27] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 01:15:30] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 01:16:31] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DAL, IND, PHI, POR | partite nelle prossime 12 ore: 1 |   Denver Nuggets - Atlanta Hawks (fra 43 min): minuti persi nuovi 27.0, in dubbio 0.0 | Aaron Gordon (DEN, 27) | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 01:16:32] props: codice 0 in 0s - 
+[2026-12-18 01:16:32] bot_props: codice 0 in 1s - 
+[2026-12-18 01:19:38] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 129} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 01:19:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T01:19:38Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0

@@ -24,3 +24,17 @@
 [2026-12-18 05:50:05] totale: codice 0 in 1s - infortuni: 110 giocatori nel report (stati: {'Day-To-Day': 28, 'Out': 82, '>dubbio per la nota': 7}), lettura 2026-12-18T05:24:50Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
 [2026-12-18 05:50:06] props: codice 0 in 0s - 
 [2026-12-18 05:50:06] bot_props: codice 0 in 1s - 
+[2026-12-18 05:54:48] salvato: rapido
+[2026-12-18 05:55:09] totale: codice 0 in 1s - infortuni: 110 giocatori nel report (stati: {'Day-To-Day': 28, 'Out': 82, '>dubbio per la nota': 7}), lettura 2026-12-18T05:24:50Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 05:55:09] props: codice 0 in 0s - 
+[2026-12-18 05:55:09] bot_props: codice 0 in 1s - 
+[2026-12-18 05:55:13] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 05:55:13] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T05:55:13Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0
+[2026-12-18 06:00:14] totale: codice 0 in 1s - infortuni: 110 giocatori nel report (stati: {'Day-To-Day': 28, 'Out': 82, '>dubbio per la nota': 7}), lettura 2026-12-18T05:24:50Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 06:00:14] props: codice 0 in 0s - 
+[2026-12-18 06:00:14] bot_props: codice 0 in 1s - 
+[2026-12-18 06:05:24] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 06:15:24] bot_props: codice 0 in 1s - 
+[2026-12-18 06:25:06] pinnapi: codice 0 in 1s - 2026-12-18T06:25:06Z: partite NBA 11, cambiate 4, richieste oggi 23/95
+[2026-12-18 06:25:06] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 1 righe nuove (cambi)
+[2026-12-18 06:25:08] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0

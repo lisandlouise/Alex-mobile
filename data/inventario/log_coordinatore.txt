@@ -63,3 +63,24 @@
 [2026-12-18 13:01:33] diretta: codice 0 in 20s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-18 13:01:33] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
 [2026-12-18 13:01:34] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-18T13:01:33Z UTC | registrazione: 12 partite oggi, 0 con la regola | righe totali 4, nuove 0, completate 0
+[2026-12-18 13:01:36] salvato: rapido
+[2026-12-18 13:01:58] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 718 min): minuti persi nuovi 0.0, in dubbio 70.7 |   New Orleans Pelicans - Sacramento Kings (fra 718 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 718 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 13:01:58] props: codice 0 in 0s - 
+[2026-12-18 13:01:59] bot_props: codice 0 in 0s - 
+[2026-12-18 13:07:01] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 713 min): minuti persi nuovi 0.0, in dubbio 70.7 |   New Orleans Pelicans - Sacramento Kings (fra 713 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 713 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 13:07:01] props: codice 0 in 0s - 
+[2026-12-18 13:07:02] bot_props: codice 0 in 0s - 
+[2026-12-18 13:12:04] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 708 min): minuti persi nuovi 0.0, in dubbio 70.7 |   New Orleans Pelicans - Sacramento Kings (fra 708 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 708 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 13:12:04] props: codice 0 in 0s - 
+[2026-12-18 13:12:05] bot_props: codice 0 in 0s - 
+[2026-12-18 13:17:07] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 703 min): minuti persi nuovi 0.0, in dubbio 70.7 |   New Orleans Pelicans - Sacramento Kings (fra 703 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 703 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 13:17:07] props: codice 0 in 0s - 
+[2026-12-18 13:17:08] bot_props: codice 0 in 0s - 
+[2026-12-18 13:21:48] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 1 righe nuove (cambi)
+[2026-12-18 13:22:10] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 698 min): minuti persi nuovi 0.0, in dubbio 70.7 |   New Orleans Pelicans - Sacramento Kings (fra 698 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 698 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 13:22:11] props: codice 0 in 0s - 
+[2026-12-18 13:22:11] bot_props: codice 0 in 0s - 
+[2026-12-18 13:27:13] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 693 min): minuti persi nuovi 0.0, in dubbio 70.7 |   New Orleans Pelicans - Sacramento Kings (fra 693 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 13:27:14] props: codice 0 in 0s - 
+[2026-12-18 13:27:15] bot_props: codice 0 in 1s - 
+[2026-12-18 13:31:35] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T13:31:35Z UTC | registrazione: 12 partite oggi, 0 con la regola | righe totali 4, nuove 0, completate 0

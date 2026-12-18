@@ -243,3 +243,30 @@
 [2026-12-18 03:49:08] salvato: diretta
 [2026-12-18 03:49:51] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-18 03:50:31] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T03:50:31Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0
+[2026-12-18 03:50:32] salvato: rapido
+[2026-12-18 03:51:14] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 03:51:14] props: codice 0 in 0s - 
+[2026-12-18 03:51:14] bot_props: codice 0 in 1s - 
+[2026-12-18 03:51:35] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 1 righe nuove (cambi)
+[2026-12-18 03:52:16] pinnapi: codice 0 in 1s - 2026-12-18T03:52:16Z: partite NBA 11, cambiate 1, richieste oggi 16/95
+[2026-12-18 03:55:02] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 03:56:23] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 03:56:24] props: codice 0 in 0s - 
+[2026-12-18 03:56:24] bot_props: codice 0 in 1s - 
+[2026-12-18 04:01:25] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 04:01:25] props: codice 0 in 0s - 
+[2026-12-18 04:01:26] bot_props: codice 0 in 1s - 
+[2026-12-18 04:05:14] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 126, 1: 127} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 04:06:36] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 04:06:36] props: codice 0 in 0s - 
+[2026-12-18 04:06:36] bot_props: codice 0 in 1s - 
+[2026-12-18 04:07:17] pinnapi: codice 0 in 1s - 2026-12-18T04:07:17Z: partite NBA 11, cambiate 4, richieste oggi 17/95
+[2026-12-18 04:11:39] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 04:11:39] props: codice 0 in 0s - 
+[2026-12-18 04:11:39] bot_props: codice 0 in 1s - 
+[2026-12-18 04:11:40] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 2 righe nuove (cambi)
+[2026-12-18 04:15:23] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 04:16:44] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-17 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN | partite nelle prossime 12 ore: 0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 04:16:44] props: codice 0 in 0s - 
+[2026-12-18 04:16:45] bot_props: codice 0 in 1s - 
+[2026-12-18 04:20:45] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T04:20:45Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0

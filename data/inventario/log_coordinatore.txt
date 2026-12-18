@@ -41,3 +41,25 @@
 [2026-12-18 12:31:15] props: codice 0 in 0s - 
 [2026-12-18 12:31:16] bot_props: codice 0 in 0s - 
 [2026-12-18 12:31:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T12:31:16Z UTC | registrazione: 12 partite oggi, 0 con la regola | righe totali 4, nuove 0, completate 0
+[2026-12-18 12:31:18] salvato: rapido
+[2026-12-18 12:36:19] totale: codice 0 in 2s -   Boston Celtics - Utah Jazz (fra 714 min): minuti persi nuovi 0.0, in dubbio 21.6 |   Brooklyn Nets - Orlando Magic (fra 714 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Cleveland Cavaliers (fra 714 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 12:36:20] props: codice 0 in 0s - 
+[2026-12-18 12:36:20] bot_props: codice 0 in 0s - 
+[2026-12-18 12:41:22] totale: codice 0 in 2s -   Boston Celtics - Utah Jazz (fra 709 min): minuti persi nuovi 0.0, in dubbio 21.6 |   Brooklyn Nets - Orlando Magic (fra 709 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Cleveland Cavaliers (fra 709 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 12:41:22] props: codice 0 in 0s - 
+[2026-12-18 12:41:23] bot_props: codice 0 in 0s - 
+[2026-12-18 12:41:23] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
+[2026-12-18 12:46:24] totale: codice 0 in 2s -   Boston Celtics - Utah Jazz (fra 704 min): minuti persi nuovi 0.0, in dubbio 21.6 |   Brooklyn Nets - Orlando Magic (fra 704 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Cleveland Cavaliers (fra 704 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 12:46:25] props: codice 0 in 0s - 
+[2026-12-18 12:46:25] bot_props: codice 0 in 1s - 
+[2026-12-18 12:51:27] totale: codice 0 in 2s -   Boston Celtics - Utah Jazz (fra 699 min): minuti persi nuovi 0.0, in dubbio 21.6 |   Brooklyn Nets - Orlando Magic (fra 699 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Cleveland Cavaliers (fra 699 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 12:51:27] props: codice 0 in 0s - 
+[2026-12-18 12:51:28] bot_props: codice 0 in 1s - 
+[2026-12-18 12:56:30] totale: codice 0 in 2s -   Boston Celtics - Utah Jazz (fra 694 min): minuti persi nuovi 0.0, in dubbio 21.6 |   Brooklyn Nets - Orlando Magic (fra 694 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Cleveland Cavaliers (fra 694 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 13, nuove quote 0, completate 0
+[2026-12-18 12:56:30] props: codice 0 in 0s - 
+[2026-12-18 12:56:30] bot_props: codice 0 in 0s - 
+[2026-12-18 13:00:33] salvato: diretta
+[2026-12-18 13:00:53] pinnapi: codice 0 in 0s - 2026-12-18T13:00:53Z: partite NBA 12, cambiate 7, richieste oggi 30/95
+[2026-12-18 13:01:33] diretta: codice 0 in 20s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 13:01:33] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
+[2026-12-18 13:01:34] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-18T13:01:33Z UTC | registrazione: 12 partite oggi, 0 con la regola | righe totali 4, nuove 0, completate 0

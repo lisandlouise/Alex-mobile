@@ -145,3 +145,12 @@
 [2026-12-19 07:35:24] bot_props: codice 0 in 0s - 
 [2026-12-19 07:48:27] salvato: diretta
 [2026-12-19 07:49:07] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-19T07:49:07Z UTC | registrazione: 4 partite oggi, 1 con la regola |   Charlotte Hornets - Portland Trail Blazers: gia' registrata | righe totali 5, nuove 0, completate 0
+[2026-12-19 07:49:09] salvato: rapido
+[2026-12-19 07:50:29] bot_props: codice 0 in 1s - 
+[2026-12-19 08:00:59] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 08:04:41] pinnapi: codice 0 in 1s - 2026-12-19T08:04:41Z: partite NBA 4, cambiate 1, richieste oggi 23/95
+[2026-12-19 08:05:21] props: codice 0 in 0s - 
+[2026-12-19 08:05:42] totale: codice 0 in 1s - infortuni: 116 giocatori nel report (stati: {'Out': 76, 'Day-To-Day': 40, '>dubbio per la nota': 4}), lettura 2026-12-19T07:09:39Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-18 | partite nelle prossime 12 ore: 0 | righe totali 17, nuove quote 0, completate 0
+[2026-12-19 08:05:42] bot_props: codice 0 in 0s - 
+[2026-12-19 08:09:43] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 1 righe nuove (cambi)
+[2026-12-19 08:19:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-19T08:19:23Z UTC | registrazione: 4 partite oggi, 1 con la regola |   Charlotte Hornets - Portland Trail Blazers: gia' registrata | righe totali 5, nuove 0, completate 0

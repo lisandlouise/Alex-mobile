@@ -154,3 +154,8 @@
 [2026-12-19 08:05:42] bot_props: codice 0 in 0s - 
 [2026-12-19 08:09:43] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 1 righe nuove (cambi)
 [2026-12-19 08:19:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-19T08:19:23Z UTC | registrazione: 4 partite oggi, 1 con la regola |   Charlotte Hornets - Portland Trail Blazers: gia' registrata | righe totali 5, nuove 0, completate 0
+[2026-12-19 08:19:25] salvato: rapido
+[2026-12-19 08:20:45] bot_props: codice 0 in 0s - 
+[2026-12-19 08:35:46] totale: codice 0 in 1s - infortuni: 116 giocatori nel report (stati: {'Out': 76, 'Day-To-Day': 40, '>dubbio per la nota': 4}), lettura 2026-12-19T08:09:42Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-18 | partite nelle prossime 12 ore: 0 | righe totali 17, nuove quote 0, completate 0
+[2026-12-19 08:35:46] bot_props: codice 0 in 0s - 
+[2026-12-19 08:49:27] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-19T08:49:27Z UTC | registrazione: 4 partite oggi, 1 con la regola |   Charlotte Hornets - Portland Trail Blazers: gia' registrata | righe totali 5, nuove 0, completate 0

@@ -95,3 +95,33 @@
 [2026-12-18 23:41:42] bot_props: codice 0 in 1s - 
 [2026-12-18 23:42:36] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-18 23:42:56] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-18T23:42:56Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0
+[2026-12-18 23:42:58] salvato: rapido
+[2026-12-18 23:43:19] pinnapi: codice 0 in 1s - 2026-12-18T23:43:19Z: partite NBA 12, cambiate 9, richieste oggi 67/95
+[2026-12-18 23:46:21] totale: codice 0 in 2s -   Minnesota Timberwolves - Los Angeles Lakers (fra 74 min): minuti persi nuovi 0.0, in dubbio 37.0 |   New Orleans Pelicans - Sacramento Kings (fra 74 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 74 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 17, nuove quote 21, completate 0
+[2026-12-18 23:46:54] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 23:47:14] props: codice 0 in 0s - 
+[2026-12-18 23:47:15] bot_props: codice 0 in 1s - 
+[2026-12-18 23:51:09] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 23:51:30] totale: codice 0 in 1s -   Minnesota Timberwolves - Los Angeles Lakers (fra 69 min): minuti persi nuovi 0.0, in dubbio 37.0 |   New Orleans Pelicans - Sacramento Kings (fra 69 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 69 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 17, nuove quote 0, completate 0
+[2026-12-18 23:52:30] props: codice 0 in 0s - 
+[2026-12-18 23:52:31] bot_props: codice 0 in 1s - 
+[2026-12-18 23:53:11] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 4 righe nuove (cambi)
+[2026-12-18 23:55:26] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-18 23:56:48] totale: codice 0 in 1s -   Minnesota Timberwolves - Los Angeles Lakers (fra 63 min): minuti persi nuovi 0.0, in dubbio 37.0 |   New Orleans Pelicans - Sacramento Kings (fra 63 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 63 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 17, nuove quote 0, completate 0
+[2026-12-18 23:57:48] props: codice 0 in 0s - 
+[2026-12-18 23:57:49] bot_props: codice 0 in 1s - 
+[2026-12-18 23:58:29] pinnapi: codice 0 in 1s - 2026-12-18T23:58:29Z: partite NBA 12, cambiate 12, richieste oggi 68/95
+[2026-12-18 23:59:44] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 00:02:05] totale: codice 0 in 1s -   Minnesota Timberwolves - Los Angeles Lakers (fra 58 min): minuti persi nuovi 0.0, in dubbio 37.0 |   New Orleans Pelicans - Sacramento Kings (fra 58 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 58 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 17, nuove quote 0, completate 0
+[2026-12-19 00:03:05] props: codice 0 in 0s - 
+[2026-12-19 00:03:06] bot_props: codice 0 in 1s - 
+[2026-12-19 00:04:06] diretta: codice 0 in 20s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 00:07:08] totale: codice 0 in 1s -   Minnesota Timberwolves - Los Angeles Lakers (fra 53 min): minuti persi nuovi 0.0, in dubbio 37.0 |   New Orleans Pelicans - Sacramento Kings (fra 53 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 53 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 17, nuove quote 21, completate 0
+[2026-12-19 00:08:08] props: codice 0 in 0s - 
+[2026-12-19 00:08:08] bot_props: codice 0 in 1s - 
+[2026-12-19 00:08:18] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 00:12:00] salvato: diretta
+[2026-12-19 00:12:22] totale: codice 0 in 1s -   Minnesota Timberwolves - Los Angeles Lakers (fra 48 min): minuti persi nuovi 0.0, in dubbio 37.0 |   New Orleans Pelicans - Sacramento Kings (fra 48 min): minuti persi nuovi 32.9, in dubbio 0.0 | Keegan Murray (SAC, 33) |   San Antonio Spurs - Chicago Bulls (fra 48 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 17, nuove quote 0, completate 0
+[2026-12-19 00:12:36] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 128, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 00:12:58] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-19 00:12:58] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-19T00:12:58Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 4, nuove 0, completate 0

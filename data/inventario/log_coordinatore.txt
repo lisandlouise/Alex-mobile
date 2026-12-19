@@ -127,3 +127,35 @@
 [2026-12-19 22:36:07] salvato: diretta
 [2026-12-19 22:36:29] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-19 22:36:29] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-19T22:36:29Z UTC | registrazione: 4 partite oggi, 1 con la regola |   Charlotte Hornets - Portland Trail Blazers: gia' registrata | righe totali 5, nuove 0, completate 0
+[2026-12-19 22:36:31] salvato: rapido
+[2026-12-19 22:36:57] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 22:36:57] espn_infortuni: codice 0 in 0s - Infortuni: 118 giocatori, 7 righe nuove (cambi)
+[2026-12-19 22:37:38] pinnapi: codice 0 in 1s - 2026-12-19T22:37:38Z: partite NBA 4, cambiate 2, richieste oggi 59/95
+[2026-12-19 22:40:39] totale: codice 0 in 1s -   Atlanta Hawks - Orlando Magic (fra 79 min): minuti persi nuovi 24.8, in dubbio 0.0 | Aaron Wiggins (ATL, 25) |   Dallas Mavericks - Chicago Bulls (fra 139 min): minuti persi nuovi 0.0, in dubbio 106.9 |   Denver Nuggets - Los Angeles Lakers (fra 199 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-19 22:40:39] props: codice 0 in 0s - 
+[2026-12-19 22:40:40] bot_props: codice 0 in 1s - 
+[2026-12-19 22:41:06] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 22:45:13] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 22:45:54] totale: codice 0 in 1s -   Atlanta Hawks - Orlando Magic (fra 74 min): minuti persi nuovi 24.8, in dubbio 0.0 | Aaron Wiggins (ATL, 25) |   Dallas Mavericks - Chicago Bulls (fra 134 min): minuti persi nuovi 0.0, in dubbio 106.9 |   Denver Nuggets - Los Angeles Lakers (fra 194 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-19 22:45:54] props: codice 0 in 0s - 
+[2026-12-19 22:45:55] bot_props: codice 0 in 1s - 
+[2026-12-19 22:49:22] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 22:51:03] totale: codice 0 in 1s -   Atlanta Hawks - Orlando Magic (fra 69 min): minuti persi nuovi 24.8, in dubbio 0.0 | Aaron Wiggins (ATL, 25) |   Dallas Mavericks - Chicago Bulls (fra 129 min): minuti persi nuovi 0.0, in dubbio 106.9 |   Denver Nuggets - Los Angeles Lakers (fra 189 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-19 22:51:03] props: codice 0 in 0s - 
+[2026-12-19 22:51:03] bot_props: codice 0 in 1s - 
+[2026-12-19 22:52:44] pinnapi: codice 0 in 1s - 2026-12-19T22:52:44Z: partite NBA 4, cambiate 4, richieste oggi 60/95
+[2026-12-19 22:53:30] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 22:56:11] totale: codice 0 in 1s -   Atlanta Hawks - Orlando Magic (fra 64 min): minuti persi nuovi 24.8, in dubbio 0.0 | Aaron Wiggins (ATL, 25) |   Dallas Mavericks - Chicago Bulls (fra 124 min): minuti persi nuovi 0.0, in dubbio 106.9 |   Denver Nuggets - Los Angeles Lakers (fra 184 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-19 22:56:12] props: codice 0 in 0s - 
+[2026-12-19 22:56:12] bot_props: codice 0 in 1s - 
+[2026-12-19 22:57:12] espn_infortuni: codice 0 in 0s - Infortuni: 118 giocatori, 8 righe nuove (cambi)
+[2026-12-19 22:57:39] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 23:01:20] totale: codice 0 in 1s -   Atlanta Hawks - Orlando Magic (fra 59 min): minuti persi nuovi 24.8, in dubbio 0.0 | Aaron Wiggins (ATL, 25) |   Dallas Mavericks - Chicago Bulls (fra 119 min): minuti persi nuovi 0.0, in dubbio 106.9 |   Denver Nuggets - Los Angeles Lakers (fra 179 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-19 23:01:20] props: codice 0 in 0s - 
+[2026-12-19 23:01:21] bot_props: codice 0 in 1s - 
+[2026-12-19 23:01:48] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 23:05:56] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 123, 1: 137} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-19 23:06:37] totale: codice 0 in 1s -   Atlanta Hawks - Orlando Magic (fra 53 min): minuti persi nuovi 24.8, in dubbio 0.0 | Aaron Wiggins (ATL, 25) |   Dallas Mavericks - Chicago Bulls (fra 113 min): minuti persi nuovi 0.0, in dubbio 106.9 |   Denver Nuggets - Los Angeles Lakers (fra 173 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-19 23:06:37] props: codice 0 in 0s - 
+[2026-12-19 23:06:38] bot_props: codice 0 in 1s - 
+[2026-12-19 23:06:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-19T23:06:38Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 5, nuove 0, completate 0

@@ -96,3 +96,26 @@
 [2026-12-20 15:24:39] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-20 15:25:00] espn_infortuni: codice 0 in 1s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
 [2026-12-20 15:25:00] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T15:25:00Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0
+[2026-12-20 15:25:02] salvato: rapido
+[2026-12-20 15:25:43] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 574 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 574 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 694 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 15:25:43] props: codice 0 in 0s - 
+[2026-12-20 15:25:44] bot_props: codice 0 in 1s - 
+[2026-12-20 15:30:46] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 569 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 569 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 689 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 15:30:46] props: codice 0 in 0s - 
+[2026-12-20 15:30:46] bot_props: codice 0 in 1s - 
+[2026-12-20 15:35:48] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 564 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 564 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 684 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 15:35:48] props: codice 0 in 0s - 
+[2026-12-20 15:35:49] bot_props: codice 0 in 1s - 
+[2026-12-20 15:39:10] pinnapi: codice 0 in 1s - 2026-12-20T15:39:10Z: partite NBA 10, cambiate 5, richieste oggi 33/95
+[2026-12-20 15:40:52] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 559 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 559 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 679 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 15:40:52] props: codice 0 in 0s - 
+[2026-12-20 15:40:53] bot_props: codice 0 in 1s - 
+[2026-12-20 15:45:13] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 15 righe nuove (cambi)
+[2026-12-20 15:45:55] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 554 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 554 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 674 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 15:45:55] props: codice 0 in 0s - 
+[2026-12-20 15:45:55] bot_props: codice 0 in 1s - 
+[2026-12-20 15:50:57] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 549 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 549 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 669 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 15:50:57] props: codice 0 in 0s - 
+[2026-12-20 15:50:58] bot_props: codice 0 in 1s - 
+[2026-12-20 15:54:19] pinnapi: codice 0 in 1s - 2026-12-20T15:54:19Z: partite NBA 10, cambiate 5, richieste oggi 34/95
+[2026-12-20 15:55:19] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T15:55:19Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0

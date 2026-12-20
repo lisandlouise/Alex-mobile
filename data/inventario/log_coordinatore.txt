@@ -228,3 +228,10 @@
 [2026-12-20 07:00:50] bot_props: codice 0 in 0s - 
 [2026-12-20 07:04:44] diretta: codice 0 in 34s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 346, 1: 138} | Richieste riuscite 16, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-20 07:13:25] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-20T07:13:24Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: REGISTRO ospite a 1.81 (rilevata 2026-12-20T07:04:19Z), Pinnacle non disponibile | righe totali 6, nuove 1, completate 0
+[2026-12-20 07:13:27] salvato: rapido
+[2026-12-20 07:13:47] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
+[2026-12-20 07:14:08] pinnapi: codice 0 in 1s - 2026-12-20T07:14:08Z: partite NBA 10, cambiate 6, richieste oggi 23/95
+[2026-12-20 07:16:08] bot_props: codice 0 in 0s - 
+[2026-12-20 07:31:09] totale: codice 0 in 1s - infortuni: 117 giocatori nel report (stati: {'Out': 90, 'Day-To-Day': 27, '>dubbio per la nota': 6}), lettura 2026-12-20T07:13:47Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 07:31:10] bot_props: codice 0 in 0s - 
+[2026-12-20 07:43:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T07:43:30Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0

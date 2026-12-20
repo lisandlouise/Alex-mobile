@@ -49,3 +49,24 @@
 [2026-12-20 14:24:25] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
 [2026-12-20 14:24:28] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-20 14:24:28] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-20T14:24:28Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0
+[2026-12-20 14:24:30] salvato: rapido
+[2026-12-20 14:24:52] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 575 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 635 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 635 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:24:52] props: codice 0 in 0s - 
+[2026-12-20 14:24:55] bot_props: codice 0 in 3s - 
+[2026-12-20 14:29:56] totale: codice 0 in 2s -   New Orleans Pelicans - San Antonio Spurs (fra 570 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 630 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 630 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:29:56] props: codice 0 in 0s - 
+[2026-12-20 14:29:57] bot_props: codice 0 in 1s - 
+[2026-12-20 14:34:59] totale: codice 0 in 2s -   New Orleans Pelicans - San Antonio Spurs (fra 565 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 625 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 625 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:34:59] props: codice 0 in 0s - 
+[2026-12-20 14:34:59] bot_props: codice 0 in 1s - 
+[2026-12-20 14:40:01] totale: codice 0 in 2s -   New Orleans Pelicans - San Antonio Spurs (fra 560 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 620 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 620 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:40:01] props: codice 0 in 0s - 
+[2026-12-20 14:40:02] bot_props: codice 0 in 1s - 
+[2026-12-20 14:44:42] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 2 righe nuove (cambi)
+[2026-12-20 14:45:04] totale: codice 0 in 2s -   New Orleans Pelicans - San Antonio Spurs (fra 555 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 615 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 615 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:45:04] props: codice 0 in 0s - 
+[2026-12-20 14:45:05] bot_props: codice 0 in 1s - 
+[2026-12-20 14:50:06] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 550 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 610 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 610 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:50:06] props: codice 0 in 0s - 
+[2026-12-20 14:50:07] bot_props: codice 0 in 1s - 
+[2026-12-20 14:54:47] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T14:54:47Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0

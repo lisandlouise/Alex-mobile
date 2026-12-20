@@ -88,3 +88,31 @@
 [2026-12-20 03:38:16] props: codice 0 in 0s - 
 [2026-12-20 03:38:16] bot_props: codice 0 in 0s - 
 [2026-12-20 03:41:39] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 129, 1: 138} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 03:42:01] salvato: rapido
+[2026-12-20 03:42:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T03:42:21Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 5, nuove 0, completate 0
+[2026-12-20 03:43:02] pinnapi: codice 0 in 1s - 2026-12-20T03:43:02Z: partite NBA 5, cambiate 2, richieste oggi 15/95
+[2026-12-20 03:43:23] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | squadre con una partita iniziata e box non ancora disponibile: CHI, DAL, DEN, LAL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 03:43:23] props: codice 0 in 0s - 
+[2026-12-20 03:43:24] bot_props: codice 0 in 0s - 
+[2026-12-20 03:48:25] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | squadre con una partita iniziata e box non ancora disponibile: CHI, DAL, DEN, LAL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 03:48:25] props: codice 0 in 0s - 
+[2026-12-20 03:48:26] bot_props: codice 0 in 0s - 
+[2026-12-20 03:51:49] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 129, 1: 138} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 03:52:49] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
+[2026-12-20 03:53:30] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | squadre con una partita iniziata e box non ancora disponibile: CHI, DAL, DEN, LAL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 03:53:31] props: codice 0 in 0s - 
+[2026-12-20 03:53:31] bot_props: codice 0 in 0s - 
+[2026-12-20 03:58:12] pinnapi: codice 0 in 1s - 2026-12-20T03:58:12Z: partite NBA 5, cambiate 2, richieste oggi 16/95
+[2026-12-20 03:58:34] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | squadre con una partita iniziata e box non ancora disponibile: CHI, DAL, DEN, LAL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 03:58:34] props: codice 0 in 0s - 
+[2026-12-20 03:58:34] bot_props: codice 0 in 0s - 
+[2026-12-20 04:01:57] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 129, 1: 138} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 04:03:38] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | squadre con una partita iniziata e box non ancora disponibile: CHI, DAL, DEN, LAL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 04:03:38] props: codice 0 in 0s - 
+[2026-12-20 04:03:39] bot_props: codice 0 in 0s - 
+[2026-12-20 04:08:40] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-19 | squadre con una partita iniziata e box non ancora disponibile: CHI, DAL, DEN, LAL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 04:08:41] props: codice 0 in 0s - 
+[2026-12-20 04:08:41] bot_props: codice 0 in 0s - 
+[2026-12-20 04:11:43] salvato: diretta
+[2026-12-20 04:12:12] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 129, 1: 138} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 04:12:15] espn_box: codice 0 in 4s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0

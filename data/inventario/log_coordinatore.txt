@@ -71,3 +71,19 @@
 [2026-12-20 12:13:19] bot_props: codice 0 in 0s - 
 [2026-12-20 12:18:20] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 642 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 702 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 702 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
 [2026-12-20 12:18:21] bot_props: codice 0 in 0s - 
+[2026-12-20 12:18:22] salvato: rapido
+[2026-12-20 12:19:22] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T12:19:22Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0
+[2026-12-20 12:23:23] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 637 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 697 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 697 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 12:23:24] bot_props: codice 0 in 0s - 
+[2026-12-20 12:28:25] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 632 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 692 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 692 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 12:28:25] bot_props: codice 0 in 0s - 
+[2026-12-20 12:33:26] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 627 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 687 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 687 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 12:33:26] bot_props: codice 0 in 0s - 
+[2026-12-20 12:38:27] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 622 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 682 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 682 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 12:38:28] bot_props: codice 0 in 0s - 
+[2026-12-20 12:43:29] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 617 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 677 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 677 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 12:43:29] bot_props: codice 0 in 0s - 
+[2026-12-20 12:48:30] totale: codice 0 in 1s -   Miami Heat - Sacramento Kings (fra 612 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Atlanta Hawks - Oklahoma City Thunder (fra 672 min): minuti persi nuovi 30.9, in dubbio 0.0 | Ajay Mitchell (OKC, 31) |   New Orleans Pelicans - San Antonio Spurs (fra 672 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 12:48:30] props: codice 0 in 0s - 
+[2026-12-20 12:48:30] bot_props: codice 0 in 0s - 
+[2026-12-20 12:48:31] pinnapi: codice 0 in 0s - 2026-12-20T12:48:31Z: partite NBA 10, cambiate 3, richieste oggi 29/95

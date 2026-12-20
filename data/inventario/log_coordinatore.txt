@@ -39,3 +39,11 @@
 [2026-12-20 10:03:03] bot_props: codice 0 in 0s - 
 [2026-12-20 10:18:03] totale: codice 0 in 1s -   Brooklyn Nets - Washington Wizards (fra 582 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - Houston Rockets (fra 612 min): minuti persi nuovi 0.0, in dubbio 51.4 |   Memphis Grizzlies - Phoenix Suns (fra 642 min): minuti persi nuovi 0.0, in dubbio 28.9 | righe totali 19, nuove quote 0, completate 0
 [2026-12-20 10:18:04] bot_props: codice 0 in 0s - 
+[2026-12-20 10:18:05] salvato: rapido
+[2026-12-20 10:18:45] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T10:18:45Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0
+[2026-12-20 10:33:06] bot_props: codice 0 in 0s - 
+[2026-12-20 10:48:07] totale: codice 0 in 1s -   Brooklyn Nets - Washington Wizards (fra 552 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - Houston Rockets (fra 582 min): minuti persi nuovi 0.0, in dubbio 51.4 |   Memphis Grizzlies - Phoenix Suns (fra 612 min): minuti persi nuovi 0.0, in dubbio 28.9 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 10:48:07] props: codice 0 in 0s - 
+[2026-12-20 10:48:07] bot_props: codice 0 in 0s - 
+[2026-12-20 10:48:08] pinnapi: codice 0 in 1s - 2026-12-20T10:48:08Z: partite NBA 10, cambiate 6, richieste oggi 27/95
+[2026-12-20 10:48:10] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0

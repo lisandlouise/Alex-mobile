@@ -54,3 +54,10 @@
 [2026-12-20 11:03:14] bot_props: codice 0 in 0s - 
 [2026-12-20 11:18:15] totale: codice 0 in 1s -   Memphis Grizzlies - Phoenix Suns (fra 582 min): minuti persi nuovi 0.0, in dubbio 28.9 |   Cleveland Cavaliers - Utah Jazz (fra 702 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Sacramento Kings (fra 702 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
 [2026-12-20 11:18:15] bot_props: codice 0 in 0s - 
+[2026-12-20 11:18:17] salvato: rapido
+[2026-12-20 11:18:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T11:18:57Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0
+[2026-12-20 11:33:17] bot_props: codice 0 in 0s - 
+[2026-12-20 11:48:18] totale: codice 0 in 1s -   Memphis Grizzlies - Phoenix Suns (fra 552 min): minuti persi nuovi 0.0, in dubbio 28.9 |   Cleveland Cavaliers - Utah Jazz (fra 672 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Miami Heat - Sacramento Kings (fra 672 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 11:48:18] props: codice 0 in 0s - 
+[2026-12-20 11:48:18] bot_props: codice 0 in 0s - 
+[2026-12-20 11:48:19] pinnapi: codice 0 in 1s - 2026-12-20T11:48:19Z: partite NBA 10, cambiate 6, richieste oggi 28/95

@@ -249,3 +249,35 @@
 [2026-12-20 23:00:02] bot_props: codice 0 in 0s - 
 [2026-12-20 23:00:04] salvato: diretta
 [2026-12-20 23:00:47] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-20 23:00:49] salvato: rapido
+[2026-12-20 23:01:09] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T23:01:09Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 6, nuove 0, completate 0
+[2026-12-20 23:02:31] espn_infortuni: codice 0 in 2s - Infortuni: 115 giocatori, 5 righe nuove (cambi)
+[2026-12-20 23:02:52] pinnapi: codice 0 in 1s - 2026-12-20T23:02:52Z: partite NBA 7, cambiate 3, richieste oggi 63/95
+[2026-12-20 23:02:58] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 133, 1: 132} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:05:19] totale: codice 0 in 1s -   Boston Celtics - Detroit Pistons (fra 115 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 115 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 235 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 23:05:19] props: codice 0 in 0s - 
+[2026-12-20 23:05:19] bot_props: codice 0 in 0s - 
+[2026-12-20 23:07:08] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 133, 1: 132} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:10:29] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 110 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 110 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 230 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 23:10:30] props: codice 0 in 0s - 
+[2026-12-20 23:10:30] bot_props: codice 0 in 0s - 
+[2026-12-20 23:11:16] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 133, 1: 132} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:15:23] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 133, 1: 132} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:15:45] totale: codice 0 in 2s -   Boston Celtics - Detroit Pistons (fra 104 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 104 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 224 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 23:15:45] props: codice 0 in 0s - 
+[2026-12-20 23:15:45] bot_props: codice 0 in 0s - 
+[2026-12-20 23:18:06] pinnapi: codice 0 in 1s - 2026-12-20T23:18:06Z: partite NBA 5, cambiate 3, richieste oggi 64/95
+[2026-12-20 23:19:33] diretta: codice 0 in 7s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 135, 1: 128} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:20:54] totale: codice 0 in 1s -   Boston Celtics - Detroit Pistons (fra 99 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 99 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 219 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 23:20:54] props: codice 0 in 0s - 
+[2026-12-20 23:20:55] bot_props: codice 0 in 0s - 
+[2026-12-20 23:22:35] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 3 righe nuove (cambi)
+[2026-12-20 23:23:41] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 135, 1: 128} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:26:03] totale: codice 0 in 1s -   Boston Celtics - Detroit Pistons (fra 94 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 94 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 214 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 23:26:03] props: codice 0 in 0s - 
+[2026-12-20 23:26:03] bot_props: codice 0 in 0s - 
+[2026-12-20 23:27:48] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 135, 1: 128} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 23:31:10] totale: codice 0 in 1s -   Boston Celtics - Detroit Pistons (fra 89 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 89 min): minuti persi nuovi 0.0, in dubbio 49.8 |   LA Clippers - Indiana Pacers (fra 209 min): minuti persi nuovi 0.0, in dubbio 29.7 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 23:31:10] props: codice 0 in 0s - 
+[2026-12-20 23:31:10] bot_props: codice 0 in 0s - 
+[2026-12-20 23:31:10] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T23:31:10Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 6, nuove 0, completate 0

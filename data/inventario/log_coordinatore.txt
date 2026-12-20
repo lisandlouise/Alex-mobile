@@ -218,3 +218,36 @@
 [2026-12-20 00:03:27] bot_props: codice 0 in 1s - 
 [2026-12-20 00:04:00] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 135} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-20 00:07:00] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T00:07:00Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 5, nuove 0, completate 0
+[2026-12-20 00:07:02] salvato: rapido
+[2026-12-20 00:08:06] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:08:27] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Dallas Mavericks - Chicago Bulls (fra 52 min): minuti persi nuovi 25.9, in dubbio 30.1 | Jalen Smith (CHI, 26) |   Denver Nuggets - Los Angeles Lakers (fra 112 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-20 00:08:27] props: codice 0 in 0s - 
+[2026-12-20 00:08:28] bot_props: codice 0 in 1s - 
+[2026-12-20 00:08:49] pinnapi: codice 0 in 1s - 2026-12-20T00:08:49Z: partite NBA 3, cambiate 2, richieste oggi 1/95
+[2026-12-20 00:12:14] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:13:35] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Dallas Mavericks - Chicago Bulls (fra 46 min): minuti persi nuovi 25.9, in dubbio 30.1 | Jalen Smith (CHI, 26) |   Denver Nuggets - Los Angeles Lakers (fra 106 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-20 00:13:35] props: codice 0 in 0s - 
+[2026-12-20 00:13:36] bot_props: codice 0 in 1s - 
+[2026-12-20 00:16:21] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:18:01] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 5 righe nuove (cambi)
+[2026-12-20 00:18:42] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Dallas Mavericks - Chicago Bulls (fra 41 min): minuti persi nuovi 25.9, in dubbio 30.1 | Jalen Smith (CHI, 26) |   Denver Nuggets - Los Angeles Lakers (fra 101 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-20 00:18:42] props: codice 0 in 0s - 
+[2026-12-20 00:18:43] bot_props: codice 0 in 1s - 
+[2026-12-20 00:20:28] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:23:49] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Dallas Mavericks - Chicago Bulls (fra 36 min): minuti persi nuovi 25.9, in dubbio 30.1 | Jalen Smith (CHI, 26) |   Denver Nuggets - Los Angeles Lakers (fra 96 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-20 00:23:49] props: codice 0 in 0s - 
+[2026-12-20 00:23:50] bot_props: codice 0 in 1s - 
+[2026-12-20 00:23:51] pinnapi: codice 0 in 1s - 2026-12-20T00:23:51Z: partite NBA 2, cambiate 1, richieste oggi 2/95
+[2026-12-20 00:24:35] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:28:41] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:29:02] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Dallas Mavericks - Chicago Bulls (fra 31 min): minuti persi nuovi 25.9, in dubbio 30.1 | Jalen Smith (CHI, 26) |   Denver Nuggets - Los Angeles Lakers (fra 91 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-20 00:29:02] props: codice 0 in 0s - 
+[2026-12-20 00:29:03] bot_props: codice 0 in 1s - 
+[2026-12-20 00:32:51] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 133} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:34:12] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Dallas Mavericks - Chicago Bulls (fra 26 min): minuti persi nuovi 25.9, in dubbio 30.1 | Jalen Smith (CHI, 26) |   Denver Nuggets - Los Angeles Lakers (fra 86 min): minuti persi nuovi 54.3, in dubbio 21.3 | Trevon Brazile (DEN, 18), Luka Doncic (LAL, 36) | righe totali 18, nuove quote 0, completate 0
+[2026-12-20 00:34:12] props: codice 0 in 0s - 
+[2026-12-20 00:34:13] bot_props: codice 0 in 1s - 
+[2026-12-20 00:36:15] salvato: diretta
+[2026-12-20 00:36:38] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-20 00:37:04] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 123, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 00:37:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T00:37:04Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 5, nuove 0, completate 0

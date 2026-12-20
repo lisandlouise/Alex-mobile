@@ -23,3 +23,29 @@
 [2026-12-20 13:49:05] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 611 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 671 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 671 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
 [2026-12-20 13:49:05] props: codice 0 in 0s - 
 [2026-12-20 13:49:06] bot_props: codice 0 in 1s - 
+[2026-12-20 13:53:47] salvato: rapido
+[2026-12-20 13:54:09] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 606 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 666 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 666 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 13:54:09] props: codice 0 in 0s - 
+[2026-12-20 13:54:11] bot_props: codice 0 in 2s - 
+[2026-12-20 13:54:11] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-20T13:54:11Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0
+[2026-12-20 13:59:12] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 601 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 661 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 661 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 13:59:13] props: codice 0 in 0s - 
+[2026-12-20 13:59:13] bot_props: codice 0 in 1s - 
+[2026-12-20 14:04:15] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 596 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 656 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 656 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:04:15] props: codice 0 in 0s - 
+[2026-12-20 14:04:15] bot_props: codice 0 in 1s - 
+[2026-12-20 14:04:15] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
+[2026-12-20 14:09:17] totale: codice 0 in 1s -   New Orleans Pelicans - San Antonio Spurs (fra 591 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 651 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 651 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:09:17] props: codice 0 in 0s - 
+[2026-12-20 14:09:18] bot_props: codice 0 in 1s - 
+[2026-12-20 14:14:19] totale: codice 0 in 2s -   New Orleans Pelicans - San Antonio Spurs (fra 586 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 646 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 646 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:14:19] props: codice 0 in 0s - 
+[2026-12-20 14:14:20] bot_props: codice 0 in 1s - 
+[2026-12-20 14:19:22] totale: codice 0 in 2s -   New Orleans Pelicans - San Antonio Spurs (fra 581 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Detroit Pistons (fra 641 min): minuti persi nuovi 0.0, in dubbio 23.4 |   Milwaukee Bucks - Golden State Warriors (fra 641 min): minuti persi nuovi 0.0, in dubbio 49.8 | righe totali 19, nuove quote 0, completate 0
+[2026-12-20 14:19:22] props: codice 0 in 0s - 
+[2026-12-20 14:19:23] bot_props: codice 0 in 1s - 
+[2026-12-20 14:23:44] pinnapi: codice 0 in 1s - 2026-12-20T14:23:44Z: partite NBA 10, cambiate 9, richieste oggi 31/95
+[2026-12-20 14:24:25] diretta: codice 0 in 21s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 10, errori 0 | Codici stato visti: {3: 131, 1: 138} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-20 14:24:25] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
+[2026-12-20 14:24:28] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-20 14:24:28] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-20T14:24:28Z UTC | registrazione: 10 partite oggi, 1 con la regola |   Atlanta Hawks - Oklahoma City Thunder: gia' registrata | righe totali 6, nuove 0, completate 0

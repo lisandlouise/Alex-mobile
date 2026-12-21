@@ -158,3 +158,30 @@
 [2026-12-21 03:04:23] props: codice 0 in 0s - 
 [2026-12-21 03:04:23] bot_props: codice 0 in 1s - 
 [2026-12-21 03:06:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-21T03:06:04Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 6, nuove 0, completate 0
+[2026-12-21 03:06:05] salvato: rapido
+[2026-12-21 03:06:46] pinnapi: codice 0 in 1s - 2026-12-21T03:06:46Z: partite NBA 4, cambiate 3, richieste oggi 13/95
+[2026-12-21 03:09:26] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | squadre con una partita iniziata e box non ancora disponibile: BOS, DET, GS, MIL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 03:09:27] props: codice 0 in 0s - 
+[2026-12-21 03:09:27] bot_props: codice 0 in 1s - 
+[2026-12-21 03:13:56] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 135, 1: 126} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 03:14:37] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | squadre con una partita iniziata e box non ancora disponibile: BOS, DET, GS, IND, LAC, MIL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 03:14:37] props: codice 0 in 0s - 
+[2026-12-21 03:14:38] bot_props: codice 0 in 1s - 
+[2026-12-21 03:16:38] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 1 righe nuove (cambi)
+[2026-12-21 03:19:39] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | squadre con una partita iniziata e box non ancora disponibile: BOS, DET, GS, IND, LAC, MIL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 03:19:40] props: codice 0 in 0s - 
+[2026-12-21 03:19:40] bot_props: codice 0 in 1s - 
+[2026-12-21 03:22:02] pinnapi: codice 0 in 1s - 2026-12-21T03:22:02Z: partite NBA 4, cambiate 4, richieste oggi 14/95
+[2026-12-21 03:24:06] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 135, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 03:24:46] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | squadre con una partita iniziata e box non ancora disponibile: BOS, DET, GS, IND, LAC, MIL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 03:24:47] props: codice 0 in 0s - 
+[2026-12-21 03:24:47] bot_props: codice 0 in 1s - 
+[2026-12-21 03:29:49] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | squadre con una partita iniziata e box non ancora disponibile: BOS, DET, GS, IND, LAC, MIL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 03:29:49] props: codice 0 in 0s - 
+[2026-12-21 03:29:50] bot_props: codice 0 in 1s - 
+[2026-12-21 03:34:18] diretta: codice 0 in 8s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 137, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 03:34:59] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | squadre con una partita iniziata e box non ancora disponibile: BOS, DET, GS, IND, LAC, MIL | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 03:34:59] props: codice 0 in 0s - 
+[2026-12-21 03:35:00] bot_props: codice 0 in 1s - 
+[2026-12-21 03:35:43] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-21 03:36:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-21T03:36:23Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 6, nuove 0, completate 0

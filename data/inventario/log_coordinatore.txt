@@ -53,3 +53,28 @@
 [2026-12-21 13:17:09] props: codice 0 in 0s - 
 [2026-12-21 13:17:10] bot_props: codice 0 in 0s - 
 [2026-12-21 13:17:30] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0
+[2026-12-21 13:17:32] salvato: rapido
+[2026-12-21 13:22:13] totale: codice 0 in 2s -   Minnesota Timberwolves - Phoenix Suns (fra 698 min): minuti persi nuovi 0.0, in dubbio 24.7 |   New Orleans Pelicans - Memphis Grizzlies (fra 698 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - Milwaukee Bucks (fra 698 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 13:22:13] props: codice 0 in 0s - 
+[2026-12-21 13:22:14] bot_props: codice 0 in 0s - 
+[2026-12-21 13:27:16] totale: codice 0 in 2s -   Minnesota Timberwolves - Phoenix Suns (fra 693 min): minuti persi nuovi 0.0, in dubbio 24.7 |   New Orleans Pelicans - Memphis Grizzlies (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - Milwaukee Bucks (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 13:27:16] props: codice 0 in 0s - 
+[2026-12-21 13:27:16] bot_props: codice 0 in 0s - 
+[2026-12-21 13:27:36] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
+[2026-12-21 13:32:18] totale: codice 0 in 2s -   Minnesota Timberwolves - Phoenix Suns (fra 688 min): minuti persi nuovi 0.0, in dubbio 24.7 |   New Orleans Pelicans - Memphis Grizzlies (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - Milwaukee Bucks (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 13:32:18] props: codice 0 in 0s - 
+[2026-12-21 13:32:19] bot_props: codice 0 in 0s - 
+[2026-12-21 13:37:20] totale: codice 0 in 2s -   Minnesota Timberwolves - Phoenix Suns (fra 683 min): minuti persi nuovi 0.0, in dubbio 24.7 |   New Orleans Pelicans - Memphis Grizzlies (fra 683 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - Milwaukee Bucks (fra 683 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 13:37:21] props: codice 0 in 0s - 
+[2026-12-21 13:37:21] bot_props: codice 0 in 0s - 
+[2026-12-21 13:42:23] totale: codice 0 in 2s -   Minnesota Timberwolves - Phoenix Suns (fra 678 min): minuti persi nuovi 0.0, in dubbio 24.7 |   New Orleans Pelicans - Memphis Grizzlies (fra 678 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - Milwaukee Bucks (fra 678 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 13:42:23] props: codice 0 in 0s - 
+[2026-12-21 13:42:23] bot_props: codice 0 in 0s - 
+[2026-12-21 13:46:46] salvato: diretta
+[2026-12-21 13:47:07] pinnapi: codice 0 in 1s - 2026-12-21T13:47:07Z: partite NBA 10, cambiate 10, richieste oggi 31/72
+[2026-12-21 13:47:29] totale: codice 0 in 2s -   Minnesota Timberwolves - Phoenix Suns (fra 673 min): minuti persi nuovi 0.0, in dubbio 24.7 |   New Orleans Pelicans - Memphis Grizzlies (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 |   San Antonio Spurs - Milwaukee Bucks (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 13:47:29] props: codice 0 in 0s - 
+[2026-12-21 13:47:29] bot_props: codice 0 in 0s - 
+[2026-12-21 13:47:39] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 13:47:39] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
+[2026-12-21 13:47:39] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0

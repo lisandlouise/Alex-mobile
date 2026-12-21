@@ -6,6 +6,7 @@
   Box score ESPN recenti  ogni 3 ore
   Registro giocate finte  ogni 30 min (registra dopo le 08:00 italiane, completa le righe a partita finita)
   Registro 'totale con assenze' ogni 5 min la sera (registra le soglie 40/70, quote a -60 e -15 minuti, completa a partita finita)
+  Registro 'evento_pinnacle' ogni 5 min la sera (UTC 15-05), ogni 30 min altrimenti: eventi di movimento Pinnacle >= 3 punti in 30 minuti, quote dei book nelle fotografie vicine, chiusura e risultato
   Lista props punti       ogni 5 min controlla; gira alle 18:00 italiane e 1 ora prima della prima partita
   Bot Telegram props      ogni 5 min la sera (UTC 12-05), ogni 15 min altrimenti: invia la lista, legge le quote, esiti e riepilogo;
                           se ha scritto qualcosa (lascia il file data/props/bot_da_salvare) si salva data/props subito
@@ -44,6 +45,7 @@ def scrivi_diario():
 TASKS = [
     # nome, comando, durata massima (s), intervallo (s) in funzione dell'ora UTC
     ("totale", [PY, "registro_totale.py"], 240, lambda h: 300 if (h >= 12 or h <= 5) else 1800),
+    ("eventi", [PY, "registro_eventi.py"], 120, lambda h: 300 if (h >= 15 or h <= 5) else 1800),
     ("props", [PY, "props_task.py"], 1200, lambda h: 300 if (h >= 12 or h <= 5) else 3600),
     ("bot_props", [PY, "bot/bot_props.py"], 120, lambda h: 300 if (h >= 12 or h <= 5) else 900),
     ("pinnapi", [PY, "collect_pinnapi.py"], 240, lambda h: 900 if (h >= 15 or h <= 4) else 3600),

@@ -1,0 +1,9 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+9,casuale,Evan Mobley,4432158,CLE,NY-CLE,2026-12-22T00:00:00Z,punti,10 15 20,0.755 0.459 0.210,14.3,14.1,0.0,3899434852
+10,priorita,Danny Wolf,5107173,BKN,POR-BKN,2026-12-22T00:30:00Z,punti,10 15 20,0.613 0.302 0.121,11.7,8.8,93.2,3899434852
+11,priorita,Danny Wolf,5107173,BKN,POR-BKN,2026-12-22T00:30:00Z,assist,3 5 7,0.412 0.094 0.019,2.3,2.2,93.2,3899434852
+12,casuale,Donovan Clingan,5105565,POR,POR-BKN,2026-12-22T00:30:00Z,assist,3 5 7,0.440 0.107 0.019,2.4,2.3,0.0,3899434852
+13,priorita,Julius Randle,3064514,BKN,POR-BKN,2026-12-22T00:30:00Z,assist,3 5 7,0.766 0.422 0.168,4.3,4.1,93.2,3899434852
+14,priorita,Noah Clowney,4712896,BKN,POR-BKN,2026-12-22T00:30:00Z,punti,10 15 20,0.613 0.302 0.121,11.6,9.2,93.2,3899434852
+15,priorita,Noah Clowney,4712896,BKN,POR-BKN,2026-12-22T00:30:00Z,rimbalzi,3 5 7,0.760 0.415 0.169,4.3,3.7,93.2,3899434852
+16,casuale,Terrence Shannon Jr.,4432847,MIN,PHX-MIN,2026-12-22T01:00:00Z,rimbalzi,3 5 7,0.517 0.193 0.063,2.9,2.7,24.7,3899434852

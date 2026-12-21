@@ -55,3 +55,13 @@
 [2026-12-21 09:41:39] totale: codice 0 in 0s - infortuni: 109 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 13, '>dubbio per la nota': 1}), lettura 2026-12-21T09:11:57Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
 [2026-12-21 09:41:40] bot_props: codice 0 in 0s - 
 [2026-12-21 09:42:00] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0
+[2026-12-21 09:42:01] salvato: rapido
+[2026-12-21 09:56:42] bot_props: codice 0 in 0s - 
+[2026-12-21 10:11:22] props: codice 0 in 0s - 
+[2026-12-21 10:11:22] pinnapi: codice 0 in 1s - 2026-12-21T10:11:22Z: partite NBA 6, cambiate 3, richieste oggi 27/95
+[2026-12-21 10:11:24] salvato: diretta
+[2026-12-21 10:11:45] totale: codice 0 in 0s - infortuni: 109 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 13, '>dubbio per la nota': 1}), lettura 2026-12-21T09:11:57Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 10:11:45] bot_props: codice 0 in 0s - 
+[2026-12-21 10:12:18] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 10:12:18] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
+[2026-12-21 10:12:18] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0

@@ -1,0 +1,9 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+1,priorita,Josh Hart,3062679,NY,NY-CLE,2026-12-22T00:00:00Z,rimbalzi,5 7 10,0.658 0.391 0.094,5.8,6.5,36.8,3296257382
+2,priorita,Karl-Anthony Towns,3136195,NY,NY-CLE,2026-12-22T00:00:00Z,assist,3 5 7,0.805 0.435 0.199,4.8,4.1,36.8,3296257382
+3,priorita,Mikal Bridges,3147657,NY,NY-CLE,2026-12-22T00:00:00Z,rimbalzi,3 5 7,0.739 0.403 0.143,4.1,3.7,36.8,3296257382
+4,priorita,Mikal Bridges,3147657,NY,NY-CLE,2026-12-22T00:00:00Z,assist,3 5 7,0.766 0.422 0.168,4.4,4.0,36.8,3296257382
+5,priorita,OG Anunoby,3934719,NY,NY-CLE,2026-12-22T00:00:00Z,assist,3 5 7,0.444 0.148 0.036,2.7,2.0,36.8,3296257382
+6,casuale,Sam Merrill,4066757,CLE,NY-CLE,2026-12-22T00:00:00Z,punti,10 15 20,0.350 0.116 0.025,8.0,8.8,0.0,3296257382
+7,casuale,Moussa Diabate,4433249,CHA,PHI-CHA,2026-12-22T00:00:00Z,punti,10 15 20,0.469 0.176 0.051,9.5,10.8,0.0,3296257382
+8,casuale,Devin Vassell,4395630,SA,MIL-SA,2026-12-22T01:00:00Z,assist,3 5 7,0.511 0.209 0.046,2.9,3.3,0.0,3296257382

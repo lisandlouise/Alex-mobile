@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="utf-8">
+        <script>var __fouc={"darkIsDefault":false,"bgDark":"#010a0f","bgLight":"#eeeeee"};var e,t,o;e=localStorage.getItem("theme"),t=window.matchMedia?.("(prefers-color-scheme: dark)").matches,o="dark"===e||!e&&(__fouc.darkIsDefault||t),document.documentElement.style.backgroundColor=o?__fouc.bgDark:__fouc.bgLight,o&&document.documentElement.classList.add("theme--dark"),document.addEventListener("DOMContentLoaded",()=>{document.documentElement.style.backgroundColor=""});</script>
+        <title>Diretta: Eurolega 2021/2022 in tempo reale, Basket Europa  </title>
+        <script defer src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
+            type="text/javascript"
+            charset="UTF-8"
+            data-domain-script="07b5a85a-be2a-4382-9c39-ffc832411ca0"
+            onerror="window.oneTrustFailed=true;document.dispatchEvent(new Event('oneTrustFailed'))" data-document-language="true"
+        >
+        </script>
+        <link crossorigin rel="preload" href="https://static.flashscore.com/res/image/data/xEMZUOEO-Gf6OEyB3.png" as="image">
+<link rel="preconnect" href="https://400.ds.lsapp.eu/pq_graphql" crossorigin>
+<link rel="preconnect" href="https://400.flashscore.ninja" crossorigin>
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="preload" href="https://static.flashscore.com/res/font/LivesportFinderLatin-Regular_Static.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://static.flashscore.com/res/font/LivesportFinderLatin-Bold_Static.woff2" as="font" type="font/woff2" crossorigin>
+        <noscript>
+            <meta http-equiv="refresh" content="0;url=https://m.diretta.it/" />
+        </noscript>
+        <meta name="description" content="La pagina dei risultati di Eurolega 2021/2022 su Diretta.it offre risultati, classifiche Eurolega 2021/2022 e dettagli delle partite.">
+        <meta name="copyright" content="Copyright (c) 2006-2026 Livesport s.r.o.">
+        <meta name="robots" content="index,follow" />
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+	    <meta property="og:title" content="Diretta: Eurolega 2021/2022 in tempo reale, Basket Europa  ">
+	    <meta property="og:description" content="La pagina dei risultati di Eurolega 2021/2022 su Diretta.it offre risultati, classifiche Eurolega 2021/2022 e dettagli delle partite.">
+	    <meta property="og:type" content="website">
+	    <meta property="og:url" content="https://www.diretta.it/basket/europa/eurolega-2021-2022/">
+	    <meta property="og:image" content="https://www.diretta.it/res/_fs/image/og/diretta.png">
+	    <meta name="fb:app_id" content="140578139460940">
+            <link crossorigin rel="shortcut icon" href="https://static.flashscore.com/res/_fs/image/4_favicons/_fs/favicon.ico?v=8">
+            <link crossorigin rel="apple-touch-icon" sizes="180x180" href="https://static.flashscore.com/res/_fs/image/4_favicons/_fs/touch-icon-180x180.png?v=8">
+            <link crossorigin rel="icon" type="image/png" sizes="32x32" href="https://static.flashscore.com/res/_fs/image/4_favicons/_fs/favicon-32x32.png?v=8">
+            <link crossorigin rel="icon" type="image/png" sizes="16x16" href="https://static.flashscore.com/res/_fs/image/4_favicons/_fs/favicon-16x16.png?v=8">
+        <link crossorigin rel="manifest" href="/manifest/3/?v=7">
+        <meta name="theme-color" content="#001e28">
+            <meta name="y_key" content="18056e088b14dcf9" /><meta name="google-site-verification" content="wysjeKrmvv3XqfGfqQIpP2M_6irbryxmSR8psHvujvk" />
+<meta name="google-site-verification" content="SLdrc6-AQCNzPgY7-AAeB7wijnTaQHDLeunhXQPX4rw" />
+<meta name="facebook-domain-verification" content="28hjt9k0uf2tg0kkp8u2boywc6v1pf" />
+
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/LivesportFinderLatin.UwN_7bS.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/survey.DusHtra.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/core.DCqc9By.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/variables.7yZP_Tv.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/dark.Sx7twMR.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/themes.1zEPQca.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/common.BvL8Bmz.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/components_shared.Bkduud_.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/cookie.DGn1tLQ.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/multiLang.B81ZZ7K.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/single_page_app_temp.ComW32-.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/core_common.CKL-p97.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/lsid.C_DPapn.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/componentLibraryTheme2021.BY7XKY0.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/live_header.i-sY5Gi.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/live_sidemenu.iyuKuuW.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/extra.MoVF0XA.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/section.SSqwKgS.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/live_sections.DBRYlU5.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/league_onboarding.B1v_0v7.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/live_footer.B1WJRc9.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/tabs_filters.D-upxVH.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/live_tabs.D2kY_EU.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/headline.CkaHIUh.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/bonusesSection.D1_s6F9.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/heading.Bl3s5Rv.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/fsnews_scores.CG7S_Rv.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/rssnews.GR396W9.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/teamNewsSkeleton.BncfZCl.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/rssnews_scores.BXxW9P7.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/liveTableSkeleton.DTHjxfC.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/player_table_spa.CoXklA_.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/rest_player_tables.D5qX8Bg.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/dist.a9tdnxB.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/ranking.CR1-Aii.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/seasonCalendar.BNZF1sE.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/common_category.e7RDjE8.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/topScorersSkeleton.0bJ7xay.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/standings_draw.Cj4eBlW.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/boxOverContent.CrXdn7A.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/legalAgeConfirmationBox.7eiyjlv.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/banner.DKRkuQY.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/storeBadge.DFevA1H.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/all_sport_templates_spa.DHmouGJ.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/calendar.DYCPXhj.css"
+>
+<link
+    crossorigin
+    rel="stylesheet"
+    href="https://static.flashscore.com/res/_fs/build/sport_templates_layouts.BLez5jc.css"
+>
+            
+    <link rel="canonical" href="https://www.diretta.it/basket/europa/eurolega-2021-2022/">
+
+        <script type="text/javascript">window.cssPublicPath = "https://static.flashscore.com/res/_fs/build/";</script>
+        <script type="text/javascript">var e,t,s,i,a,o,r,l;e=class{_callbacks=[];_loaded=!1;_handler=()=>{};call(...e){return this._loaded?this._call(...e):this._callbacks.push(e),!1}callPriority(...e){return this._loaded?this._call(...e):this._callbacks.unshift(e),!1}callAfter(...e){return!!this._loaded&&(this._call(...e),!1)}fulfill(e,t="all"){this._handler=e;const s=[];switch(t){case"all":this._fulfill(this._callbacks);break;case"onceFirst":s.push(this._callbacks.shift()),this._fulfill(s);break;case"onceLast":s.push(this._callbacks.pop()),this._fulfill(s)}this._loaded=!0}_fulfill(e){let t;for(;t=e.shift();)this._call(...t)}reset(){this._handler=()=>{},this._loaded=!1,this._callbacks=[]}_call(...e){this._handler(...e)}},t="data_ttl",s=class e{static get(t){if(e.isValidKey(t)){const s=window.localStorage.getItem(t);if(s){const i=e.getValidToForLocalStorage(t);return e.isValid(i)||0===i?s:null}}return null}static store(t,s,i=0){e.isValidKey(t)&&(e.storeValidToForLocalStorage(t,i),window.localStorage.setItem(t,s))}static drop(t){e.isValidKey(t)&&(e.deleteValidToForLocalStorage(t),window.localStorage.removeItem(t))}static getSession(t){if(e.isValidKey(t)){const s=e.getValidToForSession(t);return e.isValid(s)||0===s?window.sessionStorage.getItem(t):null}return null}static storeSession(t,s,i=0){e.isValidKey(t)&&(e.storeValidToForSession(t,i),window.sessionStorage.setItem(t,s))}static deleteSession(t){e.isValidKey(t)&&(e.deleteValidToForSession(t),window.sessionStorage.removeItem(t))}static isValidKey(e){return e!==t}static storeValidToForLocalStorage(t,s){e.storeValidTo(t,s,window.localStorage)}static storeValidToForSession(t,s){e.storeValidTo(t,s,window.sessionStorage)}static storeValidTo(s,i,a){if(i){const r=a.getItem("data_ttl")||"{}",l=e.getTimestampNow();try{const e=JSON.parse(r);e[s]=l+i,a.setItem(t,JSON.stringify(e))}catch(o){a.setItem(t,JSON.stringify({[s]:l+i}))}}}static deleteValidToForLocalStorage(t){e.deleteValidTo(t,window.localStorage)}static deleteValidToForSession(t){e.deleteValidTo(t,window.sessionStorage)}static deleteValidTo(e,s){const i=s.getItem(t);if(i)try{const a=JSON.parse(i);delete a[e],s.setItem(t,JSON.stringify(a))}catch(a){s.setItem(t,"{}")}}static getValidToForLocalStorage(t){return e.getValidTo(t,window.localStorage)}static getValidToForSession(t){return e.getValidTo(t,window.sessionStorage)}static getValidTo(e,s){const i=s.getItem(t);if(i)try{const t=JSON.parse(i);return t[e]?t[e]:0}catch(a){return 0}return 0}static isValid(t){return t>=e.getTimestampNow()}static getTimestampNow(){return Math.round(Date.now()/1e3)}static getExpiresDate(e){if(e){const t=new Date;return t.setTime(t.getTime()+1e3*e),`expires=${t.toUTCString()};`}return""}static getPath(e){return e?`path=${e}`:""}},i="theme",a="default",o="dark",r="theme--dark",l=Object.freeze({KEY_INNER_DATA:"lsid_innerData",KEY_ID:"lsid_id",KEY_HASH:"lsid_hash",KEY_NAME:"lsid_name",KEY_EMAIL:"lsid_email",KEY_EMAIL_IS_VERIFIED:"lsid_emailIsVerified",KEY_PP_CONFIRMED:"lsid_ppConfirmed",KEY_TOU_CONFIRMED:"lsid_touConfirmed",KEY_PRIVATE_DATA:"lsid_privateData",KEY_IS_LEGAL_AGE:"lsid_isLegalAge"}),window.cjs=window.cjs||{},window.cjs.Api=window.cjs.Api||{},window.cjs.Api.loader=new class{_loaders={};get(t){return t in this._loaders||(this._loaders[t]=new e),this._loaders[t]}},window.cjs.Api.darkModeLocal=new class{document;preferredDarkModeBasedOnBrowser=!1;isDefaultTheme=!0;userDefinedTheme=null;constructor(e){if(this.document=e,this.preferredDarkModeBasedOnBrowser=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,this.userDefinedTheme=s.get(i),window.matchMedia&&(window.matchMedia("(prefers-color-scheme: dark)").onchange=e=>{this.userDefinedTheme||this.document.body.classList.toggle(r,e.matches)}),window.location.hash.startsWith("#theme-")){const e=window.location.hash.substring(7);switch(e){case a:case o:this.userDefinedTheme=e}}this.userDefinedTheme?this.isDefaultTheme=this.userDefinedTheme===a:this.isDefaultTheme=!this.preferredDarkModeBasedOnBrowser}setDarkThemeAsDefault(){this.isDefaultTheme=!1,this.userDefinedTheme=o,s.store(i,this.userDefinedTheme)}getPreferredDarkModeBasedOnBrowser(){return this.preferredDarkModeBasedOnBrowser}isDarkModeEnabled(){return!this.isDefaultTheme}isUserDefinedTheme(){return!!this.userDefinedTheme}setThemeClass(){this.isDarkModeEnabled()&&(this.document.documentElement.classList.toggle(r,!0),this.document.body.classList.toggle(r,!0))}toggleDarkTheme(){this.isDefaultTheme=!this.isDefaultTheme,this.userDefinedTheme=this.isDefaultTheme?a:o,this.document.documentElement.classList.toggle(r,this.isDarkModeEnabled()),this.document.body.classList.toggle(r,this.isDarkModeEnabled()),s.store(i,this.userDefinedTheme),this.triggerToggleDarkThemeChange()}triggerToggleDarkThemeChange(){const e=new CustomEvent("userThemeChanged",{detail:{isDarkModeEnabled:this.isDarkModeEnabled()}});document.dispatchEvent(e)}}(document),window.cjs.Api.localLsid=new class{beforeLoad(e){e(this.isUserLogged(),this.getUserName())}getIdent(){return window.localStorage.getItem(l.KEY_ID)??void 0}isUserLogged(){const e=window.localStorage.getItem(l.KEY_ID),t=window.localStorage.getItem(l.KEY_HASH),s=window.localStorage.getItem(l.KEY_TOU_CONFIRMED),i=window.localStorage.getItem(l.KEY_PP_CONFIRMED);return Boolean(e&&t&&s&&i)}getUserName(){const e=window.localStorage.getItem(l.KEY_NAME),t=window.localStorage.getItem(l.KEY_EMAIL);let s="";return t&&(s=t),e&&"_____"!==e&&(s=e),s}};</script>
+<style>
+    html.afSmartBannerReserved body { padding-top: var(--afSmartBannerHeight); }
+</style>
+<script type="text/javascript" data-reserves-space="true">
+(function () {
+    if (!/Android|iPhone|iPad|iPod/.test(navigator.userAgent)) {
+        return;
+    }
+    const heightKey = 'af_smart_banner_height';
+    const root = document.documentElement;
+    const reservesSpace = document.currentScript.dataset.reservesSpace === 'true';
+    const withStorage = action => { try { return action(localStorage); } catch (e) { return null; } };
+    const reserve = height => {
+        if (reservesSpace) {
+            root.style.setProperty('--afSmartBannerHeight', height + 'px');
+            root.classList.add('afSmartBannerReserved');
+        }
+    };
+    const releaseUnusedReservation = () => {
+        if (root.classList.contains('afSmartBannerReserved')) {
+            root.classList.remove('afSmartBannerReserved');
+            withStorage(storage => storage.removeItem(heightKey));
+        }
+    };
+    if (/(^|;\s*)OptanonConsent=[^;]*groups=[^;]*C0004(%3A|:)1/.test(document.cookie)) {
+        const height = Number(withStorage(storage => storage.getItem(heightKey)));
+        if (height > 0) {
+            reserve(height);
+        }
+    } else {
+        withStorage(storage => storage.removeItem(heightKey));
+        const reserveOnConsent = () => {
+            if ((window.OptanonActiveGroups || '').includes(',C0004,')) {
+                document.removeEventListener('oneTrustLoaded', reserveOnConsent);
+                reserve(innerWidth > 390 ? 88.78125 : innerWidth >= 360 ? 74 : 59.1875);
+                setTimeout(releaseUnusedReservation, 3000);
+            }
+        };
+        document.addEventListener('oneTrustLoaded', reserveOnConsent);
+    }
+    const bannerObserver = new MutationObserver(() => {
+        const banner = document.getElementById('smart-banner');
+        if (banner) {
+            bannerObserver.disconnect();
+            root.classList.remove('afSmartBannerReserved');
+            heightObserver.observe(banner);
+        }
+    });
+    const heightObserver = new ResizeObserver(([entry]) => {
+        const bannerHeight = entry.target.getBoundingClientRect().height;
+        if (bannerHeight > 0) {
+            withStorage(storage => storage.setItem(heightKey, String(bannerHeight)));
+        }
+    });
+    bannerObserver.observe(root, {childList: true, subtree: true});
+    document.addEventListener('click', event => {
+        if (event.target instanceof Element && event.target.closest('[data-af-close-button]')) {
+            heightObserver.disconnect();
+            withStorage(storage => storage.removeItem(heightKey));
+        }
+    }, true);
+    window.addEventListener('load', () => setTimeout(releaseUnusedReservation, 3000));
+})();
+</script>
+<script>
+window.afSmartBannerOptions = {"additionalParams":{"deep_link_value":"https://www.diretta.it/r/?t=99&id=4fccBYV8"}};
+</script>
+<script type="text/plain" class="optanon-category-C0004">
+!function(t,e,n,s,a,c,i,o,p){t.AppsFlyerSdkObject=a,t.AF=t.AF||function(){(t.AF.q=t.AF.q||[]).push([Date.now()].concat(Array.prototype.slice.call(arguments)))},t.AF.id=t.AF.id||i,t.AF.plugins={},o=e.createElement(n),p=e.getElementsByTagName(n)[0],o.async=1,o.src="https://websdk.appsflyersdk.com?"+(c.length>0?"st="+c.split(",").sort().join(",")+"&":"")+(i.length>0?"af_id="+i:""),p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","banners",{banners: {key: "9f6edcc1-47a9-4dcc-b2ce-a082de437353"}});
+AF('banners', 'showBanner', window.afSmartBannerOptions)
+</script>
+        <script crossorigin type="text/javascript" defer src="/x/js/browsercompatibility_5.js"></script>
+<script
+    crossorigin type="text/javascript" defer
+    src="/x/js/translations-livetable.400.178aa94a.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="text/javascript" defer
+    src="/x/js/translations-myteamsmenu.400.d5daf07a.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="text/javascript" defer
+    src="/x/js/translations-headermenu.400.f4400fb8.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="text/javascript" defer
+    src="/x/js/translations-headerpromobar.400.9204cc56.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/runtime.BvRk9ki.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/constants.cN8-Wrw.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/loader.DvH3X8q.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/myTeamsMenu.CMtAhyU.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/framework.CyUpSW-.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/core-js.CmjiQiT.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="text/javascript" defer
+    src="/x/js/core_400_2329000000.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="text/javascript" defer
+    src="/x/js/core_legacy_400_2329000000.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/adBlockPlus.CAfyglk.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/internalTools.DAgGGCn.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/initBannerHandler.C_Fjvqy.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/modules.BxeJq5Y.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/tournamentPage.client.BirwB3G.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/myLeaguesMenu.eoEqWsQ.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/mainPageScripts.DWFn6qa.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/leftMenuCategory.D5sh7F2.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/globalEvents.1wJp8Ok.js"
+    fetchpriority="auto"></script>
+                <script>
+        window.loggingServiceConfig = {"enable":true,"server":"https:\/\/logging-service.livesport.services\/","token":"Y3uhIv5Ges46mMdAZm53akso95sYOogk","percentage_of_sessions_to_log":1};
+    </script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/frontendLogger.B1HJc4p.js"
+    fetchpriority="low"></script>
+
+        <script type="text/javascript">
+            // <![CDATA[
+                cjs.Api.loader.get('cjs').call(function(_cjs) {
+                    _cjs.fromGlobalScope.initStaticPagesGamesNotification();
+                    _cjs.bookmakerSettings = { bookmakersData: {"default":[{"main_bookmaker_id":"419","project_id":"400","geo_ip":"default","name":"bet365.it","has_inplay_odds":"0"}],"IT":[{"main_bookmaker_id":"419","project_id":"400","geo_ip":"IT","name":"bet365.it","has_inplay_odds":"1"},{"main_bookmaker_id":"773","project_id":"400","geo_ip":"IT","name":"BetssonIT","has_inplay_odds":"1"},{"main_bookmaker_id":"335","project_id":"400","geo_ip":"IT","name":"Lottomatica","has_inplay_odds":"1"},{"main_bookmaker_id":"322","project_id":"400","geo_ip":"IT","name":"Eurobet.it","has_inplay_odds":"1"},{"main_bookmaker_id":"188","project_id":"400","geo_ip":"IT","name":"GoldBet","has_inplay_odds":"1"},{"main_bookmaker_id":"467","project_id":"400","geo_ip":"IT","name":"Planetwin365","has_inplay_odds":"1"},{"main_bookmaker_id":"159","project_id":"400","geo_ip":"IT","name":"Sisal","has_inplay_odds":"1"},{"main_bookmaker_id":"199","project_id":"400","geo_ip":"IT","name":"SNAI","has_inplay_odds":"1"},{"main_bookmaker_id":"823","project_id":"400","geo_ip":"IT","name":"BetflagIT","has_inplay_odds":"1"},{"main_bookmaker_id":"1273","project_id":"400","geo_ip":"IT","name":"Marathonbet.it","has_inplay_odds":"0"}],"CZ":[{"main_bookmaker_id":"49","project_id":"400","geo_ip":"CZ","name":"Tipsport.cz","has_inplay_odds":"1"},{"main_bookmaker_id":"46","project_id":"400","geo_ip":"CZ","name":"iFortuna.cz","has_inplay_odds":"1"},{"main_bookmaker_id":"657","project_id":"400","geo_ip":"CZ","name":"Betano.cz","has_inplay_odds":"0"}],"FR":[{"main_bookmaker_id":"141","project_id":"400","geo_ip":"FR","name":"Betclic.fr","has_inplay_odds":"1"},{"main_bookmaker_id":"264","project_id":"400","geo_ip":"FR","name":"Winamax","has_inplay_odds":"1"},{"main_bookmaker_id":"160","project_id":"400","geo_ip":"FR","name":"Unibet.fr","has_inplay_odds":"1"},{"main_bookmaker_id":"1195","project_id":"400","geo_ip":"FR","name":"Pmu","has_inplay_odds":"1"},{"main_bookmaker_id":"905","project_id":"400","geo_ip":"FR","name":"Betsson.fr","has_inplay_odds":"1"},{"main_bookmaker_id":"1243","project_id":"400","geo_ip":"FR","name":"Bet365.fr","has_inplay_odds":"1"}],"GR":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"GR","name":"bet365","has_inplay_odds":"1"},{"main_bookmaker_id":"409","project_id":"400","geo_ip":"GR","name":"Stoiximan.gr","has_inplay_odds":"1"},{"main_bookmaker_id":"961","project_id":"400","geo_ip":"GR","name":"PameStoixima","has_inplay_odds":"1"},{"main_bookmaker_id":"632","project_id":"400","geo_ip":"GR","name":"Novibet","has_inplay_odds":"1"}],"CH":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"CH","name":"bet365","has_inplay_odds":"1"},{"main_bookmaker_id":"3","project_id":"400","geo_ip":"CH","name":"bet-at-home","has_inplay_odds":"1"}],"DE":[{"main_bookmaker_id":"759","project_id":"400","geo_ip":"DE","name":"Neobet","has_inplay_odds":"1"},{"main_bookmaker_id":"2","project_id":"400","geo_ip":"DE","name":"bwin","has_inplay_odds":"0"},{"main_bookmaker_id":"194","project_id":"400","geo_ip":"DE","name":"Oddset.de","has_inplay_odds":"1"},{"main_bookmaker_id":"903","project_id":"400","geo_ip":"DE","name":"Winamax.de","has_inplay_odds":"1"},{"main_bookmaker_id":"658","project_id":"400","geo_ip":"DE","name":"Betano.de","has_inplay_odds":"0"},{"main_bookmaker_id":"16","project_id":"400","geo_ip":"DE","name":"bet365","has_inplay_odds":"0"}],"US:USDC":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USDC","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USDC","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USDC","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USDC","name":"DraftKings","has_inplay_odds":"1"}],"US:USIA":[{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USIA","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USIA","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USIA","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USIA","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USIA","name":"DraftKings","has_inplay_odds":"1"}],"US:USIL":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USIL","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USIL","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USIL","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USIL","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USIL","name":"Fanatics","has_inplay_odds":"1"}],"US:USKS":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USKS","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USKS","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USKS","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USKS","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USKS","name":"bet365.us","has_inplay_odds":"1"}],"US:USKY":[{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USKY","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USKY","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USKY","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USKY","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USKY","name":"DraftKings","has_inplay_odds":"1"}],"US:USMS":[{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USMS","name":"BetMGM.us","has_inplay_odds":"1"}],"US:USNC":[{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USNC","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USNC","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USNC","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USNC","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USNC","name":"DraftKings","has_inplay_odds":"1"}],"US:USNJ":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USNJ","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USNJ","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USNJ","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USNJ","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USNJ","name":"DraftKings","has_inplay_odds":"1"}],"US:USNV":[{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USNV","name":"BetMGM.us","has_inplay_odds":"1"}],"US:USNY":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USNY","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USNY","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USNY","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USNY","name":"Fanatics","has_inplay_odds":"1"}],"US:USOH":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USOH","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USOH","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USOH","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USOH","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USOH","name":"Fanatics","has_inplay_odds":"1"}],"US:USTN":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USTN","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USTN","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USTN","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USTN","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USTN","name":"bet365.us","has_inplay_odds":"1"}],"US:USVT":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USVT","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USVT","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USVT","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USVT","name":"Fanatics","has_inplay_odds":"1"}],"US:USWY":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USWY","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USWY","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USWY","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USWY","name":"DraftKings","has_inplay_odds":"1"}],"US:USIN":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USIN","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USIN","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USIN","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USIN","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USIN","name":"bet365.us","has_inplay_odds":"1"}],"US:USVA":[{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USVA","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USVA","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USVA","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USVA","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USVA","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"1287","project_id":"400","geo_ip":"US:USVA","name":"Betr","has_inplay_odds":"1"}],"US:USWV":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USWV","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USWV","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USWV","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USWV","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USWV","name":"bet365.us","has_inplay_odds":"1"}],"ES":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"ES","name":"bet365","has_inplay_odds":"1"},{"main_bookmaker_id":"406","project_id":"400","geo_ip":"ES","name":"Sportium.es","has_inplay_odds":"1"}],"GB":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"GB","name":"bet365","has_inplay_odds":"1"},{"main_bookmaker_id":"1281","project_id":"400","geo_ip":"GB","name":"BetMGM.uk","has_inplay_odds":"1"},{"main_bookmaker_id":"21","project_id":"400","geo_ip":"GB","name":"Betfred","has_inplay_odds":"1"},{"main_bookmaker_id":"625","project_id":"400","geo_ip":"GB","name":"Unibetuk","has_inplay_odds":"1"},{"main_bookmaker_id":"26","project_id":"400","geo_ip":"GB","name":"Betway","has_inplay_odds":"1"},{"main_bookmaker_id":"841","project_id":"400","geo_ip":"GB","name":"Midnite","has_inplay_odds":"1"},{"main_bookmaker_id":"895","project_id":"400","geo_ip":"GB","name":"7BetUK","has_inplay_odds":"1"},{"main_bookmaker_id":"28","project_id":"400","geo_ip":"GB","name":"Ladbrokes","has_inplay_odds":"1"}],"US:USMD":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USMD","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USMD","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USMD","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USMD","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USMD","name":"bet365.us","has_inplay_odds":"1"}],"HR":[],"TR":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"TR","name":"bet365","has_inplay_odds":"0"}],"PL":[{"main_bookmaker_id":"165","project_id":"400","geo_ip":"PL","name":"STS.pl","has_inplay_odds":"1"},{"main_bookmaker_id":"163","project_id":"400","geo_ip":"PL","name":"eFortuna.pl","has_inplay_odds":"1"},{"main_bookmaker_id":"591","project_id":"400","geo_ip":"PL","name":"Superbet.pl","has_inplay_odds":"1"},{"main_bookmaker_id":"539","project_id":"400","geo_ip":"PL","name":"Betclic.pl","has_inplay_odds":"1"}],"US:USMA":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USMA","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USMA","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USMA","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USMA","name":"DraftKings","has_inplay_odds":"1"},{"main_bookmaker_id":"1287","project_id":"400","geo_ip":"US:USMA","name":"Betr","has_inplay_odds":"1"}],"US:USLA":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USLA","name":"Fanduel","has_inplay_odds":"0"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USLA","name":"Fanatics","has_inplay_odds":"0"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USLA","name":"BetMGM.us","has_inplay_odds":"0"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USLA","name":"bet365.us","has_inplay_odds":"0"}],"US:USCT":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USCT","name":"Fanduel","has_inplay_odds":"0"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USCT","name":"Fanatics","has_inplay_odds":"0"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USCT","name":"DraftKings","has_inplay_odds":"0"}],"US:USCO":[{"main_bookmaker_id":"1133","project_id":"400","geo_ip":"US:USCO","name":"Fanduel","has_inplay_odds":"1"},{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USCO","name":"Fanatics","has_inplay_odds":"1"},{"main_bookmaker_id":"549","project_id":"400","geo_ip":"US:USCO","name":"bet365.us","has_inplay_odds":"1"},{"main_bookmaker_id":"851","project_id":"400","geo_ip":"US:USCO","name":"BetMGM.us","has_inplay_odds":"1"},{"main_bookmaker_id":"1205","project_id":"400","geo_ip":"US:USCO","name":"DraftKings","has_inplay_odds":"1"}],"US:USMN":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USMN","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USMN","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1287","project_id":"400","geo_ip":"US:USMN","name":"Betr","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USMN","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USMN","name":"ProphetX","has_inplay_odds":"0"}],"US:USUT":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USUT","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USUT","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USUT","name":"ProphetX","has_inplay_odds":"0"}],"US:USRI":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USRI","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USRI","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USRI","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1287","project_id":"400","geo_ip":"US:USRI","name":"Betr","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USRI","name":"ProphetX","has_inplay_odds":"0"}],"US:USOK":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USOK","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USOK","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USOK","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USOK","name":"ProphetX","has_inplay_odds":"0"}],"US:USNE":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USNE","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USNE","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USNE","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USNE","name":"ProphetX","has_inplay_odds":"0"}],"US:USNH":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USNH","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USNH","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USNH","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USNH","name":"ProphetX","has_inplay_odds":"0"}],"US:USHI":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USHI","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USHI","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USHI","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USHI","name":"ProphetX","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USHI","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USHI","name":"ProphetX","has_inplay_odds":"0"}],"US:USNM":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USNM","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USNM","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USNM","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USNM","name":"ProphetX","has_inplay_odds":"0"}],"US:USME":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USME","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USME","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USME","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USME","name":"ProphetX","has_inplay_odds":"0"}],"US:USID":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USID","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USID","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USID","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USID","name":"ProphetX","has_inplay_odds":"0"}],"US:USND":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USND","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USND","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USND","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USND","name":"ProphetX","has_inplay_odds":"0"}],"US:USAK":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USAK","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USAK","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USAK","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USAK","name":"ProphetX","has_inplay_odds":"0"}],"US:USSD":[{"main_bookmaker_id":"1221","project_id":"400","geo_ip":"US:USSD","name":"Kalshi","has_inplay_odds":"0"},{"main_bookmaker_id":"1267","project_id":"400","geo_ip":"US:USSD","name":"Polymarket.usa","has_inplay_odds":"0"},{"main_bookmaker_id":"1313","project_id":"400","geo_ip":"US:USSD","name":"Novig","has_inplay_odds":"0"},{"main_bookmaker_id":"1311","project_id":"400","geo_ip":"US:USSD","name":"ProphetX","has_inplay_odds":"0"}],"US:USAZ":[{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USAZ","name":"Fanatics","has_inplay_odds":"0"}],"US:USMI":[{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USMI","name":"Fanatics","has_inplay_odds":"1"}],"US:USPA":[{"main_bookmaker_id":"1149","project_id":"400","geo_ip":"US:USPA","name":"Fanatics","has_inplay_odds":"0"},{"main_bookmaker_id":"1287","project_id":"400","geo_ip":"US:USPA","name":"Betr","has_inplay_odds":"0"}],"EC":[{"main_bookmaker_id":"474","project_id":"400","geo_ip":"EC","name":"TestingOnly","has_inplay_odds":"0"}],"SG":[{"main_bookmaker_id":"417","project_id":"400","geo_ip":"SG","name":"1xBet","has_inplay_odds":"0"}],"CN":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"CN","name":"bet365","has_inplay_odds":"0"}],"AR":[{"main_bookmaker_id":"16","project_id":"400","geo_ip":"AR","name":"bet365","has_inplay_odds":"1"}]} };
+                });
+            window.dynamicConfigs = {"app":{"registration":{"no_remote":false},"fs_news":{"use_new_pq":true},"team_stats":{"enabled":false},"missing_players_v2":{"enabled":false},"market_value_format":{"enabled":false},"team_stats_in_summary_tab":{"enabled":false},"player_match_stats":{"card_rating_details_enabled":false},"power_rating":{"enabled":false},"team_form":{"enabled":false},"gambling":{"spain_warning":{"overlay_frequency":"FIRST_VISIT_OF_DAY"}},"watch":{"enabled":false,"sports_with_results":[]},"livetable_calendar":{"full_width":false}}};
+                //used in LiveTableStaticLeagues
+                var pageType = "tournament_page", sportId = 3;
+		                    var dataLayer = dataLayer || [];
+
+		function otAfterCallback() {
+		    window.setTimeout(() => {
+		        try {
+		            if (!window.hasOTAfterCallbackProceeded) {
+		                dataLayer.push({event:'gdpr_consent',user_consent:'agree'});
+		                document.dispatchEvent(new Event('onetrust'));
+		            }
+		        } catch(e) {
+		            console.error(e);
+		        }
+		        window.hasOTAfterCallbackProceeded = true;
+		    }, 0);
+		};
+
+		function otCallback() {
+		    document.dispatchEvent(new Event("oneTrustLoaded"));
+		    window.oneTrustLoaded = true;
+
+		    if (typeof cjs === 'undefined') {
+		        return;
+		    }
+
+		    if (!window.hasOTCallbackProceeded) {
+		        cjs.Api.loader.get('cjs').call(function(_cjs) {
+		            _cjs.Api.loader.get('onetrust').fulfill(cb => { cb() });
+		        });
+		    }
+
+		    window.hasOTCallbackProceeded = true;
+		};
+
+		function OptanonWrapper() {
+		    dataLayer.push({event:"OneTrustGroupsUpdated"});
+		    try {
+		        if (typeof __tcfapi === "function") {
+		            __tcfapi("getTCData",2,(e) => {
+		                if (e !== null) {
+		                    otCallback();
+		                    if (e.eventStatus === 'useractioncomplete' || e.eventStatus === 'tcloaded') {
+		                        otAfterCallback();
+		                    };
+		                };
+		            });
+		        } else if (typeof OneTrust === "object") {
+		            otCallback();
+		            if (!OneTrust.IsAlertBoxClosed()) {
+		                OneTrust.OnConsentChanged(() => otAfterCallback());
+		            }
+		        } else {
+		            otCallback();
+		        }
+		    } catch(e) {
+		        console.error(e);
+		    }
+		};
+            // ]]>
+        </script>
+            <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PWJ3NQ');</script>
+<!-- End Google Tag Manager -->
+            <script>
+window.dataLayer = window.dataLayer || [];
+(function() {
+    var pageinfo = {"event":"pageinfo","sport":"basketball","type":"tournament_page","tournament":"YJaj0Opm","archive":true,"subpage":"summary"};
+    var hash = window.location.hash;
+    var hashParams = new URLSearchParams(hash.startsWith('#') ? hash.slice(1) : hash);
+    var queryParams = new URLSearchParams(window.location.search);
+    pageinfo.app_consent_enabled = queryParams.get('app_consent_enabled') ?? undefined;
+    pageinfo.app_ga_id = hashParams.get('app_ga_id') ?? undefined;
+    window.dataLayer.push(pageinfo);
+})();
+</script>
+
+    </head>
+<body class="responsive background-add-off brand--flashscore basketball _fs flat pid_400 mgc hasFsNews tournament-page sport-page spa-page twoLineLayout light-bg-1 v3 bg3 seoTopWrapperHidden" data-analytics-page-type="tournament_page">
+<div class="otPlaceholder otPlaceholder--hidden">
+    <div class="skOT skOT--ot">
+        <div class="skOT__co">
+            <div class="skOT__ti"></div>
+            <div class="skOT__te"></div>
+            <div class="skOT__te"></div>
+            <div class="skOT__te"></div>
+            <div class="skOT__te"></div>
+        </div>
+        <div class="skOT__co">
+            <div class="skOT__ti"></div>
+            <div class="skOT__te"></div>
+            <div class="skOT__te"></div>
+            <div class="skOT__te"></div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    if(!document.cookie.match(/^(.*;)?\s*OptanonAlertBoxClosed\s*=\s*[^;]+(.*)?$/) && !window.localStorage.getItem("onetrust_placeholder")){
+        document.getElementsByClassName("otPlaceholder")[0].classList.remove("otPlaceholder--hidden");
+    }
+
+    document.addEventListener("click", function (e) {
+
+        var element = e.target.parentNode;
+    if(element === document) element = document.body;
+
+        if (element !== null && (element.classList.contains("ot-button-group") ||
+                (element.classList.contains("ot-btn-subcntr")) ||
+                (element.classList.contains("ot-btn-container")) ||
+                (element.id === "onetrust-button-group") ||
+                (element.id === "onetrust-close-btn-container") ||
+                (element.id === "ot-pc-content") ||
+                (e.target.closest(".otPlaceholder")))
+
+        )  {
+            window.localStorage.setItem("onetrust_placeholder", 1);
+            document.getElementsByClassName("otPlaceholder")[0].classList.add("otPlaceholder--hidden");
+        }
+    }, false);
+
+</script>
+<script type="text/javascript">
+    const defaultTheme = "";
+    const usersTheme = window.localStorage.getItem("theme");
+    if(!usersTheme && defaultTheme) {
+        cjs.Api.darkModeLocal.setDarkThemeAsDefault();
+    }
+
+    cjs.Api.darkModeLocal.setThemeClass()
+</script>
+
+<div id="zoneContainer-background" data-zone-group="background"></div>
+<div class="seoAdWrapper"><div class="seoTop">
+    <div class="seoTop__content">
+        <h1>Eurolega 2021/2022 risultati, classifiche </h1>
+    </div>
+</div>
+
+<script>
+    cjs.Api.loader.get("cjs").call((_cjs) => {
+        _cjs.Api.localLsid.beforeLoad((isLoggedIn) => {
+            if (isLoggedIn) {
+                const seoTopElement = document.getElementsByClassName('seoTop')[0];
+                seoTopElement.style.display = 'none';
+                seoTopElement.classList.add('seoTopHidden');
+                document.body.classList.add('isLoggedIn');
+                document.body.classList.remove('seoTopWrapperHidden');
+            }
+        });
+    });
+</script>
+
+<div id="zoneContainer-top" data-zone-group="top"></div>
+
+<div id="zoneContainer-responsive_fixed_bottom" data-zone-group="responsive_fixed_bottom"></div>
+</div>
+<header class="header">
+    <a href="#mc" class="header__skipToContent">Vai al contenuto principale</a>
+    <img src="https://static.flashscore.com/res/_fs/image/2_others/bg.png" alt="" fetchpriority="high" class="header__bg">
+    <div class="header__content">
+        <a class="header__logoWrapper" href="/" aria-label="Vai a alla pagina principale">
+            <svg class="header__logo" preserveAspectRatio="xMinYMid meet" aria-hidden="true" enable-background="new 0 0 473.3 100" height="100" viewBox="0 0 473.3 100" width="473.3" xmlns="http://www.w3.org/2000/svg"><g fill="#fff"><path d="m374.7 24.8h-42.4c-.2 0-.3.2-.3.3v7.9c0 .2.2.3.3.3h15.2c.9 0 1.7.7 1.7 1.6v39.4c0 .2.2.3.3.3h7.9c.2 0 .3-.2.3-.3v-39.2c.1-.9.8-1.6 1.7-1.6h15.2c.2 0 .3-.2.3-.3v-7.9c.1-.3 0-.5-.2-.5z"/><path d="m423.2 24.8h-42.4c-.2 0-.3.2-.3.3v7.9c0 .2.2.3.3.3h15.2c.9 0 1.7.7 1.7 1.6v39.4c0 .2.2.3.3.3h7.9c.2 0 .3-.2.3-.3v-39.2c.1-.9.8-1.6 1.7-1.6h15.2c.2 0 .3-.2.3-.3v-7.9c.1-.3 0-.5-.2-.5z"/><path d="m278.5 34.9c0-.9-.4-1.8-1-2.4l-6.5-6.6c-.6-.7-1.5-1-2.4-1h-32.8c-.2 0-.3.2-.3.3v49.3c0 .2.2.3.3.3h7.9c.2 0 .3-.2.3-.3v-18.7c0-.9.7-1.6 1.6-1.7h11l11.9 20.7h9.9l-11.9-20.7h2c.9 0 1.8-.4 2.4-1l6.5-6.6c.7-.6 1-1.5 1-2.4zm-8.6 8.9c0 .9-.8 1.7-1.7 1.7h-22.4c-.9 0-1.7-.8-1.7-1.7v-8.7c0-.9.8-1.7 1.7-1.7h22.4c.9 0 1.7.8 1.7 1.7z"/><path d="m472.3 32.4-6.6-6.6c-.7-.7-1.5-1-2.4-1h-23c-.9 0-1.8.4-2.4 1l-6.6 6.6c-.6.7-1 1.5-1 2.4v39.6c0 .2.2.3.3.3h7.9c.2 0 .3-.2.3-.3v-15.1c0-.9.8-1.7 1.7-1.7h22.4c.9 0 1.7.8 1.7 1.7v15.2c0 .2.2.3.3.3h7.9c.2 0 .3-.1.3-.3v-39.6c.2-.9-.2-1.8-.8-2.5zm-7.6 14.8c0 .9-.8 1.7-1.7 1.7h-22.4c-.9 0-1.7-.8-1.7-1.7v-12c0-.9.8-1.7 1.7-1.7h22.4c.9 0 1.7.8 1.7 1.7z"/><path d="m183.6 32.4-6.6-6.6c-.6-.7-1.5-1-2.4-1h-32.7c-.2 0-.3.2-.3.3v49.3c0 .2.2.3.3.3h32.7c.9 0 1.8-.4 2.4-1l6.6-6.6c.6-.7 1-1.5 1-2.4v-29.8c0-.9-.4-1.8-1-2.5zm-7.6 32.1c0 .9-.8 1.7-1.7 1.7h-22.4c-.9 0-1.7-.8-1.7-1.7v-29.3c0-.9.8-1.7 1.7-1.7h22.4c.9 0 1.7.8 1.7 1.7z"/><path d="m295.7 33.5h28.9c.2 0 .3-.2.3-.3v-7.9c0-.2-.2-.3-.3-.3h-29.2c-.9 0-1.8.4-2.4 1l-6.6 6.6c-.7.6-1 1.5-1 2.4v29.9c0 .9.4 1.8 1 2.4l6.6 6.6c.6.7 1.5 1 2.4 1h29.3c.2 0 .3-.2.3-.3v-7.9c0-.2-.2-.3-.3-.3h-29c-.9 0-1.7-.8-1.7-1.7v-8.6c0-.9.8-1.7 1.7-1.7h20.3c.2 0 .3-.2.3-.3v-7.9c0-.2-.2-.3-.3-.3h-20.3c-.9 0-1.7-.8-1.7-1.7v-8.6c0-1.4.7-2.1 1.7-2.1z"/><path d="m215.6 33.4h11.7c.2 0 .3-.2.3-.3v-7.9c0-.2-.2-.3-.3-.3h-35.5c-.2 0-.3.2-.3.3v7.9c0 .2.2.3.3.3h11.7c.9 0 1.7.7 1.7 1.6v29.6c-.1.9-.8 1.6-1.7 1.6h-11.7c-.2 0-.3.2-.3.3v7.9c0 .2.2.3.3.3h35.5c.2 0 .3-.2.3-.3v-7.9c0-.2-.2-.3-.3-.3h-11.7c-.9 0-1.7-.7-1.7-1.6v-29.6c0-.9.8-1.6 1.7-1.6z"/><path d="m21.1 55.1c-.4-2.5-.6-5.1-.3-7.7l-20.6-1.8c-.8 8.8.8 17.6 4.5 25.5l18.7-8.7c-1.1-2.3-1.8-4.8-2.3-7.3z"/><path d="m27.5 68.8-15.8 13.3c4.7 5.6 10.6 10.1 17.2 13.2l8.7-18.7c-3.9-1.9-7.3-4.5-10.1-7.8z"/><path d="m55.1 78.9c-2.5.4-5.1.6-7.7.3l-1.8 20.6c4.3.4 8.7.2 13-.6 1.4-.3 2.9-.6 4.3-.9l-5.3-20c-.8.2-1.7.4-2.5.6z"/><path d="m44.9 21.1c3.4-.6 7-.6 10.4 0l8.9-19.1c-7.4-2.2-15.3-2.7-22.9-1.3-19.7 3.5-34.7 18.2-39.6 36.4l20 5.3c2.8-10.6 11.6-19.2 23.2-21.3z"/><path d="m68.8 72.4 13.3 15.8c3.3-2.8 6.3-6.1 8.8-9.6l-16.9-11.8c-1.5 2.1-3.2 4-5.2 5.6z"/><path d="m99.8 45.6-20.6 1.8c.2 1.7.2 3.4 0 5.1l20.6 1.8c.3-2.8.3-5.7 0-8.7z"/></g><path d="m73.3 0-19.2 41.3 83.1-41.3z" fill="#ff0046"/></svg>
+        </a>
+            <nav class="header__items" aria-label="Intestazione">
+                    <a
+                       href="/" class="header__item--active header__item"
+                       data-lux-conversion="headerItem:results" aria-current="page">
+                        <svg class="header__itemIcon" aria-hidden="true">
+                            <use xlink:href="/res/_fs/image/13_symbols/sport.svg#live-table"></use>
+                        </svg>
+                        <div class="header__itemText" data-tag="">
+                            Risultati
+                        </div>
+                    </a>
+                    <a
+                       href="/news/" class="header__item"
+                       data-lux-conversion="headerItem:fsnews">
+                        <svg class="header__itemIcon" aria-hidden="true">
+                            <use xlink:href="/res/_fs/image/13_symbols/bottom-nav.svg#news"></use>
+                        </svg>
+                        <div class="header__itemText">
+                            News
+                        </div>
+                    </a>
+            </nav>
+        <ul class="header__actions" role="list">
+                <li class="header__actionsItem">
+                    <a id="bonus-comparison-gift" href="#" class="header__block header__block--gift"
+                       data-lux-conversion="gift:gift" aria-label="Comparazione bonus">
+                        <div class="header__button header__button" aria-hidden="true">
+                            <svg class="header__icon header__icon">
+                                <use xlink:href="/res/_fs/image/13_symbols/action.svg?serial=1767#gift"></use>
+                            </svg>
+                        </div>
+                    </a>
+                    <script>
+                        cjs.Api.loader.get("geoIpResolver").call((geoIp) => {
+                            const geoUrls = {"DE":"https://www.flashscore.de/sportwetten/bonus-angebotscode/?q=internal_promo_gift&keyword=betting_site_promo_static_content","CH":"https://www.diretta.it/scommesse/bookmaker-internazionali/?q=internal_promo_gift&keyword=betting_site_promo_static_content","IT":"/scommesse/bonus-codici-promozionali/?q=internal_promo_gift&keyword=betting_site_promo_static_content"};
+                            if (geoUrls[geoIp]) {
+                                const link = document.getElementById("bonus-comparison-gift");
+                                link.setAttribute("href", geoUrls[geoIp]);
+                                link.classList.add("isVisible");
+                            }
+                        });
+                    </script>
+                </li>
+                <li class="header__actionsItem">
+                    <div id="searchWindow" class="header__block header__block--search">
+                        <button type="button" class="header__button" aria-label="Cerca" aria-expanded="false">
+                            <svg class="header__icon header__icon--search" aria-hidden="true">
+                                <use xlink:href="/res/_fs/image/13_symbols/action.svg?serial=1767#search"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </li>
+                <li class="header__actionsItem">
+                    <div id="header__block--user-menu" class="header__block header__block--user">
+                        <script>
+                            cjs.Api.localLsid.beforeLoad((isLoggedIn, name) => {
+                                const block = document.getElementById("header__block--user-menu");
+                                block.insertAdjacentHTML("beforeend", '' +
+                                        '<button id="user-menu" type="button" class="header__button header__button--user" aria-haspopup="true" aria-expanded="false">' +
+                                        '<svg class="header__icon header__icon--user" aria-hidden="true">' +
+                                        '<use xlink:href="' + (isLoggedIn ? "/res/_fs/image/13_symbols/action.svg?serial=1767#user-logged-in" : "/res/_fs/image/13_symbols/action.svg?serial=1767#user") + '"/>' +
+                                        '</svg>' +
+                                        '<span class="header__text header__text--user' + (isLoggedIn ? ' header__text--loggedIn' : '') + '"></span>' +
+                                        '</button>');
+                                block.querySelector(".header__text").textContent = isLoggedIn ? name : "Accesso";
+                            });
+                        </script>
+                    </div>
+                </li>
+            <li class="header__actionsItem">
+                <div id="hamburger-menu" class="header__block header__block--menu">
+                    <button type="button" class="header__button" aria-label="Apri menu" aria-expanded="false">
+                        <svg class="header__icon header__icon--menu" aria-hidden="true">
+                            <use xlink:href="/res/_fs/image/13_symbols/action.svg?serial=1767#menu"></use>
+                        </svg>
+                    </button>
+                </div>
+            </li>
+        </ul>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/autotrack.aSzUQMc.js"
+    fetchpriority="low"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/loginClient.DXm7cG1.js"
+    fetchpriority="high"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/headerMenu.Bbolxq3.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/bonusComparisonGift.DAJOFRt.js"
+    fetchpriority="auto"></script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/bonusComparisonFooterLink.CoCvwcG.js"
+    fetchpriority="auto"></script>
+        <script type="text/javascript">
+            window.headerMenuEnvironment = {"lsidEnabled":true,"langBoxEnabled":false,"displayLangFlagInsteadIcon":false,"langBoxData":[],"langBoxDataByGeoIps":{"US":{"shortName":"en-usa","fullName":"English","localLangName":"United States","list":[]},"BR":{"shortName":"pt-br","fullName":"Português (Brasil)","localLangName":"Português (Brasil)","list":[]},"FR":{"shortName":"fr","fullName":"Français","localLangName":"France","list":[]},"IN":{"shortName":"en-india","fullName":"English","localLangName":"India","list":[{"id":261,"projectId":400,"shortName":"hi","url":"\/hi\/","localLang":"हिंदी","localLangName":"Hindi","onclickUrl":"hi"},{"id":262,"projectId":400,"shortName":"bn","url":"\/bn\/","localLang":"বাংলা","localLangName":"Bengali","onclickUrl":"bn"},{"id":265,"projectId":400,"shortName":"te","url":"\/te\/","localLang":"తెలుగు","localLangName":"Telugu","onclickUrl":"te"},{"id":263,"projectId":400,"shortName":"ta","url":"\/ta\/","localLang":"தமிழ்","localLangName":"Tamil","onclickUrl":"ta"},{"id":264,"projectId":400,"shortName":"kn","url":"\/kn\/","localLang":"ಕನ್ನಡ","localLangName":"Kannada","onclickUrl":"kn"}]},"PL":{"shortName":"pl","fullName":"Polski","localLangName":"Polska","list":[]}},"legalAgeConfig":{"enabled":false,"geo_policies":[],"sync_with_lsid":false},"giftUrls":{"DE":"https:\/\/www.flashscore.de\/sportwetten\/bonus-angebotscode\/?q=internal_promo_gift&keyword=betting_site_promo_static_content","CH":"https:\/\/www.diretta.it\/scommesse\/bookmaker-internazionali\/?q=internal_promo_gift&keyword=betting_site_promo_static_content","IT":"\/scommesse\/bonus-codici-promozionali\/?q=internal_promo_gift&keyword=betting_site_promo_static_content"},"footerBonusUrls":{"DE":"https:\/\/www.flashscore.de\/sportwetten\/bonus-angebotscode\/?q=internal_promo_footer&keyword=betting_site_promo_static_content","CH":"https:\/\/www.diretta.it\/scommesse\/bookmaker-internazionali\/?q=internal_promo_footer&keyword=betting_site_promo_static_content","IT":"\/scommesse\/bonus-codici-promozionali\/?q=internal_promo_footer&keyword=betting_site_promo_static_content"},"footerGeoLinks":{"CH":{"url":"https:\/\/www.diretta.it\/scommesse\/bookmaker-internazionali\/?q=internal_promo_footer&keyword=betting_site_promo_static_content","label":"Bookmaker internazionali"}}};
+            window.isFlashfootball = false;
+            window.isDetail = false;
+        </script>
+    </div>
+</header>
+<script type="text/javascript">
+    cjs.defaultTopLeagues = ["6_100_SW9D1eZo","6_128_Mg9H0Flh","6_200_zcDLaZ3b","6_8_0UPxbDYA","6_106_boA2KUSu","6_8_pUAv7KCe","6_200_GU1e3xjd","1_198_dYlOSQOD","1_6_xGrwqq16","1_6_KQMVOQ0g","1_6_ClDjv3V5","1_77_KIShoMk3","1_81_W6BOzpK2","1_98_bLyo6mco","1_98_COuk57Ci","1_98_6oug4RRc","1_98_AiiibTti","1_139_Or1bBrWD","1_176_QVmLl54o","1_8_lvUBR5F8","1_6_A9yxE9Ke","1_6_GfRbsVWM","2_9011_tItR6sEf","2_9011_nZi4fKds","2_9011_65k5lHxU","2_9012_Sd2Q088D","2_9012_hl1W8RZs","2_9012_6g0xhggi","2_9011_MP4jLdJh","2_9012_0G3fKGYb","3_6_naL1J006","3_6_fT0n14Vt","3_6_YJaj0Opm","3_77_nD0vn2bU","3_81_ncAkL5qn","3_83_xn32I3T4","3_98_EBIsL7Do","3_98_h2HoKRSi","3_176_0fiHAulF","3_191_MLmY2yB1","3_200_IBmris38","3_8_OQpzcCnS","3_8_fDXNgWfq","3_6_nVvz91uS","3_98_KIp7TtZc","3_98_fuitL4CF","4_25_v73nZK90","4_6_Cnt5FMOg","4_76_CnmCUGyG","4_81_nVp0wiqd","4_181_ObxFt3lm","4_182_naWckLmC","4_200_G2Op923t","4_8_SCGVmKHb","4_98_j18SgTjD","4_98_xxPHx1yC","5_47_MZFZnvX4","5_200_rJVAIaHo","7_6_KK4FaFV3","7_6_nNlLsRUr","7_77_rBi9iqU7","7_81_Mmsc26yL","7_176_nVpEwOrl","7_8_zkpajjvm","7_98_Au6LyZpa","19_24_ETdxjU8a","19_198_QRQyQVpP","19_8_EHbj07Ys","19_8_rNL5LJER","8_198_za7D2lO5","8_6_G8FL0ShI","8_6_faEPan8O","8_77_SzD3Lkgt","8_98_Aa28K98n","8_8_Stv0V7h5","8_8_nmjJVR7B","8_8_SExTbVeC","9_76_WxHfCw7j","9_181_UJRjmLT9","9_8_CrHenuqG","9_8_hbCfpabM","9_182_Ywy81Djb","9_8_ltlih78J","10_76_nLBbqJDS","10_181_jacSiHjd","10_8_8K9IG0Td","12_6_6ecm9Xlr","12_6_CvPuKVY0","12_98_nm8RF0ON","12_98_tA7VEKwU","12_98_G2bcAvno","12_154_jNqF318i","12_8_hjY9yg16","12_8_Sp51ptwk","11_6_MFZy7Eom","11_6_tMoe7Y0g","11_98_p0JrJCV5","11_8_UwAwNo2E","11_3_rZBAZLMT","11_3_Kr4UBrQ3","14_6_2RABlYFn","14_8_jXzWoWa5","14_8_KGO4pUqO","14_8_0SwtclaU","14_8_U7TfIXUu","14_197_8bSbHipn","14_8_hGLC5Bah","14_8_W6KG4VEb","14_8_hxHR9kGl","14_8_byRjyCJO","15_8_GS36K259","15_197_MRDsXMKF","15_8_42FbPIs2","15_8_Mmkx9baa","13_8_xjQ9xGBl","13_8_OG7nzYAD","13_8_AkPEBy3K","13_8_2i0B6Zul","13_93_KfDQ6H86","13_8_KhWRqihE","17_8064_pSDwFmA2","17_8065_YwouxX6p","18_24_OICsE7P8","18_24_lnHbQKrJ","18_24_A9VciAso","18_24_GYMw4gKo","22_98_OEnzRzLM","22_8_f7ITstK5","22_6_CtMYh31I","24_98_K639uAYu","24_8_ttMTnaKq","24_8_z3LXoJZk","24_8_vXupZVde","24_8_z3VAZkC1","24_8_8xWQf8rq","24_8_nTUUgSck","26_8_ruJ9pBzd","25_9995_EJ1XGOEs","25_9996_Oj29TrUm","23_8150_v5mY2VHL","23_8150_0WT9Phuh","23_8150_nqOdP4Wh","23_8150_CrmQoWqj","23_8150_WQvE7HHH","23_8150_buZKLqDG","23_8150_4K0lj5hO","23_8150_2N8xUvQK","23_8150_YVEWtJhI","30_76_xKNhAJXb","30_76_viM3lKQ8","30_76_p6fbtlPC","30_8_b3e31ohC","34_7300_EcSVXVwf","34_7300_lptFeFBL","34_7300_ABz7kU4b","35_197_biXWRQSN","35_197_j3ZUJ1y7","35_197_lptXr60I","35_197_KbeZZGu8","35_197_vmEZ5XXJ","36_7402_8CN3d6SA","36_7404_zF9M0iH9","42_93_2mjPD8xq","42_5_tfrUHIzn","42_5_WK02yCWs","42_8_zmOsQ2kA"];
+</script>
+<div id="sportTopMenu" class="menuTop"><div class="wcl-navigation_g4VK4 wclNavigation wclNavigation--scores" data-testid="wcl-navigation"><div class="wcl-major_ARa-d"><a href="/preferiti/" class="wcl-item_okxn- wcl-first_T9fFW wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false"><span class="wcl-sportIconWrapper_N8YbS"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="action-state_favorite" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/action-state.svg#action-state_favorite"></use></svg></span><span class="wcl-text_moY9t wcl-textMobileHidden_aP2aR">Preferiti</span><div class="wcl-badge_tOQUb wcl-badge_6U6Ux wcl-badge-secondary_xhJBO" data-testid="wcl-badgeNotification">-</div></a><a href="/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:soccer"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_soccer" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_soccer"></use></svg></span><span class="wcl-text_moY9t">Calcio</span></a><a href="/tennis/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:tennis"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_tennis" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_tennis"></use></svg></span><span class="wcl-text_moY9t">Tennis</span></a><a href="/basket/" class="wcl-item_okxn- wcl-active_x0pgD wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="true" data-lux-conversion="navSport:basketball"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_basketball" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_basketball"></use></svg></span><span class="wcl-text_moY9t">Basket</span></a><a href="/volley/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:volleyball"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_volleyball" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_volleyball"></use></svg></span><span class="wcl-text_moY9t">Volley</span></a><a href="/hockey/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:hockey"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_hockey" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_hockey"></use></svg></span><span class="wcl-text_moY9t">Hockey</span></a><a href="/freccette/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:darts"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_darts" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_darts"></use></svg></span><span class="wcl-text_moY9t">Freccette</span></a><a href="/sport-invernali/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:winter-sports"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_winter-sports" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_winter-sports"></use></svg></span><span class="wcl-text_moY9t">Sport Invernali</span></a><a href="/snooker/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:snooker"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_snooker" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_snooker"></use></svg></span><span class="wcl-text_moY9t">Snooker</span></a><a href="/football-americano/" class="wcl-item_okxn- wcl-link_8XuKE" data-testid="wcl-navigationItem" data-active="false" data-lux-conversion="navSport:american-football"><span class="wcl-sportIconWrapper_N8YbS wcl-sportIconWrapperMobileHidden_d7zVY"><svg data-testid="wcl-icon" width="18" height="18" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-sportIcon_r2ZYz" data-icon="sport_american-football" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/sport.svg#sport_american-football"></use></svg></span><span class="wcl-text_moY9t">Football Ame.</span></a></div><button type="button" class="wcl-item_okxn- wcl-expandable_r-ihZ" data-testid="wcl-navigationItem" data-active="false"><span class="wcl-text_moY9t">Più Sport</span><svg data-testid="wcl-icon" width="12" height="12" class="wcl-icon_WGKvC wcl-icon_szkw5 wcl-arrowIcon_-AcPK" data-icon="action-navigation_arrow-down" aria-hidden="true" fill="currentColor"><use href="/res/web-component-library/assets/icons/2.0.0/flashscore/action-navigation.svg#action-navigation_arrow-down"></use></svg></button></div></div>
+<script type="text/javascript">
+    window.sportMenuData = {"trans":{"TRANS_MENU_TODAYS_MATCHES":"Partite di oggi:"},"config":{},"items":[{"buttonHref":"\/","buttonText":"Calcio","buttonIcon":"soccer","id":1,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/tennis\/","buttonText":"Tennis","buttonIcon":"tennis","id":2,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/basket\/","buttonText":"Basket","buttonIcon":"basketball","id":3,"sportId":null,"type":"sport","buttonIsActive":true,"showAttentionBadge":false},{"buttonHref":"\/volley\/","buttonText":"Volley","buttonIcon":"volleyball","id":12,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/hockey\/","buttonText":"Hockey","buttonIcon":"hockey","id":4,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/freccette\/","buttonText":"Freccette","buttonIcon":"darts","id":14,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/sport-invernali\/","buttonText":"Sport Invernali","buttonIcon":"winter-sports","id":37,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/snooker\/","buttonText":"Snooker","buttonIcon":"snooker","id":15,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false},{"buttonHref":"\/football-americano\/","buttonText":"Football Ame.","buttonIcon":"american-football","id":5,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false}],"forMinority":{"title":"Più Sport","items":[{"buttonHref":"\/badminton\/","buttonText":"Badminton","buttonIcon":"badminton","id":21,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/bandy\/","buttonText":"Bandy","buttonIcon":"bandy","id":10,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/baseball\/","buttonText":"Baseball","buttonIcon":"baseball","id":6,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/basket\/","buttonText":"Basket","buttonIcon":"basketball","id":3,"sportId":null,"type":"sport","buttonIsActive":true,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/beach-soccer\/","buttonText":"Beach Soccer","buttonIcon":"beach-soccer","id":26,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/beach-volley\/","buttonText":"Beach Volley","buttonIcon":"beach-volleyball","id":17,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/boxe\/","buttonText":"Boxe","buttonIcon":"boxing","id":16,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/calcio\/","buttonText":"Calcio","buttonIcon":"soccer","id":1,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/calcio-a-5\/","buttonText":"Calcio a 5","buttonIcon":"futsal","id":11,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/ciclismo\/","buttonText":"Ciclismo","buttonIcon":"cycling","id":34,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/cricket\/","buttonText":"Cricket","buttonIcon":"cricket","id":13,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/esports\/","buttonText":"eSports","buttonIcon":"esports","id":36,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/floorball\/","buttonText":"Floorball","buttonIcon":"floorball","id":9,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/football-americano\/","buttonText":"Football Ame.","buttonIcon":"american-football","id":5,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/football-australiano\/","buttonText":"Football Aus.","buttonIcon":"aussie-rules","id":18,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/freccette\/","buttonText":"Freccette","buttonIcon":"darts","id":14,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/golf\/","buttonText":"Golf","buttonIcon":"golf","id":23,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/hockey\/","buttonText":"Hockey","buttonIcon":"hockey","id":4,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/hockey-su-prato\/","buttonText":"Hockey su Prato","buttonIcon":"field-hockey","id":24,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/ippica\/","buttonText":"Ippica","buttonIcon":"horse-racing","id":35,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/kabaddi\/","buttonText":"Kabaddi","buttonIcon":"kabaddi","id":42,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/mma\/","buttonText":"MMA","buttonIcon":"mma","id":28,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/motori\/","buttonText":"Motori","buttonIcon":"motorsport","id":31,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/netball\/","buttonText":"Netball","buttonIcon":"netball","id":29,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/pallamano\/","buttonText":"Pallamano","buttonIcon":"handball","id":7,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/pallanuoto\/","buttonText":"Pallanuoto","buttonIcon":"water-polo","id":22,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/pesapallo\/","buttonText":"Pesäpallo","buttonIcon":"pesapallo","id":30,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/rugby\/","buttonText":"Rugby","buttonIcon":"rugby-union","id":8,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/rugby-a-13\/","buttonText":"Rugby a 13","buttonIcon":"rugby-league","id":19,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/snooker\/","buttonText":"Snooker","buttonIcon":"snooker","id":15,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/sport-invernali\/","buttonText":"Sport Invernali","buttonIcon":"winter-sports","id":37,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/tennis\/","buttonText":"Tennis","buttonIcon":"tennis","id":2,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true},{"buttonHref":"\/tennistavolo\/","buttonText":"Tennistavolo","buttonIcon":"table-tennis","id":25,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":false},{"buttonHref":"\/volley\/","buttonText":"Volley","buttonIcon":"volleyball","id":12,"sportId":null,"type":"sport","buttonIsActive":false,"showAttentionBadge":false,"shouldBeHidden":true}],"buttonIsActive":false,"disableUppercase":false},"disableUppercase":false,"myFs":{"enabled":true,"buttonHref":"\/preferiti\/","buttonText":"Preferiti","buttonIsActive":false},"topScoresEnabled":false};
+</script>
+<script
+    crossorigin type="module"
+    src="/res/_fs/build/sportMenuClient.BfbuIOZ.js"
+    fetchpriority="auto"></script>
+<div class="container">
+<div class="container__content content">
+<div class="container__main" id="main">
+<div class="container__mainInner" id="tc">
+<div class="container__bannerZone" id="rc-top"><div id="rccontent">
+<div id="zoneContainer-right_top" data-zone-group="right_top"></div>
+<div class="scrolling-banner-wrap">
+<div id="zoneContainer-right_zone_1" data-zone-group="right_zone_1"></div>
+
+<div id="zoneContainer-right_zone_2" data-zone-group="right_zone_2"></div>
+
+<div id="zoneContainer-right_zone_4" data-zone-group="right_zone_4"></div>
+
+<div id="zoneContainer-right_zone_5" data-zone-group="right_zone_5"></div>
+</div></div></div><main class="container__liveTableWrapper tournament_page" id="mc">
+<div id="box-over-content-revive" class="boxOverContentRevive">
+    <div class="boxOverContentRevive__placeholder">
+        <span class="boxOverContentRevive__placeholderText">AD</span>
+    </div>
+    
+<div id="zoneContainer-box_over_content" data-zone-group="box_over_content"></div>
+
+    
+</div>
+<script>
+    (typeof window.initBoxOverContentIframe == 'function' || function() {
+        window.initBoxOverContentIframe = true
+    })();
+</script>
+<div id="box-over-content-b" class="boxOverContent--b"><script type="text/javascript">cjs.Api.loader.get("cjs").call(function(_cjs) { _cjs.Api.loader.get("boxContentManager").call(function(boxContentManager) { boxContentManager.setSupportedGeoIPGroups(["default","IT","CZ","FR","GR","CH","DE","US:USDC","US:USIA","US:USIL","US:USKS","US:USKY","US:USMS","US:USNC","US:USNJ","US:USNV","US:USNY","US:USOH","US:USTN","US:USVT","US:USWY","US:USIN","US:USVA","US:USWV","ES","GB","US:USMD","HR","TR","PL","US:USMA","US:USLA","US:USCT","US:USCO","US:USMN","US:USUT","US:USRI","US:USOK","US:USNE","US:USNH","US:USHI","US:USHI","US:USNM","US:USME","US:USID","US:USND","US:USAK","US:USSD","US:USAZ","US:USMI","US:USPA","EC","SG","CN","AR"]); _cjs.Api.boxOverContentHandler.showPlaceholders(); }); });</script></div><script>
+            cjs.Api.loader.get("cjs").call((_cjs) => {
+                _cjs.Api.boxOverContentHandler.showPlaceholders(true);
+                _cjs.Api.loader.get("geoIpResolver").call(function () {
+                    if (!_cjs.geoIP) {
+                        _cjs.Api.boxOverContentHandler.clearPlaceholders();
+                    }
+                });
+            });
+          </script><div class="container__livetable"><div class="container__heading"><div id="fscon"></div>
+<h2 class="breadcrumb"><svg class="breadcrumb__icon"><use xlink:href="/res/_fs/image/13_symbols/sport.svg#basketball"/></svg><a class="breadcrumb__link" href="/basket/">Basket</a><svg class="breadcrumb__arrow"><use xlink:href="/res/_fs/image/13_symbols/action.svg?serial=1767#arrow"/></svg><span class="breadcrumb__flag flag fl_6"></span><a class="breadcrumb__link" href="/basket/europa/">Europa</a></h2><div class="heading">
+    <img class="heading__logo heading__logo--1" src="https://static.flashscore.com/res/image/data/xEMZUOEO-Gf6OEyB3.png" alt="Euroleague">
+    <div class="heading__title">
+        <div class="heading__name">Euroleague</div>
+        <div id="toMyLeagues" class="heading__pinElement"></div>
+    </div>
+    <div class="heading__info">2021/2022</div>
+
+    <script>window.tournamentId = "Ct3WDlUI";</script>
+</div>
+
+<script>
+    (() => {
+        function reloadToggleIcon(_cjs) {
+            const elem = document.getElementById("toMyLeagues");
+            if (elem) elem.innerHTML = _cjs.myLeagues.getToggleIcon("3_6_YJaj0Opm", true);
+        }
+        cjs.Api.loader.get('cjs').call(function(_cjs) {
+            reloadToggleIcon(_cjs);
+            _cjs.myLeagues.registerCallback('add', function () { reloadToggleIcon(_cjs) });
+            _cjs.myLeagues.registerCallback('remove', function () { reloadToggleIcon(_cjs) });
+            const lsidClient = _cjs.dic.get('lsidClientFactory').getInstance();
+            lsidClient.storage.getInnerDataObservable(["myLeagues"]).subscribe(function () { reloadToggleIcon(_cjs) });
+        });
+    })();
+</script>
+<script type="text/javascript">cjs.Api.loader.get('cjs').call(function (_cjs) { document.addEventListener('DOMContentLoaded', () => { window.display_banners(); }); });</script></div><div class="container__fsbody" id="fsbody"><div id="tournamentPage" class="tournamentPage"><div class="tabs"><div class="tabs__group"><a title="Riepilogo" aria-current="page" class="tabs__tab selected" href="/basket/europa/eurolega-2021-2022/">Riepilogo</a><a title="News" class="tabs__tab" href="/basket/europa/eurolega-2021-2022/news/">News</a><a title="Risultati" class="tabs__tab" href="/basket/europa/eurolega-2021-2022/risultati/">Risultati</a><a title="Calendario" class="tabs__tab" href="/basket/europa/eurolega-2021-2022/calendario/">Calendario</a><a title="Classifiche" class="tabs__tab" href="/basket/europa/eurolega-2021-2022/classifiche/">Classifiche</a><a title="Archivio" class="tabs__tab" href="/basket/europa/eurolega-2021-2022/archivio/">Archivio</a></div></div><section class="wcl-section_ZO0aC wcl-section--scores_bPzQH tournament-page-summary event" data-testid="wcl-section"><div class="shimmer__container"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__title"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__league-header"></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__league-header"></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__league-header"></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div><div class="shimmer__event-row"><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-logo"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-time"></div><div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant"></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-participant shimmer__event-participant--secondary"></div></div><div data-testid="wcl-shimmer" class="wcl-shimmer_Wo7Up wcl-animated_xC4pq wcl-regular_3iLiS shimmer__event-actions"></div></div></div></section></div>
+<script type="text/javascript">
+    window.tournamentPageEnvironment = {"tabList":[{"type":"summary","path":"\/basket\/europa\/eurolega-2021-2022\/"},{"type":"news","path":"\/basket\/europa\/eurolega-2021-2022\/news\/"},{"type":"results","path":"\/basket\/europa\/eurolega-2021-2022\/risultati\/"},{"type":"fixtures","path":"\/basket\/europa\/eurolega-2021-2022\/calendario\/"},{"type":"standings_table","path":"\/basket\/europa\/eurolega-2021-2022\/classifiche\/"},{"type":"archive","path":"\/basket\/europa\/eurolega-2021-2022\/archivio\/"}],"currentTab":"summary","translations":{"TRANS_ADDED_TO_MYFS":"Aggiunto ai Preferiti.","TRANS_ADDED_TO_PINNED_LEAGUES":"Fissato nei Campionati in Evidenza","TRANS_ADD_TO_MYFS":"Aggiungi questo incontro ai Preferiti!","TRANS_ADD_TO_MYFS_DEFAULT":"Aggiungi ai Preferiti!","TRANS_ADVANCING_TO_NEXT_ROUND":"TRANS_ADVANCING_TO_NEXT_ROUND","TRANS_ADVERTISEMENT":"Pubblicità","TRANS_AMERICAN_FOOTBALL_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_AMERICAN_FOOTBALL_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_AMERICAN_FOOTBALL_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_AMERICAN_FOOTBALL_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_AMERICAN_FOOTBALL_TEAM_ON_BALL":"In Possesso Palla","TRANS_AUSSIE_RULES_BEHINDS":"Behinds","TRANS_AUSSIE_RULES_GOALS":"Goals","TRANS_AUSSIE_RULES_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_AUSSIE_RULES_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_AUSSIE_RULES_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_AUSSIE_RULES_MATCH_STATUS_SHORT_FIN_AET":"Dopo Suppl.","TRANS_AUSSIE_RULES_POINTS":"Points","TRANS_AUSSIE_RULES_SUPER_GOALS":"Super Goals","TRANS_BADMINTON_SERVING_PLAYER":"Giocatore al Servizio","TRANS_BANDY_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_BANDY_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_BANDY_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_BANDY_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_BANDY_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_BANDY_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_BANDY_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_BANDY_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_BASEBALL_BATTING_TEAM":"Squadra in battuta","TRANS_BASEBALL_PITCHERS":"Pitcher","TRANS_BASEBALL_PITCHING_TEAM":"Squadra al Lancio","TRANS_BASKETBALL_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_BASKETBALL_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_BASKETBALL_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_BASKETBALL_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_FIN_AET":"Dopo<br \/>Suppl.","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo<br \/>Rigori","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo<br \/>Suppl.","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo<br \/>Rigori","TRANS_BEACH_SOCCER_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_BEACH_VOLLEYBALL_SERVING_TEAM":"Squadra al servizio","TRANS_BIG_CHANCE":"Grande occasione!","TRANS_BOOKMARK_BONUS_OFFERS":"Comparazione bonus","TRANS_BOOKMARK_LATEST_SCORES":"Ultimi risultati","TRANS_BOOKMARK_ODDS":"Quote","TRANS_BOOKMARK_SCHED":"Programma","TRANS_CLICK_FOR_DETAIL":"Clicca per i dettagli!","TRANS_CLICK_FOR_LIST_OF_MATCHES":"Clicca per vedere l'elenco degli incontri","TRANS_CLICK_FOR_MATCH_DETAIL":"Clicca per i dettagli dell'incontro!","TRANS_CLICK_TO_AUDIO_COMMENTS":"Cronaca audio disponibile per questa partita","TRANS_CLICK_TO_SEE_LINEUPS":"Clicca qui per vedere le formazioni!","TRANS_CLOSE":"Chiudi","TRANS_CLOSE_WINDOW":"Chiudi la finestra","TRANS_COLLAPSE_LEAGUE_IFRAME":"Nascondi tutte le partite di questa competizione!","TRANS_CORRECTION_COACHS_CHALLENGE":"challenge","TRANS_CORRECTION_VAR":"VAR","TRANS_CORRECTION_VIDEO_REVIEW":"VAR","TRANS_CRICKET_BATTING_TEAM":"Squadra in battuta","TRANS_CRICKET_BOWLING_TEAM":"Squadra al lancio","TRANS_CRICKET_MATCH_STATUS_3CHARINN":"%s innings","TRANS_CRICKET_MATCH_STATUS_IFRAME_1INN":"1° innings","TRANS_CRICKET_MATCH_STATUS_IFRAME_2INN":"2° innings","TRANS_CRICKET_MATCH_STATUS_IFRAME_3CHARINN":"%s innings","TRANS_CRICKET_MATCH_STATUS_IFRAME_SHORT_1INN":"I1","TRANS_CRICKET_MATCH_STATUS_IFRAME_SHORT_2INN":"I2","TRANS_CRICKET_RUN_RATE_TITLE":"Run rate","TRANS_CRICKET_WICKET":"Wicket","TRANS_CYCLING_CURRENT_WORLD_CHAMPION":"Campione del mondo attuale","TRANS_CYCLING_GENERAL_LEADER":"Leader generale","TRANS_CYCLING_KM":"km","TRANS_CYCLING_LAST_IN_RACE":"Ultimo in gara","TRANS_CYCLING_MOUNTAINS_LEADER":"Leader montagna","TRANS_CYCLING_POINTS_LEADER":"Leader punti","TRANS_CYCLING_RANK":"Classifica","TRANS_CYCLING_TEAM":"Team","TRANS_CYCLING_TIME":"Tempo","TRANS_CYCLING_YOUTH_LEADER":"Leader giovani","TRANS_DARTS_BEGINNING_PLAYER":"1° a lanciare","TRANS_DARTS_BEST_OF_LEGS":"Al meglio dei %s leg","TRANS_DARTS_BEST_OF_LEGS_IFRAME":"%s L","TRANS_DARTS_BEST_OF_SETS":"Al meglio dei %s set","TRANS_DARTS_BEST_OF_SETS_IFRAME":"%s S","TRANS_DARTS_CURRENT_POINTS":"Punti","TRANS_DARTS_DEFAULT_MATCH_STATUS_IFRAME_SET1":"Set 1","TRANS_DARTS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET":"TRANS_DARTS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET","TRANS_DARTS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET1":"S1","TRANS_DARTS_DEFAULT_MATCH_STATUS_SET":"TRANS_DARTS_DEFAULT_MATCH_STATUS_SET","TRANS_DARTS_DEFAULT_MATCH_STATUS_SET1":"Set 1","TRANS_DARTS_LEGS":"Leg","TRANS_DARTS_LEG_NUMBER":"Leg %s","TRANS_DARTS_PLAYING_PLAYER":"Giocatore al lancio","TRANS_DARTS_SETS":"Set","TRANS_DARTS_SHORT_CURRENT_POINTS":"Punti","TRANS_DARTS_SHORT_LEGS":"Leg","TRANS_DARTS_SHORT_SETS":"Set","TRANS_DC_BROUGHT_DOWN":"Squalificato","TRANS_DC_CUT_OFF":"Taglio","TRANS_DC_DID_NOT_CLASSIFIED":"Non classificato","TRANS_DC_DID_NOT_FINISH":"Non arrivato","TRANS_DC_DID_NOT_START":"Non partito","TRANS_DC_DISQUALIFIED":"Squalificato","TRANS_DC_FALL":"Caduto","TRANS_DC_HIT_RAILS":"Steccato colpito","TRANS_DC_INCIDENT_SUBTYPE_":"TRANS_DC_INCIDENT_SUBTYPE_","TRANS_DC_MADE_CUT_DID_NOT_FINISH":"Passato il taglio, ma non terminato","TRANS_DC_NON_RUNNER":"Non-runner","TRANS_DC_NOT_QUALIFIED":"Non qualificato","TRANS_DC_OWNER_POINTS":"Punti Scuderia","TRANS_DC_PULLED_UP":"Ritirato","TRANS_DC_RAN_OUT":"Fuori pista","TRANS_DC_REFUSED_TO_RACE":"Rifiuta la corsa","TRANS_DC_RETIRED":"Ritirato","TRANS_DC_SHORT_BROUGHT_DOWN":"BD","TRANS_DC_SHORT_CUT_OFF":"CUT","TRANS_DC_SHORT_DID_NOT_CLASSIFIED":"NC","TRANS_DC_SHORT_DID_NOT_FINISH":"DNF","TRANS_DC_SHORT_DID_NOT_START":"DNS","TRANS_DC_SHORT_DISQUALIFIED":"DSQ","TRANS_DC_SHORT_FALL":"F","TRANS_DC_SHORT_HIT_RAILS":"HR","TRANS_DC_SHORT_MADE_CUT_DID_NOT_FINISH":"MDF","TRANS_DC_SHORT_NON_RUNNER":"NR","TRANS_DC_SHORT_NOT_QUALIFIED":"DNQ","TRANS_DC_SHORT_OWNER_POINTS":"OP","TRANS_DC_SHORT_PULLED_UP":"PU","TRANS_DC_SHORT_RAN_OUT":"RO","TRANS_DC_SHORT_REFUSED_TO_RACE":"RTR","TRANS_DC_SHORT_RETIRED":"RET","TRANS_DC_SHORT_SLIPPED_UP":"SU","TRANS_DC_SHORT_UNSEATED_RIDER":"UR","TRANS_DC_SHORT_WITHDRAWN":"WD","TRANS_DC_SLIPPED_UP":"Scivolato","TRANS_DC_UNSEATED_RIDER":"Senza fantino","TRANS_DC_WITHDRAWN":"Ritirato","TRANS_DEFAULT_MATCH_STATUS_":"TRANS_DEFAULT_MATCH_STATUS_","TRANS_DEFAULT_MATCH_STATUS_1HF":"1 Tempo","TRANS_DEFAULT_MATCH_STATUS_2HF":"2 Tempo","TRANS_DEFAULT_MATCH_STATUS_ABANDONED":"Abbandonata","TRANS_DEFAULT_MATCH_STATUS_AFTER_SS":"Dopo lo stage %s","TRANS_DEFAULT_MATCH_STATUS_AFTER_STAGE":"Dopo la tappa %s","TRANS_DEFAULT_MATCH_STATUS_AWARDED":"A Tavolino","TRANS_DEFAULT_MATCH_STATUS_CANCELED":"Rinviata","TRANS_DEFAULT_MATCH_STATUS_DELAYED":"Ritardo","TRANS_DEFAULT_MATCH_STATUS_FINISHED":"Finale","TRANS_DEFAULT_MATCH_STATUS_FIRST_ROUND":"1° Giro","TRANS_DEFAULT_MATCH_STATUS_FOURTH_ROUND":"4° Giro","TRANS_DEFAULT_MATCH_STATUS_HT":"Intervallo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_1HF":"1 Tempo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_1INN":"1° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_1PER":"1 Periodo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_1QRT":"1 Quarto","TRANS_DEFAULT_MATCH_STATUS_IFRAME_2HF":"2 Tempo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_2INN":"2° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_2PER":"2 Periodo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_2QRT":"2 Quarto","TRANS_DEFAULT_MATCH_STATUS_IFRAME_3INN":"3° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_3PER":"3 Periodo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_3QRT":"3 Quarto","TRANS_DEFAULT_MATCH_STATUS_IFRAME_4INN":"4° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_4QRT":"4 Quarto","TRANS_DEFAULT_MATCH_STATUS_IFRAME_5INN":"5° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_6INN":"6° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_7INN":"7° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_8INN":"8° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_9INN":"9° inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_ABANDONED":"Abbandonata","TRANS_DEFAULT_MATCH_STATUS_IFRAME_AFTER_DAY":"TRANS_DEFAULT_MATCH_STATUS_IFRAME_AFTER_DAY","TRANS_DEFAULT_MATCH_STATUS_IFRAME_AWARDED":"A Tavolino","TRANS_DEFAULT_MATCH_STATUS_IFRAME_CANCELED":"Rinviata","TRANS_DEFAULT_MATCH_STATUS_IFRAME_DELAYED":"Ritardo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_EINN":"Extra<br \/>inning","TRANS_DEFAULT_MATCH_STATUS_IFRAME_FINISHED":"Finale","TRANS_DEFAULT_MATCH_STATUS_IFRAME_HT":"Intervallo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_INTERRUPTED":"Interrotta","TRANS_DEFAULT_MATCH_STATUS_IFRAME_LIVE":"Diretta","TRANS_DEFAULT_MATCH_STATUS_IFRAME_LUNCH":"Lunch","TRANS_DEFAULT_MATCH_STATUS_IFRAME_MEDICAL_TIMEOUT":"Medic.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_PAUSE":"Intervallo","TRANS_DEFAULT_MATCH_STATUS_IFRAME_PENDING":"Aggiornamento<br \/>in corso","TRANS_DEFAULT_MATCH_STATUS_IFRAME_POSTPONED":"Posticipata","TRANS_DEFAULT_MATCH_STATUS_IFRAME_RET":"Finale<br \/>(Ritiro)","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET":"TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET1":"Set 1","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET2":"Set 2","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET3":"Set 3","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET4":"Set 4","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET5":"Set 5","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET6":"Set 6","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SET7":"Set 7","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_1HF":"T1","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_1INN":"I1","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_1PER":"P1","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_1QRT":"Q1","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_2HF":"T2","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_2INN":"I2","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_2PER":"P2","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_2QRT":"Q2","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_3INN":"I3","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_3PER":"P3","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_3QRT":"Q3","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_4INN":"I4","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_4QRT":"Q4","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_5INN":"I5","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_6INN":"I6","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_7INN":"I7","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_8INN":"I8","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_9INN":"I9","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_ABD":"Abband.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_AFTER_DAY":"TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_AFTER_DAY","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_AWARD":"A Tav.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_CANC":"Rinv.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_DEL":"Rit.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_EINN":"EI","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_FIN":"Finale","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_HT":"Int.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_INT":"Inter.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_LIVE":"Diretta","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_MEDICAL_TIMEOUT":"Medic.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_PAUSE":"Int.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_PENDING":"Agg.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_POST":"Post.","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_RET":"Ritiro","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET":"TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET1":"S1","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET2":"S2","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET3":"S3","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET4":"S4","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET5":"S5","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET6":"S6","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_SET7":"S7","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_TOFINISH":"Da finire","TRANS_DEFAULT_MATCH_STATUS_IFRAME_SHORT_WALK":"WO","TRANS_DEFAULT_MATCH_STATUS_IFRAME_TEA":"Tea","TRANS_DEFAULT_MATCH_STATUS_IFRAME_TO_FINISH":"Da finire","TRANS_DEFAULT_MATCH_STATUS_IFRAME_WALK":"Vittoria per Ritiro","TRANS_DEFAULT_MATCH_STATUS_INTERRUPTED":"Interrotta","TRANS_DEFAULT_MATCH_STATUS_LIVE":"Diretta","TRANS_DEFAULT_MATCH_STATUS_LUNCH":"Lunch","TRANS_DEFAULT_MATCH_STATUS_PAUSE":"Intervallo","TRANS_DEFAULT_MATCH_STATUS_PENDING":"Aggiornamento in corso","TRANS_DEFAULT_MATCH_STATUS_POSTPONED":"Posticipata","TRANS_DEFAULT_MATCH_STATUS_RET":"Finale \/ Ritiro","TRANS_DEFAULT_MATCH_STATUS_SECOND_ROUND":"2° Giro","TRANS_DEFAULT_MATCH_STATUS_TEA":"Tea","TRANS_DEFAULT_MATCH_STATUS_THIRD_ROUND":"3° Giro","TRANS_DEFAULT_MATCH_STATUS_TO_FINISH":"Da finire","TRANS_DEFAULT_MATCH_STATUS_WALK":"Vittoria per Ritiro","TRANS_DETAIL_BOOKMARK_H2H":"Testa-a-Testa","TRANS_DETAIL_BOOKMARK_LINEUPS":"Formazioni","TRANS_DETAIL_BOOKMARK_LIVE_COMMENTARY":"Commento","TRANS_DETAIL_BOOKMARK_MATCH_HISTORY":"Cronologia dell'Incontro","TRANS_DETAIL_BOOKMARK_MATCH_HISTORY_DARTS":"Svolgimento","TRANS_DETAIL_BOOKMARK_MATCH_HISTORY_TENNIS":"Cronologia dell'Incontro","TRANS_DETAIL_BOOKMARK_MATCH_SUMMARY_2":"Riassunto","TRANS_DETAIL_BOOKMARK_NEWS_FEED":"News","TRANS_DETAIL_BOOKMARK_ODDS":"Comp. quote","TRANS_DETAIL_BOOKMARK_PLAYER_STATISTICS":"Stats giocatore","TRANS_DETAIL_BOOKMARK_PLAYER_STATISTICS_CRICKET":"Statistiche Giocatore","TRANS_DETAIL_BOOKMARK_PLAYER_STATISTICS_GOLF":"Statistiche","TRANS_DETAIL_BOOKMARK_ROUND_RESULTS":"Punteggio dei giri","TRANS_DETAIL_BOOKMARK_STANDINGS_DRAW":"Tabellone","TRANS_DETAIL_BOOKMARK_STANDINGS_TABLE":"Classifiche","TRANS_DETAIL_BOOKMARK_STATISTICS":"Statistiche","TRANS_DETAIL_BOOKMARK_TV_LIVE_STREAMING":"TV \/ Streaming Live","TRANS_DETAIL_BOOKMARK_URL_IDENT_LINEUPS":"formazioni","TRANS_DETAIL_BOOKMARK_URL_IDENT_SUMMARY":"riassunto","TRANS_DETAIL_BOOKMARK_URL_IDENT_TV":"tv","TRANS_DETAIL_BOOKMARK_URL_IDENT_VIDEO_HIGHLIGHTS":"video","TRANS_DETAIL_BOOKMARK_VIDEO_HIGHLIGHTS":"Video","TRANS_DETAIL_NEWS_TIME_HOURS":"%s h fa","TRANS_DETAIL_NEWS_TIME_MINUTES":"%s min fa","TRANS_DETAIL_NEWS_TIME_YESTERDAY":"Ieri","TRANS_DRAW":"Nulla","TRANS_DRAW_SHORT":"N","TRANS_EMAIL":"E-mail","TRANS_EMPTY_WATCH_TAB":"La diretta video non è disponibile.","TRANS_EMPTY_WATCH_TAB_RESULTS":"Non era disponibile nessuna trasmissione.","TRANS_EXPAND_LEAGUE_IFRAME":"Mostra tutte le partite di questa competizione!","TRANS_EXPAND_LEAGUE_LINK_IFRAME":"mostra partite","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_FIN_AET":"Dopo<br \/>Suppl.","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo<br \/>Rigori","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo<br \/>Suppl.","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo<br \/>Rigori","TRANS_FIELD_HOCKEY_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_FINAL_RESULT_ONLY":"Solo risultato finale.","TRANS_FINAL_RESULT_ONLY_SHORT":"SRF","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_FLOORBALL_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_FSNEWS_AUTHOR_NO_ARTICLES":"Ancora nessun articolo.","TRANS_FSNEWS_COMMERCIAL_LABEL":"Contenuto sponsorizzato","TRANS_FSNEWS_LAST_UPDATE":"Aggiornato","TRANS_FSNEWS_MENTIONS_TITLE":"Citazioni","TRANS_FUTSAL_GOAL":"GOAL","TRANS_FUTSAL_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_FUTSAL_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_FUTSAL_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_FUTSAL_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_FUTSAL_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_FUTSAL_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_FUTSAL_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_FUTSAL_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_GOAL_UNDER_REVIEW":"Gol in fase di controllo","TRANS_GOLF_HOLES_PLAYED":"Buche giocate: %s","TRANS_GOLF_HOLE_COL":"Buca","TRANS_GOLF_INFO_DATE":"Periodo","TRANS_GOLF_INFO_PAR":"Par","TRANS_GOLF_INFO_PRIZE_MONEY":"Montepremi","TRANS_GOLF_NODUEL_SCHEDULED_INFO":"Questa lista ha solo scopo informativo. L'elenco potrebbe subire modifiche.","TRANS_GOLF_PAR":"Par","TRANS_GOLF_RANK":"Classifica","TRANS_GOLF_SHORT_PAR":"Par","TRANS_GOLF_SHORT_TOTAL":"Totale","TRANS_GOLF_TODAY":"Oggi","TRANS_GOLF_TOTAL":"Totale","TRANS_HANDBALL_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_HANDBALL_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_HANDBALL_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_HANDBALL_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_HANDBALL_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_HANDBALL_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_HANDBALL_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_HANDBALL_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_HOCKEY_GOAL":"GOAL","TRANS_HOCKEY_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_HOCKEY_MATCH_STATUS_IFRAME_FIN_AET":"Dopo<br \/>Suppl.","TRANS_HOCKEY_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo<br \/>Rigori","TRANS_HOCKEY_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_HOCKEY_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_HOCKEY_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo<br \/>Suppl.","TRANS_HOCKEY_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo<br \/>Rigori","TRANS_HOCKEY_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_HOLE_RESULT_BIRDIE":"Birdie","TRANS_HOLE_RESULT_BOGEY":"Bogey","TRANS_HOLE_RESULT_DOUBLE_BOGEY":"Double-Bogey","TRANS_HOLE_RESULT_DOUBLE_EAGLE":"Double-Eagle","TRANS_HOLE_RESULT_EAGLE":"Eagle","TRANS_HOLE_RESULT_PAR":"Par","TRANS_HOLE_RESULT_TRIPLE_PLUS_BOGEY":"3+ Bogey","TRANS_HORSE_RACE_LIST_NOT_FOUND":"Nessuna corsa trovata.","TRANS_HORSE_RACE_LIST_NOT_FOUND_PLAN_":"TRANS_HORSE_RACE_LIST_NOT_FOUND_PLAN_","TRANS_HORSE_RACING_AGE":"Età","TRANS_HORSE_RACING_AGE_OF_HORSE":"Età del cavallo","TRANS_HORSE_RACING_CLASS":"Classe","TRANS_HORSE_RACING_DIST":"Dist.","TRANS_HORSE_RACING_DISTANCE_BEHIND_HORSE_AHEAD":"Distanza dal cavallo davanti","TRANS_HORSE_RACING_GOING":"Superficie","TRANS_HORSE_RACING_HORSE":"Cavallo","TRANS_HORSE_RACING_JOCKEY":"Fantino","TRANS_HORSE_RACING_SP":"SP","TRANS_HORSE_RACING_STARTING_PRICE":"Prezzo di partenza","TRANS_HORSE_RACING_TRAINER":"Allenatore","TRANS_HORSE_RACING_WEIGHT":"Peso","TRANS_HORSE_RACING_WEIGHT_CARRYING_IN_STONES_AND_LBS":"Peso trasportato in zavorre e libre","TRANS_HORSE_RACING_WINNER":"Premio","TRANS_KABADDI_MATCH_STATUS_IFRAME_ET":"Extra Time","TRANS_KABADDI_MATCH_STATUS_IFRAME_FIN_AET":"After ET","TRANS_KABADDI_MATCH_STATUS_IFRAME_SHORT_ET":"ET","TRANS_KABADDI_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"AET","TRANS_LEGAL_AGE_BANNER_AGREE":"Soy mayor de 18 años","TRANS_LEGAL_AGE_BANNER_DESCRIPTION":"Para sacar el máximo partido de nuestro contenido, incluidas las cuotas, por favor, confirma tu\nedad.","TRANS_LEGAL_AGE_BANNER_DISAGREE":"Soy menor de 18 años","TRANS_LEGAL_AGE_BANNER_GAMBLING_OPT_OUT":"I don't want to see gambling ads","TRANS_LEGAL_AGE_BANNER_HEADLINE":"Disfruta al máximo de [project_name]","TRANS_LEGAL_AGE_MODAL_AGE_QUESTION":"¿Eres mayor de edad?","TRANS_LEGAL_AGE_MODAL_HEADER":"Sección solo 18+","TRANS_LEGAL_AGE_MODAL_LEGAL_NOTICE":"La sección \"apuestas deportivas\" de [project_name] está estrictamente limitada a aquellos usuarios mayores de edad (18 años o más).","TRANS_LEGAL_AGE_MODAL_NO":"No","TRANS_LEGAL_AGE_MODAL_YES":"Si","TRANS_LIVE_BETTING_ICON_TITLE_LIVE":"Questa partita è disponibile con quote LIVE!","TRANS_LIVE_BETTING_ICON_TITLE_SCHEDULED":"Questa partita sarà disponibile con quote LIVE!","TRANS_LIVE_STREAMING":"Streaming Live","TRANS_LOST":"Persa","TRANS_LOST_SHORT":"P","TRANS_MATCH_HEADER_WIDGET_LIVEMATCH":"TRANS_MATCH_HEADER_WIDGET_LIVEMATCH","TRANS_MATCH_HEADER_WIDGET_POSTMATCH":"TRANS_MATCH_HEADER_WIDGET_POSTMATCH","TRANS_MATCH_HEADER_WIDGET_PREMATCH":"TRANS_MATCH_HEADER_WIDGET_PREMATCH","TRANS_MATCH_LIST_NOT_FOUND":"Nessun incontro trovato.","TRANS_MATCH_LIST_NOT_FOUND_PLAN_":"TRANS_MATCH_LIST_NOT_FOUND_PLAN_","TRANS_MATCH_LIST_NOT_FOUND_TODAY_INFO_1":"Ma puoi seguire i risultati degli altri sport. Le sezioni più visitate di [project_name] sono il <a href=\"[soccer_url]\" target=\"_top\">CALCIO<\/a> e il <a href=\"[tennis_url]\" target=\"_top\">TENNIS<\/a>.","TRANS_MATCH_LIST_NOT_FOUND_TODAY_INFO_2":"Forniamo risultati in diretta, risultati finali, classifiche e i dettagli delle partite per [sport_count] sport.","TRANS_MATCH_PREVIEW_LABEL":"Preview","TRANS_MATCH_PREVIEW_TITLE":"Clicca per vedere l'anteprima della partita!","TRANS_MATCH_REPORT_LABEL":"Sintesi","TRANS_MOD_REWRITE_FS_NEWS":"news","TRANS_MOD_REWRITE_STANDINGS_DRAW":"tabellone","TRANS_MOD_REWRITE_STANDINGS_TABLE":"classifiche","TRANS_MOTORSPORT_AUTO_RACING":"TRANS_MOTORSPORT_AUTO_RACING","TRANS_MOTORSPORT_LAP_SHORT":"g.","TRANS_MOTORSPORT_MOTO_RACING":"TRANS_MOTORSPORT_MOTO_RACING","TRANS_MOTORSPORT_MOTO_RACING_POINTS":"Punti","TRANS_MOTORSPORT_MOTO_RACING_RIDES":"Corse","TRANS_MOTORSPORT_MOTO_RACING_WINS":"Vittorie","TRANS_MYFS_ADD_GAMES_TO_MYGAMES":"Aggiungi tutte le partite ai Preferiti","TRANS_MYFS_REMOVE_GAMES_FROM_MYGAMES":"Rimuovi tutte le partite dai Preferiti","TRANS_MYFS_URL_GROUPS":"gruppi\/","TRANS_MYFS_URL_LIVE":"live\/","TRANS_MYFS_URL_YESTERDAY":"ieri\/","TRANS_MY_GAMES_ADD":"Aggiungi questa partita alla sezione Mie Partite!","TRANS_MY_GAMES_ADD_ALL":"Aggiungi tutte le partite di questo campionato alla sezione Mie Partite!","TRANS_MY_GAMES_REMOVE":"Rimuovi questa partita dalla sezione Mie Partite!","TRANS_MY_GAMES_REMOVE_ALL":"Rimuovi  tutte le partite di questo campionato dalla sezione Mie Partite!","TRANS_MY_LEAGUES_PIN":"Fissa questa competizione tra i Campionati in evidenza!","TRANS_MY_LEAGUES_UNPIN":"Rimuovi questa competizione dai Campionati in evidenza!","TRANS_NAME":"Nome","TRANS_NETBALL_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_NETBALL_MATCH_STATUS_IFRAME_FIN_AET":"Dopo<br \/>Suppl.","TRANS_NETBALL_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_NETBALL_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo<br \/>Suppl.","TRANS_NEWFEATURE_NEW_SHORT":"New","TRANS_NEWFEATURE_TITLE_FSNEWS":"Diretta News","TRANS_NEWSFEED_NO_NEWS":"Nessuna news trovata.","TRANS_NEWS_ARTICLE_LAST_UPDATE":"TRANS_NEWS_ARTICLE_LAST_UPDATE","TRANS_NEWS_ARTICLE_MENTIONS_TITLE":"TRANS_NEWS_ARTICLE_MENTIONS_TITLE","TRANS_NEWS_ARTICLE_TIME_HOURS":"TRANS_NEWS_ARTICLE_TIME_HOURS","TRANS_NEWS_ARTICLE_TIME_JUST_NOW":"TRANS_NEWS_ARTICLE_TIME_JUST_NOW","TRANS_NEWS_ARTICLE_TIME_MINUTES":"TRANS_NEWS_ARTICLE_TIME_MINUTES","TRANS_NEWS_ARTICLE_TIME_YESTERDAY":"TRANS_NEWS_ARTICLE_TIME_YESTERDAY","TRANS_NEWS_AUTHOR_EMAIL":"TRANS_NEWS_AUTHOR_EMAIL","TRANS_NEWS_AUTHOR_NO_ARTICLES":"TRANS_NEWS_AUTHOR_NO_ARTICLES","TRANS_NEWS_COMMERCIAL_LABEL":"TRANS_NEWS_COMMERCIAL_LABEL","TRANS_NEWS_JUST_NOW":"Adesso","TRANS_NEWS_SHOW_MORE":"TRANS_NEWS_SHOW_MORE","TRANS_NEXT_MATCH":"Prossimo incontro","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_VIDEO_REVIEW_FOUL":"VAR - fallo","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_VIDEO_REVIEW_HANDBALL":"VAR - fallo di mano","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_VIDEO_REVIEW_OFFSIDE":"VAR - fuorigioco","TRANS_ODDS_ADD_TO_BOOKMAKER_BETSLIP":"","TRANS_ODDS_COMPARISON_EACH_WAY":"Each Way","TRANS_ODDS_COMPARISON_EACH_WAY_SHORT":"Each Way","TRANS_ODDS_COMPARISON_TOP_10":"Top 10","TRANS_ODDS_COMPARISON_TOP_10_SHORT":"Top 10","TRANS_ODDS_COMPARISON_TOP_20":"Top 20","TRANS_ODDS_COMPARISON_TOP_20_SHORT":"Top 20","TRANS_ODDS_COMPARISON_TOP_3":"Top 3","TRANS_ODDS_COMPARISON_TOP_3_SHORT":"Top 3","TRANS_ODDS_COMPARISON_TOP_5":"Top 5","TRANS_ODDS_COMPARISON_TOP_5_SHORT":"Top 5","TRANS_ODDS_COMPARISON_TOP_6":"Top 6","TRANS_ODDS_COMPARISON_TOP_6_SHORT":"Top 6","TRANS_ODDS_COMPARISON_WINNER":"Vincente","TRANS_ODDS_COMPARISON_WINNER_SHORT":"Vincente","TRANS_ODDS_EVEN_SHORT":"","TRANS_ODDS_FORMAT":"Formato quote","TRANS_ODDS_POWERED_BY":"","TRANS_ODDS_REMOVED_BY_BOOKMAKER":"Quota rimossa dal bookmaker.","TRANS_ODDS_TYPE_0":"X","TRANS_ODDS_TYPE_HOME_AWAY":"Casa\/Fuori","TRANS_ODDS_TYPE_OVER_UNDER":"Over\/Under","TRANS_OUTRIGHT_ODDS_AD_LABEL":"TRANS_OUTRIGHT_ODDS_AD_LABEL","TRANS_OUTRIGHT_ODDS_BONUS_OFFERS":"TRANS_OUTRIGHT_ODDS_BONUS_OFFERS","TRANS_OUTRIGHT_ODDS_LEAGUE_COLUMN":"TRANS_OUTRIGHT_ODDS_LEAGUE_COLUMN","TRANS_OUTRIGHT_ODDS_NO_ODDS":"Nessuna quota disponibile.","TRANS_OUTRIGHT_ODDS_ODDS_COLUMN":"TRANS_OUTRIGHT_ODDS_ODDS_COLUMN","TRANS_OUTRIGHT_ODDS_TEAM_COLUMN":"TRANS_OUTRIGHT_ODDS_TEAM_COLUMN","TRANS_OUTRIGHT_ODDS_TITLE":"Quote Antepost","TRANS_OUTRIGHT_TOP_ODDS_AD_LABEL":"TRANS_OUTRIGHT_TOP_ODDS_AD_LABEL","TRANS_OUTRIGHT_TOP_ODDS_SHOW_MORE_ODDS":"TRANS_OUTRIGHT_TOP_ODDS_SHOW_MORE_ODDS","TRANS_OUTRIGHT_TOP_ODDS_TITLE":"TRANS_OUTRIGHT_TOP_ODDS_TITLE","TRANS_PENALTY_CANCELED":"Rigore revocato","TRANS_PESAPALLO_BATTING_TEAM":"Squadra in battuta","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_1INN":"1° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_2INN":"2° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_3INN":"3° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_4INN":"4° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_5INN":"5° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_6INN":"6° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_7INN":"7° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_8INN":"8° inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_EINN":"Extra Inning","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_FIN_AEINN":"Dopo EI","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Shoot Out","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_PEN":"Shoot Out","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_1INN":"I1","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_2INN":"I2","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_3INN":"I3","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_4INN":"I4","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_5INN":"I5","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_6INN":"I6","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_7INN":"I7","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_8INN":"I8","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_EINN":"EI","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_FIN_AEINN":"EI","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Shoot Out","TRANS_PESAPALLO_MATCH_STATUS_IFRAME_SHORT_PEN":"Shoot Out","TRANS_PESAPALLO_PITCHING_TEAM":"Squadra al Lancio","TRANS_PESAPALLO_SHORT_1HF":"T1","TRANS_PESAPALLO_SHORT_2HF":"T2","TRANS_PESAPALLO_SHORT_EINN":"EI","TRANS_PESAPALLO_SHORT_PEN":"P","TRANS_PLAYER":"Giocatore","TRANS_POINTS":"Punti","TRANS_PROJECT_NAME":"Diretta.it","TRANS_RACE_LIST_NOT_FOUND":"Nessuna gara trovata.","TRANS_RACE_LIST_NOT_FOUND_PLAN_":"TRANS_RACE_LIST_NOT_FOUND_PLAN_","TRANS_RANK":"Posizione","TRANS_REGISTRATION_PROMPT_HEADLINE":"Diretta al 100%!","TRANS_REGISTRATION_PROMPT_PARAGRAPH":"Con un account gratuito puoi facilmente sincronizzare i dati su tutti i tuoi device. Inoltre puoi godere di tanti contenuti premium, come le nostre audiocronache.","TRANS_REMOVED_FROM_MYFS":"Rimosso dai Preferiti.","TRANS_REMOVED_FROM_PINNED_LEAGUES":"Rimosso dai Campionati in Evidenza","TRANS_REMOVE_FROM_MYFS":"Rimuovi questo incontro dai Preferiti!","TRANS_REMOVE_FROM_MYFS_DEFAULT":"Rimuovi dai Preferiti!","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_RUGBY_LEAGUE_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_RUGBY_UNION_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_SHOW":"Mostra","TRANS_SHOW_MATCH_DETAIL":"MOSTRA I DETTAGLI DELLA PARTITA","TRANS_SHOW_MORE":"Mostra altri","TRANS_SHOW_MORE_STREAMS":"Altre dirette video","TRANS_SNOOKER_BEST_OF_FRAMES":"Al meglio dei %s frames","TRANS_SNOOKER_BEST_OF_FRAMES_IFRAME":"%s F","TRANS_SNOOKER_FRAME_NUMBER":"Frame %s","TRANS_SOCCER_GOAL":"GOAL","TRANS_SOCCER_MATCH_SCORER_TYPE_PEN":"Rigore","TRANS_SOCCER_MATCH_SCORER_TYPE_PEN_MISS":"Rigore sbagliato","TRANS_SOCCER_MATCH_STATUS_AFT":"Dopo i regolamentari","TRANS_SOCCER_MATCH_STATUS_ET":"Supplementari","TRANS_SOCCER_MATCH_STATUS_FIN_AET":"Dopo Supplementari","TRANS_SOCCER_MATCH_STATUS_FIN_APEN":"Dopo Rigori","TRANS_SOCCER_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_SOCCER_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_SOCCER_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_SOCCER_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_SOCCER_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_SOCCER_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_SOCCER_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_SOCCER_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_SOCCER_MATCH_STATUS_PEN":"Rigori","TRANS_SOCCER_MATCH_STATUS_SHORT_FIN_AET":"Dopo Suppl.","TRANS_SOCCER_SHORTCUT_PENALTY_SHOOTOUT":"Rig","TRANS_SPORT_":"TRANS_SPORT_","TRANS_STAGE_NEXT":"Fase successiva","TRANS_STAGE_PREVIOUS":"Fase precedente","TRANS_STANDINGS_DRAW":"Tabellone","TRANS_STANDINGS_LIVE_POSITION_CHANGE":"Cambio di posizione","TRANS_STANDINGS_LIVE_TABLE":"Classifiche Live","TRANS_STANDINGS_TABLE":"Classifiche","TRANS_START_TIME":"Ora di Inizio","TRANS_SWAP_TEAM_AT_IFRAME":"","TRANS_SYSTEM_ERROR_UNAVAILABLE_H2H_PART_1":"La funzione Testa a Testa non è disponibile al momento.","TRANS_SYSTEM_ERROR_UNAVAILABLE_H2H_PART_2":"Stiamo lavorando con impegno per risolvere il problema. Grazie della comprensione.","TRANS_SYSTEM_ERROR_UNAVAILABLE_LC_PART_1":"La funzione Live Centre non è disponibile al momento.","TRANS_SYSTEM_ERROR_UNAVAILABLE_LC_PART_2":"Stiamo lavorando con impegno per risolvere il problema. Grazie della comprensione.","TRANS_SYSTEM_ERROR_UNAVAILABLE_LIVE_CENTRE_PART_1":"Le informazioni dettagliate del Live Centre potrebbero arrivare in ritardo o non essere disponibili per motivi tecnici.","TRANS_SYSTEM_ERROR_UNAVAILABLE_LIVE_CENTRE_PART_2":"Dovremmo risolvere questo problema in 10 minuti. Vi ringraziamo per la pazienza.","TRANS_SYSTEM_ERROR_UNAVAILABLE_MY_GAMES_PART_1":"La funzione Mie Partite non è disponibile al momento.","TRANS_SYSTEM_ERROR_UNAVAILABLE_MY_GAMES_PART_2":"Stiamo lavorando con impegno per risolvere il problema. Grazie della comprensione.","TRANS_SYSTEM_ERROR_UNAVAILABLE_ODDS_PART_1":"Le quote non sono disponibili al momento.","TRANS_SYSTEM_ERROR_UNAVAILABLE_ODDS_PART_2":"Ci stiamo dando da fare per risolvere il problema, grazie della comprensione.","TRANS_SYSTEM_ERROR_UNAVAILABLE_STANDINGS_PART_1":"La Classifiche non sono disponibili al momento.","TRANS_SYSTEM_ERROR_UNAVAILABLE_STANDINGS_PART_2":"Stiamo lavorando con impegno per risolvere il problema. Grazie della comprensione.","TRANS_SYSTEM_ERROR_UNAVAILABLE_UPDATES_PART_1":"A causa di un errore tecnico in questo momento gli aggiornamenti potrebbero essere in ritardo.","TRANS_SYSTEM_ERROR_UNAVAILABLE_UPDATES_PART_2":"Ci stiamo dando da fare per risolvere il problema il prima possibile. Grazie per la vostra comprensione.","TRANS_TABLE_TENNIS_SERVING_PLAYER":"Giocatore al Servizio","TRANS_TEAM":"Squadra","TRANS_TEAM_LATEST_NEWS":"Le ultime notizie","TRANS_TEAM_MORE_NEWS":"Vedi altre notizie","TRANS_TEAM_NEWS":"News","TRANS_TENNIS_SERVING_PLAYER":"Giocatore al Servizio","TRANS_TENNIS_SET":"SET","TRANS_TOOLTIP_AFTER_OVER_TIME":"TRANS_TOOLTIP_AFTER_OVER_TIME","TRANS_TOOLTIP_AFTER_PENALTIES":"TRANS_TOOLTIP_AFTER_PENALTIES","TRANS_TOURNAMENT_LIST_NOT_FOUND":"Nessun torneo trovato.","TRANS_TOURNAMENT_LIST_NOT_FOUND_PLAN_":"TRANS_TOURNAMENT_LIST_NOT_FOUND_PLAN_","TRANS_TOURNAMENT_PAGE_ARCHIVE":"Archivio","TRANS_TOURNAMENT_PAGE_FIXTURES":"Calendario","TRANS_TOURNAMENT_PAGE_NO_WINNER":"Nessun vincitore","TRANS_TOURNAMENT_PAGE_ODDS_COMPARISON":"Comp. quote","TRANS_TOURNAMENT_PAGE_RESULTS":"Risultati","TRANS_TOURNAMENT_PAGE_SEASON":"Stagione","TRANS_TOURNAMENT_PAGE_SHOW_MORE_MATCHES":"Mostra più incontri","TRANS_TOURNAMENT_PAGE_STANDINGS_DRAW":"Tabellone","TRANS_TOURNAMENT_PAGE_STANDINGS_TABLE":"Classifiche","TRANS_TOURNAMENT_PAGE_SUMMARY":"Riepilogo","TRANS_TOURNAMENT_PAGE_TODAYS_MATCHES":"Partite di Oggi","TRANS_TOURNAMENT_PAGE_WINNER":"Vincitore","TRANS_UNDO":"Annulla","TRANS_UNSUPPORTED_BROWSER_BUTTON":"Vai a %s","TRANS_UNVERIFIED_SOURCE_INFO_NOTE":"Gli aggiornamenti per queste partite potrebbero essere ritardati.","TRANS_UPDATE_CORRECTION":"CORREZIONE","TRANS_URL_AMERICAN_FOOTBALL":"\/football-americano\/","TRANS_URL_AUSSIE_RULES":"\/football-australiano\/","TRANS_URL_BADMINTON":"\/badminton\/","TRANS_URL_BANDY":"\/bandy\/","TRANS_URL_BASEBALL":"\/baseball\/","TRANS_URL_BASKETBALL":"\/basket\/","TRANS_URL_BEACH_SOCCER":"\/beach-soccer\/","TRANS_URL_BEACH_VOLLEYBALL":"\/beach-volley\/","TRANS_URL_BOXING":"\/boxe\/","TRANS_URL_CRICKET":"\/cricket\/","TRANS_URL_CYCLING":"\/ciclismo\/","TRANS_URL_DARTS":"\/freccette\/","TRANS_URL_ESPORTS":"\/esports\/","TRANS_URL_FIELD_HOCKEY":"\/hockey-su-prato\/","TRANS_URL_FLOORBALL":"\/floorball\/","TRANS_URL_FUTSAL":"\/calcio-a-5\/","TRANS_URL_GOLF":"\/golf\/","TRANS_URL_HANDBALL":"\/pallamano\/","TRANS_URL_HOCKEY":"\/hockey\/","TRANS_URL_HORSE_RACING":"\/ippica\/","TRANS_URL_IDENT_TOURNAMENT_ARCHIVE":"archivio","TRANS_URL_IDENT_TOURNAMENT_FIXTURES":"calendario","TRANS_URL_IDENT_TOURNAMENT_NEWS":"news","TRANS_URL_IDENT_TOURNAMENT_ODDS_COMPARISON":"quote","TRANS_URL_IDENT_TOURNAMENT_RESULTS":"risultati","TRANS_URL_IDENT_TOURNAMENT_STANDINGS_DRAW":"tabellone","TRANS_URL_IDENT_TOURNAMENT_STANDINGS_TABLE":"classifiche","TRANS_URL_IDENT_TOURNAMENT_SUMMARY":"riepilogo","TRANS_URL_KABADDI":"\/kabaddi\/","TRANS_URL_MATCH_DETAIL":"\/partita\/","TRANS_URL_MMA":"\/mma\/","TRANS_URL_MOTORSPORT":"\/motori\/","TRANS_URL_MOTORSPORT_AUTO_RACING":"\/auto\/","TRANS_URL_MOTORSPORT_MOTO_RACING":"\/moto\/","TRANS_URL_MYFS":"\/preferiti\/","TRANS_URL_MYFS_NEWS":"\/mienews\/","TRANS_URL_NETBALL":"\/netball\/","TRANS_URL_PESAPALLO":"\/pesapallo\/","TRANS_URL_PRIVACY_POLICY":"\/privacy-policy\/","TRANS_URL_RUGBY_LEAGUE":"\/rugby-a-13\/","TRANS_URL_RUGBY_UNION":"\/rugby\/","TRANS_URL_SNOOKER":"\/snooker\/","TRANS_URL_SOCCER":"\/calcio\/","TRANS_URL_STANDINGS_DRAW":"\/tabellone\/","TRANS_URL_TABLE_TENNIS":"\/tennistavolo\/","TRANS_URL_TENNIS":"\/tennis\/","TRANS_URL_TERMS_OF_USE":"\/terms-of-use\/","TRANS_URL_VOLLEYBALL":"\/volley\/","TRANS_URL_WATER_POLO":"\/pallanuoto\/","TRANS_URL_WINTER_SPORTS":"\/sport-invernali\/","TRANS_URL_WINTER_SPORTS_ALPINE_SKIING":"\/sci-alpino\/","TRANS_URL_WINTER_SPORTS_BIATHLON":"\/biathlon\/","TRANS_URL_WINTER_SPORTS_CROSS_COUNTRY":"\/sci-di-fondo\/","TRANS_URL_WINTER_SPORTS_SKI_JUMPING":"\/salto-con-gli-sci\/","TRANS_USER_DIALOG_REGISTRATION_HIDE":"Nascondi","TRANS_USER_DIALOG_REGISTRATION_TERMS":"Cliccando sul bottone \"continua con\" accetti <a href=\"%s\" target=\"_blank\">i termini di utilizzo<\/a> e prendi conoscenza della nostra <a href=\"%s\" target=\"_blank\">policy sulla privacy<\/a> nel nostro sito.","TRANS_VOLLEYBALL_SERVING_TEAM":"Squadra al servizio","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_ET":"Suppl.","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_FIN_AET":"Dopo Suppl.","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_FIN_APEN":"Dopo Rigori","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_PEN":"Rigori","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_SHORT_ET":"Suppl.","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_SHORT_FIN_AET":"Dopo Suppl.","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_SHORT_FIN_APEN":"Dopo Rigori","TRANS_WATER_POLO_MATCH_STATUS_IFRAME_SHORT_PEN":"Rigori","TRANS_WIN":"Vinta","TRANS_WINNER":"Vincitore","TRANS_WINNER_TOOLTIP":"Qualificato","TRANS_WINTER_SPORTS_ALPINE_SKIING_DIFF":"Diff.","TRANS_WINTER_SPORTS_ALPINE_SKIING_DIFFERENCE":"Differenza","TRANS_WINTER_SPORTS_ALPINE_SKIING_RUN_1":"Manche 1","TRANS_WINTER_SPORTS_ALPINE_SKIING_RUN_2":"Manche 2","TRANS_WINTER_SPORTS_ALPINE_SKIING_TOTAL":"Totale","TRANS_WINTER_SPORTS_BIATHLON_DIFF":"Diff.","TRANS_WINTER_SPORTS_BIATHLON_DIFFERENCE":"Differenza","TRANS_WINTER_SPORTS_BIATHLON_SHOOTING":"Tiro","TRANS_WINTER_SPORTS_BIATHLON_TIME":"Tempo","TRANS_WINTER_SPORTS_CROSS_COUNTRY_DIFF":"Diff.","TRANS_WINTER_SPORTS_CROSS_COUNTRY_DIFFERENCE":"Differenza","TRANS_WINTER_SPORTS_CROSS_COUNTRY_TIME":"Tempo","TRANS_WINTER_SPORTS_DISTANCE":"Distanza","TRANS_WINTER_SPORTS_KM":"km","TRANS_WINTER_SPORTS_LAP_SHORT":"g.","TRANS_WINTER_SPORTS_RACE_LIST_NOT_FOUND_PLAN_":"TRANS_WINTER_SPORTS_RACE_LIST_NOT_FOUND_PLAN_","TRANS_WINTER_SPORTS_SKI_JUMPING_HILL_SIZE":"HS","TRANS_WINTER_SPORTS_SKI_JUMPING_JUMP_COUNT":"Salti","TRANS_WINTER_SPORTS_SKI_JUMPING_JUMP_LENGTH_1":"Salto 1","TRANS_WINTER_SPORTS_SKI_JUMPING_JUMP_LENGTH_2":"Salto 2","TRANS_WINTER_SPORTS_SKI_JUMPING_POINTS_1":"Punti 1","TRANS_WINTER_SPORTS_SKI_JUMPING_POINTS_2":"Punti 2","TRANS_WINTER_SPORTS_SKI_JUMPING_POINTS_TOTAL":"Totale","TRANS_WIN_SHORT":"V","TRANS_A11Y_HEADER_OPEN_MENU":"Apri menu","TRANS_APP_PROMO_BUTTON_RESPONSIVE_HAMBURGER_MENU":"Scarica","TRANS_APP_PROMO_LABEL_RESPONSIVE_HAMBURGER_MENU":"Usa [domain] con l'app","TRANS_MY_TEAMS_ADD":"Aggiungi alle Mie Squadre!","TRANS_MY_TEAMS_REMOVE":"Rimuovi dalle Mie Squadre!","TRANS_NEWFEATURE_TITLE_DARKMODE":"Tema scuro","TRANS_NOTIFICATION_SETTINGS_MY_GAMES":"Mie Partite","TRANS_ODDS_COMPARISON_NO":"No","TRANS_ODDS_COMPARISON_YES":"Si","TRANS_PROJECT_NAME_NO_TLD":"Diretta","TRANS_SEARCH_ALL_SPORTS":"Tutti gli Sport","TRANS_SEARCH_DEFAULT_TEXT_EMPTY_QUERY":"Per favore inserisci almeno %s caratteri. I risultati verranno mostrati subito qui.","TRANS_SEARCH_INSERT_TEXT":"Digita qui la tua ricerca","TRANS_SEARCH_LAST_SEARCH":"Ultime ricerche","TRANS_SEARCH_MORE_RESULTS_AVAILABLE_TEXT":"Sono stati trovati altri risultati, sono visualizzati solo una prte. Ti invitiamo ad essere più specifico.","TRANS_SEARCH_MOST_POPULAR_SEARCHES":"Ricerche più popolari","TRANS_SEARCH_NO_RESULTS":"Nessun risultato.","TRANS_SEARCH_TITLE":"Cerca","TRANS_SETTINGS":"Impostazioni","TRANS_SETTINGS_LIVESCORE_DISPLAY_NOTIFICATIONS_BOTTOM_LEFT":"Mostra le notifiche in basso a sinistra nello schermo:","TRANS_SETTINGS_LIVESCORE_GENERAL_SETTINGS":"Impostazioni Generali","TRANS_SETTINGS_LIVESCORE_MYGAMES_DISPLAY_GROUPS":"Abilita divisione in gruppi:","TRANS_SETTINGS_LIVESCORE_NOTIFICATIONS_SOUND_EFFECT_OFF":"Si ma senza sonoro","TRANS_SETTINGS_LIVESCORE_NOTIFICATIONS_SOUND_EFFECT_ON":"Si e col sonoro","TRANS_SETTINGS_LIVESCORE_ORDER_BY_LEAGUE_NAME":"Nome del campionato","TRANS_SETTINGS_LIVESCORE_ORDER_BY_MATCH_START_TIME":"Ora di inizio dell'incontro","TRANS_SETTINGS_LIVESCORE_ORDER_MATCHES_BY":"Ordina incontri per","TRANS_USER_ACCOUNT_INFORMATION_TITLE":"Informazioni dell'account","TRANS_USER_BUTTON_BACK":"Indietro","TRANS_USER_CHANGE_PASSWORD":"Cambia password","TRANS_USER_DARK_THEME":"Tema scuro","TRANS_USER_DELETE_ACCOUNT":"Cancellazione account","TRANS_USER_LANGUAGE":"Lingua","TRANS_USER_LOGGED_IN":"Connesso","TRANS_USER_LOGIN":"Accesso","TRANS_USER_LOGOUT":"Disconnetti","TRANS_USER_SETTINGS":"Impostazioni","TRANS_BACK":"Indietro","TRANS_CONTINUE_VIA_APPLE":"Continua con Apple","TRANS_CONTINUE_VIA_EMAIL":"Continua con l'email","TRANS_CONTINUE_VIA_FACEBOOK":"Continua con Facebook","TRANS_CONTINUE_VIA_GOOGLE":"Continua con Google","TRANS_CREATE_NEW_ACCOUNT":"Crea un nuovo account","TRANS_DONT_HAVE_USER_ACCOUNT":"Non sei ancora registrato?","TRANS_FAVOURITES_ON_ALL_DEVICES":"Mantieni i preferiti in tutti i tuoi dispositivi","TRANS_LOADING":"Loading...","TRANS_LOGIN_TO_EXISTING_ACCOUNT":"Effettua il login a un account già esistente","TRANS_NO":"No","TRANS_ONBOARDING_DOWNLOAD_SKIP":"Forse dopo","TRANS_ONBOARDING_DOWNLOAD_TITLE_GENERIC":"Scarica l'app Diretta per goderti gli aggiornamenti dei risultati più veloci e molto altro ancora","TRANS_ONBOARDING_MKTCONSENT_BTN_AGREE1":"Sono d'accordo","TRANS_ONBOARDING_MKTCONSENT_BTN_DECLINE1":"No, grazie","TRANS_ONBOARDING_MKTCONSENT_DESC1":"Possiamo personalizzare le comunicazioni in base ai tuoi interessi e preferenze e raggiungerti con offerte nostre e di terze parti?","TRANS_ONBOARDING_MKTCONSENT_TITLE":"Resta in partita! Ricevi aggiornamenti esclusivi e offerte","TRANS_ONBOARDING_QR_INSTRUCTIONS":"Scansiona per effettuare il download","TRANS_ONBOARDING_QR_TITLE":"Ottieni Diretta per iOS o Android","TRANS_ONBOARDING_SIGNUP_TITLE1":"Unisciti a 100 milioni di tifosi","TRANS_OR":"oppure","TRANS_REGISTRATION_DESCRIPTION":"Hai già un account?","TRANS_SAVE_FAVORITE_MATCHES":"Salva i tuoi eventi preferiti","TRANS_SAVE_FAVORITE_TEAMS":"Salva la tue squadre preferite","TRANS_SIGN_UP":"Registrati","TRANS_SIGN_UP_APP_PROMO":"Scarica la nostra app e vivi la partita come nessun altro.","TRANS_SIGN_UP_EXTRAS":"Veloce, gratuito e pieno di vantaggi. Iscriviti in pochi secondi!","TRANS_SIGN_UP_TO_GET_MORE":"Sblocca un'esperienza completa","TRANS_USER_ACCOUNT_INFORMATION_AGREEMENT":"Conferma dell'account","TRANS_USER_ACCOUNT_INFORMATION_CONSENT_LABEL":"Gestisci le preferenze delle impostazioni sulla privacy e accedi a tutti i documenti su come proteggiamo e utilizziamo le tue informazioni personali.","TRANS_USER_ACCOUNT_INFORMATION_CURRENT_TERMS":"Termini attuali","TRANS_USER_ACCOUNT_INFORMATION_MARKETING_CONSENT":"Consenso al marketing","TRANS_USER_ACCOUNT_INFORMATION_MARKETING_CONSENT_EMAILS":"E-mail","TRANS_USER_ACCOUNT_INFORMATION_MARKETING_CONSENT_IN_APP":"Messaggi in-app","TRANS_USER_ACCOUNT_INFORMATION_MARKETING_CONSENT_OFFERS":"Ricevi contenuti e offerte personalizzate da Diretta e dai nostri partner","TRANS_USER_ACCOUNT_INFORMATION_MARKETING_CONSENT_PUSH":"Notifiche push","TRANS_USER_ACCOUNT_INFORMATION_MARKETING_CONSENT_THIRD_PARTIES":"I agree to the provision of my personal information to third parties, domestically or internationally, as stated in the website privacy policy.","TRANS_USER_ACCOUNT_INFORMATION_REGISTRATION_DATE":"Data di registrazione","TRANS_USER_ACCOUNT_INFORMATION_REGISTRATION_TERMS":"Termini validi dalla data di registrazione","TRANS_USER_ACTIVATION_SUCCESSFUL":"Il suo account è stato attivato con successo. Ora può effetture l'accesso.","TRANS_USER_BUTTON_CHANGE_SETTINGS":"Modifica impostazioni","TRANS_USER_BUTTON_SAVE_NEW_PASSWORD":"Salva la nuova password","TRANS_USER_BUTTON_SEND":"Invia","TRANS_USER_CHANGE_PASSWORD_SUCCESSFUL":"La sua password è stata cambiata con successo","TRANS_USER_DIALOG_DELETE_ACCOUNT_SUCCESSFUL":"L'account è stato eliminato con successo.","TRANS_USER_DIALOG_DELETE_ACCOUNT_TEXT":"Sei sicuro di voler eliminare definitivamente il tuo account %s perdendo tutte le impostazioni?","TRANS_USER_DIALOG_FORGOTTEN_PASSWORD":"Dimenticato la password?","TRANS_USER_DIALOG_LOGIN_LOG_IN":"Accedi","TRANS_USER_DIALOG_MARKETING_CONSENTS_AGREE_MARKETING":"I consent to the collection and use of my personal information in order to receive commercial communications and to have my personal data processed for marketing purposes as described in the website <a href=\"%s\" target=\"_blank\">Privacy Policy<\/a>.","TRANS_USER_DIALOG_MARKETING_CONSENTS_AGREE_THIRD_PARTIES":"I consent to the provision of my personal information to third parties, either in Korea or overseas as described in the website <a href=\"%s\" target=\"_blank\">Privacy Policy<\/a>.","TRANS_USER_DIALOG_MARKETING_CONSENTS_AGREE_TO_ALL":"I agree to all of the below","TRANS_USER_DIALOG_MARKETING_CONSENTS_CONFIRM":"Save preferences","TRANS_USER_DIALOG_MARKETING_CONSENTS_TITLE":"Marketing Consents","TRANS_USER_DIALOG_REGISTRATION_ALMOST_DONE":"Registrazione quasi finita","TRANS_USER_DIALOG_REGISTRATION_CONFIRMATION_INFO":"Controlla la tua casella di posta e conferma la registrazione.","TRANS_USER_DIALOG_REGISTRATION_CURRENT_PASSWORD":"Password attuale","TRANS_USER_DIALOG_REGISTRATION_EMAIL":"Email","TRANS_USER_DIALOG_REGISTRATION_EMAIL_SENT_TO":"Ti abbiamo appena inviato una mail a %s.","TRANS_USER_DIALOG_REGISTRATION_NEW_PASSWORD":"Nuova password","TRANS_USER_DIALOG_REGISTRATION_NOT_ROBOT_CONFIRMATION":"Per favore conferma che non sei un robot.","TRANS_USER_DIALOG_REGISTRATION_PASSWORD":"Password","TRANS_USER_DIALOG_REGISTRATION_SHOW":"Mostra","TRANS_USER_DIALOG_REGISTRATION_SIGN_UP":"Registrati","TRANS_USER_DIALOG_RESET_PASSWORD_HEADER":"Reimposta password","TRANS_USER_DIALOG_RESET_PASSWORD_TEXT":"Non preoccuparti. Digita il tuo indirizzo email qui sotto e ti invieremo le istruzioni da seguire.","TRANS_USER_ERROR_ACCOUNT_NOT_VERIFIED":"Il tuo account non è stato verificato.<br \/>È indispensabile che verifichi il suo account seguendo le istruzioni contenute nel messaggio che le è stato spedito per e-mail!","TRANS_USER_ERROR_EMAIL_NOT_VALID":"E-mail deve essere in un formato valido (es: nome@esempio.com)","TRANS_USER_ERROR_EMAIL_USED":"L'indirizzo e-mail che hai scelto è già stato registrato da un altro utente.","TRANS_USER_ERROR_LOGIN_FAILED":"Questo nome utente o password non esistono.","TRANS_USER_ERROR_PASSWORD_INVALID":"Ha inserito una password non valida.","TRANS_USER_ERROR_PASSWORD_MIN_5_CHARACTERS":"La password deve essere lunga almeno 5 caratteri.","TRANS_USER_ERROR_VERIFICATION_CODE_INVALID":"Il Codice di Attivazione inserito non è valido.","TRANS_USER_FORGOTTEN_PASSWORD_SEND_INSTRUCTIONS_SUCCESSFUL":"Le istruzioni riguardo il cambio della password sono state inviate al suo indirizzo e-mail.","TRANS_USER_LOGIN_SUCCESSFUL":"Hai effettuato l'accesso correttamente.","TRANS_USER_LOGOUT_CONFIRMATION":"Sei sicuro di volere uscire?","TRANS_USER_LOGOUT_SUCCESSFUL":"Sei stato disconnesso con successo.","TRANS_USER_PROVIDER_ERROR":"La tua richiesta non può essere elaborata. Riprova più tardi per favore.","TRANS_USER_SERVER_ERROR":"Siamo spiacenti, l'azione richiesta non può essere completata a causa di problemi tecnici. Riprovi più tardi per favore.","TRANS_USER_SERVER_LOGOUT":"È stato disconnesso per ragioni di sicurezza. Deve effettuare l'accesso per completare l'azione.","TRANS_YES":"Si","TRANS_MY_LEAGUES_LEFT_MENU_TEXT":"Per selezionare i tuoi campionati clicca semplicemente sull'icona [*] che trovi a fianco del nome del campionato.","TRANS_CORRECTION_FOUL":"fallo","TRANS_CORRECTION_HANDBALL":"mani","TRANS_CORRECTION_OFFSIDE":"fuorigioco","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_APP_DOWNLOAD":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_APP_DOWNLOAD","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BULLET1":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BULLET1","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BULLET2":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BULLET2","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BULLET3":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BULLET3","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BUTTON":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_BUTTON","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_PEREX":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_PEREX","TRANS_FLASHFOOTBALL_REDIRECT_MODAL_TITLE":"TRANS_FLASHFOOTBALL_REDIRECT_MODAL_TITLE","TRANS_FOOTER_TOP_ARROW":"Su","TRANS_HOCKEY_MATCH_SCORER_TYPE_PEN":"Rigore","TRANS_HOCKEY_MATCH_SCORER_TYPE_PEN_MISSED":"Rigore sbagliato","TRANS_MULTI_LANGUAGE_NEW":"New","TRANS_MY_TEAMS_LIMIT_REACHED":"Hai raggiunto il limite massimo di squadre inseribili nelle Mie Squadre.","TRANS_SOCCERVISTA_REDIRECT_MODAL_APP_DOWNLOAD":"TRANS_SOCCERVISTA_REDIRECT_MODAL_APP_DOWNLOAD","TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET1":"TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET1","TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET2":"TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET2","TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET3":"TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET3","TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET4":"TRANS_SOCCERVISTA_REDIRECT_MODAL_BULLET4","TRANS_SOCCERVISTA_REDIRECT_MODAL_BUTTON":"TRANS_SOCCERVISTA_REDIRECT_MODAL_BUTTON","TRANS_SOCCERVISTA_REDIRECT_MODAL_PEREX":"TRANS_SOCCERVISTA_REDIRECT_MODAL_PEREX","TRANS_SOCCERVISTA_REDIRECT_MODAL_TITLE":"TRANS_SOCCERVISTA_REDIRECT_MODAL_TITLE","TRANS_TENNISEXPLORER_REDIRECT_MODAL_APP_DOWNLOAD":"Download the Flashscore app","TRANS_TENNISEXPLORER_REDIRECT_MODAL_BULLET1":"Tennis news","TRANS_TENNISEXPLORER_REDIRECT_MODAL_BULLET2":"Analysis & Previews before every key match","TRANS_TENNISEXPLORER_REDIRECT_MODAL_BULLET3":"The Flashscore app for your mobile device","TRANS_TENNISEXPLORER_REDIRECT_MODAL_BUTTON":"Continue to Flashscore","TRANS_TENNISEXPLORER_REDIRECT_MODAL_PEREX":"You'll still have access to thousands of live and final scores and statistics – that's not changing. But Flashscore brings even more to the table.","TRANS_TENNISEXPLORER_REDIRECT_MODAL_TITLE":"%s has moved to Flashscore","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_APP_DOWNLOAD":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_APP_DOWNLOAD","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BULLET1":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BULLET1","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BULLET2":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BULLET2","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BULLET3":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BULLET3","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BUTTON":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_BUTTON","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_PEREX":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_PEREX","TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_TITLE":"TRANS_TRIBALFOOTBALL_REDIRECT_MODAL_TITLE","TRANS_USER_BUTTON_ACKNOWLEDGE":"Prendo conoscenza","TRANS_USER_BUTTON_AGREE":"Accetto","TRANS_USER_BUTTON_AGREE_WITH_NEW_TERMS_OF_USE":"Accetto i termini di utilizzo","TRANS_USER_BUTTON_DELETE_ACCOUNT":"Cancella account","TRANS_USER_DIALOG_NEW_PRIVACY_POLICY_TEXT":"Per favore fai attenzione alla nostra nuova <a href=\"%s\" target=\"_blank\">Politica sulla privacy<\/a>. Ti chiediamo gentilmente di leggerla.","TRANS_USER_DIALOG_NEW_TERMS_OF_USE_AND_PRIVACY_POLICY_TEXT":"Siamo spiacenti, ma è necessarrio accettare i nuovi <a href=\"%s\" target=\"_blank\">Termini di utilizzo<\/a> se desideri usare le nostre opzioni premium per gli utenti registrati. Per favore, ti informiamo inoltre che abbiamo pubblicato una nuova <a href=\"%s\" target=\"_blank\">Politica sulla Privacy<\/a>.","TRANS_USER_DIALOG_NEW_TERMS_OF_USE_TEXT":"Per favore fai attenzione ai nostri nuovi <a href=\"%s\" target=\"_blank\">Termini di utilizzo<\/a>. Ti chiedo gentilmente di accettarli.","TRANS_USER_NEW_PRIVACY_POLICY":"Nuova policy sulla privacy","TRANS_USER_NEW_TERMS_OF_USE":"Nuovi termini di utilizzo","TRANS_USER_NEW_TERMS_OF_USE_AND_PRIVACY_POLICY":"Termini di utilizzo e policy sulla privacy","TRANS_DETAIL_BOOKMARK_PRE_MATCH_ODDS_UNCLICKABLE":"Quote","TRANS_MY_GAMES_LIMIT_REACHED":"Hai raggiunto il limite massimo di squadre inseribili nel Mie Partite.","TRANS_NOTIFICATION_MESSAGE_CORRECTION":"Correzione!","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_COACH_CHALLENGE":"challenge","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_FOUL":"fallo","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_HANDBALL":"mani","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_OFFSIDE":"fuorigioco","TRANS_NOTIFICATION_MESSAGE_CORRECTION_INCIDENT_VIDEO_REVIEW":"VAR","TRANS_NOTIFICATION_MESSAGE_GOAL":"Gol!","TRANS_NOTIFICATION_MESSAGE_MATCH_FINISHED":"Finale.","TRANS_ODDS_FORMAT_TITLE_EU":"","TRANS_ODDS_FORMAT_TITLE_UK":"","TRANS_ODDS_FORMAT_TITLE_US":"","TRANS_ODDS_FORMAT_TITLE_HK":"","TRANS_ODDS_FORMAT_TITLE_MA":"","TRANS_ODDS_FORMAT_TITLE_IN":"","TRANS_ODDS_FORMAT_DETAIL_EU":"","TRANS_ODDS_FORMAT_DETAIL_UK":"","TRANS_ODDS_FORMAT_DETAIL_US":"","TRANS_ODDS_FORMAT_DETAIL_HK":"","TRANS_ODDS_FORMAT_DETAIL_MA":"","TRANS_ODDS_FORMAT_DETAIL_IN":"","TRANS_MATCH_LIST_NOT_FOUND_LIVE":"Al momento non si sta disputando nessuna partita.","TRANS_MATCH_LIST_NOT_FOUND_TODAY":"Oggi non ci sono partite.","TRANS_RACE_LIST_NOT_FOUND_LIVE":"Non si sta disputando alcuna gara al momento.","TRANS_RACE_LIST_NOT_FOUND_TODAY":"Non ci sono gare in programma oggi.","TRANS_HORSE_RACE_LIST_NOT_FOUND_LIVE":"Non ci sono corse in questo momento.","TRANS_HORSE_RACE_LIST_NOT_FOUND_TODAY":"Non ci sono corse oggi.","TRANS_WINTER_SPORTS_RACE_LIST_NOT_FOUND":"Nessuna gara trovata.","TRANS_WINTER_SPORTS_RACE_LIST_NOT_FOUND_LIVE":"Non si sta disputando alcuna gara al momento.","TRANS_WINTER_SPORTS_RACE_LIST_NOT_FOUND_TODAY":"Non ci sono gare in programma oggi.","TRANS_TOURNAMENT_LIST_NOT_FOUND_LIVE":"Non si sta disputando alcun torneo al momento.","TRANS_TOURNAMENT_LIST_NOT_FOUND_TODAY":"Non ci sono tornei in programma oggi.","TRANS_BOXING_ROUND":"Round %s","TRANS_BOXING_DRAW":"Nulla","TRANS_BOXING_RESULT_KO":"KO","TRANS_BOXING_RESULT_TKO":"KO Tecnico","TRANS_BOXING_RESULT_POINTS":"Ai Punti","TRANS_BOXING_RESULT_SUBMISSION":"Sottomissione","TRANS_BOXING_RESULT_NO_CONTEST":"No Contest","TRANS_BOXING_RESULT_DISQUALIFIED":"Squalificato","TRANS_BOXING_RESULT_SHORT_KO":"KO","TRANS_BOXING_RESULT_SHORT_TKO":"TKO","TRANS_BOXING_RESULT_SHORT_POINTS":"PTS","TRANS_BOXING_RESULT_SHORT_SUBMISSION":"SUBM","TRANS_BOXING_RESULT_SHORT_NO_CONTEST":"NC","TRANS_BOXING_RESULT_SHORT_DISQUALIFIED":"SQL","TRANS_BOXING_RESULT_PUNCHES":"Pugni","TRANS_BOXING_RESULT_UNANIMOUS":"Unanimità","TRANS_BOXING_RESULT_SPLIT":"Split","TRANS_BOXING_RESULT_PUNCH":"Pugno","TRANS_BOXING_RESULT_GUILLOTINE_CHOKE":"Guillotine choke","TRANS_BOXING_RESULT_FLYING_KNEE":"Ginocchiata volante","TRANS_BOXING_RESULT_TRIANGLE_CHOKE":"Triangle choke","TRANS_BOXING_RESULT_ARM_TRIANGLE_CHOKE":"Arm-triangle choke","TRANS_BOXING_RESULT_SUPLEX_AND_PUNCHES":"Suplex e pugni","TRANS_BOXING_RESULT_REAR_NAKED_CHOKE":"Rear-naked choke","TRANS_BOXING_RESULT_MAJORITY":"Con Maggioranza","TRANS_BOXING_RESULT_ARMBAR":"Armbar","TRANS_BOXING_RESULT_STRAIGHT_ARMBAR":"Straight armbar","TRANS_BOXING_RESULT_UPKICK":"Upkick","TRANS_BOXING_RESULT_BROKEN_EYE_SOCKET":"Frattura Orbita","TRANS_BOXING_RESULT_CORNER_STOPPAGE":"Pausa all'angolo","TRANS_BOXING_RESULT_KNEE":"Ginocchiata","TRANS_BOXING_RESULT_KIMURA":"Kimura","TRANS_BOXING_RESULT_ELBOW":"Gomitata","TRANS_BOXING_RESULT_KEYLOCK":"Keylock","TRANS_BOXING_RESULT_ILLEGAL_DOWNWARD_ELBOWS":"Illegal downward elbows","TRANS_BOXING_RESULT_INJURY":"Infortunio","TRANS_BOXING_RESULT_BRABO_CHOKE":"Brabo choke","TRANS_BOXING_RESULT_HEAD_KICK":"Calcio alla testa","TRANS_BOXING_RESULT_KICK":"Calcio","TRANS_BOXING_RESULT_CUT":"Taglio","TRANS_BOXING_RESULT_DOCTOR_STOPPAGE":"Intervento del medico","TRANS_BOXING_RESULT_SOCCER_KICKS":"Soccer kicks","TRANS_BOXING_RESULT_NECK_CRANK":"Neck crank","TRANS_BOXING_RESULT_KICK_AND_PUNCHES":"Calcio e pugni","TRANS_BOXING_RESULT_ELBOWS_AND_PUNCHES":"Gomitate e pugni","TRANS_BOXING_RESULT_HEAD_KICK_AND_PUNCHES":"Calcio alla testa e pugni","TRANS_BOXING_RESULT_KICK_TO_THE_BODY":"Calci al corpo","TRANS_BOXING_RESULT_JUDGING_ERROR":"Errore del giudice","TRANS_BOXING_RESULT_ARMLOCK":"Armlock","TRANS_BOXING_RESULT_LEGLOCK":"Leglock","TRANS_BOXING_RESULT_HEEL_HOOK":"Heel hook","TRANS_BOXING_RESULT_SHOULDER_CHOKE":"Shoulder choke","TRANS_BOXING_RESULT_CALF_SLICER":"Calf slicer","TRANS_BOXING_RESULT_OVERTURNED_BY_CSAC":"Revocato dal CSAC","TRANS_BOXING_RESULT_ILLEGAL_KICK":"Calcio illegale","TRANS_BOXING_RESULT_KNEE_TO_THE_BODY":"Ginocchiata al corpo","TRANS_BOXING_RESULT_KNEE_AND_PUNCHES":"Ginocchiate e pugni","TRANS_BOXING_RESULT_RETIREMENT":"Ritiro","TRANS_BOXING_RESULT_NORTH_SOUTH_CHOKE":"North-south choke","TRANS_BOXING_RESULT_ACHILLES_LOCK":"Achilles lock","TRANS_BOXING_RESULT_OMOPLATA":"Omoplata","TRANS_BOXING_RESULT_SPINNING_HEEL_KICK":"Spinning heel kick","TRANS_BOXING_RESULT_FRONT_KICK_AND_PUNCHES":"C

@@ -4,6 +4,11 @@
 Due liste per serata: alle 18 ("sera") e a −60 minuti dalla prima partita ("notte"). Sono liste diverse; la numerazione
 della seconda prosegue dalla prima (es. 16-30), così ogni numero indica una sola riga della serata. Ogni quota salvata ha il
 campo momento = sera / notte, per confrontare le due letture o tenerle separate.
+Più bookmaker (dal 21/12): la risposta può iniziare con una lettera dopo il numero: b o niente = bet365, s = Sisal,
+l = Lottomatica/Betflag (gruppo Goldbet). Due formati: gradini (come prima) oppure Over/Under "over/under@linea"
+(es. "3 s 1.85/1.95@24.5"); per l'Over/Under si salvano le due quote, il margine (1/over + 1/under − 1) e il vantaggio
+del modello su entrambi i lati. In pratica (21/12) nessun book italiano quota l'Under sui giocatori: si inserisce il solo
+Over ("3 s 1.85@24.5"), e il riepilogo misura il ricarico confrontando i book sulla stessa scommessa e con gli esiti.
 A ogni giro:
   1. legge i messaggi arrivati (getUpdates) e salva le quote in data/props/quote_manuali.csv (una riga per gradino);
   2. se props_task.py ha appena scritto una lista nuova (data/props/liste/lista_*.csv), sceglie le righe e la invia;
@@ -19,7 +24,7 @@ lo vede e salva subito data/props nel repo, senza aspettare il salvataggio ogni 
 DIPENDENZE da non cambiare senza avvisare l'altra chat: da registro_totale.py usa espn_giorno, leggi_infortuni,
 stato_rotazione, leggi_box_stagione, minuti, ET; legge i file ingresso_partite_* e ingresso_fuori_* scritti da props_task.py
 e le liste lista_* (colonne nome, pid, squadra, stat, attesi, minuti_persi_nuovi, p_<gradino>)."""
-import csv, datetime, glob, hashlib, json, os, pathlib, random, re, sys, time, traceback, urllib.request
+import csv, datetime, glob, hashlib, json, math, os, pathlib, random, re, sys, time, traceback, urllib.request
 from zoneinfo import ZoneInfo
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
@@ -30,6 +35,10 @@ import registro_totale as T  # noqa: E402
 # ------------------------------------------------------------------ PARAMETRI (si possono cambiare qui)
 RIGHE_TOTALI = int(os.environ.get("RIGHE_TOTALI", "15"))        # righe per lista (giocatore + statistica)
 RIGHE_CASUALI = int(os.environ.get("RIGHE_CASUALI", "5"))       # di cui scelte a caso
+# fase di misura del margine su più bookmaker: liste più corte fino a questa data (esclusa), poi si torna a 15/5 da sole
+FASE_MARGINE_FINO = os.environ.get("FASE_MARGINE_FINO", "2026-12-28")
+RIGHE_FASE_MARGINE = int(os.environ.get("RIGHE_FASE_MARGINE", "8"))
+CASUALI_FASE_MARGINE = int(os.environ.get("CASUALI_FASE_MARGINE", "3"))
 PROB_MIN = float(os.environ.get("PROB_MIN", "0.35"))            # una riga entra se almeno un gradino della scala
 PROB_MAX = float(os.environ.get("PROB_MAX", "0.65"))            # suggerita ha probabilità in questo intervallo
 SOGLIA_VANTAGGIO = float(os.environ.get("SOGLIA_VANTAGGIO", "0.05"))  # soglia della giocata finta
@@ -40,7 +49,9 @@ SCALE = {"punti": [[10, 15, 20], [15, 20, 25], [20, 25, 30], [25, 30, 35], [30, 
          "assist": [[3, 5, 7], [5, 7, 10], [7, 10, 13], [10, 13, 15]]}
 MIN_MINUTI = float(os.environ.get("MIN_MINUTI", "22"))  # solo chi gioca almeno tanti minuti (media ultime 10): bet365
                                                          # di solito non ha props per i giocatori di panchina
-BOOKMAKER = "bet365"
+BOOKMAKER = "bet365"  # quello di default, se la risposta non ha la lettera
+LIBRI = {"b": "bet365", "s": "sisal", "l": "lottomatica"}  # lettera nella risposta -> bookmaker salvato
+NOME_BOOK = {"bet365": "bet365", "sisal": "Sisal", "lottomatica": "Lottomatica"}
 # ------------------------------------------------------------------
 
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
@@ -55,12 +66,18 @@ UTC = datetime.timezone.utc
 COLONNA_BOX = {"punti": "PTS", "rimbalzi": "REB", "assist": "AST"}
 COLS = ["data", "lista", "numero_riga", "tipo", "giocatore", "pid", "partita", "inizio_partita_utc", "bookmaker",
         "statistica", "soglia", "quota", "orario_risposta_utc", "prob_modello", "vantaggio_lordo", "lista_superata",
-        "valore_reale", "esito", "momento"]  # momento = sera (lista delle 18) o notte (lista di −60 min)
-ESEMPIO = ("Formato:\n"
+        "valore_reale", "esito", "momento",  # momento = sera (lista delle 18) o notte (lista di −60 min)
+        # dal 21/12: mercato = gradino / ou. Per ou: soglia = gradino equivalente all'Over (linea 24,5 -> 25),
+        # quota / prob_modello / vantaggio_lordo / esito = lato Over; *_under = lato Under; margine = 1/over + 1/under − 1
+        "mercato", "linea", "quota_under", "prob_under", "vantaggio_under", "esito_under", "margine"]
+ESEMPIO = ("Formato (bet365 se non metti la lettera; s = Sisal, l = Lottomatica dopo il numero):\n"
            "• 1 1.30 1.95 3.40   (quote dei 3 gradini della lista)\n"
            "• 1 1.30 1.95 -   (l'ultimo gradino non c'è)\n"
            "• 1 3 1.12 5 1.40 7 2.55   (gradini diversi: gradino e quota, a coppie, quanti ce ne sono)\n"
            "• 1 nc   (la statistica non c'è proprio)\n"
+           "• 3 s 1.85@24.5   (Sisal, Over 24,5 a 1,85)\n"
+           "• 3 l 1.80@24.5 3.25@27.5   (Lottomatica, due linee)\n"
+           "• 3 s nc   (Sisal non ce l'ha) · se un giorno c'è anche l'Under: 3 s 1.85/1.95@24.5\n"
            "Più righe nello stesso messaggio vanno bene; la virgola va bene. Se sbagli, rimanda la riga intera: vale l'ultima.\n"
            "Comandi: /lista rimanda la lista, /stato righe raccolte.")
 
@@ -248,6 +265,13 @@ def data_usa(sigla):
     return datetime.datetime.fromtimestamp(sigla_ts(sigla), UTC).astimezone(T.ET).date()
 
 
+def righe_lista(now):
+    """(righe totali, di cui casuali): più corte durante la fase di misura del margine."""
+    if roma(now).date().isoformat() < FASE_MARGINE_FINO:
+        return RIGHE_FASE_MARGINE, CASUALI_FASE_MARGINE
+    return RIGHE_TOTALI, RIGHE_CASUALI
+
+
 def prepara_lista(sigla, now, primo_numero=1, gia=None):
     """gia = {(pid, statistica): minuti persi nuovi della squadra} delle liste già inviate per la stessa serata: quelle righe
     passano in fondo, salvo che la squadra abbia avuto assenze nuove nel frattempo (allora il confronto sera/notte serve)."""
@@ -298,14 +322,15 @@ def prepara_lista(sigla, now, primo_numero=1, gia=None):
         return k in gia and c["mpn"] <= gia[k] + 1
 
     ordinati = sorted(cand, key=lambda c: (ripetuta(c), 0 if c["mpn"] > 0 else 1, -c["mpn"], -scarto(c)))
-    n_pri = max(0, RIGHE_TOTALI - RIGHE_CASUALI)
+    tot_righe, tot_casuali = righe_lista(now)
+    n_pri = max(0, tot_righe - tot_casuali)
     pri, resto = ordinati[:n_pri], ordinati[n_pri:]
     seme = int(hashlib.sha256(sigla.encode()).hexdigest()[:8], 16)
     nuove = [c for c in resto if not ripetuta(c)]
-    cas = random.Random(seme).sample(nuove, min(RIGHE_CASUALI, len(nuove)))
-    if len(cas) < RIGHE_CASUALI:
+    cas = random.Random(seme).sample(nuove, min(tot_casuali, len(nuove)))
+    if len(cas) < tot_casuali:
         altre = [c for c in resto if ripetuta(c)]
-        cas += random.Random(seme).sample(altre, min(RIGHE_CASUALI - len(cas), len(altre)))
+        cas += random.Random(seme).sample(altre, min(tot_casuali - len(cas), len(altre)))
     for c in pri:
         c["tipo"] = "priorita"
     for c in cas:
@@ -344,6 +369,7 @@ def testo_lista(sigla, L):
         out.append("%d) %s – %s %s" % (c["n"], c["giocatore"], c["stat"], gradini_txt(c)))
     out += ["", "Rispondi: numero e le 3 quote (es. 1 1.30 1.95 3.40), - se un gradino manca, 1 nc se non c'è niente.",
             "Se bet365 ha gradini diversi: gradino e quota a coppie (es. 1 3 1.12 5 1.40 7 2.55).",
+            "Altri book: s = Sisal, l = Lottomatica dopo il numero, poi quota@linea dell'Over (es. 1 s 1.85@24.5).",
             "Pulsanti sotto = statistica che non c'è. /aiuto per gli esempi."]
     return "\n".join(out)
 
@@ -412,6 +438,24 @@ def leggi_quota(tok):
     return q if 1.01 <= q <= 100 else None
 
 
+RE_OU = re.compile(r"^(\d+(?:[.,]\d+)?|-)(?:/(\d+(?:[.,]\d+)?|-))?@(\d+(?:[.,]\d+)?)$")
+
+
+def leggi_ou(tok):
+    """'1.85/1.95@24.5' -> (24.5, 1.85, 1.95); '1.85@24.5' o '1.85/-@24.5' -> solo Over; None se non capito."""
+    m = RE_OU.match(tok)
+    if not m:
+        return None
+    o = None if m.group(1) == "-" else fnum(m.group(1))
+    u = None if not m.group(2) or m.group(2) == "-" else fnum(m.group(2))
+    linea = fnum(m.group(3))
+    if (o is None and u is None) or not 0.5 <= linea <= 80:
+        return None
+    if any(q is not None and not 1.01 <= q <= 100 for q in (o, u)):
+        return None
+    return linea, o, u
+
+
 def leggi_coppie(L, n, tok):
     """3 quote -> sui gradini suggeriti della riga; numero pari di valori -> coppie gradino-quota. None se non capito."""
     c = riga_n(L, n)
@@ -443,6 +487,8 @@ def prepara_csv():
         if testa and set(testa) <= set(COLS):  # stesso formato con colonne in meno: le aggiunge senza perdere niente
             vecchie = leggi_csv()
             for r in vecchie:
+                if "mercato" not in testa:
+                    r["mercato"] = "gradino"
                 if "momento" not in testa:
                     try:
                         r["momento"] = momento_di(r["lista"][6:-4])
@@ -521,7 +567,7 @@ def prob_gradino(c, g):
     return d.get(str(g))
 
 
-def registra(st, sigla, n, coppie, t_msg, now):
+def registra(st, sigla, n, coppie, t_msg, now, book=BOOKMAKER):
     """coppie = [(gradino, quota oppure None)] oppure None = scala suggerita senza quote (non c'è).
     Ritorna il testo di risposta per la riga."""
     L = st["liste"][sigla]
@@ -539,11 +585,12 @@ def registra(st, sigla, n, coppie, t_msg, now):
         vant = round(p * q - 1, 4) if (q and p is not None) else None
         rows.append({"data": L["data"], "lista": "lista_%s.csv" % sigla, "numero_riga": n, "tipo": c["tipo"],
                      "giocatore": c["giocatore"], "pid": c["pid"], "partita": c["partita"],
-                     "inizio_partita_utc": utc_iso(c["inizio"]), "bookmaker": BOOKMAKER, "statistica": c["stat"],
+                     "inizio_partita_utc": utc_iso(c["inizio"]), "bookmaker": book, "statistica": c["stat"],
                      "soglia": g, "quota": q or "", "orario_risposta_utc": utc_iso(t_msg),
                      "prob_modello": "" if p is None else p,
                      "vantaggio_lordo": "" if vant is None else vant, "lista_superata": "sì" if sup else "no",
-                     "valore_reale": "", "esito": "", "momento": L.get("momento", momento_di(sigla))})
+                     "valore_reale": "", "esito": "", "momento": L.get("momento", momento_di(sigla)),
+                     "mercato": "gradino"})
         if not q:
             pezzi.append("%d+ –" % g)
             continue
@@ -554,7 +601,68 @@ def registra(st, sigla, n, coppie, t_msg, now):
         txt += ")" if sup else " → %s)" % pct(vant)
         pezzi.append(txt)
     aggiungi_csv(rows)
-    testo = "%d) %s %s: %s" % (n, c["giocatore"], c["stat"], " · ".join(pezzi))
+    testo = "%d) %s %s%s: %s" % (n, c["giocatore"], c["stat"],
+                                 "" if book == BOOKMAKER else " " + NOME_BOOK.get(book, book), " · ".join(pezzi))
+    if sup:
+        testo += "\n⚠️ Lista superata (%s), %s. Salvato senza vantaggio." % (motivo, ricalcolo_txt(L, now))
+    return testo
+
+
+def prob_ou(c, linea):
+    """(p_over, p_under, p_rimborso) del modello per una linea Over/Under. Linea con mezzo punto: rimborso 0."""
+    sopra_th = int(math.floor(linea)) + 1           # Over vince con almeno questo valore
+    sotto_th = int(math.ceil(linea))                # Under vince sotto questo valore
+    p_o = prob_gradino(c, sopra_th)
+    p_ge = p_o if sotto_th == sopra_th else prob_gradino(c, sotto_th)
+    if p_o is None or p_ge is None:
+        return None, None, None
+    p_u = 1 - p_ge
+    return p_o, p_u, max(0.0, 1 - p_o - p_u)
+
+
+def registra_ou(st, sigla, n, linee, t_msg, now, book):
+    """linee = [(linea, quota_over o None, quota_under o None)]. Una riga del file per linea."""
+    L = st["liste"][sigla]
+    c = riga_n(L, n)
+    if c is None:
+        return "%d) non c'è nella lista (righe %d-%d)." % (n, L["righe"][0]["n"], L["righe"][-1]["n"])
+    if t_msg >= c["inizio"]:
+        return "%d) %s: partita già iniziata, quote NON salvate." % (n, c["giocatore"])
+    sup, motivo = superata(sigla, c, now)
+    rows, pezzi = [], []
+    for linea, qo, qu in linee:
+        p_o, p_u, p_r = prob_ou(c, linea)
+        v_o = round(p_o * qo + p_r - 1, 4) if (qo and p_o is not None) else None
+        v_u = round(p_u * qu + p_r - 1, 4) if (qu and p_u is not None) else None
+        marg = round(1 / qo + 1 / qu - 1, 4) if (qo and qu) else None
+        rows.append({"data": L["data"], "lista": "lista_%s.csv" % sigla, "numero_riga": n, "tipo": c["tipo"],
+                     "giocatore": c["giocatore"], "pid": c["pid"], "partita": c["partita"],
+                     "inizio_partita_utc": utc_iso(c["inizio"]), "bookmaker": book, "statistica": c["stat"],
+                     "soglia": int(math.floor(linea)) + 1, "quota": qo or "", "orario_risposta_utc": utc_iso(t_msg),
+                     "prob_modello": "" if p_o is None else round(p_o, 3),
+                     "vantaggio_lordo": "" if v_o is None else v_o, "lista_superata": "sì" if sup else "no",
+                     "valore_reale": "", "esito": "", "momento": L.get("momento", momento_di(sigla)),
+                     "mercato": "ou", "linea": linea, "quota_under": qu or "",
+                     "prob_under": "" if p_u is None else round(p_u, 3), "vantaggio_under": "" if v_u is None else v_u,
+                     "esito_under": "", "margine": "" if marg is None else marg})
+        lati = []
+        for nome, q, p, v in (("Over", qo, p_o, v_o), ("Under", qu, p_u, v_u)):
+            if not q:
+                continue
+            if p is None:
+                lati.append("%s %s" % (nome, it(q)))
+            elif sup:
+                lati.append("%s %s (mod %.0f%%)" % (nome, it(q), 100 * p))
+            else:
+                lati.append("%s %s (mod %.0f%% → %s)" % (nome, it(q), 100 * p, pct(v)))
+        txt = "%s: %s" % (it(linea, 1), " · ".join(lati))
+        if marg is not None:
+            txt += " · margine %s%%" % it(100 * marg, 1)
+        if p_o is None:
+            txt += " (linea fuori dal modello)"
+        pezzi.append(txt)
+    aggiungi_csv(rows)
+    testo = "%d) %s %s %s %s" % (n, c["giocatore"], c["stat"], NOME_BOOK.get(book, book), "\n   ".join(pezzi))
     if sup:
         testo += "\n⚠️ Lista superata (%s), %s. Salvato senza vantaggio." % (motivo, ricalcolo_txt(L, now))
     return testo
@@ -592,14 +700,26 @@ def gestisci_testo(st, testo, t_msg, now):
             continue
         n, resto = int(m.group(1)), m.group(2).strip().lower()
         sigla = lista_per(st, t_msg, n)
+        tok = resto.split()
+        book = BOOKMAKER
+        if tok and tok[0] in LIBRI:
+            book = LIBRI[tok.pop(0)]
+        resto = " ".join(tok)
         if resto in NC or resto.replace(" ", "") == "---":
-            risposte.append(registra(st, sigla, n, None, t_msg, now))
+            risposte.append(registra(st, sigla, n, None, t_msg, now, book))
             continue
-        coppie = leggi_coppie(st["liste"][sigla], n, resto.split())
+        if any("@" in x for x in tok):
+            linee = [leggi_ou(x) for x in tok]
+            if not linee or None in linee or len({l[0] for l in linee}) != len(linee):
+                errori.append(riga)
+                continue
+            risposte.append(registra_ou(st, sigla, n, sorted(linee), t_msg, now, book))
+            continue
+        coppie = leggi_coppie(st["liste"][sigla], n, tok)
         if coppie is None:
             errori.append(riga)
             continue
-        risposte.append(registra(st, sigla, n, coppie, t_msg, now))
+        risposte.append(registra(st, sigla, n, coppie, t_msg, now, book))
     if errori:
         risposte.append("Non ho capito (niente salvato): %s\n\n%s" % (" | ".join(errori), ESEMPIO))
     return "\n".join(risposte)
@@ -661,8 +781,16 @@ def aggiorna_esiti(now):
             continue
         vals = gioc.get(r["pid"])
         x = None if vals is None else vals.get(r["statistica"])
+        ou = r.get("mercato") == "ou"
         if x is None:  # non è sceso in campo: rimborsata
             r["valore_reale"], r["esito"] = "", "rimborsata"
+            if ou:
+                r["esito_under"] = "rimborsata"
+        elif ou:
+            linea = fnum(r["linea"])
+            r["valore_reale"] = int(x)
+            r["esito"] = "vinta" if x > linea else ("rimborsata" if x == linea else "persa")
+            r["esito_under"] = "vinta" if x < linea else ("rimborsata" if x == linea else "persa")
         else:
             r["valore_reale"] = int(x)
             r["esito"] = "vinta" if x >= fnum(r["soglia"]) else "persa"
@@ -680,6 +808,65 @@ def ultime(rows):
         k = (r["lista"], r["numero_riga"], r["bookmaker"])
         ultimo[k] = max(ultimo.get(k, ""), r["orario_risposta_utc"])
     return [r for r in rows if r["orario_risposta_utc"] == ultimo[(r["lista"], r["numero_riga"], r["bookmaker"])]]
+
+
+def lati(rows):
+    """Ogni quota giocabile come riga a sé: i gradini così come sono, l'Over/Under diviso in due lati."""
+    out = []
+    for r in rows:
+        if r["quota"]:
+            out.append(r)
+        if r.get("mercato") == "ou" and r.get("quota_under"):
+            u = dict(r)
+            u.update(quota=r["quota_under"], esito=r.get("esito_under", ""), prob_modello=r.get("prob_under", ""),
+                     vantaggio_lordo=r.get("vantaggio_under", ""), lato="under")
+            out.append(u)
+    return out
+
+
+def stessa_scommessa(r):
+    """Chiave comune a gradino e Over: (serata, giocatore, statistica, gradino). Over 24,5 = gradino 25+."""
+    return (r["data"], r["pid"], r["statistica"], int(fnum(r["soglia"])))
+
+
+def margini(rows):
+    """Righe di testo sul ricarico dei book quando c'è solo l'Over (nessun book italiano quota l'Under sui giocatori).
+    1) Confronto sulla stessa scommessa: per ogni gradino/Over quotato da almeno 2 book, quanto la probabilità implicita
+       di ogni book supera quella del prezzo migliore (0% = è lui il migliore). Media per book, con quante volte è il migliore.
+    2) Ricarico realizzato: probabilità implicita media delle quote contro la frequenza reale degli Over/gradini entrati
+       (solo esiti vinta/persa). Serve un campione grande: con poche quote è soprattutto rumore."""
+    quote = {}
+    for r in rows:
+        if r["quota"]:
+            quote.setdefault(stessa_scommessa(r), {}).setdefault(r["bookmaker"], []).append(1 / fnum(r["quota"]))
+    conf = {}
+    for k, per_book in quote.items():
+        if len(per_book) < 2:
+            continue
+        imp = {bk: sum(v) / len(v) for bk, v in per_book.items()}
+        migliore = min(imp.values())
+        for bk, p in imp.items():
+            x = conf.setdefault(bk, [0, 0, 0.0])
+            x[0] += 1
+            x[1] += p <= migliore + 1e-9
+            x[2] += p / migliore - 1
+    out = []
+    if conf:
+        out.append("Stessa scommessa su più book (quanto è più caro del migliore):")
+        for bk, (n, best, extra) in sorted(conf.items(), key=lambda kv: kv[1][2] / kv[1][0]):
+            out.append("• %s: +%s%% in media su %d confronti, il migliore %d volte" % (
+                NOME_BOOK.get(bk, bk), it(100 * extra / n, 1), n, best))
+    else:
+        out.append("Stessa scommessa su più book: ancora nessun confronto (serve la stessa linea su almeno 2 book).")
+    out.append("Ricarico realizzato (probabilità implicita media → quote entrate davvero):")
+    for bk in sorted({r["bookmaker"] for r in rows}):
+        rr = [r for r in rows if r["bookmaker"] == bk and r["quota"] and r["esito"] in ("vinta", "persa")]
+        if not rr:
+            continue
+        imp = sum(1 / fnum(r["quota"]) for r in rr) / len(rr)
+        ver = sum(r["esito"] == "vinta" for r in rr) / len(rr)
+        out.append("• %s: %s%% → %s%% su %d quote" % (NOME_BOOK.get(bk, bk), it(100 * imp, 0), it(100 * ver, 0), len(rr)))
+    return out
 
 
 def rendimento(rr):
@@ -713,13 +900,19 @@ def calibrazione(rows, tipo):
 def confronto_momenti(rows):
     """Gradini quotati sia nella lista della sera sia in quella della notte (stesso giocatore, statistica, gradino)."""
     q = {}
-    for r in rows:
-        if r["quota"] and r.get("momento") in ("sera", "notte"):
-            q.setdefault((r["giocatore"], r["statistica"], r["soglia"]), {})[r["momento"]] = fnum(r["quota"])
+    for r in lati(rows):
+        if r.get("momento") not in ("sera", "notte"):
+            continue
+        if r.get("mercato") == "ou":
+            et = "%s %s" % ("U" if r.get("lato") == "under" else "O", it(fnum(r["linea"]), 1))
+        else:
+            et = "%s+" % r["soglia"]
+        q.setdefault((r["giocatore"], r["statistica"], NOME_BOOK.get(r["bookmaker"], r["bookmaker"]), et),
+                     {})[r["momento"]] = fnum(r["quota"])
     out = []
-    for (g, s, th), d in sorted(q.items()):
+    for (g, s, bk, et), d in sorted(q.items()):
         if "sera" in d and "notte" in d:
-            out.append("%s %s %s+: %s → %s" % (g, s, th, it(d["sera"]), it(d["notte"])))
+            out.append("%s %s %s %s: %s → %s" % (g, s, bk, et, it(d["sera"]), it(d["notte"])))
     return out
 
 
@@ -746,20 +939,35 @@ def riepilogo(st, now):
         vr = r0["valore_reale"]
         stato = "in attesa" if not r0["esito"] else ("non ha giocato" if vr == "" else vr)
         pz = []
-        for r in sorted(rr, key=lambda x: fnum(x["soglia"])):
+        seg = lambda e: {"vinta": "✅", "persa": "❌", "rimborsata": "↩️"}.get(e, "⏳")
+        for r in sorted(rr, key=lambda x: (x["bookmaker"] != BOOKMAKER, x["bookmaker"], fnum(x["soglia"]))):
+            bk = "" if r["bookmaker"] == BOOKMAKER else NOME_BOOK.get(r["bookmaker"], r["bookmaker"]) + " "
+            if r.get("mercato") == "ou":
+                parti = []
+                if r["quota"]:
+                    parti.append("O %s %s" % (it(fnum(r["quota"])), seg(r["esito"])))
+                if r.get("quota_under"):
+                    parti.append("U %s %s" % (it(fnum(r["quota_under"])), seg(r.get("esito_under"))))
+                if parti:
+                    pz.append("%s%s: %s" % (bk, it(fnum(r["linea"]), 1), " ".join(parti)))
+                continue
             if not r["quota"]:
                 continue
-            seg = {"vinta": "✅", "persa": "❌", "rimborsata": "↩️"}.get(r["esito"], "⏳")
-            pz.append("%s+ %s %s" % (r["soglia"], it(fnum(r["quota"])), seg))
+            pz.append("%s%s+ %s %s" % (bk, r["soglia"], it(fnum(r["quota"])), seg(r["esito"])))
         out.append("%d) %s %s %s: %s" % (n, r0["giocatore"], r0["statistica"], stato, " · ".join(pz) or "nessuna quota"))
     confronto = confronto_momenti(sera)
     if confronto:
         out += ["", "Stessa riga in tutte e due le liste (quota sera → notte):"] + confronto
     with_q = lambda rr: {(r["lista"], r["numero_riga"]) for r in rr if r["quota"]}
-    out += ["", "Rendimento finto (1 unità a gradino):"]
+    out += [""] + margini(tutte)
+    out += ["", "Rendimento finto (1 unità a quota):"]
+    for bk in sorted({r["bookmaker"] for r in tutte}):
+        out.append("• %s – stasera %s · totale %s" % (
+            NOME_BOOK.get(bk, bk), rendimento(lati([r for r in sera if r["bookmaker"] == bk])),
+            rendimento(lati([r for r in tutte if r["bookmaker"] == bk]))))
     for mom in ("sera", "notte"):
-        s_m = [r for r in sera if r.get("momento") == mom]
-        t_m = [r for r in tutte if r.get("momento") == mom]
+        s_m = lati([r for r in sera if r.get("momento") == mom])
+        t_m = lati([r for r in tutte if r.get("momento") == mom])
         if not t_m:
             continue
         out += ["• lista %s, tutte – stasera %s · totale %s" % (mom, rendimento(s_m), rendimento(t_m)),
@@ -768,9 +976,9 @@ def riepilogo(st, now):
     out += [
             "", "Raccolte in totale: %d righe giocatore-statistica, %d quote" % (
                 len(with_q(tutte)), sum(1 for r in tutte if r["quota"])),
-            "", "Calibrazione (probabilità del modello → gradini entrati):",
-            "• priorità: %s" % calibrazione(tutte, "priorita"),
-            "• casuali: %s" % calibrazione(tutte, "casuale")]
+            "", "Calibrazione (probabilità del modello → quote entrate):",
+            "• priorità: %s" % calibrazione(lati(tutte), "priorita"),
+            "• casuali: %s" % calibrazione(lati(tutte), "casuale")]
     if invia("\n".join(out)):
         st["riepiloghi"].append(d)
         da_salvare()

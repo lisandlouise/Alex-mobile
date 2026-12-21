@@ -2183,3 +2183,6 @@
 {"t":1797895123,"a":"5242496","team":"Chicago Bulls","n":"Noa Essengue","ev":"gone","s":"Day-To-Day"}
 {"t":1797895123,"a":"4278067","team":"Chicago Bulls","n":"Nic Claxton","ev":"gone","s":"Day-To-Day"}
 {"t":1797895123,"a":"4870562","team":"Philadelphia 76ers","n":"Dominick Barlow","ev":"gone","s":"Day-To-Day"}
+{"team":"Cleveland Cavaliers","n":"Peyton Watson","pos":"G","s":"Out","d":"2026-12-21T23:13Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Back","location":"Torso","detail":"Soreness","returnDate":"2026-12-23"},"c":"Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.","t":1797896329,"a":"4576087","ev":"chg"}
+{"team":"Oklahoma City Thunder","n":"Alex Caruso","pos":"G","s":"Out","d":"2026-12-21T23:08Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Left","returnDate":"2026-12-23"},"c":"Caruso (ankle) has been ruled out for Tuesday's game against Detroit.","t":1797896329,"a":"2991350","ev":"chg"}
+{"t":1797896329,"a":"4432847","team":"Minnesota Timberwolves","n":"Terrence Shannon Jr.","ev":"gone","s":"Out"}

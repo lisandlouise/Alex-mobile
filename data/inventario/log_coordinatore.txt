@@ -39,3 +39,39 @@
 [2026-12-21 17:51:22] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-21 17:52:44] pinnapi: codice 0 in 1s - 2026-12-21T17:52:44Z: partite NBA 10, cambiate 7, richieste oggi 42/72
 [2026-12-21 17:52:44] registro: codice 0 in 1s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0
+[2026-12-21 17:52:46] salvato: rapido
+[2026-12-21 17:53:28] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 427 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 547 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 577 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 17:53:28] eventi: codice 0 in 0s - eventi_pinnacle: 24 eventi (0 nuovi), 22 con quote Diretta, 24 chiusi con risultato, 819 righe quote
+[2026-12-21 17:53:29] props: codice 0 in 0s - 
+[2026-12-21 17:53:29] bot_props: codice 0 in 1s - 
+[2026-12-21 17:55:32] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 17:58:34] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 421 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 541 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 571 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 17:58:35] eventi: codice 0 in 0s - eventi_pinnacle: 24 eventi (0 nuovi), 22 con quote Diretta, 24 chiusi con risultato, 819 righe quote
+[2026-12-21 17:58:35] props: codice 0 in 0s - 
+[2026-12-21 17:58:35] bot_props: codice 0 in 1s - 
+[2026-12-21 17:59:38] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 18:02:59] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 2 righe nuove (cambi)
+[2026-12-21 18:03:41] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 416 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 536 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 566 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 18:03:41] eventi: codice 0 in 0s - eventi_pinnacle: 24 eventi (0 nuovi), 22 con quote Diretta, 24 chiusi con risultato, 819 righe quote
+[2026-12-21 18:03:42] props: codice 0 in 0s - 
+[2026-12-21 18:03:42] bot_props: codice 0 in 1s - 
+[2026-12-21 18:03:51] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 18:07:52] pinnapi: codice 0 in 1s - 2026-12-21T18:07:52Z: partite NBA 10, cambiate 4, richieste oggi 43/72
+[2026-12-21 18:07:55] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 18:08:57] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 411 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 531 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 561 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 18:08:57] eventi: codice 0 in 0s - eventi_pinnacle: 25 eventi (1 nuovi), 22 con quote Diretta, 24 chiusi con risultato, 819 righe quote
+[2026-12-21 18:08:57] props: codice 0 in 0s - 
+[2026-12-21 18:08:58] bot_props: codice 0 in 1s - 
+[2026-12-21 18:12:08] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 18:14:10] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 406 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 526 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 556 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 18:14:10] eventi: codice 0 in 0s - eventi_pinnacle: 25 eventi (0 nuovi), 22 con quote Diretta, 24 chiusi con risultato, 819 righe quote
+[2026-12-21 18:14:10] props: codice 0 in 0s - 
+[2026-12-21 18:14:11] bot_props: codice 0 in 1s - 
+[2026-12-21 18:16:16] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 18:19:18] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 401 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 521 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 551 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 18:19:19] eventi: codice 0 in 0s - eventi_pinnacle: 25 eventi (0 nuovi), 22 con quote Diretta, 24 chiusi con risultato, 819 righe quote
+[2026-12-21 18:19:19] props: codice 0 in 0s - 
+[2026-12-21 18:19:19] bot_props: codice 0 in 1s - 
+[2026-12-21 18:20:27] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 18:22:50] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-21 18:22:51] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0

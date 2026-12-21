@@ -1,0 +1,94 @@
+name: Storico Eurolega
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scopri = trova gli identificativi su Diretta.it (da lanciare per primo), storico = scarica le stagioni, export = ricrea il file flat.csv"
+        type: choice
+        options: [scopri, storico, export]
+        default: scopri
+      seasons:
+        description: "Stagioni (separate da virgola)"
+        default: "2021-22,2022-23,2023-24,2024-25,2025-26"
+      country:
+        description: "Solo se 'scopri' non trova da solo: identificativo del paese (altrimenti vuoto)"
+        default: ""
+      tournament:
+        description: "Solo se 'scopri' non trova da solo: identificativo del torneo (altrimenti vuoto)"
+        default: ""
+      season_ids:
+        description: "Solo se 'scopri' non trova da solo: stagioni, es. 2025-26=190,2024-25=184"
+        default: ""
+      chain_left:
+        description: "Riavvii automatici dopo questo giro (0 = nessuno)"
+        default: "6"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: eurolega-storico
+  cancel-in-progress: false
+
+jobs:
+  eurolega:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Raccolta
+        id: run
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          SEASONS: ${{ github.event.inputs.seasons }}
+          COUNTRY: ${{ github.event.inputs.country }}
+          TOURNAMENT: ${{ github.event.inputs.tournament }}
+          SEASON_IDS: ${{ github.event.inputs.season_ids }}
+        run: |
+          python scripts/collect_diretta_eurolega.py --mode "$MODE" --seasons "$SEASONS" \
+            --country "$COUNTRY" --tournament "$TOURNAMENT" --season-ids "$SEASON_IDS"
+
+      - name: Salva i dati nel repository
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data/diretta_eurolega
+          git add data/diretta_eurolega
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da salvare"
+          else
+            git commit -m "Dati Diretta Eurolega"
+            ok=0
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                ok=1
+                break
+              fi
+              sleep 8
+            done
+            if [ "$ok" != "1" ]; then
+              echo "ERRORE: salvataggio nel repository non riuscito"
+              exit 1
+            fi
+          fi
+
+      - name: Riavvio automatico dello storico
+        if: success() && github.event.inputs.mode == 'storico' && steps.run.outputs.progress != '0' && steps.run.outputs.remaining != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LEFT: ${{ github.event.inputs.chain_left }}
+          SEASONS: ${{ github.event.inputs.seasons }}
+        run: |
+          if [[ "$LEFT" =~ ^[0-9]+$ ]] && [ "$LEFT" -gt 0 ]; then
+            NEXT=$((LEFT - 1))
+            gh workflow run eurolega-storico.yml -f mode=storico -f seasons="$SEASONS" -f chain_left="$NEXT"
+          else
+            echo "Nessun riavvio richiesto"
+          fi

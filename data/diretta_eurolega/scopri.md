@@ -1,140 +1,66 @@
 # Scoperta Eurolega su Diretta.it
 
-- archivio /basket/europa/eurolega/archivio/: HTTP 200, 502183 caratteri
-- archivio /basket/europa/euroleague/archivio/: HTTP 200, 502183 caratteri
-- l'archivio non ha link alle stagioni nel testo (li carica con JavaScript): uso gli indirizzi costruiti 2021-22=/basket/europa/eurolega-2021-2022/, 2022-23=/basket/europa/eurolega-2022-2023/, 2023-24=/basket/europa/eurolega-2023-2024/, 2024-25=/basket/europa/eurolega-2024-2025/, 2025-26=/basket/europa/eurolega-2025-2026/
-- /basket/europa/eurolega-2021-2022/risultati/: HTTP 200, 405559 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["4fccBYV8", "YVt3mVw2", "jiggCEG2"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 120
-  - prova feed paese=6 torneo=4fccBYV8 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=YVt3mVw2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=jiggCEG2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=4fccBYV8 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=YVt3mVw2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=jiggCEG2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=4fccBYV8 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=YVt3mVw2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=jiggCEG2 stagione=6: HTTP 200, 0 partite, intestazioni []
-- /basket/europa/eurolega-2021-2022/: HTTP 200, 405785 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["4fccBYV8", "YVt3mVw2", "jiggCEG2"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 120
-  - prova feed paese=6 torneo=4fccBYV8 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=YVt3mVw2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=jiggCEG2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=4fccBYV8 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=YVt3mVw2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=jiggCEG2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=4fccBYV8 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=YVt3mVw2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=jiggCEG2 stagione=6: HTTP 200, 0 partite, intestazioni []
-- stagione 2021-22: identificativi NON trovati automaticamente (vedere sopra)
-- /basket/europa/eurolega-2022-2023/risultati/: HTTP 200, 407528 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["8dahPi08", "SMi108N7", "lWhc1l81"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 124
-  - prova feed paese=6 torneo=8dahPi08 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=SMi108N7 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=lWhc1l81 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=8dahPi08 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=SMi108N7 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=lWhc1l81 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=8dahPi08 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=SMi108N7 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=lWhc1l81 stagione=6: HTTP 200, 0 partite, intestazioni []
-- /basket/europa/eurolega-2022-2023/: HTTP 200, 407780 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["8dahPi08", "SMi108N7", "lWhc1l81"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 124
-  - prova feed paese=6 torneo=8dahPi08 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=SMi108N7 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=lWhc1l81 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=8dahPi08 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=SMi108N7 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=lWhc1l81 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=8dahPi08 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=SMi108N7 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=lWhc1l81 stagione=6: HTTP 200, 0 partite, intestazioni []
-- stagione 2022-23: identificativi NON trovati automaticamente (vedere sopra)
-- /basket/europa/eurolega-2023-2024/risultati/: HTTP 200, 406381 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["E9GISz8U", "lv5VEAgj", "rk6XmKwt", "zJHETGhO"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 120
-  - prova feed paese=6 torneo=E9GISz8U stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=lv5VEAgj stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=rk6XmKwt stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=zJHETGhO stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=E9GISz8U stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=lv5VEAgj stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=rk6XmKwt stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=zJHETGhO stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=E9GISz8U stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=lv5VEAgj stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=rk6XmKwt stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=zJHETGhO stagione=6: HTTP 200, 0 partite, intestazioni []
-- /basket/europa/eurolega-2023-2024/: HTTP 200, 406633 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["E9GISz8U", "lv5VEAgj", "rk6XmKwt", "zJHETGhO"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 120
-  - prova feed paese=6 torneo=E9GISz8U stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=lv5VEAgj stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=rk6XmKwt stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=zJHETGhO stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=E9GISz8U stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=lv5VEAgj stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=rk6XmKwt stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=zJHETGhO stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=E9GISz8U stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=lv5VEAgj stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=rk6XmKwt stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=zJHETGhO stagione=6: HTTP 200, 0 partite, intestazioni []
-- stagione 2023-24: identificativi NON trovati automaticamente (vedere sopra)
-- /basket/europa/eurolega-2024-2025/risultati/: HTTP 200, 404916 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["MB74Rx4l", "jiaLNf3D", "nBhQWbtR", "rReDPGY0"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 119
-  - prova feed paese=6 torneo=MB74Rx4l stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=jiaLNf3D stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=nBhQWbtR stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=rReDPGY0 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=MB74Rx4l stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=jiaLNf3D stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=nBhQWbtR stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=rReDPGY0 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=MB74Rx4l stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=jiaLNf3D stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=nBhQWbtR stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=rReDPGY0 stagione=6: HTTP 200, 0 partite, intestazioni []
-- /basket/europa/eurolega-2024-2025/: HTTP 200, 405168 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["MB74Rx4l", "jiaLNf3D", "nBhQWbtR", "rReDPGY0"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 119
-  - prova feed paese=6 torneo=MB74Rx4l stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=jiaLNf3D stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=nBhQWbtR stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=rReDPGY0 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=MB74Rx4l stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=jiaLNf3D stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=nBhQWbtR stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=rReDPGY0 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=MB74Rx4l stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=jiaLNf3D stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=nBhQWbtR stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=rReDPGY0 stagione=6: HTTP 200, 0 partite, intestazioni []
-- stagione 2024-25: identificativi NON trovati automaticamente (vedere sopra)
-- /basket/europa/eurolega-2025-2026/risultati/: HTTP 200, 406824 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["fqtbyVcS", "nsLxUnj2", "r1EswiTF", "vHHUV8Lk"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 121
-  - prova feed paese=6 torneo=fqtbyVcS stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=nsLxUnj2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=r1EswiTF stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=vHHUV8Lk stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=fqtbyVcS stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=nsLxUnj2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=r1EswiTF stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=vHHUV8Lk stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=fqtbyVcS stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=nsLxUnj2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=r1EswiTF stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=vHHUV8Lk stagione=6: HTTP 200, 0 partite, intestazioni []
-- /basket/europa/eurolega-2025-2026/: HTTP 200, 407076 caratteri
-  - indizi: {"tr": [], "ZB": ["6"], "ZC": ["fqtbyVcS", "nsLxUnj2", "r1EswiTF", "vHHUV8Lk"], "ZL": ["/basket/europa/eurolega/"]}; record partita nella pagina: 121
-  - prova feed paese=6 torneo=fqtbyVcS stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=nsLxUnj2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=r1EswiTF stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=6 torneo=vHHUV8Lk stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=fqtbyVcS stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=nsLxUnj2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=r1EswiTF stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=8 torneo=vHHUV8Lk stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=fqtbyVcS stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=nsLxUnj2 stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=r1EswiTF stagione=6: HTTP 200, 0 partite, intestazioni []
-  - prova feed paese=200 torneo=vHHUV8Lk stagione=6: HTTP 200, 0 partite, intestazioni []
-- stagione 2025-26: identificativi NON trovati automaticamente (vedere sopra)
+- archivio /basket/europa/eurolega/archivio/: HTTP 200, 502157 caratteri
+  - torneo letto dalla pagina: YJaj0Opm (ZB visti: ['6'])
+- uso paese 6, torneo YJaj0Opm
+  - stagione numero 4: 109 partite, data mediana 2009-02-05 -> 2008-09, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 5: 110 partite, data mediana 2010-02-04 -> 2009-10, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 11: 111 partite, data mediana 2008-02-14 -> 2007-08, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 12: 110 partite, data mediana 2007-02-15 -> 2006-07, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 13: 111 partite, data mediana 2006-02-23 -> 2005-06, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 14: 109 partite, data mediana 2005-02-24 -> 2004-05, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 15: 112 partite, data mediana 2004-02-19 -> 2003-04, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 19: 112 partite, data mediana 2003-02-13 -> 2002-03, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 20: 115 partite, data mediana 2002-02-14 -> 2001-02, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 21: 123 partite, data mediana 2001-01-09 -> 2000-01, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 22: 108 partite, data mediana 2000-02-09 -> 1999-00, intestazioni ['EUROPA: Euroleague - Finale a quattro', 'EUROPA: Euroleague - Play Off']
+  - stagione numero 23: 112 partite, data mediana 1999-02-03 -> 1998-99, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 64: 105 partite, data mediana 2011-02-02 -> 2010-11, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 80: 111 partite, data mediana 2012-01-25 -> 2011-12, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 81: 104 partite, data mediana 2013-03-14 -> 2012-13, intestazioni ['EUROPA: Euroleague - Finale a quattro', 'EUROPA: Euroleague - Play Off']
+  - stagione numero 137: 104 partite, data mediana 2014-03-20 -> 2013-14, intestazioni ['EUROPA: Euroleague - Finale a quattro', 'EUROPA: Euroleague - Play Off']
+  - stagione numero 160: 107 partite, data mediana 2015-03-13 -> 2014-15, intestazioni ['EUROPA: Euroleague - Finale a quattro', 'EUROPA: Euroleague - Play Off']
+  - stagione numero 165: 106 partite, data mediana 2016-03-11 -> 2015-16, intestazioni ['EUROPA: Euroleague - Finale a quattro', 'EUROPA: Euroleague - Play Off']
+  - stagione numero 167: 107 partite, data mediana 2017-03-17 -> 2016-17, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 168: 108 partite, data mediana 2018-03-16 -> 2017-18, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 169: 108 partite, data mediana 2019-03-15 -> 2018-19, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 170: 108 partite, data mediana 2020-02-04 -> 2019-20, intestazioni ['EUROPA: Euroleague']
+  - stagione numero 171: 107 partite, data mediana 2021-03-26 -> 2020-21, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 172: 107 partite, data mediana 2022-03-22 -> 2021-22, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 176: 110 partite, data mediana 2023-03-28 -> 2022-23, intestazioni ['EUROPA: Euroleague', 'EUROPA: Euroleague - Finale a quattro']
+  - stagione numero 183: 106 partite, data mediana 2024-03-22 -> 2023-24, intestazioni ['EUROPA: Eurolega', 'EUROPA: Eurolega - Finale a quattro']
+  - stagione numero 184: 106 partite, data mediana 2025-03-26 -> 2024-25, intestazioni ['EUROPA: Eurolega', 'EUROPA: Eurolega - Finale a quattro']
+  - stagione numero 187: 106 partite, data mediana 2026-04-07 -> 2025-26, intestazioni ['EUROPA: Eurolega', 'EUROPA: Eurolega - Finale a quattro']
+  - stagione numero 190: 110 partite, data mediana 2026-11-19 -> 2026-27, intestazioni ['EUROPA: Eurolega']
 
-Identificativi salvati: {"seasons": {}}
+- 1998-99: candidati 23 (112 partite)
+- 1999-00: candidati 22 (108 partite)
+- 2000-01: candidati 21 (123 partite)
+- 2001-02: candidati 20 (115 partite)
+- 2002-03: candidati 19 (112 partite)
+- 2003-04: candidati 15 (112 partite)
+- 2004-05: candidati 14 (109 partite)
+- 2005-06: candidati 13 (111 partite)
+- 2006-07: candidati 12 (110 partite)
+- 2007-08: candidati 11 (111 partite)
+- 2008-09: candidati 4 (109 partite)
+- 2009-10: candidati 5 (110 partite)
+- 2010-11: candidati 64 (105 partite)
+- 2011-12: candidati 80 (111 partite)
+- 2012-13: candidati 81 (104 partite)
+- 2013-14: candidati 137 (104 partite)
+- 2014-15: candidati 160 (107 partite)
+- 2015-16: candidati 165 (106 partite)
+- 2016-17: candidati 167 (107 partite)
+- 2017-18: candidati 168 (108 partite)
+- 2018-19: candidati 169 (108 partite)
+- 2019-20: candidati 170 (108 partite)
+- 2020-21: candidati 171 (107 partite)
+- 2021-22: candidati 172 (107 partite)
+- 2022-23: candidati 176 (110 partite)
+- 2023-24: candidati 183 (106 partite)
+- 2024-25: candidati 184 (106 partite)
+- 2025-26: candidati 187 (106 partite)
+- 2026-27: candidati 190 (110 partite)
+
+Identificativi salvati: {"seasons": {"2021-22": "172", "2022-23": "176", "2023-24": "183", "2024-25": "184", "2025-26": "187"}, "tournament": "YJaj0Opm", "country": "6"}

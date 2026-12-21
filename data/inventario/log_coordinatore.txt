@@ -25,3 +25,13 @@
 [2026-12-21 07:41:02] totale: codice 0 in 0s - infortuni: 109 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 13, '>dubbio per la nota': 1}), lettura 2026-12-21T07:11:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
 [2026-12-21 07:41:02] bot_props: codice 0 in 0s - 
 [2026-12-21 07:41:23] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: nessuna quota bet365.it disponibile (diretta_id 'pC7fs7aN'), riprovo al prossimo giro | righe totali 9, nuove 0, completate 0
+[2026-12-21 07:41:24] salvato: rapido
+[2026-12-21 07:56:05] bot_props: codice 0 in 0s - 
+[2026-12-21 08:11:05] totale: codice 0 in 0s - infortuni: 109 giocatori nel report (stati: {'Out': 96, 'Day-To-Day': 13, '>dubbio per la nota': 1}), lettura 2026-12-21T07:11:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-20 | partite nelle prossime 12 ore: 0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 08:11:05] props: codice 0 in 0s - 
+[2026-12-21 08:11:06] bot_props: codice 0 in 0s - 
+[2026-12-21 08:11:06] pinnapi: codice 0 in 1s - 2026-12-21T08:11:06Z: partite NBA 6, cambiate 3, richieste oggi 25/95
+[2026-12-21 08:11:09] salvato: diretta
+[2026-12-21 08:11:41] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 08:11:41] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
+[2026-12-21 08:11:41] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: REGISTRO ospite a 1.29 (rilevata 2026-12-21T08:11:40Z), Pinnacle non disponibile | righe totali 10, nuove 1, completate 0

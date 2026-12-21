@@ -184,3 +184,40 @@
 [2026-12-21 19:49:03] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-21 19:53:19] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-21 19:53:20] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0
+[2026-12-21 19:53:21] salvato: rapido
+[2026-12-21 19:53:43] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 306 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 426 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 456 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 22, nuove quote 0, completate 0
+[2026-12-21 19:53:43] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-21 19:53:44] props: codice 0 in 0s - 
+[2026-12-21 19:53:44] bot_props: codice 0 in 1s - 
+[2026-12-21 19:54:25] pinnapi: codice 0 in 1s - 2026-12-21T19:54:25Z: partite NBA 10, cambiate 8, richieste oggi 50/72
+[2026-12-21 19:57:32] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 19:58:54] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 301 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 421 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 451 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 22, nuove quote 0, completate 0
+[2026-12-21 19:58:54] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-21 19:58:54] props: codice 0 in 0s - 
+[2026-12-21 19:58:55] bot_props: codice 0 in 1s - 
+[2026-12-21 20:01:49] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 20:04:11] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 296 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 416 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 446 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 22, nuove quote 0, completate 0
+[2026-12-21 20:04:11] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-21 20:04:11] props: codice 0 in 0s - 
+[2026-12-21 20:04:12] bot_props: codice 0 in 1s - 
+[2026-12-21 20:04:12] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 4 righe nuove (cambi)
+[2026-12-21 20:05:59] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 20:09:21] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 291 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 411 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 441 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 22, nuove quote 0, completate 0
+[2026-12-21 20:09:21] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-21 20:09:22] props: codice 0 in 0s - 
+[2026-12-21 20:09:22] bot_props: codice 0 in 1s - 
+[2026-12-21 20:09:43] pinnapi: codice 0 in 1s - 2026-12-21T20:09:43Z: partite NBA 10, cambiate 10, richieste oggi 51/72
+[2026-12-21 20:10:19] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 20:14:25] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 20:14:47] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 285 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 405 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 435 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 22, nuove quote 0, completate 0
+[2026-12-21 20:14:48] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-21 20:14:48] props: codice 0 in 0s - 
+[2026-12-21 20:14:48] bot_props: codice 0 in 1s - 
+[2026-12-21 20:18:44] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 20:20:06] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 280 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 400 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 430 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 22, nuove quote 0, completate 0
+[2026-12-21 20:20:06] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-21 20:20:07] props: codice 0 in 0s - 
+[2026-12-21 20:20:07] bot_props: codice 0 in 1s - 
+[2026-12-21 20:22:54] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 20:23:17] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-21 20:23:37] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0

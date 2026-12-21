@@ -191,3 +191,29 @@
 [2026-12-21 16:14:34] bot_props: codice 0 in 0s - 
 [2026-12-21 16:17:55] pinnapi: codice 0 in 1s - 2026-12-21T16:17:55Z: partite NBA 10, cambiate 4, richieste oggi 35/72
 [2026-12-21 16:18:55] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0
+[2026-12-21 16:18:57] salvato: rapido
+[2026-12-21 16:19:39] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 520 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 640 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 670 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 16:19:39] props: codice 0 in 0s - 
+[2026-12-21 16:19:39] bot_props: codice 0 in 0s - 
+[2026-12-21 16:24:41] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 515 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 635 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 665 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 16:24:41] props: codice 0 in 0s - 
+[2026-12-21 16:24:42] bot_props: codice 0 in 0s - 
+[2026-12-21 16:29:02] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 3 righe nuove (cambi)
+[2026-12-21 16:29:44] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 510 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 630 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 660 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 16:29:44] props: codice 0 in 0s - 
+[2026-12-21 16:29:45] bot_props: codice 0 in 0s - 
+[2026-12-21 16:33:05] pinnapi: codice 0 in 1s - 2026-12-21T16:33:05Z: partite NBA 10, cambiate 6, richieste oggi 36/72
+[2026-12-21 16:34:47] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 505 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 625 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 16:34:48] props: codice 0 in 0s - 
+[2026-12-21 16:34:48] bot_props: codice 0 in 0s - 
+[2026-12-21 16:39:50] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 500 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 620 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 16:39:50] props: codice 0 in 0s - 
+[2026-12-21 16:39:50] bot_props: codice 0 in 0s - 
+[2026-12-21 16:44:53] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 495 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Indiana Pacers (fra 615 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 645 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 16:44:53] props: codice 0 in 0s - 
+[2026-12-21 16:44:53] bot_props: codice 0 in 0s - 
+[2026-12-21 16:47:16] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-21 16:48:17] pinnapi: codice 0 in 1s - 2026-12-21T16:48:17Z: partite NBA 10, cambiate 4, richieste oggi 37/72
+[2026-12-21 16:48:53] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 16:49:13] espn_infortuni: codice 0 in 0s - Infortuni: 108 giocatori, 2 righe nuove (cambi)
+[2026-12-21 16:49:14] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0

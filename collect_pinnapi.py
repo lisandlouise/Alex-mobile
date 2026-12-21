@@ -6,7 +6,7 @@ salvata con l'orario SOLO se le quote della partita sono cambiate dall'ultima vo
 orario in cui la partita e' stata vista e' in stato.json (serve a sapere fino a quando il prezzo valeva).
 
 File: data/pinnapi/AAAA-MM-GG.jsonl (una riga per cambio), data/pinnapi/stato.json,
-      data/pinnapi/contatore.json (richieste del giorno, blocco a 95), data/pinnapi/campione_grezzo.json.
+      data/pinnapi/contatore.json (richieste del giorno, blocco a 72), data/pinnapi/campione_grezzo.json.
 Chiave: PINNAPI_KEY. Solo libreria standard. Esce sempre con 0.
 """
 import datetime
@@ -23,7 +23,7 @@ import urllib.request
 DIR = pathlib.Path(os.environ.get("PINNAPI_DIR", "data/pinnapi"))
 KEY = os.environ.get("PINNAPI_KEY", "").strip()
 BASE = "https://pinnapi.com"
-DAILY_CAP = 95
+DAILY_CAP = 72   # 100 al giorno in tutto: 72 NBA + 24 tennis (21/12/2026)
 NOW = lambda: datetime.datetime.now(datetime.timezone.utc)
 
 

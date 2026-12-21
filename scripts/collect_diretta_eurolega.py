@@ -44,6 +44,19 @@ def estrai_link_stagioni(html):
     return out
 
 
+def stagioni_costruite(seasons):
+    """{etichetta: percorso} costruiti a mano, es. 2024-25 -> /basket/europa/eurolega-2024-2025/. Servono perche' la
+    pagina archivio di Diretta.it carica l'elenco delle stagioni con JavaScript: nel testo scaricato i link non ci sono
+    (verificato il 21/12/2026), mentre le pagine delle singole stagioni rispondono."""
+    out = {}
+    for s in [x.strip() for x in (seasons or "").split(",") if x.strip()]:
+        m = re.match(r"^(\d{4})-(\d{2})$", s)
+        if m:
+            a1 = int(m.group(1))
+            out[s] = "/basket/europa/eurolega-%d-%d/" % (a1, a1 + 1)
+    return out
+
+
 def indizi_id(html):
     """Tutti i possibili identificativi nel testo della pagina: intestazioni di torneo del feed (ZB, ZC, ZL, ZY) e indirizzi 'tr_'."""
     trs = re.findall(r"tr_3_(\d+)_([A-Za-z0-9]{8})_(\d+)_\d+_\d+_[a-z]{2}_\d+", html or "")
@@ -63,20 +76,28 @@ def prova_feed(paese, torneo, sid, parte=0):
 def scopri(args):
     DATA.mkdir(parents=True, exist_ok=True)
     righe = ["# Scoperta Eurolega su Diretta.it", ""]
-    html, usata = "", None
+    html, usata, prima = "", None, ""
     for p in PERCORSI_ARCHIVIO:
         st, h = D.http_get(D.BASE + p)
         righe.append("- archivio %s: HTTP %s, %d caratteri" % (p, st, len(h or "")))
+        if st == 200 and not prima:
+            prima = h
         if st == 200 and estrai_link_stagioni(h):
             html, usata = h, p
             break
-    if not html:
-        righe.append("- ERRORE: nessuna pagina archivio con link alle stagioni. Controllare l'indirizzo dell'archivio.")
+    if html:
+        stagioni = estrai_link_stagioni(html)
+        righe.append("- stagioni trovate nell'archivio: %s" % ", ".join(sorted(stagioni)))
+    elif prima:
+        html = prima
+        stagioni = stagioni_costruite(args.seasons)
+        righe.append("- l'archivio non ha link alle stagioni nel testo (li carica con JavaScript): uso gli indirizzi "
+                     "costruiti %s" % ", ".join("%s=%s" % kv for kv in sorted(stagioni.items())))
+    else:
+        righe.append("- ERRORE: pagina archivio non raggiungibile. Controllare l'indirizzo dell'archivio.")
         scrivi(righe)
         return 1
     D.CTX.sign = D.find_sign(html) or D.CTX.sign
-    stagioni = estrai_link_stagioni(html)
-    righe.append("- stagioni trovate: %s" % ", ".join(sorted(stagioni)))
     ids = json.loads((DATA / "ids.json").read_text()) if (DATA / "ids.json").exists() else {"seasons": {}}
     voluti = [s.strip() for s in args.seasons.split(",") if s.strip()]
     for s in voluti:

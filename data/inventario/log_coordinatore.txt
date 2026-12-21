@@ -94,3 +94,36 @@
 [2026-12-21 02:02:35] props: codice 0 in 0s - 
 [2026-12-21 02:02:36] bot_props: codice 0 in 1s - 
 [2026-12-21 02:05:36] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-21T02:05:36Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 6, nuove 0, completate 0
+[2026-12-21 02:05:38] salvato: rapido
+[2026-12-21 02:06:01] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 126} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:06:22] pinnapi: codice 0 in 1s - 2026-12-21T02:06:22Z: partite NBA 1, cambiate 1, richieste oggi 9/95
+[2026-12-21 02:07:43] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BOS, DET, GS, MIL, NO, OKC, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Indiana Pacers (fra 52 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 02:07:43] props: codice 0 in 0s - 
+[2026-12-21 02:07:44] bot_props: codice 0 in 1s - 
+[2026-12-21 02:10:09] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 126} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:12:50] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BOS, DET, GS, MIL, NO, OKC, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Indiana Pacers (fra 47 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 02:12:50] props: codice 0 in 0s - 
+[2026-12-21 02:12:51] bot_props: codice 0 in 1s - 
+[2026-12-21 02:14:15] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 126} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:16:15] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 1 righe nuove (cambi)
+[2026-12-21 02:17:56] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BOS, DET, GS, MIL, NO, OKC, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Indiana Pacers (fra 42 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 02:17:56] props: codice 0 in 0s - 
+[2026-12-21 02:17:56] bot_props: codice 0 in 1s - 
+[2026-12-21 02:18:22] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 126} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:21:23] pinnapi: codice 0 in 1s - 2026-12-21T02:21:23Z: partite NBA 2, cambiate 2, richieste oggi 10/95
+[2026-12-21 02:22:27] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 126} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:23:08] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BOS, DET, GS, MIL, NO, OKC, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Indiana Pacers (fra 37 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 02:23:08] props: codice 0 in 0s - 
+[2026-12-21 02:23:08] bot_props: codice 0 in 1s - 
+[2026-12-21 02:26:33] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 126} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:28:14] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BOS, DET, GS, MIL, NO, OKC, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Indiana Pacers (fra 32 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 02:28:14] props: codice 0 in 0s - 
+[2026-12-21 02:28:14] bot_props: codice 0 in 1s - 
+[2026-12-21 02:30:41] diretta: codice 0 in 7s - Quote: 2 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 135, 1: 126} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:33:22] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: ATL, BOS, DET, GS, MIL, NO, OKC, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Indiana Pacers (fra 27 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 19, nuove quote 0, completate 0
+[2026-12-21 02:33:23] props: codice 0 in 0s - 
+[2026-12-21 02:33:23] bot_props: codice 0 in 1s - 
+[2026-12-21 02:34:49] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 135, 1: 126} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-21 02:35:11] salvato: diretta
+[2026-12-21 02:35:34] espn_box: codice 0 in 4s - Box score: 4 giorni letti, 2 partite nuove, chiamate 6, errori 0
+[2026-12-21 02:35:55] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-21T02:35:55Z UTC | registrazione: prima delle 08:00 italiane, salto |   completata Atlanta Hawks - Oklahoma City Thunder: 110-120, vinta 1, CLV -0.0993 | righe totali 6, nuove 0, completate 1

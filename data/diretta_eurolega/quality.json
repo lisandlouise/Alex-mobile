@@ -1,0 +1,143 @@
+{
+ "2021-22": {
+  "partite": 299,
+  "finite": 299,
+  "controllate": 299,
+  "con_quote_bet365": 299,
+  "con_moneyline": 299,
+  "ml_quote_cambiate": 250,
+  "con_totale": 299,
+  "totale_prezzi_non_standard": 299,
+  "righe_totale_medie": 2.7,
+  "con_handicap": 299,
+  "handicap_prezzi_non_standard": 299,
+  "righe_handicap_medie": 2.5,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 299,
+  "fasi": {
+   "regular": 282,
+   "playoff": 17
+  },
+  "stage": {
+   "EUROPA: Euroleague": 278,
+   "EUROPA: Euroleague - Play Off": 17,
+   "EUROPA: Euroleague - Finale a quattro": 4
+  }
+ },
+ "2022-23": {
+  "partite": 328,
+  "finite": 328,
+  "controllate": 328,
+  "con_quote_bet365": 328,
+  "con_moneyline": 328,
+  "ml_quote_cambiate": 253,
+  "con_totale": 328,
+  "totale_prezzi_non_standard": 196,
+  "righe_totale_medie": 2.2,
+  "con_handicap": 328,
+  "handicap_prezzi_non_standard": 264,
+  "righe_handicap_medie": 2.1,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 328,
+  "fasi": {
+   "regular": 310,
+   "playoff": 18
+  },
+  "stage": {
+   "EUROPA: Euroleague": 306,
+   "EUROPA: Euroleague - Play Off": 18,
+   "EUROPA: Euroleague - Finale a quattro": 4
+  }
+ },
+ "2023-24": {
+  "partite": 331,
+  "finite": 331,
+  "controllate": 330,
+  "con_quote_bet365": 330,
+  "con_moneyline": 330,
+  "ml_quote_cambiate": 252,
+  "con_totale": 330,
+  "totale_prezzi_non_standard": 139,
+  "righe_totale_medie": 2.5,
+  "con_handicap": 330,
+  "handicap_prezzi_non_standard": 231,
+  "righe_handicap_medie": 2.2,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 330,
+  "fasi": {
+   "regular": 310,
+   "playin": 3,
+   "playoff": 18
+  },
+  "stage": {
+   "EUROPA: Eurolega": 306,
+   "EUROPA: Eurolega - Play-in": 3,
+   "EUROPA: Eurolega - Play Off": 18,
+   "EUROPA: Eurolega - Finale a quattro": 4
+  }
+ },
+ "2024-25": {
+  "partite": 330,
+  "finite": 330,
+  "controllate": 330,
+  "con_quote_bet365": 330,
+  "con_moneyline": 330,
+  "ml_quote_cambiate": 256,
+  "con_totale": 330,
+  "totale_prezzi_non_standard": 146,
+  "righe_totale_medie": 2.5,
+  "con_handicap": 330,
+  "handicap_prezzi_non_standard": 219,
+  "righe_handicap_medie": 2.3,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 330,
+  "fasi": {
+   "regular": 310,
+   "playin": 3,
+   "playoff": 17
+  },
+  "stage": {
+   "EUROPA: Eurolega": 306,
+   "EUROPA: Eurolega - Play-in": 3,
+   "EUROPA: Eurolega - Play Off": 17,
+   "EUROPA: Eurolega - Finale a quattro": 4
+  }
+ },
+ "2025-26": {
+  "partite": 402,
+  "finite": 402,
+  "controllate": 402,
+  "con_quote_bet365": 402,
+  "con_moneyline": 402,
+  "ml_quote_cambiate": 319,
+  "con_totale": 402,
+  "totale_prezzi_non_standard": 307,
+  "righe_totale_medie": 2.7,
+  "con_handicap": 402,
+  "handicap_prezzi_non_standard": 352,
+  "righe_handicap_medie": 2.8,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 402,
+  "fasi": {
+   "regular": 383,
+   "playin": 3,
+   "playoff": 16
+  },
+  "stage": {
+   "EUROPA: Eurolega": 380,
+   "EUROPA: Eurolega - Play-in": 3,
+   "EUROPA: Eurolega - Play Off": 16,
+   "EUROPA: Eurolega - Finale a quattro": 3
+  }
+ }
+}

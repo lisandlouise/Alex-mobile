@@ -35,3 +35,37 @@
 [2026-12-22 16:12:14] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
 [2026-12-22 16:12:14] props: codice 0 in 0s - 
 [2026-12-22 16:12:15] bot_props: codice 0 in 1s - 
+[2026-12-22 16:16:37] salvato: rapido
+[2026-12-22 16:16:57] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 30 minuti fa: salto (26 richieste oggi)
+[2026-12-22 16:17:18] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 463 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 523 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 673 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 16:17:19] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 16:17:19] props: codice 0 in 0s - 
+[2026-12-22 16:17:20] bot_props: codice 0 in 1s - 
+[2026-12-22 16:17:20] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T16:17:20Z UTC | registrazione: 3 partite oggi, 0 con la regola | righe totali 10, nuove 0, completate 0
+[2026-12-22 16:19:20] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 4 con casa sfavorita all'ultima fotografia, 0 chiuse
+[2026-12-22 16:23:22] eurolega: codice 0 in 82s - Calendario: 260 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-22 16:23:44] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 456 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 516 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 666 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 16:23:44] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 16:23:44] props: codice 0 in 0s - 
+[2026-12-22 16:23:45] bot_props: codice 0 in 1s - 
+[2026-12-22 16:27:45] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 1 righe nuove (cambi)
+[2026-12-22 16:28:46] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 451 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 511 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 661 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 16:28:47] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 16:28:47] props: codice 0 in 0s - 
+[2026-12-22 16:28:48] bot_props: codice 0 in 1s - 
+[2026-12-22 16:32:08] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 45 minuti fa: salto (26 richieste oggi)
+[2026-12-22 16:34:09] eurolega: codice 0 in 41s - Calendario: 260 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-22 16:34:30] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 446 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 506 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 656 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 16:34:30] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 16:34:31] props: codice 0 in 0s - 
+[2026-12-22 16:34:31] bot_props: codice 0 in 1s - 
+[2026-12-22 16:34:31] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 4 con casa sfavorita all'ultima fotografia, 0 chiuse
+[2026-12-22 16:39:33] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 440 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 500 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 650 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 16:39:33] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 16:39:33] props: codice 0 in 0s - 
+[2026-12-22 16:39:34] bot_props: codice 0 in 1s - 
+[2026-12-22 16:44:17] eurolega: codice 0 in 4s - Calendario: 260 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-22 16:44:39] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 435 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 495 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 645 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 16:44:39] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 16:44:39] props: codice 0 in 0s - 
+[2026-12-22 16:44:40] bot_props: codice 0 in 1s - 

@@ -233,3 +233,46 @@
 [2026-12-22 18:43:25] bot_props: codice 0 in 1s - 
 [2026-12-22 18:43:30] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-22 18:47:34] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 18:47:36] salvato: rapido
+[2026-12-22 18:47:59] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-22 18:47:59] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T18:47:59Z UTC | registrazione: 3 partite oggi, 0 con la regola | righe totali 10, nuove 0, completate 0
+[2026-12-22 18:48:06] eurolega: codice 0 in 7s - Calendario: 258 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 2, esiti {'ok': 2}, righe 'live' scritte 2
+[2026-12-22 18:48:27] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 312 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 372 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 522 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 18:48:28] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 18:48:28] props: codice 0 in 0s - 
+[2026-12-22 18:48:29] bot_props: codice 0 in 1s - 
+[2026-12-22 18:48:49] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 60 minuti fa: salto (27 richieste oggi)
+[2026-12-22 18:48:49] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 3 righe nuove (cambi)
+[2026-12-22 18:50:29] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 4 con casa sfavorita all'ultima fotografia, 0 chiuse
+[2026-12-22 18:51:54] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 18:53:36] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 306 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 366 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 516 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 18:53:36] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 18:53:36] props: codice 0 in 0s - 
+[2026-12-22 18:53:37] bot_props: codice 0 in 1s - 
+[2026-12-22 18:56:00] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 18:58:23] eurolega: codice 0 in 3s - Calendario: 256 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-22 18:58:44] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 301 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 361 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 511 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 18:58:45] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 18:58:45] props: codice 0 in 0s - 
+[2026-12-22 18:58:46] bot_props: codice 0 in 1s - 
+[2026-12-22 19:00:14] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 19:03:56] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 296 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 356 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 506 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 19:03:56] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 19:03:56] props: codice 0 in 0s - 
+[2026-12-22 19:03:57] bot_props: codice 0 in 1s - 
+[2026-12-22 19:03:57] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 75 minuti fa: salto (27 richieste oggi)
+[2026-12-22 19:04:20] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 19:05:40] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 4 con casa sfavorita all'ultima fotografia, 0 chiuse
+[2026-12-22 19:08:31] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 19:08:42] eurolega: codice 0 in 11s - Calendario: 241 record, 0 partite nuove | Fotografie: partite entro 48h 6, da fare 2, esiti {'ok': 2}, righe 'live' scritte 2
+[2026-12-22 19:09:04] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 291 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 351 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 501 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 19:09:04] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 19:09:04] props: codice 0 in 0s - 
+[2026-12-22 19:09:06] bot_props: codice 0 in 1s - 
+[2026-12-22 19:09:06] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 2 righe nuove (cambi)
+[2026-12-22 19:12:52] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 19:14:14] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 286 min): minuti persi nuovi 0.0, in dubbio 20.7 |   Oklahoma City Thunder - Detroit Pistons (fra 346 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 496 min): minuti persi nuovi 0.0, in dubbio 48.9 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 19:14:14] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 19:14:14] props: codice 0 in 0s - 
+[2026-12-22 19:14:15] bot_props: codice 0 in 1s - 
+[2026-12-22 19:17:06] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0

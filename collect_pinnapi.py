@@ -6,7 +6,7 @@ salvata con l'orario SOLO se le quote della partita sono cambiate dall'ultima vo
 orario in cui la partita e' stata vista e' in stato.json (serve a sapere fino a quando il prezzo valeva).
 
 File: data/pinnapi/AAAA-MM-GG.jsonl (una riga per cambio), data/pinnapi/stato.json,
-      data/pinnapi/contatore.json (richieste del giorno, blocco a 72), data/pinnapi/campione_grezzo.json.
+      data/pinnapi/contatore.json (richieste del giorno, blocco a 40), data/pinnapi/campione_grezzo.json.
 Chiave: PINNAPI_KEY. Solo libreria standard. Esce sempre con 0.
 """
 import datetime
@@ -23,7 +23,10 @@ import urllib.request
 DIR = pathlib.Path(os.environ.get("PINNAPI_DIR", "data/pinnapi"))
 KEY = os.environ.get("PINNAPI_KEY", "").strip()
 BASE = "https://pinnapi.com"
-DAILY_CAP = 72   # 100 al giorno in tutto: 72 NBA + 24 tennis (21/12/2026)
+DAILY_CAP = 40   # 100 al giorno in tutto: 40 NBA, il resto al tennis (22/12/2026)
+ORE_ATTIVE = 2          # richieste ogni 15 minuti (cadenza del coordinatore) solo se una partita inizia entro 2 ore
+MIN_RADA = 120          # altrimenti al massimo una richiesta ogni 2 ore
+RISPARMIO_DA = 28       # dopo 28 richieste in un giorno: ogni 15 minuti solo nell'ultima ora (0,8 ore) prima di una partita, altrimenti ogni 30
 NOW = lambda: datetime.datetime.now(datetime.timezone.utc)
 
 
@@ -83,6 +86,23 @@ def load(path, default):
         return default
 
 
+def partita_vicina(ore=None):
+    """True se nello stato c'e' una partita che inizia nelle prossime ORE_ATTIVE ore (o e' iniziata da meno di 10 minuti)."""
+    try:
+        state = json.loads((DIR / "stato.json").read_text(encoding="utf-8"))
+    except Exception:
+        return True       # senza stato non si sa: meglio una richiesta
+    adesso = time.time()
+    for v in state.values():
+        try:
+            ini = datetime.datetime.fromisoformat(str(v.get("inizio")).replace("Z", "+00:00")).timestamp()
+        except Exception:
+            continue
+        if -600 <= ini - adesso <= (ore if ore is not None else ORE_ATTIVE) * 3600:
+            return True
+    return False
+
+
 def main():
     DIR.mkdir(parents=True, exist_ok=True)
     if not KEY:
@@ -95,7 +115,16 @@ def main():
     if cnt["richieste"] >= DAILY_CAP:
         log("Blocco: %d richieste oggi" % cnt["richieste"])
         return
+    minuti_da_ultima = (time.time() - cnt.get("ultima", 0)) / 60
+    if cnt["richieste"] >= RISPARMIO_DA and minuti_da_ultima < 25 and not partita_vicina(0.8):
+        log("Risparmio (%d richieste oggi): nessuna partita entro 50 minuti, salto" % cnt["richieste"])
+        return
+    if not partita_vicina() and time.time() - cnt.get("ultima", 0) < MIN_RADA * 60:
+        log("Nessuna partita NBA entro %d ore e ultima richiesta %d minuti fa: salto (%d richieste oggi)" % (
+            ORE_ATTIVE, (time.time() - cnt.get("ultima", 0)) / 60, cnt["richieste"]))
+        return
     cnt["richieste"] += 1
+    cnt["ultima"] = int(time.time())
     (DIR / "contatore.json").write_text(json.dumps(cnt), encoding="utf-8")
     st, obj = get_fixtures()
     if st != 200 or not isinstance(obj, dict):

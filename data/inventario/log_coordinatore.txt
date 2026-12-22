@@ -258,3 +258,41 @@
 [2026-12-22 02:26:39] props: codice 0 in 0s - 
 [2026-12-22 02:26:40] bot_props: codice 0 in 1s - 
 [2026-12-22 02:28:26] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 141, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:29:48] salvato: rapido
+[2026-12-22 02:30:29] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T02:30:28Z UTC | registrazione: prima delle 08:00 italiane, salto |   completata Cleveland Cavaliers - New York Knicks: 107-100, vinta 0, CLV -0.0796 | righe totali 10, nuove 0, completate 1
+[2026-12-22 02:30:50] pinnapi: codice 0 in 1s - 2026-12-22T02:30:50Z: partite NBA 2, cambiate 2, richieste oggi 10/72
+[2026-12-22 02:31:51] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Los Angeles Lakers - Indiana Pacers (fra 28 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 58 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 02:31:51] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 02:31:51] props: codice 0 in 0s - 
+[2026-12-22 02:31:52] bot_props: codice 0 in 1s - 
+[2026-12-22 02:32:38] diretta: codice 0 in 7s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 143, 1: 135} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:36:44] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 143, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:37:05] totale: codice 0 in 2s - partite nelle prossime 12 ore: 2 |   Los Angeles Lakers - Indiana Pacers (fra 23 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 53 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 02:37:06] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 02:37:06] props: codice 0 in 0s - 
+[2026-12-22 02:37:07] bot_props: codice 0 in 1s - 
+[2026-12-22 02:40:56] diretta: codice 0 in 9s - Quote: 2 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 147, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:41:16] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 4 righe nuove (cambi)
+[2026-12-22 02:42:18] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Los Angeles Lakers - Indiana Pacers (fra 18 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 48 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 02:42:18] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 02:42:18] props: codice 0 in 0s - 
+[2026-12-22 02:42:19] bot_props: codice 0 in 1s - 
+[2026-12-22 02:45:05] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 147, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:46:06] pinnapi: codice 0 in 1s - 2026-12-22T02:46:06Z: partite NBA 2, cambiate 2, richieste oggi 11/72
+[2026-12-22 02:47:27] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Los Angeles Lakers - Indiana Pacers (fra 13 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 43 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 02:47:28] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 02:47:28] props: codice 0 in 0s - 
+[2026-12-22 02:47:28] bot_props: codice 0 in 1s - 
+[2026-12-22 02:49:14] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 147, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:52:36] totale: codice 0 in 2s - partite nelle prossime 12 ore: 2 |   Los Angeles Lakers - Indiana Pacers (fra 7 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 37 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 02:52:36] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 02:52:36] props: codice 0 in 0s - 
+[2026-12-22 02:52:37] bot_props: codice 0 in 1s - 
+[2026-12-22 02:53:21] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 147, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:57:25] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 147, 1: 135} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 02:57:47] totale: codice 0 in 2s - partite nelle prossime 12 ore: 2 |   Los Angeles Lakers - Indiana Pacers (fra 2 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 32 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 02:57:47] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 02:57:47] props: codice 0 in 0s - 
+[2026-12-22 02:57:48] bot_props: codice 0 in 1s - 
+[2026-12-22 02:58:30] salvato: diretta
+[2026-12-22 02:59:15] espn_box: codice 0 in 5s - Box score: 4 giorni letti, 3 partite nuove, chiamate 7, errori 0

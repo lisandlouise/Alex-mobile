@@ -1,0 +1,9 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+9,casuale,AJ Dybantsa,5142718,WSH,TOR-WSH,2026-12-23T00:00:00Z,punti,10 15 20,0.846 0.631 0.343,16.9,17.0,0.0,2914114388
+10,casuale,Duncan Robinson,3157465,DET,DET-OKC,2026-12-23T01:00:00Z,assist,3 5 7,0.444 0.148 0.036,2.7,2.5,0.0,2914114388
+11,priorita,Brandin Podziemski,4709138,GS,DAL-GS,2026-12-23T03:30:00Z,punti,10 15 20,0.845 0.627 0.343,16.4,17.9,27.7,2914114388
+12,priorita,De'Anthony Melton,4066436,GS,DAL-GS,2026-12-23T03:30:00Z,punti,10 15 20,0.475 0.192 0.051,9.8,10.3,27.7,2914114388
+13,priorita,De'Anthony Melton,4066436,GS,DAL-GS,2026-12-23T03:30:00Z,rimbalzi,3 5 7,0.564 0.225 0.066,3.2,3.4,27.7,2914114388
+14,priorita,De'Anthony Melton,4066436,GS,DAL-GS,2026-12-23T03:30:00Z,assist,3 5 7,0.589 0.239 0.071,3.3,4.4,27.7,2914114388
+15,priorita,Yaxel Lendeborg,5175737,GS,DAL-GS,2026-12-23T03:30:00Z,rimbalzi,5 7 10,0.738 0.467 0.190,6.4,6.9,27.7,2914114388
+16,casuale,Yaxel Lendeborg,5175737,GS,DAL-GS,2026-12-23T03:30:00Z,assist,3 5 7,0.848 0.545 0.242,5.1,4.9,27.7,2914114388

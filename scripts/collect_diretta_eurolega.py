@@ -25,7 +25,11 @@ spec.loader.exec_module(D)
 DATA = pathlib.Path("data/diretta_eurolega")
 PAESE_CANDIDATI = ["6", "8", "200"]          # ordine di prova se la pagina non lo dice (6 = Europa, 8 = Mondo sul sito)
 PERCORSI_ARCHIVIO = ["/basket/europa/eurolega/archivio/", "/basket/europa/euroleague/archivio/"]
-STAGIONI_DEFAULT = "2021-22,2022-23,2023-24,2024-25,2025-26"
+STAGIONI_DEFAULT = "2015-16,2016-17,2017-18,2018-19,2019-20,2020-21,2021-22,2022-23,2023-24,2024-25,2025-26"
+# Numeri delle stagioni su diretta.it, trovati dal modo 'scopri' il 21/12/2026 (torneo YJaj0Opm, paese 6)
+IDS_NOTI = {"2014-15": "160", "2015-16": "165", "2016-17": "167", "2017-18": "168", "2018-19": "169", "2019-20": "170",
+            "2020-21": "171", "2021-22": "172", "2022-23": "176", "2023-24": "183", "2024-25": "184", "2025-26": "187", "2026-27": "190"}
+SOGLIE_FOTO = [24, 6, 1, 0.25]       # ore all'inizio a cui si vuole una fotografia (piu' la prima, appena la partita entra nelle 48 ore)
 
 
 def log(m):
@@ -179,17 +183,51 @@ def imposta(ids):
 
 def carica_ids():
     p = DATA / "ids.json"
-    if not p.exists():
-        raise SystemExit("ids.json mancante: lanciare prima il modo 'scopri'")
-    ids = json.loads(p.read_text(encoding="utf-8"))
+    ids = {} if not p.exists() else json.loads(p.read_text(encoding="utf-8"))
+    ids.setdefault("tournament", "YJaj0Opm")
+    ids.setdefault("country", "6")
+    ids.setdefault("seasons", {})
+    for k, v in IDS_NOTI.items():
+        ids["seasons"].setdefault(k, v)
     if not ids.get("tournament") or not ids.get("seasons"):
         raise SystemExit("ids.json incompleto: lanciare 'scopri' e leggere data/diretta_eurolega/scopri.md")
     return ids
 
 
+def snapshot_due_eurolega(g, now):
+    """Fotografie larghe: la prima appena la partita entra nelle 48 ore, poi una per ciascuna soglia (24h, 6h, 1h, 15 minuti prima).
+    Una fotografia fallita si ripete dopo un'ora."""
+    if g.get("st") != D.STATUS_SCHEDULED or not g.get("ts"):
+        return False
+    h = (g["ts"] - now) / 3600.0
+    if h <= 0 or h > 48:
+        return False
+    snaps = g.get("snaps") or []
+    if not snaps:
+        return True
+    ultima = snaps[-1]
+    if len(ultima) > 1 and ultima[1] is None and ultima[2] is None and now - ultima[0] >= 3600:
+        return True
+    h_ultima = (g["ts"] - ultima[0]) / 3600.0
+    return any(h <= T < h_ultima for T in SOGLIE_FOTO)
+
+
+def aggiorna(args):
+    """Aggiornamento di routine della stagione in corso (lo lancia il coordinatore): calendario, risultati, quote finali delle partite
+    finite e fotografie con orario delle prossime partite. Riusa run_update del collector NBA con calendario e cadenza dell'Eurolega."""
+    originale = D.http_get
+
+    def http(url, *a, **k):
+        return originale(url.replace("/basket/usa/nba/calendario/", "/basket/europa/eurolega/calendario/"), *a, **k)
+    D.http_get = http
+    D.snapshot_due = snapshot_due_eurolega
+    a = argparse.Namespace(max_minutes=args.max_minutes, max_games=args.max_games if args.max_games < 3000 else 40, sample_raw=0, seasons="")
+    return D.run_update(a)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["scopri", "storico", "export"], default="scopri")
+    ap.add_argument("--mode", choices=["scopri", "storico", "export", "aggiorna"], default="scopri")
     ap.add_argument("--seasons", default=STAGIONI_DEFAULT)
     ap.add_argument("--max-games", type=int, default=3000)
     ap.add_argument("--max-minutes", type=int, default=270)
@@ -222,7 +260,9 @@ def main():
             return rc
         ids = carica_ids()
         imposta(ids)
-        if args.mode == "storico":
+        if args.mode == "aggiorna":
+            res = aggiorna(args)
+        elif args.mode == "storico":
             a = argparse.Namespace(seasons=args.seasons, max_games=args.max_games, max_minutes=args.max_minutes, refresh_list=False,
                                    order="recent", per_season=0, sample_raw=3)
             res = D.run_backfill(a)

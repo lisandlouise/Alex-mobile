@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Coordinatore della raccolta continua: resta attivo per ~5h40 e richiama a intervalli i collector.
-  Pinnacle (pinnapi)      ogni 15 min di sera/notte (UTC 15-04), ogni ora altrimenti  [tetto 95 richieste/giorno nello script]
+  Pinnacle (pinnapi)      ogni 15 min di sera/notte (UTC 15-04), ogni ora altrimenti  [tetto 40 richieste/giorno nello script; ogni 15 min solo nelle 2 ore prima di una partita, altrimenti ogni 2 ore]
   Quote Diretta (update)  ogni 10 min nelle ore delle partite (UTC 16-05), ogni ora altrimenti
   Infortuni ESPN          ogni 20 min (UTC 12-04), ogni ora altrimenti
   Box score ESPN recenti  ogni 3 ore
@@ -53,11 +53,13 @@ TASKS = [
     ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
     ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 3600 if (h >= 12 or h <= 5) else 10800),
     ("registro", [PY, "registro.py"], 300, lambda h: 1800),
+    ("eurolega", [PY, "scripts/collect_diretta_eurolega.py", "--mode", "aggiorna", "--max-minutes", "4"], 480, lambda h: 600),
+    ("reg_eurolega", [PY, "registro_eurolega.py"], 120, lambda h: 900),
 ]
 BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")
 SAVES = [
-    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
-    ("diretta", ["data/diretta_nba"], 7200),
+    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/diretta_eurolega/live", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
+    ("diretta", ["data/diretta_nba", "data/diretta_eurolega"], 7200),
 ]
 
 
@@ -125,7 +127,7 @@ def main():
                 saved[name] = time.time()
         time.sleep(TICK)
     log("fine del tempo: salvataggio finale")
-    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/registro", "data/props"], "finale")
+    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/registro", "data/props"], "finale")
 
 
 if __name__ == "__main__":

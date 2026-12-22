@@ -1,0 +1,9 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+1,priorita,Collin Murray-Boyles,5093267,TOR,TOR-WSH,2026-12-23T00:00:00Z,assist,3 5 7,0.511 0.209 0.046,3.0,2.2,0.0,3274280139
+2,casuale,Kyshawn George,5174563,WSH,TOR-WSH,2026-12-23T00:00:00Z,assist,3 5 7,0.630 0.239 0.071,3.3,4.0,0.0,3274280139
+3,priorita,Bennett Stirtz,5241364,OKC,DET-OKC,2026-12-23T01:00:00Z,rimbalzi,3 5 7,0.564 0.222 0.063,3.2,2.1,0.0,3274280139
+4,priorita,Bennett Stirtz,5241364,OKC,DET-OKC,2026-12-23T01:00:00Z,assist,3 5 7,0.382 0.089 0.019,2.3,1.7,0.0,3274280139
+5,priorita,Jared McCain,4683778,OKC,DET-OKC,2026-12-23T01:00:00Z,rimbalzi,3 5 7,0.517 0.206 0.063,3.1,1.9,0.0,3274280139
+6,casuale,Paul Reed,4278562,DET,DET-OKC,2026-12-23T01:00:00Z,rimbalzi,3 5 7,0.866 0.620 0.323,5.5,5.5,0.0,3274280139
+7,priorita,De'Anthony Melton,4066436,GS,DAL-GS,2026-12-23T03:30:00Z,assist,3 5 7,0.444 0.148 0.036,2.7,4.4,0.0,3274280139
+8,casuale,Zaccharie Risacher,5211175,DAL,DAL-GS,2026-12-23T03:30:00Z,rimbalzi,3 5 7,0.701 0.357 0.136,3.9,3.4,0.0,3274280139

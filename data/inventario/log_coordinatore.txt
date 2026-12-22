@@ -104,3 +104,10 @@
 [2026-12-22 06:30:46] bot_props: codice 0 in 0s - 
 [2026-12-22 06:34:28] salvato: diretta
 [2026-12-22 06:34:51] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-22 06:34:53] salvato: rapido
+[2026-12-22 06:35:13] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T06:35:13Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-22 06:45:53] bot_props: codice 0 in 1s - 
+[2026-12-22 07:00:34] props: codice 0 in 0s - 
+[2026-12-22 07:00:55] totale: codice 0 in 1s - infortuni: 112 giocatori nel report (stati: {'Out': 99, 'Day-To-Day': 13, '>dubbio per la nota': 4}), lettura 2026-12-22T06:15:04Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 07:00:55] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 07:00:55] bot_props: codice 0 in 1s - 

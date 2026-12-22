@@ -32,3 +32,34 @@
 [2026-12-22 04:59:37] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
 [2026-12-22 04:59:37] props: codice 0 in 0s - 
 [2026-12-22 04:59:38] bot_props: codice 0 in 1s - 
+[2026-12-22 05:04:20] salvato: rapido
+[2026-12-22 05:04:40] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, IND, LAC, LAL | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:04:41] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:04:41] props: codice 0 in 0s - 
+[2026-12-22 05:04:41] bot_props: codice 0 in 0s - 
+[2026-12-22 05:04:42] pinnapi: codice 0 in 1s - 2026-12-22T05:04:42Z: partite NBA 1, cambiate 0, richieste oggi 20/72
+[2026-12-22 05:04:45] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 05:04:45] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T05:04:45Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-22 05:09:46] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, IND, LAC, LAL | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:09:46] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:09:46] props: codice 0 in 0s - 
+[2026-12-22 05:09:47] bot_props: codice 0 in 1s - 
+[2026-12-22 05:14:47] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, IND, LAC, LAL | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:14:48] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:14:48] props: codice 0 in 0s - 
+[2026-12-22 05:14:48] bot_props: codice 0 in 0s - 
+[2026-12-22 05:14:55] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 05:14:55] espn_infortuni: codice 0 in 0s - Infortuni: 112 giocatori, 0 righe nuove (cambi)
+[2026-12-22 05:19:56] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, IND, LAC, LAL | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:19:56] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:19:56] props: codice 0 in 0s - 
+[2026-12-22 05:19:57] bot_props: codice 0 in 1s - 
+[2026-12-22 05:24:57] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, IND, LAC, LAL | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:24:57] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:24:57] props: codice 0 in 0s - 
+[2026-12-22 05:24:58] bot_props: codice 0 in 0s - 
+[2026-12-22 05:25:01] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 126, 1: 131} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 05:30:02] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, IND, LAC, LAL | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:30:02] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:30:02] props: codice 0 in 0s - 
+[2026-12-22 05:30:03] bot_props: codice 0 in 1s - 

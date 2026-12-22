@@ -63,3 +63,33 @@
 [2026-12-22 05:30:02] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
 [2026-12-22 05:30:02] props: codice 0 in 0s - 
 [2026-12-22 05:30:03] bot_props: codice 0 in 1s - 
+[2026-12-22 05:34:25] salvato: rapido
+[2026-12-22 05:34:48] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-22 05:34:48] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T05:34:48Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-22 05:35:08] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, LAC | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:35:08] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:35:09] props: codice 0 in 0s - 
+[2026-12-22 05:35:09] bot_props: codice 0 in 1s - 
+[2026-12-22 05:35:15] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 05:40:16] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, LAC | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:40:16] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:40:16] props: codice 0 in 0s - 
+[2026-12-22 05:40:16] bot_props: codice 0 in 0s - 
+[2026-12-22 05:45:17] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, LAC | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:45:17] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:45:18] props: codice 0 in 0s - 
+[2026-12-22 05:45:18] bot_props: codice 0 in 0s - 
+[2026-12-22 05:45:23] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 05:50:24] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, LAC | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:50:24] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:50:24] props: codice 0 in 0s - 
+[2026-12-22 05:50:25] bot_props: codice 0 in 0s - 
+[2026-12-22 05:55:25] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, LAC | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 05:55:25] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 05:55:26] props: codice 0 in 0s - 
+[2026-12-22 05:55:26] bot_props: codice 0 in 1s - 
+[2026-12-22 05:55:31] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 06:00:32] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | squadre con una partita iniziata e box non ancora disponibile: DEN, LAC | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 06:00:32] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 06:00:32] props: codice 0 in 0s - 
+[2026-12-22 06:00:33] bot_props: codice 0 in 0s - 

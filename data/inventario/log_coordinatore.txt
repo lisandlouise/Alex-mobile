@@ -120,3 +120,11 @@
 [2026-12-22 07:31:14] totale: codice 0 in 1s - infortuni: 112 giocatori nel report (stati: {'Out': 99, 'Day-To-Day': 13, '>dubbio per la nota': 4}), lettura 2026-12-22T07:15:13Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
 [2026-12-22 07:31:15] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
 [2026-12-22 07:31:15] bot_props: codice 0 in 0s - 
+[2026-12-22 07:35:17] salvato: rapido
+[2026-12-22 07:35:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T07:35:37Z UTC | registrazione: 3 partite oggi, 0 con la regola | righe totali 10, nuove 0, completate 0
+[2026-12-22 07:46:18] bot_props: codice 0 in 1s - 
+[2026-12-22 08:00:38] props: codice 0 in 0s - 
+[2026-12-22 08:01:19] totale: codice 0 in 0s - infortuni: 112 giocatori nel report (stati: {'Out': 99, 'Day-To-Day': 13, '>dubbio per la nota': 4}), lettura 2026-12-22T07:15:13Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-21 | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 08:01:19] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-22 08:01:19] bot_props: codice 0 in 1s - 
+[2026-12-22 08:05:21] pinnapi: codice 0 in 1s - 2026-12-22T08:05:21Z: partite NBA 3, cambiate 3, richieste oggi 23/72

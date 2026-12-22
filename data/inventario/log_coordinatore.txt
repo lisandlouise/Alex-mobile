@@ -1,34 +1,3 @@
-[2026-12-21 22:58:16] avvio, durata massima 335 minuti
-[2026-12-21 22:58:18] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 122 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 242 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 272 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove q
-[2026-12-21 22:58:18] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
-[2026-12-21 22:58:26] props: codice 0 in 8s - oggi: 10 partite, 20 squadre, 92 giocatori OUT | props punti (pre): codice 0 - https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations |   warnings.warn( | props rimbalzi (pre): codice 0 - https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations |   warnings.warn( | props assist (pre): codice 0 - https://scikit-learn.org/stable
-[2026-12-21 22:58:28] bot_props: codice 0 in 1s - bot: lista 2026-12-21_2258Z inviata: 8 righe
-[2026-12-21 22:58:30] salvato: bot props
-[2026-12-21 22:58:31] pinnapi: codice 0 in 1s - 2026-12-21T22:58:31Z: partite NBA 10, cambiate 6, richieste oggi 62/72
-[2026-12-21 22:58:36] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-21 22:58:37] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 2 righe nuove (cambi)
-[2026-12-21 22:58:39] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-21 22:58:40] registro: codice 0 in 0s -   Brooklyn Nets - Portland Trail Blazers: gia' registrata |   Miami Heat - Chicago Bulls: gia' registrata |   LA Clippers - Denver Nuggets: gia' registrata | righe totali 10, nuove 0, completate 0
-[2026-12-21 23:02:57] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-21 23:03:40] totale: codice 0 in 3s -   San Antonio Spurs - Milwaukee Bucks (fra 116 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 236 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 266 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove q
-[2026-12-21 23:03:40] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
-[2026-12-21 23:03:41] props: codice 0 in 0s - 
-[2026-12-21 23:03:41] bot_props: codice 0 in 1s - 
-[2026-12-21 23:07:10] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-21 23:08:52] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 111 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 231 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 261 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove q
-[2026-12-21 23:08:52] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
-[2026-12-21 23:08:53] props: codice 0 in 0s - 
-[2026-12-21 23:08:53] bot_props: codice 0 in 1s - 
-[2026-12-21 23:11:29] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-21 23:13:50] pinnapi: codice 0 in 1s - 2026-12-21T23:13:50Z: partite NBA 10, cambiate 8, richieste oggi 63/72
-[2026-12-21 23:14:12] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 106 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 226 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 256 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove q
-[2026-12-21 23:14:13] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
-[2026-12-21 23:14:13] props: codice 0 in 0s - 
-[2026-12-21 23:14:13] bot_props: codice 0 in 1s - 
-[2026-12-21 23:15:43] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-21 23:18:43] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 7 righe nuove (cambi)
-[2026-12-21 23:19:25] totale: codice 0 in 2s -   San Antonio Spurs - Milwaukee Bucks (fra 101 min): minuti persi nuovi 96.0, in dubbio 0.0 | Victor Wembanyama (SA, 34); Devin Vassell (SA, 33), Kyle Kuzma (MIL, 28) |   Los Angeles Lakers - Indiana Pacers (fra 221 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Denver Nuggets (fra 251 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove q
-[2026-12-21 23:19:26] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
 [2026-12-21 23:19:26] props: codice 0 in 0s - 
 [2026-12-21 23:19:27] bot_props: codice 0 in 1s - 
 [2026-12-21 23:20:02] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 141, 1: 139} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
@@ -296,3 +265,36 @@
 [2026-12-22 02:57:48] bot_props: codice 0 in 1s - 
 [2026-12-22 02:58:30] salvato: diretta
 [2026-12-22 02:59:15] espn_box: codice 0 in 5s - Box score: 4 giorni letti, 3 partite nuove, chiamate 7, errori 0
+[2026-12-22 02:59:57] salvato: rapido
+[2026-12-22 03:00:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T03:00:37Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-22 03:01:18] pinnapi: codice 0 in 1s - 2026-12-22T03:01:18Z: partite NBA 2, cambiate 1, richieste oggi 12/72
+[2026-12-22 03:01:19] espn_infortuni: codice 0 in 0s - Infortuni: 112 giocatori, 2 righe nuove (cambi)
+[2026-12-22 03:01:45] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 147, 1: 135} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 03:03:06] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, CHI, MEM, MIA, MIL, MIN, NO, PHX, POR, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Denver Nuggets (fra 27 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 03:03:07] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 03:03:07] props: codice 0 in 0s - 
+[2026-12-22 03:03:08] bot_props: codice 0 in 1s - 
+[2026-12-22 03:08:09] totale: codice 0 in 1s -   LA Clippers - Denver Nuggets (fra 22 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) |   completata Brooklyn Nets - Portland Trail Blazers soglia 40: totale 207, esito perso, CLV 0.0721 (ok) |   completata Brooklyn Nets - Portland Trail Blazers soglia 70: totale 207, esito perso, CLV 0.0014 (ok) | righe totali 23, nuove quote 0, completate 2
+[2026-12-22 03:08:09] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 03:08:09] props: codice 0 in 0s - 
+[2026-12-22 03:08:10] bot_props: codice 0 in 1s - 
+[2026-12-22 03:11:59] diretta: codice 0 in 9s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 137, 1: 135} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 03:13:20] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, CHI, IND, LAL, MEM, MIA, MIL, MIN, NO, PHX, POR, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Denver Nuggets (fra 17 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 03:13:21] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 03:13:21] props: codice 0 in 0s - 
+[2026-12-22 03:13:21] bot_props: codice 0 in 1s - 
+[2026-12-22 03:16:23] pinnapi: codice 0 in 1s - 2026-12-22T03:16:23Z: partite NBA 1, cambiate 1, richieste oggi 13/72
+[2026-12-22 03:18:24] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, CHI, IND, LAL, MEM, MIA, MIL, MIN, NO, PHX, POR, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Denver Nuggets (fra 12 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 03:18:24] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 03:18:25] props: codice 0 in 0s - 
+[2026-12-22 03:18:25] bot_props: codice 0 in 1s - 
+[2026-12-22 03:21:26] espn_infortuni: codice 0 in 0s - Infortuni: 112 giocatori, 0 righe nuove (cambi)
+[2026-12-22 03:22:11] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 131, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-22 03:23:32] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, CHI, IND, LAL, MEM, MIA, MIL, MIN, NO, PHX, POR, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Denver Nuggets (fra 6 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 03:23:33] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 03:23:33] props: codice 0 in 0s - 
+[2026-12-22 03:23:34] bot_props: codice 0 in 1s - 
+[2026-12-22 03:28:35] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, CHI, IND, LAL, MEM, MIA, MIL, MIN, NO, PHX, POR, SA | partite nelle prossime 12 ore: 1 |   LA Clippers - Denver Nuggets (fra 1 min): minuti persi nuovi 31.0, in dubbio 0.0 | Darius Garland (LAC, 31) | righe totali 23, nuove quote 0, completate 0
+[2026-12-22 03:28:35] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 24 chiusi con risultato, 858 righe quote
+[2026-12-22 03:28:35] props: codice 0 in 0s - 
+[2026-12-22 03:28:36] bot_props: codice 0 in 1s - 

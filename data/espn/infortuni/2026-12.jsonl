@@ -2189,3 +2189,7 @@
 {"team":"Phoenix Suns","n":"Collin Gillespie","pos":"G","s":"Out","d":"2026-12-21T19:36Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Right","returnDate":"2026-12-23"},"c":"Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota.","t":1797897550,"a":"4278585","ev":"chg"}
 {"team":"Phoenix Suns","n":"Collin Gillespie","pos":"G","s":"Out","d":"2026-12-21T23:51Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Right","returnDate":"2026-12-23"},"c":"Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves.","t":1797898778,"a":"4278585","ev":"chg"}
 {"t":1797898778,"a":"5175643","team":"Brooklyn Nets","n":"Egor Demin","ev":"gone","s":"Day-To-Day"}
+{"t":1797899993,"a":"5041935","team":"Memphis Grizzlies","n":"Cameron Boozer","ev":"gone","s":"Out"}
+{"t":1797899993,"a":"4432810","team":"Memphis Grizzlies","n":"Isaiah Stewart","ev":"gone","s":"Day-To-Day"}
+{"t":1797899993,"a":"4431675","team":"New Orleans Pelicans","n":"Trendon Watford","ev":"gone","s":"Day-To-Day"}
+{"t":1797899993,"a":"4278104","team":"New Orleans Pelicans","n":"Michael Porter Jr.","ev":"gone","s":"Day-To-Day"}

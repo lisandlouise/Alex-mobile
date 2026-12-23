@@ -20,3 +20,13 @@
 [2026-12-23 09:04:32] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T09:04:32Z UTC | registrazione: 15 partite oggi, 1 con la regola |   Washington Wizards - Cleveland Cavaliers: gia' registrata | righe totali 11, nuove 0, completate 0
 [2026-12-23 09:04:35] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-23 09:04:35] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
+[2026-12-23 09:04:37] salvato: rapido
+[2026-12-23 09:14:40] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 09:19:40] bot_props: codice 0 in 1s - 
+[2026-12-23 09:19:40] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
+[2026-12-23 09:24:43] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 09:34:23] props: codice 0 in 0s - 
+[2026-12-23 09:34:23] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 78 minuti fa: salto (16 richieste oggi)
+[2026-12-23 09:34:40] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 09:34:40] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
+[2026-12-23 09:34:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T09:34:40Z UTC | registrazione: 15 partite oggi, 1 con la regola |   Washington Wizards - Cleveland Cavaliers: gia' registrata | righe totali 11, nuove 0, completate 0

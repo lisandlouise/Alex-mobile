@@ -1,300 +1,40 @@
-[2026-12-22 23:16:44] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:16:44] props: codice 0 in 0s - 
-[2026-12-22 23:16:45] bot_props: codice 0 in 0s - 
-[2026-12-22 23:19:09] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:21:51] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 38 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 98 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 248 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:21:51] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:21:51] props: codice 0 in 0s - 
-[2026-12-22 23:21:52] bot_props: codice 0 in 0s - 
-[2026-12-22 23:22:34] salvato: diretta
-[2026-12-22 23:22:57] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-22 23:22:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T23:22:57Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-22 23:22:59] salvato: rapido
-[2026-12-22 23:23:25] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:23:26] espn_infortuni: codice 0 in 1s - Infortuni: 118 giocatori, 7 righe nuove (cambi)
-[2026-12-22 23:24:06] pinnapi: codice 0 in 1s - 2026-12-22T23:24:06Z: partite NBA 3, cambiate 3, richieste oggi 32/40
-[2026-12-22 23:24:06] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-22 23:25:08] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-22 23:27:10] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 33 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 93 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 243 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:27:10] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:27:10] props: codice 0 in 0s - 
-[2026-12-22 23:27:11] bot_props: codice 0 in 0s - 
-[2026-12-22 23:27:35] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:31:41] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:32:23] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 28 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 88 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 238 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:32:23] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:32:23] props: codice 0 in 0s - 
-[2026-12-22 23:32:24] bot_props: codice 0 in 0s - 
-[2026-12-22 23:35:26] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-22 23:35:51] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:37:32] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 22 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 82 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 232 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:37:32] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:37:33] props: codice 0 in 0s - 
-[2026-12-22 23:37:33] bot_props: codice 0 in 1s - 
-[2026-12-22 23:39:14] pinnapi: codice 0 in 1s - 2026-12-22T23:39:14Z: partite NBA 3, cambiate 3, richieste oggi 33/40
-[2026-12-22 23:39:14] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-22 23:40:01] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:42:42] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 17 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 77 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 227 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:42:42] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:42:43] props: codice 0 in 0s - 
-[2026-12-22 23:42:43] bot_props: codice 0 in 0s - 
-[2026-12-22 23:43:43] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
-[2026-12-22 23:44:09] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:45:31] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-22 23:47:52] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 12 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 72 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 222 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:47:52] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:47:53] props: codice 0 in 0s - 
-[2026-12-22 23:47:53] bot_props: codice 0 in 0s - 
-[2026-12-22 23:48:20] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:52:24] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:53:05] totale: codice 0 in 2s -   Washington Wizards - Toronto Raptors (fra 7 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 67 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 217 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:53:06] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:53:06] props: codice 0 in 0s - 
-[2026-12-22 23:53:06] bot_props: codice 0 in 0s - 
-[2026-12-22 23:53:07] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-22T23:53:07Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-22 23:53:08] salvato: rapido
-[2026-12-22 23:54:29] pinnapi: codice 0 in 1s - 2026-12-22T23:54:29Z: partite NBA 3, cambiate 3, richieste oggi 34/40
-[2026-12-22 23:54:29] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-22 23:55:52] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-22 23:56:38] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-22 23:58:19] totale: codice 0 in 1s -   Washington Wizards - Toronto Raptors (fra 2 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Detroit Pistons (fra 62 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 212 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-22 23:58:19] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-22 23:58:20] props: codice 0 in 0s - 
-[2026-12-22 23:58:20] bot_props: codice 0 in 0s - 
-[2026-12-23 00:00:50] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:03:31] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 56 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 206 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:03:32] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:03:32] props: codice 0 in 0s - 
-[2026-12-23 00:03:32] bot_props: codice 0 in 0s - 
-[2026-12-23 00:03:53] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
-[2026-12-23 00:04:58] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:06:00] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 00:08:41] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 51 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 201 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:08:42] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:08:42] props: codice 0 in 0s - 
-[2026-12-23 00:08:42] bot_props: codice 0 in 0s - 
-[2026-12-23 00:09:07] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:09:48] pinnapi: codice 0 in 1s - 2026-12-23T00:09:48Z: partite NBA 3, cambiate 2, richieste oggi 1/40
-[2026-12-23 00:09:48] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 00:13:13] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:13:54] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 46 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 196 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:13:54] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:13:54] props: codice 0 in 0s - 
-[2026-12-23 00:13:55] bot_props: codice 0 in 0s - 
-[2026-12-23 00:16:18] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 00:17:22] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:19:04] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 41 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 191 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:19:04] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:19:04] props: codice 0 in 0s - 
-[2026-12-23 00:19:04] bot_props: codice 0 in 0s - 
-[2026-12-23 00:21:29] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:23:12] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-23 00:23:12] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T00:23:12Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-23 00:23:14] salvato: rapido
-[2026-12-23 00:23:54] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 3 righe nuove (cambi)
-[2026-12-23 00:24:15] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 36 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 186 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:24:16] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:24:16] props: codice 0 in 0s - 
-[2026-12-23 00:24:16] bot_props: codice 0 in 0s - 
-[2026-12-23 00:24:57] pinnapi: codice 0 in 1s - 2026-12-23T00:24:57Z: partite NBA 2, cambiate 1, richieste oggi 2/40
-[2026-12-23 00:24:57] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 00:25:41] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:26:24] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 00:29:25] totale: codice 0 in 2s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 31 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 181 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:29:26] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:29:26] props: codice 0 in 0s - 
-[2026-12-23 00:29:26] bot_props: codice 0 in 0s - 
-[2026-12-23 00:29:51] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:34:04] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:34:45] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 25 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 175 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:34:45] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:34:46] props: codice 0 in 0s - 
-[2026-12-23 00:34:46] bot_props: codice 0 in 0s - 
-[2026-12-23 00:36:29] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 00:38:13] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:39:54] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 20 min): minuti persi nuovi 0.0, in dubbio 27.0 |   Golden State Warriors - Dallas Mavericks (fra 170 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:39:54] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:39:55] props: codice 0 in 0s - 
-[2026-12-23 00:39:55] bot_props: codice 0 in 0s - 
-[2026-12-23 00:40:16] pinnapi: codice 0 in 1s - 2026-12-23T00:40:16Z: partite NBA 2, cambiate 1, richieste oggi 3/40
-[2026-12-23 00:40:16] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 00:42:20] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:44:01] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 6 righe nuove (cambi)
-[2026-12-23 00:45:02] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 15 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 165 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:45:02] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:45:02] props: codice 0 in 0s - 
-[2026-12-23 00:45:03] bot_props: codice 0 in 0s - 
-[2026-12-23 00:46:28] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:46:51] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 00:50:12] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 10 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 160 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:50:12] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:50:12] props: codice 0 in 0s - 
-[2026-12-23 00:50:13] bot_props: codice 0 in 0s - 
-[2026-12-23 00:50:37] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:53:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T00:53:17Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-23 00:53:19] salvato: rapido
-[2026-12-23 00:54:44] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 00:55:25] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Oklahoma City Thunder - Detroit Pistons (fra 5 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Dallas Mavericks (fra 155 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 00:55:25] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 00:55:25] props: codice 0 in 0s - 
-[2026-12-23 00:55:26] bot_props: codice 0 in 0s - 
-[2026-12-23 00:55:27] pinnapi: codice 0 in 1s - 2026-12-23T00:55:27Z: partite NBA 2, cambiate 1, richieste oggi 4/40
-[2026-12-23 00:55:27] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 00:57:09] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 00:58:55] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:00:36] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 149 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:00:37] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:00:37] props: codice 0 in 0s - 
-[2026-12-23 01:00:37] bot_props: codice 0 in 0s - 
-[2026-12-23 01:03:04] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:04:05] espn_infortuni: codice 0 in 0s - Infortuni: 118 giocatori, 0 righe nuove (cambi)
-[2026-12-23 01:05:46] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 144 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:05:46] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:05:46] props: codice 0 in 0s - 
-[2026-12-23 01:05:47] bot_props: codice 0 in 0s - 
-[2026-12-23 01:07:13] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:07:16] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 01:10:37] pinnapi: codice 0 in 1s - 2026-12-23T01:10:37Z: partite NBA 1, cambiate 1, richieste oggi 5/40
-[2026-12-23 01:10:37] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 01:10:58] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 139 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:10:58] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:10:58] props: codice 0 in 0s - 
-[2026-12-23 01:10:59] bot_props: codice 0 in 0s - 
-[2026-12-23 01:11:22] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 134} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:15:27] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:16:08] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 134 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:16:08] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:16:09] props: codice 0 in 0s - 
-[2026-12-23 01:16:09] bot_props: codice 0 in 1s - 
-[2026-12-23 01:17:32] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 01:19:35] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:21:16] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 129 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:21:17] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:21:17] props: codice 0 in 0s - 
-[2026-12-23 01:21:17] bot_props: codice 0 in 0s - 
-[2026-12-23 01:22:40] salvato: diretta
-[2026-12-23 01:23:23] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-23 01:23:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T01:23:23Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-23 01:23:24] salvato: rapido
-[2026-12-23 01:23:49] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:24:10] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 5 righe nuove (cambi)
-[2026-12-23 01:25:50] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 15 minuti fa: salto (5 richieste oggi)
-[2026-12-23 01:25:50] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 01:26:31] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 123 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:26:31] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:26:31] props: codice 0 in 0s - 
-[2026-12-23 01:26:32] bot_props: codice 0 in 0s - 
-[2026-12-23 01:27:55] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:27:58] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 01:31:39] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 118 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:31:40] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:31:40] props: codice 0 in 0s - 
-[2026-12-23 01:31:40] bot_props: codice 0 in 0s - 
-[2026-12-23 01:32:05] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:36:08] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:36:49] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 113 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:36:50] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:36:50] props: codice 0 in 0s - 
-[2026-12-23 01:36:50] bot_props: codice 0 in 0s - 
-[2026-12-23 01:38:13] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 01:40:18] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:40:59] pinnapi: codice 0 in 1s - 2026-12-23T01:40:59Z: partite NBA 7, cambiate 7, richieste oggi 6/40
-[2026-12-23 01:40:59] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 01:42:00] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 108 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:42:01] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:42:01] props: codice 0 in 0s - 
-[2026-12-23 01:42:01] bot_props: codice 0 in 0s - 
-[2026-12-23 01:44:24] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:44:25] espn_infortuni: codice 0 in 0s - Infortuni: 121 giocatori, 6 righe nuove (cambi)
-[2026-12-23 01:47:06] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 103 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:47:06] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:47:06] props: codice 0 in 0s - 
-[2026-12-23 01:47:07] bot_props: codice 0 in 0s - 
-[2026-12-23 01:48:32] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:48:35] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 01:52:16] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 98 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:52:17] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:52:17] props: codice 0 in 0s - 
-[2026-12-23 01:52:17] bot_props: codice 0 in 0s - 
-[2026-12-23 01:52:41] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:53:41] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T01:53:41Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-23 01:53:43] salvato: rapido
-[2026-12-23 01:56:03] pinnapi: codice 0 in 1s - 2026-12-23T01:56:03Z: partite NBA 7, cambiate 3, richieste oggi 7/40
-[2026-12-23 01:56:03] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 01:56:48] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 01:57:29] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 93 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 01:57:30] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 01:57:30] props: codice 0 in 0s - 
-[2026-12-23 01:57:30] bot_props: codice 0 in 0s - 
-[2026-12-23 01:58:52] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 02:01:01] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:02:42] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 87 min): minuti persi nuovi 27.7, in dubbio 43.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:02:43] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:02:43] props: codice 0 in 0s - 
-[2026-12-23 02:02:43] bot_props: codice 0 in 0s - 
-[2026-12-23 02:04:43] espn_infortuni: codice 0 in 0s - Infortuni: 121 giocatori, 4 righe nuove (cambi)
-[2026-12-23 02:05:08] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:07:49] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 82 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:07:50] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:07:50] props: codice 0 in 0s - 
-[2026-12-23 02:07:50] bot_props: codice 0 in 0s - 
-[2026-12-23 02:09:14] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:09:17] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 02:11:18] pinnapi: codice 0 in 1s - 2026-12-23T02:11:18Z: partite NBA 7, cambiate 2, richieste oggi 8/40
-[2026-12-23 02:11:18] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 02:12:59] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 77 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:12:59] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:12:59] props: codice 0 in 0s - 
-[2026-12-23 02:13:00] bot_props: codice 0 in 0s - 
-[2026-12-23 02:13:25] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:17:28] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:18:09] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 72 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:18:10] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:18:10] props: codice 0 in 0s - 
-[2026-12-23 02:18:11] bot_props: codice 0 in 1s - 
-[2026-12-23 02:19:34] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 02:21:38] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:23:20] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 67 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:23:20] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:23:20] props: codice 0 in 0s - 
-[2026-12-23 02:23:21] bot_props: codice 0 in 0s - 
-[2026-12-23 02:23:43] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-23 02:23:44] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T02:23:43Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
-[2026-12-23 02:23:45] salvato: rapido
-[2026-12-23 02:24:46] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
-[2026-12-23 02:25:49] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:26:30] pinnapi: codice 0 in 1s - 2026-12-23T02:26:30Z: partite NBA 10, cambiate 4, richieste oggi 9/40
-[2026-12-23 02:26:30] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 02:28:31] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 61 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:28:31] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:28:31] props: codice 0 in 0s - 
-[2026-12-23 02:28:32] bot_props: codice 0 in 0s - 
-[2026-12-23 02:29:57] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:30:00] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 02:33:41] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 56 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:33:42] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:33:42] props: codice 0 in 0s - 
-[2026-12-23 02:33:42] bot_props: codice 0 in 0s - 
-[2026-12-23 02:34:11] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:38:17] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:38:59] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 51 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:38:59] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:38:59] props: codice 0 in 0s - 
-[2026-12-23 02:39:00] bot_props: codice 0 in 0s - 
-[2026-12-23 02:40:22] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 02:41:43] pinnapi: codice 0 in 1s - 2026-12-23T02:41:43Z: partite NBA 10, cambiate 2, richieste oggi 10/40
-[2026-12-23 02:41:43] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
-[2026-12-23 02:42:26] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 127, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:44:07] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 46 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:44:07] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:44:07] props: codice 0 in 0s - 
-[2026-12-23 02:44:08] bot_props: codice 0 in 0s - 
-[2026-12-23 02:44:48] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
-[2026-12-23 02:46:35] diretta: codice 0 in 7s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 122, 1: 132} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:49:16] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 41 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
-[2026-12-23 02:49:17] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 02:49:17] props: codice 0 in 0s - 
-[2026-12-23 02:49:17] bot_props: codice 0 in 0s - 
-[2026-12-23 02:50:41] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 122, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 02:50:44] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 02:53:44] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T02:53:44Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-23 02:58:07] avvio, durata massima 335 minuti
+[2026-12-23 02:58:08] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC, TOR, WSH | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 32 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 02:58:08] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 02:58:09] props: codice 0 in 0s - 
+[2026-12-23 02:58:09] bot_props: codice 0 in 0s - 
+[2026-12-23 02:58:10] pinnapi: codice 0 in 1s - 2026-12-23T02:58:10Z: partite NBA 10, cambiate 5, richieste oggi 11/40
+[2026-12-23 02:58:13] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 122, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 02:58:13] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 1 righe nuove (cambi)
+[2026-12-23 02:58:16] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-23 02:58:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T02:58:16Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-23 02:58:18] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 02:58:18] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
+[2026-12-23 03:02:23] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 122, 1: 132} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 03:03:24] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 27 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 03:03:24] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 03:03:24] props: codice 0 in 0s - 
+[2026-12-23 03:03:25] bot_props: codice 0 in 0s - 
+[2026-12-23 03:08:25] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 22 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 03:08:26] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 03:08:26] props: codice 0 in 0s - 
+[2026-12-23 03:08:26] bot_props: codice 0 in 0s - 
+[2026-12-23 03:08:29] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 03:12:37] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 122, 1: 132} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 03:13:17] pinnapi: codice 0 in 0s - 2026-12-23T03:13:17Z: partite NBA 10, cambiate 4, richieste oggi 12/40
+[2026-12-23 03:13:38] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 16 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 03:13:38] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 03:13:38] props: codice 0 in 0s - 
+[2026-12-23 03:13:39] bot_props: codice 0 in 0s - 
+[2026-12-23 03:13:39] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
+[2026-12-23 03:18:19] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
+[2026-12-23 03:18:40] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 11 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 03:18:40] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 03:18:40] props: codice 0 in 0s - 
+[2026-12-23 03:18:40] bot_props: codice 0 in 0s - 
+[2026-12-23 03:18:43] eurolega: codice 0 in 3s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 03:22:46] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 122, 1: 132} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 03:23:47] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DET, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Dallas Mavericks (fra 6 min): minuti persi nuovi 27.7, in dubbio 0.0 | Stephen Curry (GS, 28) | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 03:23:47] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 03:23:47] props: codice 0 in 0s - 
+[2026-12-23 03:23:47] bot_props: codice 0 in 0s - 

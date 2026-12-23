@@ -29,6 +29,7 @@ jobs:
         env:
           PINNAPI_KEY: ${{ secrets.PINNAPI_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_TOKEN_EL: ${{ secrets.TELEGRAM_TOKEN_EL }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MAX_MIN: "335"
         run: python continuo.py

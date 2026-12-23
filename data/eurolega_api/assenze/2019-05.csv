@@ -1,0 +1,6 @@
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2019-05-17,E2018_257,ULK,IST,1,PCCD,"DATOME, LUIGI",23.3,non_in_box,,,uscito,1,2019-04-25,1
+2019-05-19,E2018_259,ULK,MAD,1,PCCD,"DATOME, LUIGI",23.3,non_in_box,,,uscito,2,2019-04-25,0
+2019-05-19,E2018_259,ULK,MAD,1,P001324,"DIXON, BOBBY",17.8,non_in_box,,,uscito,1,2019-05-17,1
+2019-05-19,E2018_259,MAD,ULK,0,P005757,"RANDOLPH, ANTHONY",22.6,non_in_box,,,uscito,1,2019-05-17,1
+2019-05-19,E2018_259,MAD,ULK,0,P006546,"TAYLOR, JEFFERY",17.0,non_in_box,,,uscito,1,2019-05-17,1

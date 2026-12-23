@@ -1,0 +1,10 @@
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2024-05-01,E2023_320,ULK,MCO,1,P011157,"MOTLEY, JOHNATHAN",18.5,non_in_box,,,ignoto,4,2024-04-05,0
+2024-05-01,E2023_320,MCO,ULK,0,P010588,"BROWN, JOHN",23.4,non_in_box,,,ignoto,1,2024-04-26,1
+2024-05-02,E2023_325,PAN,TEL,0,P012712,"HERNANGOMEZ, JUANCHO",15.4,non_in_box,,,ignoto,3,2024-04-23,0
+2024-05-03,E2023_324,ULK,MCO,1,P011157,"MOTLEY, JOHNATHAN",18.5,non_in_box,,,ignoto,5,2024-04-05,0
+2024-05-03,E2023_324,MCO,ULK,0,P010588,"BROWN, JOHN",23.4,non_in_box,,,ignoto,2,2024-04-26,0
+2024-05-07,E2023_329,TEL,PAN,0,P009863,"BALDWIN IV, WADE",26.0,non_in_box,,,uscito,1,2024-05-02,1
+2024-05-24,E2023_330,MAD,OLY,1,P009005,"DECK, GABRIEL",18.4,non_in_box,,,uscito,1,2024-05-01,1
+2024-05-26,E2023_332,ULK,OLY,0,P006961,"BIBEROVIC, TARIK",17.8,non_in_box,,,uscito,1,2024-05-24,1
+2024-05-26,E2023_333,MAD,PAN,1,P009005,"DECK, GABRIEL",18.4,non_in_box,,,uscito,2,2024-05-01,0

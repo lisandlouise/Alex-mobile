@@ -1,0 +1,3 @@
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2022-05-03,E2021_323,BAR,MUN,1,P006450,"HIGGINS, CORY",20.7,non_in_box,,,ignoto,15,2022-01-27,0
+2022-05-21,E2021_330,MAD,IST,1,P007982,"WILLIAMS-GOSS, NIGEL",17.3,non_in_box,,,uscito,1,2022-04-26,0

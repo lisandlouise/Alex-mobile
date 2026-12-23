@@ -1,0 +1,7 @@
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2021-05-28,E2020_325,MIL,BAR,0,P004117,"BROOKS, JEFF",14.4,0_min,,,uscito,1,2021-05-04,1
+2021-05-28,E2020_326,CSK,IST,1,P009035,"BOLOMBOY, JOEL",15.7,DNP,,,ignoto,6,2021-03-18,0
+2021-05-30,E2020_327,MIL,CSK,1,P004331,"DELANEY, MALCOLM",24.0,non_in_box,,,uscito,1,2021-05-28,1
+2021-05-30,E2020_327,MIL,CSK,1,P004117,"BROOKS, JEFF",14.4,0_min,,,uscito,2,2021-05-04,0
+2021-05-30,E2020_327,CSK,MIL,0,P001844,"HACKETT, DANIEL",24.1,non_in_box,,,uscito,1,2021-05-28,1
+2021-05-30,E2020_328,BAR,IST,1,P005099,"HANGA, ADAM",14.6,0_min,,,uscito,1,2021-05-28,1

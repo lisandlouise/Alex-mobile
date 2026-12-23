@@ -1,0 +1,3 @@
+data,event,squadra,avversario,casa,pid,nome,min_medi,stato,motivo_box,motivo_noto,tipo_motivo,partite_consecutive_assente,ultima_partita_giocata,nuova_assenza
+2016-05-15,E2015_249,BAS,TIV,1,P001392,"CAUSEUR, FABIEN",26.8,DNP,,,uscito,1,2016-05-13,1
+2016-05-15,E2015_249,TIV,BAS,0,P005757,"RANDOLPH, ANTHONY",27.3,non_in_box,,,uscito,1,2016-05-13,1

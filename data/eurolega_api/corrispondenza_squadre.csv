@@ -1,0 +1,40 @@
+id_diretta,nome_diretta_eurolega,nomi_diretta_visti,codice_api,nome_api,partite_riconosciute,fiducia_codice,stagioni_eurolega,campionati_trovati,nomi_nei_campionati,metodo_campionato,da_controllare
+ncLyc03K,Alba Berlin,Alba Berlin,BER,ALBA BERLIN,197,1.0,6,,,,1
+ny4KlAOf,Anadolu Efes,Anadolu Efes,IST,ANADOLU EFES ISTANBUL,397,1.0,12,,,,1
+8CRfmy39,Bamberg,Bamberg,BAM,BROSE BAMBERG,82,1.0,3,,,,1
+EDQLcAfL,Barcellona,Barcellona,BAR,FC BARCELONA,405,1.0,12,,,,1
+8zQPdU9R,Baskonia,Baskonia,BAS,BASKONIA VITORIA-GASTEIZ,386,1.0,12,,,,1
+6LstMRPo,Bayern,Bayern,MUN,FC BAYERN MUNICH,303,1.0,10,,,,1
+hE4Gkj9l,Besiktas,Besiktas,BES,BESIKTAS ISTANBUL,19,1.0,1,,,,1
+6s1E9IqE,Buducnost,Buducnost,BUD,BUDUCNOST VOLI PODGORICA,30,1.0,1,,,,1
+0Iloy9Ie,CSKA Mosca,CSKA Mosca,CSK,CSKA MOSCOW,227,1.0,7,,,,1
+Yc2ZR7qq,Cedevita,Cedevita,CED,CEDEVITA ZAGREB,24,1.0,1,,,,1
+ATi7i18t,Darussafaka,Darussafaka,DAR,DARUSSAFAKA DOGUS ISTANBUL,88,1.0,3,,,,1
+b7EUA43e,Dubai,Dubai,DUB,DUBAI BASKETBALL,56,1.0,2,,,,1
+rDhoZR1l,Fenerbahce,Fenerbahce,ULK,FENERBAHCE BEKO ISTANBUL,413,1.0,12,,,,1
+QR2OmUw1,Galatasaray,Galatasaray,GAL,GALATASARAY ODEABANK ISTANBUL,29,1.0,1,,,,1
+QmfIiWgr,Gran Canaria,Gran Canaria,CAN,HERBALIFE GRAN CANARIA,30,1.0,1,,,,1
+x0WjVzjP,Hapoel Tel Aviv,Hapoel Tel Aviv,HTA,HAPOEL IBI TEL AVIV,61,1.0,2,,,,1
+4phclwNB,Karsiyaka,Karsiyaka,KSK,PINAR KARSIYAKA IZMIR,10,1.0,1,,,,1
+Igatxk3k,Khimki M.,Khimki M.,KHI,KHIMKI MOSCOW REGION,147,1.0,5,,,,1
+E99wxkLM,Limoges,Limoges,LMG,LIMOGES CSP,10,1.0,1,,,,1
+Ea3oNjfe,Lokomotiv Kuban,Lokomotiv Kuban,TIV,LOKOMOTIV KUBAN KRASNODAR,30,1.0,1,,,,1
+KrXB5aC1,Lyon-Villeurbanne,Lyon-Villeurbanne,ASV,LDLC ASVEL VILLEURBANNE,252,1.0,8,,,,1
+nLuro05B,Maccabi Tel Aviv,Maccabi Tel Aviv,TEL,MACCABI PLAYTIKA TEL AVIV,366,1.0,12,,,,1
+YFxc9UAj,Monaco,Monaco,MCO,AS MONACO,201,1.0,5,,,,1
+tUT82gR9,Olimpia Milano,Olimpia Milano,MIL,EA7 EMPORIO ARMANI MILAN,362,1.0,12,,,,1
+ptNXXDf6,Olympiakos,Olympiakos,OLY,OLYMPIACOS PIRAEUS,407,1.0,12,,,,1
+bqRyXX9C,Panathinaikos,Panathinaikos,PAN,PANATHINAIKOS AKTOR ATHENS,395,1.0,12,,,,1
+CdCP6AWf,Paris,Paris,PRS,PARIS BASKETBALL,94,1.0,3,,,,1
+GAiz1YL6,Partizan,Partizan,PAR,PARTIZAN MOZZART BET BELGRADE,161,1.0,5,,,,1
+MP6gLUO7,Real Madrid,Real Madrid,MAD,REAL MADRID,422,1.0,12,,,,1
+CQMh2ve4,Sassari,Sassari,SAS,DINAMO BANCO DI SARDEGNA SASSARI,9,1.0,1,,,,1
+6uAuZ6Pt,Stella Rossa,Stella Rossa,RED,CRVENA ZVEZDA MTS BELGRADE,341,1.0,11,,,,1
+Srews2dH,Strasburgo,Strasburgo,STR,STRASBOURG,10,1.0,1,,,,1
+K6HkdCoR,Unicaja,Unicaja,MAL,UNICAJA MALAGA,53,1.0,2,,,,1
+rTWGEhHR,Unics Kazan,Unics Kazan,UNK,UNICS KAZAN,55,1.0,2,,,,1
+6w8lqYGE,Valencia,Valencia,PAM,VALENCIA BASKET,221,1.0,7,,,,1
+YwDFycYd,Virtus Bologna,Virtus Bologna,VIR,VIRTUS SEGAFREDO BOLOGNA,161,1.0,5,,,,1
+6JbDYvUs,Zalgiris Kaunas,Zalgiris Kaunas,ZAL,ZALGIRIS KAUNAS,380,1.0,12,,,,1
+z3T8GEnF,Zenit Petersburg,Zenit Petersburg,DYR,ZENIT ST PETERSBURG,90,1.0,3,,,,1
+r1BJiCyi,Zielona Gora,Zielona Gora,GSS,STELMET ZIELONA GORA,10,1.0,1,,,,1

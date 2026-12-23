@@ -55,11 +55,14 @@ TASKS = [
     ("registro", [PY, "registro.py"], 300, lambda h: 1800),
     ("eurolega", [PY, "scripts/collect_diretta_eurolega.py", "--mode", "aggiorna", "--max-minutes", "4"], 480, lambda h: 600),
     ("reg_eurolega", [PY, "registro_eurolega.py"], 120, lambda h: 900),
+    ("campionati", [PY, "scripts/collect_diretta_campionati.py", "--mode", "aggiorna"], 600, lambda h: 21600),
+    ("api_eurolega", [PY, "scripts/collect_euroleague_api.py", "--mode", "aggiorna"], 720, lambda h: 21600),
+    ("assenze_eurolega", [PY, "ricostruisci_assenze_eurolega.py"], 300, lambda h: 21600),
 ]
 BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")
 SAVES = [
     ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/diretta_eurolega/live", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
-    ("diretta", ["data/diretta_nba", "data/diretta_eurolega"], 7200),
+    ("diretta", ["data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api"], 7200),
 ]
 
 
@@ -127,7 +130,7 @@ def main():
                 saved[name] = time.time()
         time.sleep(TICK)
     log("fine del tempo: salvataggio finale")
-    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/registro", "data/props"], "finale")
+    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api", "data/registro", "data/props"], "finale")
 
 
 if __name__ == "__main__":

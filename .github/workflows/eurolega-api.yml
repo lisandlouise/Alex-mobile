@@ -1,0 +1,72 @@
+name: Tabellini Eurolega (API) e assenze
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "prova = 2 partite di 3 stagioni per controllare il formato (da lanciare per primo), storico = scarica le stagioni, export = ricrea solo i riassunti"
+        type: choice
+        options: [prova, storico, export]
+        default: prova
+      seasons:
+        description: "Anni di inizio stagione separati da virgola (vuoto = 2015 ... 2026), es. 2015,2016"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eurolega-api
+  cancel-in-progress: false
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Tabellini dall'API ufficiale
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          SEASONS: ${{ github.event.inputs.seasons }}
+        run: |
+          python scripts/collect_euroleague_api.py --mode "$MODE" --seasons "$SEASONS" --max-minutes 300
+
+      - name: Assenze di rotazione (stesso metodo dell'NBA)
+        if: always() && github.event.inputs.mode != 'prova'
+        continue-on-error: true
+        run: python ricostruisci_assenze_eurolega.py
+
+      - name: Tabella di corrispondenza dei nomi delle squadre
+        if: always() && github.event.inputs.mode != 'prova'
+        continue-on-error: true
+        run: python corrispondenza_squadre.py
+
+      - name: Salva i dati nel repository
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data/eurolega_api
+          git add data/eurolega_api
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da salvare"
+          else
+            git commit -m "Tabellini Eurolega e assenze"
+            ok=0
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                ok=1
+                break
+              fi
+              sleep 8
+            done
+            if [ "$ok" != "1" ]; then
+              echo "ERRORE: salvataggio nel repository non riuscito"
+              exit 1
+            fi
+          fi

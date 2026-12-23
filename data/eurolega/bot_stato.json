@@ -1,11 +1,14 @@
 {
- "offset": 0,
+ "offset": 402999141,
  "cassa_iniziale": null,
  "cassa": null,
  "cassa_max": null,
  "pausa": false,
  "stop": false,
- "attesa": null,
+ "attesa": {
+  "gid": "f38yuOKb",
+  "t": 1798050951.5680246
+ },
  "avvisi": {
   "f38yuOKb": {
    "mod": "PROVA",

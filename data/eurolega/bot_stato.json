@@ -6,7 +6,17 @@
  "pausa": false,
  "stop": false,
  "attesa": null,
- "avvisi": {},
+ "avvisi": {
+  "f38yuOKb": {
+   "mod": "PROVA",
+   "t": 1798049357.4260805,
+   "t_foto": 1798049336,
+   "q": 2.2,
+   "book": "Sisal/PokerStars",
+   "in_regola": true,
+   "fuori": false
+  }
+ },
  "anteprima": "2026-12-23",
  "riepilogo": "2026-12-23",
  "settimana": "",

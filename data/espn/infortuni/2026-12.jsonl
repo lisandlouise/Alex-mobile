@@ -2394,3 +2394,7 @@
 {"team":"Dallas Mavericks","n":"P.J. Washington","pos":"F","s":"Out","d":"2026-12-16T23:07Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Finger","location":"Arm","detail":"Sprain","side":"Left","returnDate":"2026-12-29"},"c":"Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.","t":1798063538,"a":"4278078","ev":"chg"}
 {"t":1798065976,"a":"3934672","team":"New York Knicks","n":"Jalen Brunson","ev":"gone","s":"Day-To-Day"}
 {"t":1798065976,"a":"5099752","team":"Philadelphia 76ers","n":"Rayan Rupert","ev":"gone","s":"Day-To-Day"}
+{"team":"Portland Trail Blazers","n":"Robert Williams III","pos":"C","s":"Day-To-Day","d":"2026-12-22T22:10Z","det":{},"c":"Williams (knee) is questionable for Wednesday's game in Boston.","t":1798067879,"a":"4066211","ev":"chg"}
+{"team":"Washington Wizards","n":"Anthony Davis","pos":"F","s":"Out","d":"2026-12-23T23:01Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Back","location":"Torso","detail":"Soreness","returnDate":"2026-12-26"},"c":"Davis (back) has been ruled out for Wednesday's game against Cleveland.","t":1798067879,"a":"6583","ev":"chg"}
+{"t":1798067879,"a":"2990992","team":"Houston Rockets","n":"Marcus Smart","ev":"gone","s":"Day-To-Day"}
+{"t":1798067879,"a":"4433192","team":"Houston Rockets","n":"Tari Eason","ev":"gone","s":"Day-To-Day"}

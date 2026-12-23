@@ -29,7 +29,7 @@ STAGIONI_DEFAULT = "2015-16,2016-17,2017-18,2018-19,2019-20,2020-21,2021-22,2022
 # Numeri delle stagioni su diretta.it, trovati dal modo 'scopri' il 21/12/2026 (torneo YJaj0Opm, paese 6)
 IDS_NOTI = {"2014-15": "160", "2015-16": "165", "2016-17": "167", "2017-18": "168", "2018-19": "169", "2019-20": "170",
             "2020-21": "171", "2021-22": "172", "2022-23": "176", "2023-24": "183", "2024-25": "184", "2025-26": "187", "2026-27": "190"}
-SOGLIE_FOTO = [24, 6, 1, 0.25]       # ore all'inizio a cui si vuole una fotografia (piu' la prima, appena la partita entra nelle 48 ore)
+SOGLIE_FOTO = [24, 6, 1, 0.75, 0.4167, 0.25]       # ore all'inizio a cui si vuole una fotografia (piu' la prima, appena la partita entra nelle 48 ore)
 
 
 def log(m):
@@ -195,7 +195,7 @@ def carica_ids():
 
 
 def snapshot_due_eurolega(g, now):
-    """Fotografie larghe: la prima appena la partita entra nelle 48 ore, poi una per ciascuna soglia (24h, 6h, 1h, 15 minuti prima).
+    """Fotografie larghe: la prima appena la partita entra nelle 48 ore, poi una per ciascuna soglia (24h, 6h, 1h, 45, 25 e 15 minuti prima).
     Una fotografia fallita si ripete dopo un'ora."""
     if g.get("st") != D.STATUS_SCHEDULED or not g.get("ts"):
         return False

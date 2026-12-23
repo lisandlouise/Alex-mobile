@@ -1,56 +1,3 @@
-[2026-12-23 19:40:50] eurolega: codice 0 in 3s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 19:43:14] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 437 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 437 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 467 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 19:43:14] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 19:43:14] props: codice 0 in 0s - 
-[2026-12-23 19:43:15] bot_props: codice 0 in 1s - 
-[2026-12-23 19:43:15] bot_eurolega: codice 0 in 0s - 
-[2026-12-23 19:43:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-23 19:44:16] espn_infortuni: codice 0 in 0s - Infortuni: 124 giocatori, 2 righe nuove (cambi)
-[2026-12-23 19:45:12] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 19:45:14] eurolega: codice 0 in 2s - Calendario: 249 record, 2 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 19:48:17] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 432 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 432 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 462 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 19:48:18] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 19:48:18] props: codice 0 in 0s - 
-[2026-12-23 19:48:19] bot_props: codice 0 in 1s - 
-[2026-12-23 19:48:19] bot_eurolega: codice 0 in 0s - 
-[2026-12-23 19:48:19] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-23 19:49:33] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 19:49:36] eurolega: codice 0 in 3s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 19:52:38] salvato: rapido (10 file)
-[2026-12-23 19:53:21] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 427 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 427 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 457 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 19:53:22] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 19:53:22] props: codice 0 in 0s - 
-[2026-12-23 19:53:22] bot_props: codice 0 in 0s - 
-[2026-12-23 19:53:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T19:53:23Z UTC | registrazione: 15 partite oggi, 1 con la regola |   Washington Wizards - Cleveland Cavaliers: gia' registrata | righe totali 11, nuove 0, completate 0
-[2026-12-23 19:53:23] bot_eurolega: codice 0 in 1s - 
-[2026-12-23 19:53:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-23 19:53:58] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 19:54:00] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 19:54:00] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 6 chiuse
-[2026-12-23 19:54:21] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 30 minuti fa: salto (20 richieste oggi)
-[2026-12-23 19:58:14] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 19:58:17] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 19:58:40] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 421 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 421 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 451 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 19:58:40] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 19:58:41] props: codice 0 in 0s - 
-[2026-12-23 19:58:41] bot_props: codice 0 in 1s - 
-[2026-12-23 19:58:42] bot_eurolega: codice 0 in 1s - 
-[2026-12-23 19:58:43] salvato: bot eurolega (1 file)
-[2026-12-23 20:02:41] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 20:02:44] eurolega: codice 0 in 3s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 20:03:47] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 416 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 416 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 446 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 20:03:47] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 20:03:48] props: codice 0 in 0s - 
-[2026-12-23 20:03:48] bot_props: codice 0 in 0s - 
-[2026-12-23 20:03:49] bot_eurolega: codice 0 in 0s - 
-[2026-12-23 20:03:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-23 20:04:29] espn_infortuni: codice 0 in 0s - Infortuni: 124 giocatori, 5 righe nuove (cambi)
-[2026-12-23 20:07:02] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 20:07:07] eurolega: codice 0 in 4s - Calendario: 251 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 20:09:10] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 411 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 411 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 441 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 20:09:10] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
-[2026-12-23 20:09:10] props: codice 0 in 0s - 
-[2026-12-23 20:09:11] bot_props: codice 0 in 0s - 
 [2026-12-23 20:09:11] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 7 chiuse
 [2026-12-23 20:09:11] bot_eurolega: codice 0 in 0s - 
 [2026-12-23 20:09:12] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
@@ -298,3 +245,56 @@
 [2026-12-23 22:22:08] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-23 22:23:46] diretta: codice 0 in 19s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-23 22:23:50] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-23 22:23:52] salvato: rapido (11 file)
+[2026-12-23 22:24:32] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-23T22:24:32Z UTC | registrazione: 15 partite oggi, 1 con la regola |   Washington Wizards - Cleveland Cavaliers: gia' registrata | righe totali 11, nuove 0, completate 0
+[2026-12-23 22:24:33] bot_eurolega: codice 0 in 1s - 
+[2026-12-23 22:24:33] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-23 22:24:57] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 275 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 275 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 305 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
+[2026-12-23 22:24:57] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 22:24:57] props: codice 0 in 0s - 
+[2026-12-23 22:24:58] bot_props: codice 0 in 0s - 
+[2026-12-23 22:25:58] espn_infortuni: codice 0 in 0s - Infortuni: 123 giocatori, 0 righe nuove (cambi)
+[2026-12-23 22:26:18] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-23 22:26:39] pinnapi: codice 0 in 1s - 2026-12-23T22:26:39Z: partite NBA 15, cambiate 4, richieste oggi 23/40
+[2026-12-23 22:28:13] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:29:34] bot_eurolega: codice 0 in 1s - 
+[2026-12-23 22:29:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-23 22:30:18] totale: codice 0 in 4s -   Los Angeles Lakers - Denver Nuggets (fra 270 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 270 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 300 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
+[2026-12-23 22:30:18] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 22:30:18] props: codice 0 in 0s - 
+[2026-12-23 22:30:19] bot_props: codice 0 in 0s - 
+[2026-12-23 22:32:40] diretta: codice 0 in 21s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:32:42] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 22:34:43] bot_eurolega: codice 0 in 1s - 
+[2026-12-23 22:34:45] salvato: bot eurolega (1 file)
+[2026-12-23 22:35:28] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 265 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 265 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 295 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
+[2026-12-23 22:35:28] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 22:35:29] props: codice 0 in 0s - 
+[2026-12-23 22:35:29] bot_props: codice 0 in 0s - 
+[2026-12-23 22:37:05] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:39:45] bot_eurolega: codice 0 in 0s - 
+[2026-12-23 22:39:46] salvataggio bot eurolega: niente da salvare (21 file del repository aggiornati)
+[2026-12-23 22:40:49] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 259 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 259 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 289 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
+[2026-12-23 22:40:50] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 22:40:50] props: codice 0 in 0s - 
+[2026-12-23 22:40:51] bot_props: codice 0 in 0s - 
+[2026-12-23 22:41:32] diretta: codice 0 in 21s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:41:32] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-23 22:41:53] pinnapi: codice 0 in 1s - 2026-12-23T22:41:53Z: partite NBA 15, cambiate 8, richieste oggi 24/40
+[2026-12-23 22:42:55] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 22:44:56] bot_eurolega: codice 0 in 1s - 
+[2026-12-23 22:44:57] salvataggio bot eurolega: niente da salvare (5 file del repository aggiornati)
+[2026-12-23 22:45:51] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:46:15] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 254 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 254 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 284 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
+[2026-12-23 22:46:15] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (1 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 871 righe quote
+[2026-12-23 22:46:16] props: codice 0 in 0s - 
+[2026-12-23 22:46:16] bot_props: codice 0 in 1s - 
+[2026-12-23 22:46:16] espn_infortuni: codice 0 in 0s - Infortuni: 123 giocatori, 2 righe nuove (cambi)
+[2026-12-23 22:50:18] diretta: codice 0 in 21s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:50:18] bot_eurolega: codice 0 in 0s - 
+[2026-12-23 22:50:19] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-23 22:51:22] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 249 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 249 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 279 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
+[2026-12-23 22:51:22] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 871 righe quote
+[2026-12-23 22:51:23] props: codice 0 in 0s - 
+[2026-12-23 22:51:23] bot_props: codice 0 in 1s - 
+[2026-12-23 22:53:06] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0

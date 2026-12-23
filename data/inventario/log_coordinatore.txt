@@ -1,9 +1,3 @@
-[2026-12-23 20:09:11] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 7 chiuse
-[2026-12-23 20:09:11] bot_eurolega: codice 0 in 0s - 
-[2026-12-23 20:09:12] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-23 20:09:32] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 45 minuti fa: salto (20 richieste oggi)
-[2026-12-23 20:11:27] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 20:11:30] eurolega: codice 0 in 2s - Calendario: 251 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-23 20:14:33] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 405 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 405 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Golden State Warriors (fra 435 min): minuti persi nuovi 22.2, in dubbio 0.0 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
 [2026-12-23 20:14:33] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
 [2026-12-23 20:14:33] props: codice 0 in 0s - 
@@ -298,3 +292,9 @@
 [2026-12-23 22:51:23] props: codice 0 in 0s - 
 [2026-12-23 22:51:23] bot_props: codice 0 in 1s - 
 [2026-12-23 22:53:06] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-23 22:54:08] salvato: rapido (12 file)
+[2026-12-23 22:54:42] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 22:54:42] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T22:54:42Z UTC | registrazione: 15 partite oggi, 1 con la regola |   Washington Wizards - Cleveland Cavaliers: gia' registrata | righe totali 11, nuove 0, completate 0
+[2026-12-23 22:55:22] bot_eurolega: codice 0 in 0s - 
+[2026-12-23 22:55:23] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-23 22:56:43] fine del tempo: salvataggio finale

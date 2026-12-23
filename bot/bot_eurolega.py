@@ -16,6 +16,7 @@ SECRETS: TELEGRAM_TOKEN_EL (un SECONDO bot Telegram, cosi' non si mescola con il
 se li "mangiano" a vicenda) e TELEGRAM_CHAT_ID (lo stesso del bot props). Senza TELEGRAM_CHAT_ID il bot risponde a chi gli scrive con il
 suo chat id. Esce sempre con 0. Solo libreria standard.
 """
+import unicodedata
 import csv, datetime, glob, json, math, os, pathlib, re, statistics, sys, time, traceback, urllib.request
 from zoneinfo import ZoneInfo
 
@@ -29,6 +30,12 @@ os.chdir(RADICE)
 STAGIONE = os.environ.get("STAGIONE", "2026-27")
 MODALITA_REALE_DA = os.environ.get("MODALITA_REALE_DA", "2027-01-01")   # prima di questa data (ora italiana): PROVA
 QUOTA_MIN = float(os.environ.get("QUOTA_MIN", "2.00"))
+# CAMPO NEUTRO: squadre di casa che oggi NON giocano nel proprio palazzetto (nome come lo scrive Diretta, separati da virgola).
+# Per le loro partite in casa l'avviso esce "CAMPO NEUTRO - solo finta", senza puntata, e la riga e' FINTA (mercato EL_CASA_NEUTRO).
+# Quando tornano a giocare a casa (Israele: previsto da fine gennaio/febbraio) si toglie il nome dalla lista.
+CAMPO_NEUTRO = [x.strip() for x in os.environ.get("CAMPO_NEUTRO", "Maccabi Tel Aviv,Hapoel Tel Aviv").split(",") if x.strip()]
+# Singole partite spostate in campo neutro: "Casa>Ospite" (separate da punto e virgola), oppure "id:CODICE" della partita.
+PARTITE_NEUTRE = [x.strip() for x in os.environ.get("PARTITE_NEUTRE", "Fenerbahce>Maccabi Tel Aviv;Fenerbahce>Hapoel Tel Aviv").split(";") if x.strip()]
 A_MOD, B_MOD = float(os.environ.get("A_MOD", "1.03")), float(os.environ.get("B_MOD", "0.17"))
 EV_MIN = float(os.environ.get("EV_MIN", "0.02"))            # per "gioca se quota >="
 N_FISSE = int(os.environ.get("N_FISSE", "30"))               # prime giocate: puntata fissa
@@ -61,7 +68,7 @@ UTC = datetime.timezone.utc
 ETICHETTE = {"419": "bet365", "159": "Sisal/PokerStars", "199": "Sisal/PokerStars",
              "188": "Betflag/Lottomatica", "823": "Betflag/Lottomatica", "335": "Betflag/Lottomatica"}
 LETTERE = {"b": "bet365", "s": "Sisal/PokerStars", "p": "Sisal/PokerStars", "f": "Betflag/Lottomatica", "l": "Betflag/Lottomatica"}
-COLONNE = ["data", "id", "casa", "ospite", "inizio_utc", "modalita", "quota_apertura_migliore", "quota_avviso", "book_avviso", "quota_presa",
+COLONNE = ["campo_neutro", "data", "id", "casa", "ospite", "inizio_utc", "modalita", "quota_apertura_migliore", "quota_avviso", "book_avviso", "quota_presa",
            "book_preso", "importo", "ora_giocata_utc", "p_mercato", "p_modello", "ev", "movimento", "titolare_casa_fuori", "stato", "motivo",
            "punteggio", "esito", "profitto", "cassa_prima", "puntata_suggerita", "ora_avviso_utc", "quota_ultima", "profitto_teorico"]
 
@@ -196,6 +203,27 @@ def novig(a, b):
     return pa / (pa + pb)
 
 
+def _norm(x):
+    x = unicodedata.normalize("NFKD", str(x or "")).encode("ascii", "ignore").decode().lower()
+    return " ".join(x.split())
+
+
+def campo_neutro(g):
+    """True se la squadra di casa non gioca nel proprio palazzetto (lista CAMPO_NEUTRO o partita in PARTITE_NEUTRE)."""
+    casa, osp = _norm(g.get("hn")), _norm(g.get("an"))
+    if any(_norm(n) and _norm(n) == casa for n in CAMPO_NEUTRO):
+        return True
+    for e in PARTITE_NEUTRE:
+        if e.lower().startswith("id:"):
+            if str(g.get("id")) == e[3:].strip():
+                return True
+        elif ">" in e:
+            c, _, o = e.partition(">")
+            if _norm(c) == casa and _norm(o) == osp:
+                return True
+    return False
+
+
 def regular_season(g):
     s = (g.get("stg") or "").lower()
     return not any(k in s for k in ("play", "final", "super", "star"))
@@ -274,7 +302,7 @@ def cassa_di(st, mod):
 
 def stake(st, mod, v, rows):
     """(importo in euro o None se manca la cassa, percentuale della cassa)."""
-    n = sum(1 for r in rows.values() if r["modalita"] == mod and r["stato"] == "giocata")
+    n = sum(1 for r in rows.values() if r["modalita"] == mod and r["stato"] == "giocata" and r.get("campo_neutro") != "si")
     if n < N_FISSE:
         frac = PUNTATA_FISSA
     else:
@@ -300,9 +328,9 @@ def nome_partita(g):
     return "%s – %s" % (g.get("hn"), g.get("an"))
 
 
-def testo_avviso(g, v, mod, imp, frac, intest="", scaduta_min=None):
+def testo_avviso(g, v, mod, imp, frac, intest="", scaduta_min=None, neutro=False):
     ora = roma(g["ts"]).strftime("%H:%M")
-    prefisso = "🏀🇪🇺 " + ("PROVA · " if mod == "PROVA" else "")
+    prefisso = "🏀🇪🇺 " + ("⚠️ CAMPO NEUTRO – solo finta · " if neutro else "PROVA · " if mod == "PROVA" else "")
     righe = [prefisso + (intest + " " if intest else "") + "%s · %s" % (nome_partita(g), ora),
              "Casa sfavorita · mercato %s → modello %s" % (pct(v["pm"]), pct(v["p"]))]
     alt = " · ".join("%s %s" % (k, it(q)) for k, q in v["altri"])
@@ -310,7 +338,9 @@ def testo_avviso(g, v, mod, imp, frac, intest="", scaduta_min=None):
     if v["ap"]:
         fr = {"su": "⬆️ (quota salita: segnale forte)", "giu": "⬇️ (quota scesa)", "ferma": "(ferma)"}[v["mov"]]
         righe.append("Apertura %s → ora %s %s" % (it(v["ap"]), it(v["q"]), fr))
-    if imp is None:
+    if neutro:
+        puntata = "Nessuna puntata suggerita (solo finta)"
+    elif imp is None:
         puntata = "Puntata: %s della cassa (imposta la cassa con /cassa 1000)" % pct(frac, 1)
     else:
         puntata = "Puntata: %d € (%s cassa)" % (imp, pct(frac, 1))
@@ -322,6 +352,8 @@ def testo_avviso(g, v, mod, imp, frac, intest="", scaduta_min=None):
     nota = _ST.pop("nota_tetto", "")
     if nota:
         righe.append(nota)
+    if neutro:
+        righe.append("%s non gioca nel proprio palazzetto: il vantaggio casa non vale, la regola non e' verificata qui. Se vuoi registrarla come finta scrivi anche l'importo finto." % g.get("hn"))
     righe.append("Manca un titolare della casa? [Sì] [No]")
     return "\n".join(righe)
 
@@ -334,8 +366,8 @@ def tastiera_avviso(gid, completa=True):
 
 
 # ------------------------------------------------------------------ avvisi
-def riga_nuova(g, v, mod, imp, frac, ora_avviso):
-    return {"data": roma(g["ts"]).strftime("%Y-%m-%d"), "id": g["id"], "casa": g.get("hn", ""), "ospite": g.get("an", ""), "inizio_utc": iso(g["ts"]),
+def riga_nuova(g, v, mod, imp, frac, ora_avviso, neutro=False):
+    return {"campo_neutro": "si" if neutro else "", "data": roma(g["ts"]).strftime("%Y-%m-%d"), "id": g["id"], "casa": g.get("hn", ""), "ospite": g.get("an", ""), "inizio_utc": iso(g["ts"]),
             "modalita": mod, "quota_apertura_migliore": v["ap"] or "", "quota_avviso": v["q"], "book_avviso": v["book"], "quota_presa": "",
             "book_preso": "", "importo": "", "ora_giocata_utc": "", "p_mercato": round(v["pm"], 4), "p_modello": round(v["p"], 4),
             "ev": round(v["ev"], 4), "movimento": v["mov"], "titolare_casa_fuori": "", "stato": "senza_risposta", "motivo": "", "punteggio": "",
@@ -366,18 +398,19 @@ def avvisi(st, now, games, live, rows):
             continue
         ap = apertura_migliore(g)
         v = valuta(g, f, ap)
-        mod = modalita(g["ts"])
+        neu = campo_neutro(g)
+        mod = "PROVA" if neu else modalita(g["ts"])
         eta = (now - f["t"]) / 60.0
         if a is None:
             if not v["in_regola"]:
                 continue
             if eta > 30 and m > 40:
                 continue                                  # quote vecchie: si aspetta la fotografia di -60
-            imp, frac = stake(st, mod, v, rows)
-            ok = invia(testo_avviso(g, v, mod, imp, frac, scaduta_min=int(eta) if eta > 30 else None), tastiera_avviso(gid))
+            imp, frac = (None, 0.0) if neu else stake(st, mod, v, rows)
+            ok = invia(testo_avviso(g, v, mod, imp, frac, scaduta_min=int(eta) if eta > 30 else None, neutro=neu), tastiera_avviso(gid))
             if ok:
-                st["avvisi"][gid] = {"mod": mod, "t": now, "t_foto": f["t"], "q": v["q"], "book": v["book"], "in_regola": True, "fuori": False}
-                rows[gid] = riga_nuova(g, v, mod, imp, frac, now)
+                st["avvisi"][gid] = {"mod": mod, "t": now, "t_foto": f["t"], "q": v["q"], "book": v["book"], "in_regola": True, "fuori": False, "neutro": neu}
+                rows[gid] = riga_nuova(g, v, mod, imp, frac, now, neutro=neu)
                 st["scritto"] = True
                 log("avviso inviato: %s" % nome_partita(g))
             continue
@@ -386,13 +419,14 @@ def avvisi(st, now, games, live, rows):
         if f["t"] <= a["t_foto"]:
             continue
         if not v["in_regola"] and a.get("in_regola"):
-            invia("🏀🇪🇺 %s%s · non più in regola: la quota migliore è scesa a %s (%s)." % ("PROVA · " if a["mod"] == "PROVA" else "", nome_partita(g), it(v["q"]), v["book"]))
+            invia("🏀🇪🇺 %s%s · non più in regola: la quota migliore è scesa a %s (%s)." % ("CAMPO NEUTRO · " if a.get("neutro") else "PROVA · " if a["mod"] == "PROVA" else "", nome_partita(g), it(v["q"]), v["book"]))
             a["in_regola"], a["t_foto"], a["q"] = False, f["t"], v["q"]
             st["scritto"] = True
         elif v["in_regola"] and (not a.get("in_regola") or abs(v["q"] - a["q"]) >= SOGLIA_AGG - 1e-9) and m <= AGG_MIN + 7:
-            imp, frac = stake(st, a["mod"], v, rows)
+            neu = bool(a.get("neutro"))
+            imp, frac = (None, 0.0) if neu else stake(st, a["mod"], v, rows)
             libera = r is not None and r["stato"] == "senza_risposta"
-            if invia(testo_avviso(g, v, a["mod"], imp, frac, intest="AGGIORNATO"), tastiera_avviso(gid, libera)):
+            if invia(testo_avviso(g, v, a["mod"], imp, frac, intest="AGGIORNATO", neutro=neu), tastiera_avviso(gid, libera)):
                 a["in_regola"], a["t_foto"], a["q"], a["book"] = True, f["t"], v["q"], v["book"]
                 if r is not None and r["stato"] == "senza_risposta":
                     r.update(quota_avviso=v["q"], book_avviso=v["book"], p_mercato=round(v["pm"], 4), p_modello=round(v["p"], 4), ev=round(v["ev"], 4),
@@ -418,7 +452,7 @@ def anteprima(st, now, games, live):
         v = valuta(g, f, apertura_migliore(g))
         if v["q"] >= ANTEPRIMA_QUOTA:
             righe.append("%s · %s · quota casa %s (%s)%s" % (roma(g["ts"]).strftime("%H:%M"), nome_partita(g), it(v["q"]), v["book"],
-                                                             " ✅ già in regola" if v["in_regola"] else " · vicina"))
+                                                             (" ⚠️ campo neutro, solo finta" if campo_neutro(g) else " ✅ già in regola") if v["in_regola"] else " · vicina"))
     st["anteprima"] = oggi
     st["scritto"] = True
     mod = modalita(now + 86400)

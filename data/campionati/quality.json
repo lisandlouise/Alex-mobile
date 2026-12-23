@@ -3,21 +3,21 @@
   "2015-16": {
    "partite": 189,
    "finite": 189,
-   "controllate": 188,
-   "con_almeno_un_book": 188,
+   "controllate": 189,
+   "con_almeno_un_book": 189,
    "book": {
     "372 WilliamHill.it": {
      "testa_a_testa": {
-      "partite": 179,
+      "partite": 180,
       "chiusura_uguale_apertura": 43,
-      "quota_congelata": 0.24
+      "quota_congelata": 0.239
      }
     },
     "419 bet365.it": {
      "testa_a_testa": {
-      "partite": 188,
+      "partite": 189,
       "chiusura_uguale_apertura": 37,
-      "quota_congelata": 0.197
+      "quota_congelata": 0.196
      }
     }
    }
@@ -2532,48 +2532,48 @@
   "2018-19": {
    "partite": 328,
    "finite": 328,
-   "controllate": 327,
-   "con_almeno_un_book": 327,
+   "controllate": 328,
+   "con_almeno_un_book": 328,
    "book": {
     "419 bet365.it": {
      "handicap": {
-      "partite": 327,
-      "chiusura_uguale_apertura": 312,
+      "partite": 328,
+      "chiusura_uguale_apertura": 313,
       "quota_congelata": 0.954
      },
      "testa_a_testa": {
-      "partite": 326,
+      "partite": 327,
       "chiusura_uguale_apertura": 101,
-      "quota_congelata": 0.31
+      "quota_congelata": 0.309
      },
      "totale": {
-      "partite": 327,
-      "chiusura_uguale_apertura": 325,
+      "partite": 328,
+      "chiusura_uguale_apertura": 326,
       "quota_congelata": 0.994
      }
     },
     "489 Starvegas.it": {
      "handicap": {
-      "partite": 327,
+      "partite": 328,
       "chiusura_uguale_apertura": 220,
-      "quota_congelata": 0.673
+      "quota_congelata": 0.671
      },
      "testa_a_testa": {
-      "partite": 326,
+      "partite": 327,
       "chiusura_uguale_apertura": 88,
-      "quota_congelata": 0.27
+      "quota_congelata": 0.269
      },
      "totale": {
-      "partite": 327,
-      "chiusura_uguale_apertura": 207,
-      "quota_congelata": 0.633
+      "partite": 328,
+      "chiusura_uguale_apertura": 208,
+      "quota_congelata": 0.634
      }
     },
     "53 bwin.it": {
      "totale": {
-      "partite": 192,
+      "partite": 193,
       "chiusura_uguale_apertura": 50,
-      "quota_congelata": 0.26
+      "quota_congelata": 0.259
      }
     }
    }

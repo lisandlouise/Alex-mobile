@@ -1,0 +1,7405 @@
+{
+ "ABA": {
+  "2021-22": {
+   "partite": 199,
+   "finite": 199,
+   "controllate": 199,
+   "con_almeno_un_book": 199,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.111
+     },
+     "testa_a_testa": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.168
+     },
+     "totale": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 31,
+      "quota_congelata": 0.163
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 191,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.01
+     },
+     "testa_a_testa": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.005
+     },
+     "totale": {
+      "partite": 191,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.126
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.121
+     },
+     "testa_a_testa": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.071
+     },
+     "totale": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 45,
+      "quota_congelata": 0.227
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 187,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.059
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 195,
+      "chiusura_uguale_apertura": 193,
+      "quota_congelata": 0.99
+     },
+     "testa_a_testa": {
+      "partite": 192,
+      "chiusura_uguale_apertura": 106,
+      "quota_congelata": 0.552
+     },
+     "totale": {
+      "partite": 195,
+      "chiusura_uguale_apertura": 191,
+      "quota_congelata": 0.979
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 126,
+      "quota_congelata": 0.636
+     },
+     "testa_a_testa": {
+      "partite": 176,
+      "chiusura_uguale_apertura": 36,
+      "quota_congelata": 0.205
+     },
+     "totale": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 155,
+      "quota_congelata": 0.783
+     }
+    },
+    "489 Starvegas.it": {
+     "handicap": {
+      "partite": 7,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.714
+     },
+     "testa_a_testa": {
+      "partite": 7,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.429
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 183,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.317
+     },
+     "totale": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 93,
+      "quota_congelata": 0.511
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 205,
+   "finite": 205,
+   "controllate": 205,
+   "con_almeno_un_book": 205,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.136
+     },
+     "testa_a_testa": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 57,
+      "quota_congelata": 0.286
+     },
+     "totale": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.201
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.027
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.028
+     },
+     "totale": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.141
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.112
+     },
+     "testa_a_testa": {
+      "partite": 130,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.085
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.161
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.096
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.027
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.028
+     },
+     "totale": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.141
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 196,
+      "chiusura_uguale_apertura": 186,
+      "quota_congelata": 0.949
+     },
+     "testa_a_testa": {
+      "partite": 176,
+      "chiusura_uguale_apertura": 76,
+      "quota_congelata": 0.432
+     },
+     "totale": {
+      "partite": 196,
+      "chiusura_uguale_apertura": 183,
+      "quota_congelata": 0.934
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 151,
+      "quota_congelata": 0.737
+     },
+     "testa_a_testa": {
+      "partite": 176,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.188
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 169,
+      "quota_congelata": 0.824
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.327
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 104,
+      "quota_congelata": 0.507
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 198,
+   "finite": 198,
+   "controllate": 198,
+   "con_almeno_un_book": 198,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 69,
+      "quota_congelata": 0.35
+     },
+     "testa_a_testa": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.259
+     },
+     "totale": {
+      "partite": 7,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.286
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.081
+     },
+     "testa_a_testa": {
+      "partite": 186,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.086
+     },
+     "totale": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.091
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.04
+     },
+     "testa_a_testa": {
+      "partite": 189,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.085
+     },
+     "totale": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.096
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 185,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.108
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.076
+     },
+     "testa_a_testa": {
+      "partite": 186,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.086
+     },
+     "totale": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.091
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 52,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.981
+     },
+     "testa_a_testa": {
+      "partite": 192,
+      "chiusura_uguale_apertura": 70,
+      "quota_congelata": 0.365
+     },
+     "totale": {
+      "partite": 52,
+      "chiusura_uguale_apertura": 50,
+      "quota_congelata": 0.962
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 151,
+      "quota_congelata": 0.763
+     },
+     "testa_a_testa": {
+      "partite": 171,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.234
+     },
+     "totale": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 167,
+      "quota_congelata": 0.843
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 194,
+      "chiusura_uguale_apertura": 79,
+      "quota_congelata": 0.407
+     },
+     "totale": {
+      "partite": 196,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.378
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 3,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 261,
+   "finite": 261,
+   "controllate": 261,
+   "con_almeno_un_book": 261,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 76,
+      "quota_congelata": 0.384
+     },
+     "testa_a_testa": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 65,
+      "quota_congelata": 0.328
+     },
+     "totale": {
+      "partite": 197,
+      "chiusura_uguale_apertura": 143,
+      "quota_congelata": 0.726
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.102
+     },
+     "testa_a_testa": {
+      "partite": 237,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.173
+     },
+     "totale": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.148
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.123
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 29,
+      "quota_congelata": 0.113
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.102
+     },
+     "testa_a_testa": {
+      "partite": 237,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.173
+     },
+     "totale": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.148
+     }
+    },
+    "372 WilliamHill.it": {
+     "testa_a_testa": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 91,
+      "quota_congelata": 0.35
+     },
+     "totale": {
+      "partite": 189,
+      "chiusura_uguale_apertura": 132,
+      "quota_congelata": 0.698
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 119,
+      "quota_congelata": 0.456
+     },
+     "testa_a_testa": {
+      "partite": 247,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.134
+     },
+     "totale": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 133,
+      "quota_congelata": 0.51
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 255,
+      "chiusura_uguale_apertura": 127,
+      "quota_congelata": 0.498
+     },
+     "totale": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 134,
+      "quota_congelata": 0.519
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.1
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.102
+     },
+     "testa_a_testa": {
+      "partite": 237,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.173
+     },
+     "totale": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.148
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 132,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.114
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 250,
+   "finite": 250,
+   "controllate": 250,
+   "con_almeno_un_book": 250,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 37,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 48,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.25
+     },
+     "testa_a_testa": {
+      "partite": 48,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.229
+     },
+     "totale": {
+      "partite": 48,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.583
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 245,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.045
+     },
+     "testa_a_testa": {
+      "partite": 242,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.083
+     },
+     "totale": {
+      "partite": 245,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.102
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 248,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.069
+     },
+     "testa_a_testa": {
+      "partite": 236,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.085
+     },
+     "totale": {
+      "partite": 248,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.109
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 67,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.209
+     },
+     "testa_a_testa": {
+      "partite": 243,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.107
+     },
+     "totale": {
+      "partite": 98,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.214
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 246,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.049
+     },
+     "testa_a_testa": {
+      "partite": 243,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.086
+     },
+     "totale": {
+      "partite": 246,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.102
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 56,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.589
+     },
+     "testa_a_testa": {
+      "partite": 56,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.25
+     },
+     "totale": {
+      "partite": 56,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.482
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 246,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.049
+     },
+     "testa_a_testa": {
+      "partite": 243,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.082
+     },
+     "totale": {
+      "partite": 246,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.106
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 250,
+      "chiusura_uguale_apertura": 101,
+      "quota_congelata": 0.404
+     },
+     "totale": {
+      "partite": 248,
+      "chiusura_uguale_apertura": 121,
+      "quota_congelata": 0.488
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 229,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.166
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 242,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.045
+     },
+     "testa_a_testa": {
+      "partite": 239,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.084
+     },
+     "totale": {
+      "partite": 242,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.103
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 236,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.144
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 189,
+   "finite": 189,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 191,
+   "finite": 191,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 142,
+   "finite": 142,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 146,
+   "finite": 146,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 126,
+   "finite": 126,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 195,
+   "finite": 195,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 105,
+   "finite": 105,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "ACB": {
+  "2021-22": {
+   "partite": 327,
+   "finite": 327,
+   "controllate": 327,
+   "con_almeno_un_book": 327,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 43,
+      "quota_congelata": 0.134
+     },
+     "testa_a_testa": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 62,
+      "quota_congelata": 0.193
+     },
+     "totale": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 56,
+      "quota_congelata": 0.174
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 316,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "testa_a_testa": {
+      "partite": 316,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.016
+     },
+     "totale": {
+      "partite": 315,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.083
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.043
+     },
+     "totale": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.021
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 319,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.047
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 323,
+      "chiusura_uguale_apertura": 313,
+      "quota_congelata": 0.969
+     },
+     "testa_a_testa": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 165,
+      "quota_congelata": 0.512
+     },
+     "totale": {
+      "partite": 323,
+      "chiusura_uguale_apertura": 313,
+      "quota_congelata": 0.969
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 208,
+      "quota_congelata": 0.636
+     },
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 77,
+      "quota_congelata": 0.235
+     },
+     "totale": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 296,
+      "quota_congelata": 0.905
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 212,
+      "quota_congelata": 0.648
+     },
+     "testa_a_testa": {
+      "partite": 321,
+      "chiusura_uguale_apertura": 85,
+      "quota_congelata": 0.265
+     },
+     "totale": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 272,
+      "quota_congelata": 0.832
+     }
+    },
+    "489 Starvegas.it": {
+     "handicap": {
+      "partite": 27,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.222
+     },
+     "testa_a_testa": {
+      "partite": 27,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.222
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 308,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.218
+     },
+     "totale": {
+      "partite": 308,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.24
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 325,
+   "finite": 325,
+   "controllate": 325,
+   "con_almeno_un_book": 325,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 315,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.213
+     },
+     "testa_a_testa": {
+      "partite": 315,
+      "chiusura_uguale_apertura": 93,
+      "quota_congelata": 0.295
+     },
+     "totale": {
+      "partite": 315,
+      "chiusura_uguale_apertura": 79,
+      "quota_congelata": 0.251
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     },
+     "testa_a_testa": {
+      "partite": 324,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.015
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.049
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.018
+     },
+     "testa_a_testa": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.062
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.04
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 324,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.102
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "testa_a_testa": {
+      "partite": 324,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.019
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.049
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 280,
+      "quota_congelata": 0.862
+     },
+     "testa_a_testa": {
+      "partite": 323,
+      "chiusura_uguale_apertura": 143,
+      "quota_congelata": 0.443
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 305,
+      "quota_congelata": 0.938
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 215,
+      "quota_congelata": 0.662
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 107,
+      "quota_congelata": 0.329
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 288,
+      "quota_congelata": 0.886
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 231,
+      "quota_congelata": 0.711
+     },
+     "testa_a_testa": {
+      "partite": 306,
+      "chiusura_uguale_apertura": 87,
+      "quota_congelata": 0.284
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 273,
+      "quota_congelata": 0.84
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 115,
+      "quota_congelata": 0.354
+     },
+     "totale": {
+      "partite": 324,
+      "chiusura_uguale_apertura": 104,
+      "quota_congelata": 0.321
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 326,
+   "finite": 326,
+   "controllate": 326,
+   "con_almeno_un_book": 326,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.113
+     },
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 59,
+      "quota_congelata": 0.181
+     },
+     "totale": {
+      "partite": 26,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.192
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.018
+     },
+     "testa_a_testa": {
+      "partite": 299,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.037
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.037
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 311,
+      "chiusura_uguale_apertura": 29,
+      "quota_congelata": 0.093
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 290,
+      "quota_congelata": 0.89
+     },
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 98,
+      "quota_congelata": 0.301
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 310,
+      "quota_congelata": 0.951
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 102,
+      "quota_congelata": 0.567
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 48,
+      "quota_congelata": 0.267
+     },
+     "totale": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 153,
+      "quota_congelata": 0.85
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 181,
+      "quota_congelata": 0.555
+     },
+     "testa_a_testa": {
+      "partite": 317,
+      "chiusura_uguale_apertura": 49,
+      "quota_congelata": 0.155
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 234,
+      "quota_congelata": 0.718
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.221
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 64,
+      "quota_congelata": 0.196
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 325,
+   "finite": 325,
+   "controllate": 325,
+   "con_almeno_un_book": 325,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 270,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.126
+     },
+     "testa_a_testa": {
+      "partite": 270,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.189
+     },
+     "totale": {
+      "partite": 270,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.067
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.031
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 323,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 135,
+      "chiusura_uguale_apertura": 120,
+      "quota_congelata": 0.889
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 116,
+      "quota_congelata": 0.357
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 236,
+      "quota_congelata": 0.726
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 100,
+      "chiusura_uguale_apertura": 73,
+      "quota_congelata": 0.73
+     },
+     "testa_a_testa": {
+      "partite": 100,
+      "chiusura_uguale_apertura": 30,
+      "quota_congelata": 0.3
+     },
+     "totale": {
+      "partite": 100,
+      "chiusura_uguale_apertura": 89,
+      "quota_congelata": 0.89
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 88,
+      "quota_congelata": 0.271
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.052
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 144,
+      "quota_congelata": 0.443
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 64,
+      "quota_congelata": 0.197
+     },
+     "totale": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 63,
+      "quota_congelata": 0.196
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.015
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 181,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.033
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 327,
+   "finite": 327,
+   "controllate": 327,
+   "con_almeno_un_book": 327,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 92,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.011
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.105
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 61,
+      "quota_congelata": 0.188
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.062
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.049
+     },
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.052
+     },
+     "totale": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.031
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 120,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 318,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.013
+     },
+     "totale": {
+      "partite": 148,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 111,
+      "chiusura_uguale_apertura": 55,
+      "quota_congelata": 0.495
+     },
+     "testa_a_testa": {
+      "partite": 111,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.252
+     },
+     "totale": {
+      "partite": 111,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.649
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 268,
+      "quota_congelata": 0.82
+     },
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 90,
+      "quota_congelata": 0.275
+     },
+     "totale": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 298,
+      "quota_congelata": 0.911
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 310,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 309,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "totale": {
+      "partite": 310,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 63,
+      "quota_congelata": 0.194
+     },
+     "totale": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 76,
+      "quota_congelata": 0.236
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 316,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.035
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "totale": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 318,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.038
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 328,
+   "finite": 328,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 295,
+   "finite": 295,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 327,
+   "finite": 327,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 325,
+   "finite": 325,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 238,
+   "finite": 238,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 360,
+   "finite": 360,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 117,
+   "finite": 117,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "BBL": {
+  "2021-22": {
+   "partite": 329,
+   "finite": 329,
+   "controllate": 19,
+   "con_almeno_un_book": 19,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.053
+     },
+     "testa_a_testa": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.105
+     },
+     "totale": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.105
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "totale": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.053
+     },
+     "totale": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 17,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.941
+     },
+     "testa_a_testa": {
+      "partite": 17,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.353
+     },
+     "totale": {
+      "partite": 17,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.941
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.579
+     },
+     "testa_a_testa": {
+      "partite": 7,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.286
+     },
+     "totale": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.737
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.526
+     },
+     "testa_a_testa": {
+      "partite": 18,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.222
+     },
+     "totale": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.684
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.158
+     },
+     "totale": {
+      "partite": 19,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.211
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 329,
+   "finite": 329,
+   "controllate": 329,
+   "con_almeno_un_book": 329,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 319,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.082
+     },
+     "testa_a_testa": {
+      "partite": 319,
+      "chiusura_uguale_apertura": 55,
+      "quota_congelata": 0.172
+     },
+     "totale": {
+      "partite": 319,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.116
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.015
+     },
+     "testa_a_testa": {
+      "partite": 237,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.03
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.018
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.052
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 297,
+      "quota_congelata": 0.903
+     },
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 93,
+      "quota_congelata": 0.284
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 300,
+      "quota_congelata": 0.912
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 243,
+      "quota_congelata": 0.739
+     },
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 68,
+      "quota_congelata": 0.209
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 303,
+      "quota_congelata": 0.921
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 253,
+      "quota_congelata": 0.769
+     },
+     "testa_a_testa": {
+      "partite": 314,
+      "chiusura_uguale_apertura": 70,
+      "quota_congelata": 0.223
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 287,
+      "quota_congelata": 0.872
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 75,
+      "quota_congelata": 0.228
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 81,
+      "quota_congelata": 0.247
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 336,
+   "finite": 336,
+   "controllate": 336,
+   "con_almeno_un_book": 336,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 332,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.117
+     },
+     "testa_a_testa": {
+      "partite": 332,
+      "chiusura_uguale_apertura": 71,
+      "quota_congelata": 0.214
+     },
+     "totale": {
+      "partite": 18,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.278
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 333,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 330,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "totale": {
+      "partite": 333,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.027
+     },
+     "testa_a_testa": {
+      "partite": 298,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.03
+     },
+     "totale": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.039
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 333,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.072
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 333,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 330,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "totale": {
+      "partite": 333,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 69,
+      "chiusura_uguale_apertura": 62,
+      "quota_congelata": 0.899
+     },
+     "testa_a_testa": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 92,
+      "quota_congelata": 0.274
+     },
+     "totale": {
+      "partite": 69,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.971
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 241,
+      "quota_congelata": 0.717
+     },
+     "testa_a_testa": {
+      "partite": 313,
+      "chiusura_uguale_apertura": 79,
+      "quota_congelata": 0.252
+     },
+     "totale": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 285,
+      "quota_congelata": 0.848
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 200,
+      "quota_congelata": 0.595
+     },
+     "testa_a_testa": {
+      "partite": 321,
+      "chiusura_uguale_apertura": 57,
+      "quota_congelata": 0.178
+     },
+     "totale": {
+      "partite": 336,
+      "chiusura_uguale_apertura": 237,
+      "quota_congelata": 0.705
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 334,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.174
+     },
+     "totale": {
+      "partite": 335,
+      "chiusura_uguale_apertura": 62,
+      "quota_congelata": 0.185
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 30,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 304,
+   "finite": 304,
+   "controllate": 304,
+   "con_almeno_un_book": 304,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 263,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.103
+     },
+     "testa_a_testa": {
+      "partite": 263,
+      "chiusura_uguale_apertura": 47,
+      "quota_congelata": 0.179
+     },
+     "totale": {
+      "partite": 263,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.057
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.01
+     },
+     "testa_a_testa": {
+      "partite": 302,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.023
+     },
+     "totale": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.013
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.023
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 300,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.013
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.01
+     },
+     "testa_a_testa": {
+      "partite": 302,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.023
+     },
+     "totale": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.013
+     }
+    },
+    "372 WilliamHill.it": {
+     "testa_a_testa": {
+      "partite": 303,
+      "chiusura_uguale_apertura": 112,
+      "quota_congelata": 0.37
+     },
+     "totale": {
+      "partite": 239,
+      "chiusura_uguale_apertura": 212,
+      "quota_congelata": 0.887
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 226,
+      "quota_congelata": 0.743
+     },
+     "testa_a_testa": {
+      "partite": 223,
+      "chiusura_uguale_apertura": 59,
+      "quota_congelata": 0.265
+     },
+     "totale": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 258,
+      "quota_congelata": 0.849
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 86,
+      "quota_congelata": 0.283
+     },
+     "testa_a_testa": {
+      "partite": 302,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.076
+     },
+     "totale": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 141,
+      "quota_congelata": 0.464
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 303,
+      "chiusura_uguale_apertura": 56,
+      "quota_congelata": 0.185
+     },
+     "totale": {
+      "partite": 303,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.106
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 302,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.01
+     },
+     "testa_a_testa": {
+      "partite": 302,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.023
+     },
+     "totale": {
+      "partite": 304,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.013
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 338,
+   "finite": 338,
+   "controllate": 338,
+   "con_almeno_un_book": 338,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 80,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 30,
+      "quota_congelata": 0.089
+     },
+     "testa_a_testa": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 56,
+      "quota_congelata": 0.166
+     },
+     "totale": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.045
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     },
+     "testa_a_testa": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.024
+     },
+     "totale": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 338,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.036
+     },
+     "testa_a_testa": {
+      "partite": 338,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.027
+     },
+     "totale": {
+      "partite": 338,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.065
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 125,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.032
+     },
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "totale": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.025
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     },
+     "testa_a_testa": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.024
+     },
+     "totale": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 109,
+      "chiusura_uguale_apertura": 78,
+      "quota_congelata": 0.716
+     },
+     "testa_a_testa": {
+      "partite": 109,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.349
+     },
+     "totale": {
+      "partite": 109,
+      "chiusura_uguale_apertura": 78,
+      "quota_congelata": 0.716
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 338,
+      "chiusura_uguale_apertura": 285,
+      "quota_congelata": 0.843
+     },
+     "testa_a_testa": {
+      "partite": 338,
+      "chiusura_uguale_apertura": 82,
+      "quota_congelata": 0.243
+     },
+     "totale": {
+      "partite": 338,
+      "chiusura_uguale_apertura": 314,
+      "quota_congelata": 0.929
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     },
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.024
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 65,
+      "quota_congelata": 0.193
+     },
+     "totale": {
+      "partite": 334,
+      "chiusura_uguale_apertura": 55,
+      "quota_congelata": 0.165
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.033
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     },
+     "testa_a_testa": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.024
+     },
+     "totale": {
+      "partite": 337,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.009
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 332,
+   "finite": 332,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 312,
+   "finite": 312,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 335,
+   "finite": 335,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 328,
+   "finite": 328,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 209,
+   "finite": 209,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 334,
+   "finite": 334,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 108,
+   "finite": 108,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "BSL": {
+  "2021-22": {
+   "partite": 264,
+   "finite": 264,
+   "controllate": 264,
+   "con_almeno_un_book": 264,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 250,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.108
+     },
+     "testa_a_testa": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 55,
+      "quota_congelata": 0.217
+     },
+     "totale": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.104
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.028
+     },
+     "testa_a_testa": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.036
+     },
+     "totale": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.051
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.131
+     },
+     "testa_a_testa": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.044
+     },
+     "totale": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 48,
+      "quota_congelata": 0.185
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.06
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 244,
+      "chiusura_uguale_apertura": 243,
+      "quota_congelata": 0.996
+     },
+     "testa_a_testa": {
+      "partite": 234,
+      "chiusura_uguale_apertura": 109,
+      "quota_congelata": 0.466
+     },
+     "totale": {
+      "partite": 244,
+      "chiusura_uguale_apertura": 238,
+      "quota_congelata": 0.975
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 183,
+      "quota_congelata": 0.701
+     },
+     "testa_a_testa": {
+      "partite": 231,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.169
+     },
+     "totale": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 200,
+      "quota_congelata": 0.766
+     }
+    },
+    "489 Starvegas.it": {
+     "handicap": {
+      "partite": 7,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.714
+     },
+     "testa_a_testa": {
+      "partite": 7,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 239,
+      "chiusura_uguale_apertura": 64,
+      "quota_congelata": 0.268
+     },
+     "totale": {
+      "partite": 245,
+      "chiusura_uguale_apertura": 43,
+      "quota_congelata": 0.176
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 260,
+   "finite": 260,
+   "controllate": 260,
+   "con_almeno_un_book": 260,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.111
+     },
+     "testa_a_testa": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 53,
+      "quota_congelata": 0.209
+     },
+     "totale": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.162
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.015
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.054
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.085
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.061
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.092
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.075
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.015
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.054
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 239,
+      "quota_congelata": 0.948
+     },
+     "testa_a_testa": {
+      "partite": 248,
+      "chiusura_uguale_apertura": 117,
+      "quota_congelata": 0.472
+     },
+     "totale": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 241,
+      "quota_congelata": 0.956
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 197,
+      "quota_congelata": 0.758
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 63,
+      "quota_congelata": 0.246
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 221,
+      "quota_congelata": 0.85
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 90,
+      "quota_congelata": 0.347
+     },
+     "totale": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 86,
+      "quota_congelata": 0.332
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 259,
+   "finite": 259,
+   "controllate": 259,
+   "con_almeno_un_book": 259,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.198
+     },
+     "testa_a_testa": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.26
+     },
+     "totale": {
+      "partite": 10,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.3
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.023
+     },
+     "testa_a_testa": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.024
+     },
+     "totale": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.027
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.039
+     },
+     "testa_a_testa": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.066
+     },
+     "totale": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.023
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.083
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.023
+     },
+     "testa_a_testa": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.024
+     },
+     "totale": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.027
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 232,
+      "quota_congelata": 0.932
+     },
+     "testa_a_testa": {
+      "partite": 245,
+      "chiusura_uguale_apertura": 154,
+      "quota_congelata": 0.629
+     },
+     "totale": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 231,
+      "quota_congelata": 0.928
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 191,
+      "quota_congelata": 0.74
+     },
+     "testa_a_testa": {
+      "partite": 234,
+      "chiusura_uguale_apertura": 66,
+      "quota_congelata": 0.282
+     },
+     "totale": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 222,
+      "quota_congelata": 0.86
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 110,
+      "quota_congelata": 0.438
+     },
+     "totale": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 80,
+      "quota_congelata": 0.311
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 20,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 266,
+   "finite": 266,
+   "controllate": 266,
+   "con_almeno_un_book": 266,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 219,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.151
+     },
+     "testa_a_testa": {
+      "partite": 220,
+      "chiusura_uguale_apertura": 57,
+      "quota_congelata": 0.259
+     },
+     "totale": {
+      "partite": 220,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.182
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.061
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.062
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.073
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.035
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 263,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.015
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.061
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.066
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.073
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 100,
+      "chiusura_uguale_apertura": 94,
+      "quota_congelata": 0.94
+     },
+     "testa_a_testa": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 84,
+      "quota_congelata": 0.323
+     },
+     "totale": {
+      "partite": 152,
+      "chiusura_uguale_apertura": 136,
+      "quota_congelata": 0.895
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 129,
+      "quota_congelata": 0.485
+     },
+     "testa_a_testa": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.157
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 153,
+      "quota_congelata": 0.575
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 264,
+      "chiusura_uguale_apertura": 90,
+      "quota_congelata": 0.341
+     },
+     "totale": {
+      "partite": 264,
+      "chiusura_uguale_apertura": 90,
+      "quota_congelata": 0.341
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.065
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.062
+     },
+     "totale": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.073
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 262,
+   "finite": 262,
+   "controllate": 262,
+   "con_almeno_un_book": 262,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 55,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.018
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.156
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.281
+     },
+     "totale": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.199
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.085
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.128
+     },
+     "totale": {
+      "partite": 255,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.125
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.019
+     },
+     "testa_a_testa": {
+      "partite": 255,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.059
+     },
+     "totale": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.103
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 82,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.098
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.074
+     },
+     "totale": {
+      "partite": 104,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.067
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.085
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.132
+     },
+     "totale": {
+      "partite": 255,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.125
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 70,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.4
+     },
+     "testa_a_testa": {
+      "partite": 70,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.129
+     },
+     "totale": {
+      "partite": 70,
+      "chiusura_uguale_apertura": 30,
+      "quota_congelata": 0.429
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.085
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.129
+     },
+     "totale": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.126
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 69,
+      "quota_congelata": 0.263
+     },
+     "totale": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 85,
+      "quota_congelata": 0.324
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.044
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 260,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.085
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.128
+     },
+     "totale": {
+      "partite": 255,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.129
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 249,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.016
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 262,
+   "finite": 262,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 260,
+   "finite": 260,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 260,
+   "finite": 260,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 233,
+   "finite": 233,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 184,
+   "finite": 184,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 259,
+   "finite": 259,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 96,
+   "finite": 96,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "GRECIA": {
+  "2021-22": {
+   "partite": 180,
+   "finite": 180,
+   "controllate": 180,
+   "con_almeno_un_book": 180,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.134
+     },
+     "testa_a_testa": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 44,
+      "quota_congelata": 0.256
+     },
+     "totale": {
+      "partite": 171,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.164
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.034
+     },
+     "testa_a_testa": {
+      "partite": 171,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.053
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.144
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.05
+     },
+     "testa_a_testa": {
+      "partite": 165,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.127
+     },
+     "totale": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.044
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 171,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.064
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 177,
+      "chiusura_uguale_apertura": 159,
+      "quota_congelata": 0.898
+     },
+     "testa_a_testa": {
+      "partite": 173,
+      "chiusura_uguale_apertura": 65,
+      "quota_congelata": 0.376
+     },
+     "totale": {
+      "partite": 177,
+      "chiusura_uguale_apertura": 156,
+      "quota_congelata": 0.881
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 175,
+      "chiusura_uguale_apertura": 129,
+      "quota_congelata": 0.737
+     },
+     "testa_a_testa": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 52,
+      "quota_congelata": 0.31
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 153,
+      "quota_congelata": 0.879
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 105,
+      "quota_congelata": 0.583
+     },
+     "testa_a_testa": {
+      "partite": 134,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.179
+     },
+     "totale": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 129,
+      "quota_congelata": 0.717
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 170,
+      "chiusura_uguale_apertura": 50,
+      "quota_congelata": 0.294
+     },
+     "totale": {
+      "partite": 173,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.15
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 156,
+   "finite": 156,
+   "controllate": 156,
+   "con_almeno_un_book": 156,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 153,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.105
+     },
+     "testa_a_testa": {
+      "partite": 153,
+      "chiusura_uguale_apertura": 42,
+      "quota_congelata": 0.275
+     },
+     "totale": {
+      "partite": 153,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.209
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.013
+     },
+     "testa_a_testa": {
+      "partite": 137,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.007
+     },
+     "totale": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.245
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.052
+     },
+     "testa_a_testa": {
+      "partite": 101,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.178
+     },
+     "totale": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.026
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 152,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.151
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.013
+     },
+     "testa_a_testa": {
+      "partite": 137,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.007
+     },
+     "totale": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.252
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 151,
+      "chiusura_uguale_apertura": 138,
+      "quota_congelata": 0.914
+     },
+     "testa_a_testa": {
+      "partite": 136,
+      "chiusura_uguale_apertura": 53,
+      "quota_congelata": 0.39
+     },
+     "totale": {
+      "partite": 151,
+      "chiusura_uguale_apertura": 143,
+      "quota_congelata": 0.947
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 144,
+      "chiusura_uguale_apertura": 83,
+      "quota_congelata": 0.576
+     },
+     "testa_a_testa": {
+      "partite": 134,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.261
+     },
+     "totale": {
+      "partite": 144,
+      "chiusura_uguale_apertura": 128,
+      "quota_congelata": 0.889
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 116,
+      "quota_congelata": 0.753
+     },
+     "testa_a_testa": {
+      "partite": 119,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.286
+     },
+     "totale": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 131,
+      "quota_congelata": 0.851
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 151,
+      "chiusura_uguale_apertura": 43,
+      "quota_congelata": 0.285
+     },
+     "totale": {
+      "partite": 156,
+      "chiusura_uguale_apertura": 48,
+      "quota_congelata": 0.308
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 181,
+   "finite": 181,
+   "controllate": 181,
+   "con_almeno_un_book": 181,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 148,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.236
+     },
+     "testa_a_testa": {
+      "partite": 148,
+      "chiusura_uguale_apertura": 42,
+      "quota_congelata": 0.284
+     },
+     "totale": {
+      "partite": 4,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 1.0
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.061
+     },
+     "testa_a_testa": {
+      "partite": 159,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.088
+     },
+     "totale": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.101
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.05
+     },
+     "testa_a_testa": {
+      "partite": 153,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.124
+     },
+     "totale": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.061
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 170,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.088
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.067
+     },
+     "testa_a_testa": {
+      "partite": 159,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.088
+     },
+     "totale": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.101
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 39,
+      "chiusura_uguale_apertura": 36,
+      "quota_congelata": 0.923
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.322
+     },
+     "totale": {
+      "partite": 39,
+      "chiusura_uguale_apertura": 31,
+      "quota_congelata": 0.795
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 100,
+      "chiusura_uguale_apertura": 69,
+      "quota_congelata": 0.69
+     },
+     "testa_a_testa": {
+      "partite": 99,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.283
+     },
+     "totale": {
+      "partite": 100,
+      "chiusura_uguale_apertura": 85,
+      "quota_congelata": 0.85
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 181,
+      "chiusura_uguale_apertura": 139,
+      "quota_congelata": 0.768
+     },
+     "testa_a_testa": {
+      "partite": 145,
+      "chiusura_uguale_apertura": 42,
+      "quota_congelata": 0.29
+     },
+     "totale": {
+      "partite": 181,
+      "chiusura_uguale_apertura": 153,
+      "quota_congelata": 0.845
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 176,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.33
+     },
+     "totale": {
+      "partite": 177,
+      "chiusura_uguale_apertura": 42,
+      "quota_congelata": 0.237
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 20,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 169,
+   "finite": 169,
+   "controllate": 169,
+   "con_almeno_un_book": 169,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 126,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.135
+     },
+     "testa_a_testa": {
+      "partite": 126,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.294
+     },
+     "totale": {
+      "partite": 126,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.198
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 151,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.046
+     },
+     "totale": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.119
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 157,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.102
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 169,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.041
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 150,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.04
+     },
+     "totale": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.113
+     }
+    },
+    "372 WilliamHill.it": {
+     "testa_a_testa": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.244
+     },
+     "totale": {
+      "partite": 127,
+      "chiusura_uguale_apertura": 48,
+      "quota_congelata": 0.378
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 169,
+      "chiusura_uguale_apertura": 71,
+      "quota_congelata": 0.42
+     },
+     "testa_a_testa": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.09
+     },
+     "totale": {
+      "partite": 169,
+      "chiusura_uguale_apertura": 78,
+      "quota_congelata": 0.462
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 53,
+      "quota_congelata": 0.315
+     },
+     "totale": {
+      "partite": 167,
+      "chiusura_uguale_apertura": 63,
+      "quota_congelata": 0.377
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.018
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 150,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.04
+     },
+     "totale": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.113
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 84,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.024
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 174,
+   "finite": 174,
+   "controllate": 174,
+   "con_almeno_un_book": 174,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 30,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.184
+     },
+     "testa_a_testa": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.236
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.23
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.057
+     },
+     "testa_a_testa": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.116
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.144
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.08
+     },
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.123
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.046
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 49,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.102
+     },
+     "testa_a_testa": {
+      "partite": 169,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.036
+     },
+     "totale": {
+      "partite": 63,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.016
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.063
+     },
+     "testa_a_testa": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.123
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.144
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 38,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.289
+     },
+     "testa_a_testa": {
+      "partite": 38,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.211
+     },
+     "totale": {
+      "partite": 38,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.263
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 1,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 1.0
+     },
+     "testa_a_testa": {
+      "partite": 1,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 1.0
+     },
+     "totale": {
+      "partite": 1,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 1.0
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 173,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.052
+     },
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.11
+     },
+     "totale": {
+      "partite": 173,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.145
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 171,
+      "chiusura_uguale_apertura": 59,
+      "quota_congelata": 0.345
+     },
+     "totale": {
+      "partite": 170,
+      "chiusura_uguale_apertura": 54,
+      "quota_congelata": 0.318
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 167,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.066
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.057
+     },
+     "testa_a_testa": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.116
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.144
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.036
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 207,
+   "finite": 207,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 206,
+   "finite": 206,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 204,
+   "finite": 204,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 207,
+   "finite": 207,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 139,
+   "finite": 139,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 159,
+   "finite": 159,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 77,
+   "finite": 77,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "ISRAELE": {
+  "2021-22": {
+   "partite": 184,
+   "finite": 184,
+   "controllate": 184,
+   "con_almeno_un_book": 184,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 178,
+      "chiusura_uguale_apertura": 44,
+      "quota_congelata": 0.247
+     },
+     "testa_a_testa": {
+      "partite": 178,
+      "chiusura_uguale_apertura": 56,
+      "quota_congelata": 0.315
+     },
+     "totale": {
+      "partite": 178,
+      "chiusura_uguale_apertura": 47,
+      "quota_congelata": 0.264
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 177,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.085
+     },
+     "testa_a_testa": {
+      "partite": 177,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.062
+     },
+     "totale": {
+      "partite": 177,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.186
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.209
+     },
+     "testa_a_testa": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.093
+     },
+     "totale": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.368
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 175,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.086
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 153,
+      "quota_congelata": 0.832
+     },
+     "testa_a_testa": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 105,
+      "quota_congelata": 0.571
+     },
+     "totale": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 177,
+      "quota_congelata": 0.962
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 137,
+      "quota_congelata": 0.745
+     },
+     "testa_a_testa": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 64,
+      "quota_congelata": 0.352
+     },
+     "totale": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 146,
+      "quota_congelata": 0.793
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 94,
+      "quota_congelata": 0.547
+     },
+     "totale": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 103,
+      "quota_congelata": 0.599
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 182,
+   "finite": 182,
+   "controllate": 182,
+   "con_almeno_un_book": 182,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.192
+     },
+     "testa_a_testa": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 44,
+      "quota_congelata": 0.256
+     },
+     "totale": {
+      "partite": 172,
+      "chiusura_uguale_apertura": 63,
+      "quota_congelata": 0.366
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.145
+     },
+     "testa_a_testa": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.179
+     },
+     "totale": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 75,
+      "quota_congelata": 0.419
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.137
+     },
+     "testa_a_testa": {
+      "partite": 116,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.043
+     },
+     "totale": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 44,
+      "quota_congelata": 0.242
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 178,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.14
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.145
+     },
+     "testa_a_testa": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.179
+     },
+     "totale": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.413
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 143,
+      "quota_congelata": 0.786
+     },
+     "testa_a_testa": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 94,
+      "quota_congelata": 0.516
+     },
+     "totale": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 168,
+      "quota_congelata": 0.923
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 163,
+      "quota_congelata": 0.896
+     },
+     "testa_a_testa": {
+      "partite": 178,
+      "chiusura_uguale_apertura": 71,
+      "quota_congelata": 0.399
+     },
+     "totale": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 168,
+      "quota_congelata": 0.923
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 179,
+      "chiusura_uguale_apertura": 103,
+      "quota_congelata": 0.575
+     },
+     "totale": {
+      "partite": 178,
+      "chiusura_uguale_apertura": 115,
+      "quota_congelata": 0.646
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 212,
+   "finite": 212,
+   "controllate": 212,
+   "con_almeno_un_book": 212,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 62,
+      "quota_congelata": 0.302
+     },
+     "testa_a_testa": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.351
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.167
+     },
+     "testa_a_testa": {
+      "partite": 208,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.245
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.163
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.127
+     },
+     "testa_a_testa": {
+      "partite": 189,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.138
+     },
+     "totale": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.085
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 167,
+      "chiusura_uguale_apertura": 31,
+      "quota_congelata": 0.186
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.167
+     },
+     "testa_a_testa": {
+      "partite": 208,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.245
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.163
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 172,
+      "quota_congelata": 0.811
+     },
+     "testa_a_testa": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 98,
+      "quota_congelata": 0.462
+     },
+     "totale": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 198,
+      "quota_congelata": 0.934
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 151,
+      "quota_congelata": 0.759
+     },
+     "testa_a_testa": {
+      "partite": 194,
+      "chiusura_uguale_apertura": 68,
+      "quota_congelata": 0.351
+     },
+     "totale": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 164,
+      "quota_congelata": 0.824
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 108,
+      "quota_congelata": 0.517
+     },
+     "totale": {
+      "partite": 210,
+      "chiusura_uguale_apertura": 122,
+      "quota_congelata": 0.581
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 45,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.022
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 218,
+   "finite": 218,
+   "controllate": 218,
+   "con_almeno_un_book": 218,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 54,
+      "quota_congelata": 0.31
+     },
+     "testa_a_testa": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 66,
+      "quota_congelata": 0.379
+     },
+     "totale": {
+      "partite": 174,
+      "chiusura_uguale_apertura": 68,
+      "quota_congelata": 0.391
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.106
+     },
+     "testa_a_testa": {
+      "partite": 215,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.172
+     },
+     "totale": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.124
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.175
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 45,
+      "quota_congelata": 0.22
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.106
+     },
+     "testa_a_testa": {
+      "partite": 215,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.172
+     },
+     "totale": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.124
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 189,
+      "quota_congelata": 0.871
+     },
+     "testa_a_testa": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 137,
+      "quota_congelata": 0.631
+     },
+     "totale": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 203,
+      "quota_congelata": 0.935
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 129,
+      "quota_congelata": 0.594
+     },
+     "testa_a_testa": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.267
+     },
+     "totale": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 144,
+      "quota_congelata": 0.664
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 120,
+      "quota_congelata": 0.566
+     },
+     "totale": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 127,
+      "quota_congelata": 0.599
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.111
+     },
+     "testa_a_testa": {
+      "partite": 215,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.177
+     },
+     "totale": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 29,
+      "quota_congelata": 0.134
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 120,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 213,
+   "finite": 213,
+   "controllate": 213,
+   "con_almeno_un_book": 213,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 92,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.011
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 46,
+      "quota_congelata": 0.242
+     },
+     "testa_a_testa": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.389
+     },
+     "totale": {
+      "partite": 190,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.305
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.115
+     },
+     "testa_a_testa": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.188
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.153
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 211,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.166
+     },
+     "testa_a_testa": {
+      "partite": 200,
+      "chiusura_uguale_apertura": 36,
+      "quota_congelata": 0.18
+     },
+     "totale": {
+      "partite": 211,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.175
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 92,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.196
+     },
+     "testa_a_testa": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.189
+     },
+     "totale": {
+      "partite": 101,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.267
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.115
+     },
+     "testa_a_testa": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.188
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.153
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 92,
+      "chiusura_uguale_apertura": 56,
+      "quota_congelata": 0.609
+     },
+     "testa_a_testa": {
+      "partite": 92,
+      "chiusura_uguale_apertura": 47,
+      "quota_congelata": 0.511
+     },
+     "totale": {
+      "partite": 92,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.554
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 211,
+      "chiusura_uguale_apertura": 190,
+      "quota_congelata": 0.9
+     },
+     "testa_a_testa": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 123,
+      "quota_congelata": 0.58
+     },
+     "totale": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 201,
+      "quota_congelata": 0.948
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.115
+     },
+     "testa_a_testa": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.188
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.158
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 210,
+      "chiusura_uguale_apertura": 103,
+      "quota_congelata": 0.49
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 107,
+      "quota_congelata": 0.512
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 203,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.103
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.11
+     },
+     "testa_a_testa": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.184
+     },
+     "totale": {
+      "partite": 209,
+      "chiusura_uguale_apertura": 32,
+      "quota_congelata": 0.153
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 204,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.069
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 217,
+   "finite": 217,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 218,
+   "finite": 218,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 218,
+   "finite": 218,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 215,
+   "finite": 215,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 184,
+   "finite": 184,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 208,
+   "finite": 208,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 69,
+   "finite": 69,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "LKL": {
+  "2022-23": {
+   "partite": 224,
+   "finite": 224,
+   "controllate": 224,
+   "con_almeno_un_book": 224,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 36,
+      "quota_congelata": 0.166
+     },
+     "testa_a_testa": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 53,
+      "quota_congelata": 0.244
+     },
+     "totale": {
+      "partite": 217,
+      "chiusura_uguale_apertura": 49,
+      "quota_congelata": 0.226
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.013
+     },
+     "testa_a_testa": {
+      "partite": 219,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.014
+     },
+     "totale": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 50,
+      "quota_congelata": 0.223
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.103
+     },
+     "testa_a_testa": {
+      "partite": 165,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.073
+     },
+     "totale": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 46,
+      "quota_congelata": 0.205
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 220,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.086
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.013
+     },
+     "testa_a_testa": {
+      "partite": 219,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.014
+     },
+     "totale": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 50,
+      "quota_congelata": 0.223
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 213,
+      "chiusura_uguale_apertura": 209,
+      "quota_congelata": 0.981
+     },
+     "testa_a_testa": {
+      "partite": 210,
+      "chiusura_uguale_apertura": 121,
+      "quota_congelata": 0.576
+     },
+     "totale": {
+      "partite": 213,
+      "chiusura_uguale_apertura": 207,
+      "quota_congelata": 0.972
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 185,
+      "quota_congelata": 0.826
+     },
+     "testa_a_testa": {
+      "partite": 202,
+      "chiusura_uguale_apertura": 61,
+      "quota_congelata": 0.302
+     },
+     "totale": {
+      "partite": 224,
+      "chiusura_uguale_apertura": 205,
+      "quota_congelata": 0.915
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 220,
+      "chiusura_uguale_apertura": 80,
+      "quota_congelata": 0.364
+     },
+     "totale": {
+      "partite": 220,
+      "chiusura_uguale_apertura": 116,
+      "quota_congelata": 0.527
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 208,
+   "finite": 208,
+   "controllate": 208,
+   "con_almeno_un_book": 208,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 206,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.194
+     },
+     "testa_a_testa": {
+      "partite": 206,
+      "chiusura_uguale_apertura": 61,
+      "quota_congelata": 0.296
+     },
+     "totale": {
+      "partite": 18,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.111
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.049
+     },
+     "testa_a_testa": {
+      "partite": 195,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.067
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.073
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 208,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.062
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.083
+     },
+     "totale": {
+      "partite": 208,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.101
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 189,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.085
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.049
+     },
+     "testa_a_testa": {
+      "partite": 195,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.067
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.073
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 191,
+      "chiusura_uguale_apertura": 180,
+      "quota_congelata": 0.942
+     },
+     "testa_a_testa": {
+      "partite": 189,
+      "chiusura_uguale_apertura": 114,
+      "quota_congelata": 0.603
+     },
+     "totale": {
+      "partite": 192,
+      "chiusura_uguale_apertura": 187,
+      "quota_congelata": 0.974
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 122,
+      "quota_congelata": 0.589
+     },
+     "testa_a_testa": {
+      "partite": 184,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.179
+     },
+     "totale": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 140,
+      "quota_congelata": 0.676
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 204,
+      "chiusura_uguale_apertura": 60,
+      "quota_congelata": 0.294
+     },
+     "totale": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 49,
+      "quota_congelata": 0.237
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 22,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.136
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 205,
+   "finite": 205,
+   "controllate": 205,
+   "con_almeno_un_book": 205,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.187
+     },
+     "testa_a_testa": {
+      "partite": 183,
+      "chiusura_uguale_apertura": 54,
+      "quota_congelata": 0.295
+     },
+     "totale": {
+      "partite": 182,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.209
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.034
+     },
+     "testa_a_testa": {
+      "partite": 187,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.086
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.073
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 198,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.126
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 201,
+      "chiusura_uguale_apertura": 31,
+      "quota_congelata": 0.154
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.039
+     },
+     "testa_a_testa": {
+      "partite": 187,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.091
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.073
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 56,
+      "chiusura_uguale_apertura": 52,
+      "quota_congelata": 0.929
+     },
+     "testa_a_testa": {
+      "partite": 191,
+      "chiusura_uguale_apertura": 82,
+      "quota_congelata": 0.429
+     },
+     "totale": {
+      "partite": 192,
+      "chiusura_uguale_apertura": 150,
+      "quota_congelata": 0.781
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 77,
+      "quota_congelata": 0.376
+     },
+     "testa_a_testa": {
+      "partite": 168,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.149
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 121,
+      "quota_congelata": 0.59
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 196,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.378
+     },
+     "totale": {
+      "partite": 203,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.286
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 11,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.039
+     },
+     "testa_a_testa": {
+      "partite": 187,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.091
+     },
+     "totale": {
+      "partite": 205,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.073
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 11,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 166,
+   "finite": 166,
+   "controllate": 166,
+   "con_almeno_un_book": 166,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 54,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 156,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.16
+     },
+     "testa_a_testa": {
+      "partite": 156,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.25
+     },
+     "totale": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 44,
+      "quota_congelata": 0.286
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.043
+     },
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.084
+     },
+     "totale": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.055
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.074
+     },
+     "testa_a_testa": {
+      "partite": 146,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.096
+     },
+     "totale": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.16
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 68,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.235
+     },
+     "testa_a_testa": {
+      "partite": 158,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.095
+     },
+     "totale": {
+      "partite": 83,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.193
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.043
+     },
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.084
+     },
+     "totale": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.055
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 66,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.591
+     },
+     "testa_a_testa": {
+      "partite": 66,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.212
+     },
+     "totale": {
+      "partite": 66,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.5
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.043
+     },
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.084
+     },
+     "totale": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.055
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 160,
+      "chiusura_uguale_apertura": 43,
+      "quota_congelata": 0.269
+     },
+     "totale": {
+      "partite": 156,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.25
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 157,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.172
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.043
+     },
+     "testa_a_testa": {
+      "partite": 154,
+      "chiusura_uguale_apertura": 13,
+      "quota_congelata": 0.084
+     },
+     "totale": {
+      "partite": 163,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.055
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 155,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.226
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 211,
+   "finite": 211,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 210,
+   "finite": 210,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 211,
+   "finite": 211,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 200,
+   "finite": 200,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 120,
+   "finite": 120,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 202,
+   "finite": 202,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2021-22": {
+   "partite": 198,
+   "finite": 198,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 70,
+   "finite": 70,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "LNB": {
+  "2021-22": {
+   "partite": 328,
+   "finite": 328,
+   "controllate": 328,
+   "con_almeno_un_book": 328,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 50,
+      "quota_congelata": 0.153
+     },
+     "testa_a_testa": {
+      "partite": 326,
+      "chiusura_uguale_apertura": 55,
+      "quota_congelata": 0.169
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 53,
+      "quota_congelata": 0.163
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 317,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.013
+     },
+     "testa_a_testa": {
+      "partite": 317,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.028
+     },
+     "totale": {
+      "partite": 317,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.085
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.021
+     },
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.037
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.027
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 318,
+      "chiusura_uguale_apertura": 35,
+      "quota_congelata": 0.11
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 300,
+      "quota_congelata": 0.923
+     },
+     "testa_a_testa": {
+      "partite": 324,
+      "chiusura_uguale_apertura": 148,
+      "quota_congelata": 0.457
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 296,
+      "quota_congelata": 0.911
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 262,
+      "quota_congelata": 0.799
+     },
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 116,
+      "quota_congelata": 0.354
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 299,
+      "quota_congelata": 0.912
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 221,
+      "quota_congelata": 0.674
+     },
+     "testa_a_testa": {
+      "partite": 320,
+      "chiusura_uguale_apertura": 91,
+      "quota_congelata": 0.284
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 275,
+      "quota_congelata": 0.838
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 308,
+      "chiusura_uguale_apertura": 110,
+      "quota_congelata": 0.357
+     },
+     "totale": {
+      "partite": 296,
+      "chiusura_uguale_apertura": 99,
+      "quota_congelata": 0.334
+     }
+    }
+   }
+  },
+  "2022-23": {
+   "partite": 325,
+   "finite": 325,
+   "controllate": 325,
+   "con_almeno_un_book": 325,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 316,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.161
+     },
+     "testa_a_testa": {
+      "partite": 316,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.234
+     },
+     "totale": {
+      "partite": 316,
+      "chiusura_uguale_apertura": 71,
+      "quota_congelata": 0.225
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.015
+     },
+     "testa_a_testa": {
+      "partite": 230,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.061
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 320,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.081
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.012
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.003
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 292,
+      "quota_congelata": 0.898
+     },
+     "testa_a_testa": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 119,
+      "quota_congelata": 0.366
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 297,
+      "quota_congelata": 0.914
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 303,
+      "chiusura_uguale_apertura": 227,
+      "quota_congelata": 0.749
+     },
+     "testa_a_testa": {
+      "partite": 303,
+      "chiusura_uguale_apertura": 85,
+      "quota_congelata": 0.281
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 299,
+      "quota_congelata": 0.92
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 241,
+      "quota_congelata": 0.742
+     },
+     "testa_a_testa": {
+      "partite": 321,
+      "chiusura_uguale_apertura": 88,
+      "quota_congelata": 0.274
+     },
+     "totale": {
+      "partite": 325,
+      "chiusura_uguale_apertura": 275,
+      "quota_congelata": 0.846
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 324,
+      "chiusura_uguale_apertura": 139,
+      "quota_congelata": 0.429
+     },
+     "totale": {
+      "partite": 322,
+      "chiusura_uguale_apertura": 127,
+      "quota_congelata": 0.394
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 329,
+   "finite": 329,
+   "controllate": 329,
+   "con_almeno_un_book": 329,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 52,
+      "quota_congelata": 0.159
+     },
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 67,
+      "quota_congelata": 0.204
+     },
+     "totale": {
+      "partite": 42,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.19
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.018
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.03
+     },
+     "testa_a_testa": {
+      "partite": 295,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.041
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.024
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 300,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.067
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     },
+     "testa_a_testa": {
+      "partite": 327,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.018
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.006
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 301,
+      "quota_congelata": 0.915
+     },
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 100,
+      "quota_congelata": 0.305
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 314,
+      "quota_congelata": 0.954
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 255,
+      "quota_congelata": 0.775
+     },
+     "testa_a_testa": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 86,
+      "quota_congelata": 0.261
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 285,
+      "quota_congelata": 0.866
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 208,
+      "quota_congelata": 0.632
+     },
+     "testa_a_testa": {
+      "partite": 320,
+      "chiusura_uguale_apertura": 58,
+      "quota_congelata": 0.181
+     },
+     "totale": {
+      "partite": 329,
+      "chiusura_uguale_apertura": 245,
+      "quota_congelata": 0.745
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 108,
+      "quota_congelata": 0.329
+     },
+     "totale": {
+      "partite": 328,
+      "chiusura_uguale_apertura": 68,
+      "quota_congelata": 0.207
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 23,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 266,
+   "finite": 266,
+   "controllate": 266,
+   "con_almeno_un_book": 266,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 232,
+      "chiusura_uguale_apertura": 31,
+      "quota_congelata": 0.134
+     },
+     "testa_a_testa": {
+      "partite": 232,
+      "chiusura_uguale_apertura": 52,
+      "quota_congelata": 0.224
+     },
+     "totale": {
+      "partite": 232,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.121
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.019
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.011
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.026
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.011
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.019
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.011
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 21,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 1.0
+     },
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 106,
+      "quota_congelata": 0.4
+     },
+     "totale": {
+      "partite": 212,
+      "chiusura_uguale_apertura": 151,
+      "quota_congelata": 0.712
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 218,
+      "quota_congelata": 0.82
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.271
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 245,
+      "quota_congelata": 0.921
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 88,
+      "quota_congelata": 0.331
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.064
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 123,
+      "quota_congelata": 0.462
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 81,
+      "quota_congelata": 0.306
+     },
+     "totale": {
+      "partite": 264,
+      "chiusura_uguale_apertura": 84,
+      "quota_congelata": 0.318
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.019
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.011
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 146,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 266,
+   "finite": 266,
+   "controllate": 266,
+   "con_almeno_un_book": 266,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 60,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 25,
+      "quota_congelata": 0.094
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 48,
+      "quota_congelata": 0.18
+     },
+     "totale": {
+      "partite": 264,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.068
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.026
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.055
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.06
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.045
+     },
+     "testa_a_testa": {
+      "partite": 263,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.053
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.023
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 85,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.024
+     },
+     "testa_a_testa": {
+      "partite": 259,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.062
+     },
+     "totale": {
+      "partite": 108,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.009
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.026
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.055
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.06
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 76,
+      "chiusura_uguale_apertura": 50,
+      "quota_congelata": 0.658
+     },
+     "testa_a_testa": {
+      "partite": 76,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.355
+     },
+     "totale": {
+      "partite": 76,
+      "chiusura_uguale_apertura": 49,
+      "quota_congelata": 0.645
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 223,
+      "quota_congelata": 0.838
+     },
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 74,
+      "quota_congelata": 0.288
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 253,
+      "quota_congelata": 0.951
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.026
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.055
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.06
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 258,
+      "chiusura_uguale_apertura": 63,
+      "quota_congelata": 0.244
+     },
+     "totale": {
+      "partite": 262,
+      "chiusura_uguale_apertura": 83,
+      "quota_congelata": 0.317
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.07
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.026
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.055
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.06
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 257,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 327,
+   "finite": 327,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 330,
+   "finite": 330,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 329,
+   "finite": 329,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 326,
+   "finite": 326,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 224,
+   "finite": 224,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 313,
+   "finite": 313,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 100,
+   "finite": 100,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "SERIEA": {
+  "2022-23": {
+   "partite": 268,
+   "finite": 268,
+   "controllate": 268,
+   "con_almeno_un_book": 268,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 76,
+      "quota_congelata": 0.291
+     },
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.106
+     },
+     "totale": {
+      "partite": 261,
+      "chiusura_uguale_apertura": 56,
+      "quota_congelata": 0.215
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.007
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.015
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.019
+     },
+     "testa_a_testa": {
+      "partite": 180,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.033
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.026
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.052
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.007
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.007
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.015
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 240,
+      "quota_congelata": 0.899
+     },
+     "testa_a_testa": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 93,
+      "quota_congelata": 0.348
+     },
+     "totale": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 246,
+      "quota_congelata": 0.921
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 159,
+      "quota_congelata": 0.593
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 78,
+      "quota_congelata": 0.291
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 219,
+      "quota_congelata": 0.817
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 160,
+      "quota_congelata": 0.597
+     },
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 60,
+      "quota_congelata": 0.226
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 181,
+      "quota_congelata": 0.675
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 112,
+      "quota_congelata": 0.421
+     },
+     "totale": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 105,
+      "quota_congelata": 0.396
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 268,
+   "finite": 268,
+   "controllate": 268,
+   "con_almeno_un_book": 268,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.154
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.037
+     },
+     "totale": {
+      "partite": 8,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.125
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.037
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.022
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.078
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.011
+     },
+     "testa_a_testa": {
+      "partite": 244,
+      "chiusura_uguale_apertura": 5,
+      "quota_congelata": 0.02
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.007
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.045
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.037
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.022
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.078
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 242,
+      "quota_congelata": 0.903
+     },
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 90,
+      "quota_congelata": 0.336
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 252,
+      "quota_congelata": 0.94
+     }
+    },
+    "419 bet365.it": {
+     "handicap": {
+      "partite": 150,
+      "chiusura_uguale_apertura": 101,
+      "quota_congelata": 0.673
+     },
+     "testa_a_testa": {
+      "partite": 150,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.34
+     },
+     "totale": {
+      "partite": 150,
+      "chiusura_uguale_apertura": 135,
+      "quota_congelata": 0.9
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 143,
+      "quota_congelata": 0.534
+     },
+     "testa_a_testa": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.082
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 170,
+      "quota_congelata": 0.634
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 76,
+      "quota_congelata": 0.284
+     },
+     "totale": {
+      "partite": 268,
+      "chiusura_uguale_apertura": 60,
+      "quota_congelata": 0.224
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 24,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 266,
+   "finite": 266,
+   "controllate": 266,
+   "con_almeno_un_book": 266,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.106
+     },
+     "testa_a_testa": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.049
+     },
+     "totale": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.049
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    },
+    "199 SNAI": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.023
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 110,
+      "chiusura_uguale_apertura": 88,
+      "quota_congelata": 0.8
+     },
+     "testa_a_testa": {
+      "partite": 264,
+      "chiusura_uguale_apertura": 45,
+      "quota_congelata": 0.17
+     },
+     "totale": {
+      "partite": 123,
+      "chiusura_uguale_apertura": 107,
+      "quota_congelata": 0.87
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.271
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 14,
+      "quota_congelata": 0.053
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 102,
+      "quota_congelata": 0.383
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 73,
+      "quota_congelata": 0.274
+     },
+     "totale": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 69,
+      "quota_congelata": 0.26
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 265,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     },
+     "testa_a_testa": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     },
+     "totale": {
+      "partite": 266,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 145,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.007
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 255,
+   "finite": 255,
+   "controllate": 255,
+   "con_almeno_un_book": 254,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 58,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    },
+    "159 Sisal": {
+     "handicap": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 36,
+      "quota_congelata": 0.142
+     },
+     "testa_a_testa": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 22,
+      "quota_congelata": 0.087
+     },
+     "totale": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 10,
+      "quota_congelata": 0.039
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.012
+     },
+     "testa_a_testa": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.008
+     },
+     "totale": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.028
+     }
+    },
+    "199 SNAI": {
+     "handicap": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.008
+     },
+     "testa_a_testa": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.016
+     },
+     "totale": {
+      "partite": 253,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.004
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 86,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.081
+     },
+     "testa_a_testa": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.016
+     },
+     "totale": {
+      "partite": 107,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.075
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.012
+     },
+     "testa_a_testa": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.008
+     },
+     "totale": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.028
+     }
+    },
+    "372 WilliamHill.it": {
+     "handicap": {
+      "partite": 72,
+      "chiusura_uguale_apertura": 11,
+      "quota_congelata": 0.153
+     },
+     "testa_a_testa": {
+      "partite": 72,
+      "chiusura_uguale_apertura": 4,
+      "quota_congelata": 0.056
+     },
+     "totale": {
+      "partite": 72,
+      "chiusura_uguale_apertura": 9,
+      "quota_congelata": 0.125
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 250,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.012
+     },
+     "testa_a_testa": {
+      "partite": 250,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.008
+     },
+     "totale": {
+      "partite": 248,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.028
+     }
+    },
+    "53 bwin.it": {
+     "testa_a_testa": {
+      "partite": 250,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.288
+     },
+     "totale": {
+      "partite": 250,
+      "chiusura_uguale_apertura": 73,
+      "quota_congelata": 0.292
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 245,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.008
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.012
+     },
+     "testa_a_testa": {
+      "partite": 254,
+      "chiusura_uguale_apertura": 2,
+      "quota_congelata": 0.008
+     },
+     "totale": {
+      "partite": 252,
+      "chiusura_uguale_apertura": 7,
+      "quota_congelata": 0.028
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 245,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 272,
+   "finite": 272,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 271,
+   "finite": 271,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 267,
+   "finite": 267,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 272,
+   "finite": 272,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 177,
+   "finite": 177,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 243,
+   "finite": 243,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2021-22": {
+   "partite": 266,
+   "finite": 266,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 96,
+   "finite": 96,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ },
+ "VTB": {
+  "2022-23": {
+   "partite": 229,
+   "finite": 229,
+   "controllate": 229,
+   "con_almeno_un_book": 228,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 51,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.725
+     },
+     "testa_a_testa": {
+      "partite": 51,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.765
+     },
+     "totale": {
+      "partite": 50,
+      "chiusura_uguale_apertura": 42,
+      "quota_congelata": 0.84
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 228,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.118
+     },
+     "testa_a_testa": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.201
+     },
+     "totale": {
+      "partite": 228,
+      "chiusura_uguale_apertura": 142,
+      "quota_congelata": 0.623
+     }
+    },
+    "322 Eurobet.it": {
+     "testa_a_testa": {
+      "partite": 2,
+      "chiusura_uguale_apertura": 1,
+      "quota_congelata": 0.5
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 228,
+      "chiusura_uguale_apertura": 27,
+      "quota_congelata": 0.118
+     },
+     "testa_a_testa": {
+      "partite": 199,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.201
+     },
+     "totale": {
+      "partite": 228,
+      "chiusura_uguale_apertura": 142,
+      "quota_congelata": 0.623
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 29,
+      "chiusura_uguale_apertura": 24,
+      "quota_congelata": 0.828
+     },
+     "testa_a_testa": {
+      "partite": 62,
+      "chiusura_uguale_apertura": 51,
+      "quota_congelata": 0.823
+     },
+     "totale": {
+      "partite": 29,
+      "chiusura_uguale_apertura": 26,
+      "quota_congelata": 0.897
+     }
+    }
+   }
+  },
+  "2023-24": {
+   "partite": 307,
+   "finite": 307,
+   "controllate": 307,
+   "con_almeno_un_book": 303,
+   "book": {
+    "159 Sisal": {
+     "handicap": {
+      "partite": 22,
+      "chiusura_uguale_apertura": 12,
+      "quota_congelata": 0.545
+     },
+     "testa_a_testa": {
+      "partite": 22,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.727
+     },
+     "totale": {
+      "partite": 9,
+      "chiusura_uguale_apertura": 8,
+      "quota_congelata": 0.889
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 292,
+      "chiusura_uguale_apertura": 34,
+      "quota_congelata": 0.116
+     },
+     "testa_a_testa": {
+      "partite": 283,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.134
+     },
+     "totale": {
+      "partite": 292,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.134
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 292,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.113
+     },
+     "testa_a_testa": {
+      "partite": 283,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.131
+     },
+     "totale": {
+      "partite": 292,
+      "chiusura_uguale_apertura": 39,
+      "quota_congelata": 0.134
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 232,
+      "quota_congelata": 0.869
+     },
+     "testa_a_testa": {
+      "partite": 256,
+      "chiusura_uguale_apertura": 124,
+      "quota_congelata": 0.484
+     },
+     "totale": {
+      "partite": 267,
+      "chiusura_uguale_apertura": 243,
+      "quota_congelata": 0.91
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 15,
+      "chiusura_uguale_apertura": 3,
+      "quota_congelata": 0.2
+     }
+    }
+   }
+  },
+  "2024-25": {
+   "partite": 301,
+   "finite": 301,
+   "controllate": 301,
+   "con_almeno_un_book": 298,
+   "book": {
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 278,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.076
+     },
+     "testa_a_testa": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 42,
+      "quota_congelata": 0.186
+     },
+     "totale": {
+      "partite": 278,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.058
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 278,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.072
+     },
+     "testa_a_testa": {
+      "partite": 226,
+      "chiusura_uguale_apertura": 41,
+      "quota_congelata": 0.181
+     },
+     "totale": {
+      "partite": 278,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.058
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 294,
+      "chiusura_uguale_apertura": 161,
+      "quota_congelata": 0.548
+     },
+     "testa_a_testa": {
+      "partite": 234,
+      "chiusura_uguale_apertura": 72,
+      "quota_congelata": 0.308
+     },
+     "totale": {
+      "partite": 293,
+      "chiusura_uguale_apertura": 180,
+      "quota_congelata": 0.614
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 269,
+      "chiusura_uguale_apertura": 33,
+      "quota_congelata": 0.123
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 277,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.069
+     },
+     "testa_a_testa": {
+      "partite": 225,
+      "chiusura_uguale_apertura": 40,
+      "quota_congelata": 0.178
+     },
+     "totale": {
+      "partite": 277,
+      "chiusura_uguale_apertura": 15,
+      "quota_congelata": 0.054
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 145,
+      "chiusura_uguale_apertura": 21,
+      "quota_congelata": 0.145
+     }
+    }
+   }
+  },
+  "2025-26": {
+   "partite": 254,
+   "finite": 254,
+   "controllate": 254,
+   "con_almeno_un_book": 254,
+   "book": {
+    "1185 DAZN Bet IT": {
+     "testa_a_testa": {
+      "partite": 43,
+      "chiusura_uguale_apertura": 6,
+      "quota_congelata": 0.14
+     }
+    },
+    "188 GoldBet": {
+     "handicap": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.072
+     },
+     "testa_a_testa": {
+      "partite": 203,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.187
+     },
+     "totale": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.08
+     }
+    },
+    "322 Eurobet.it": {
+     "handicap": {
+      "partite": 67,
+      "chiusura_uguale_apertura": 16,
+      "quota_congelata": 0.239
+     },
+     "testa_a_testa": {
+      "partite": 207,
+      "chiusura_uguale_apertura": 62,
+      "quota_congelata": 0.3
+     },
+     "totale": {
+      "partite": 98,
+      "chiusura_uguale_apertura": 23,
+      "quota_congelata": 0.235
+     }
+    },
+    "335 Lottomatica": {
+     "handicap": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.072
+     },
+     "testa_a_testa": {
+      "partite": 203,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.187
+     },
+     "totale": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 19,
+      "quota_congelata": 0.076
+     }
+    },
+    "467 Planetwin365": {
+     "handicap": {
+      "partite": 247,
+      "chiusura_uguale_apertura": 17,
+      "quota_congelata": 0.069
+     },
+     "testa_a_testa": {
+      "partite": 200,
+      "chiusura_uguale_apertura": 37,
+      "quota_congelata": 0.185
+     },
+     "totale": {
+      "partite": 247,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.081
+     }
+    },
+    "773 BetssonIT": {
+     "testa_a_testa": {
+      "partite": 115,
+      "chiusura_uguale_apertura": 28,
+      "quota_congelata": 0.243
+     }
+    },
+    "823 BetflagIT": {
+     "handicap": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 18,
+      "quota_congelata": 0.072
+     },
+     "testa_a_testa": {
+      "partite": 203,
+      "chiusura_uguale_apertura": 38,
+      "quota_congelata": 0.187
+     },
+     "totale": {
+      "partite": 251,
+      "chiusura_uguale_apertura": 20,
+      "quota_congelata": 0.08
+     }
+    },
+    "897 Netwin": {
+     "testa_a_testa": {
+      "partite": 2,
+      "chiusura_uguale_apertura": 0,
+      "quota_congelata": 0.0
+     }
+    }
+   }
+  },
+  "2015-16": {
+   "partite": 264,
+   "finite": 264,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2016-17": {
+   "partite": 180,
+   "finite": 180,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2017-18": {
+   "partite": 173,
+   "finite": 173,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2018-19": {
+   "partite": 205,
+   "finite": 205,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2019-20": {
+   "partite": 121,
+   "finite": 121,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2020-21": {
+   "partite": 175,
+   "finite": 175,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2021-22": {
+   "partite": 147,
+   "finite": 147,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  },
+  "2026-27": {
+   "partite": 81,
+   "finite": 81,
+   "controllate": 0,
+   "con_almeno_un_book": 0,
+   "book": {}
+  }
+ }
+}

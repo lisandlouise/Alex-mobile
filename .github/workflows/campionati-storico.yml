@@ -1,0 +1,62 @@
+name: Campionati nazionali (risultati e orari)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scopri = trova i campionati su Diretta.it e scarica tutto (da lanciare per primo), storico = riprende lo scarico, export = ricrea partite.csv"
+        type: choice
+        options: [scopri, storico, export]
+        default: scopri
+      seasons:
+        description: "Stagioni separate da virgola (vuoto = tutte, 2015-16 -> 2026-27)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: campionati-storico
+  cancel-in-progress: false
+
+jobs:
+  campionati:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Raccolta
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          SEASONS: ${{ github.event.inputs.seasons }}
+        run: |
+          python scripts/collect_diretta_campionati.py --mode "$MODE" --seasons "$SEASONS" --max-minutes 270
+
+      - name: Salva i dati nel repository
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data/campionati
+          git add data/campionati
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da salvare"
+          else
+            git commit -m "Dati campionati nazionali"
+            ok=0
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                ok=1
+                break
+              fi
+              sleep 8
+            done
+            if [ "$ok" != "1" ]; then
+              echo "ERRORE: salvataggio nel repository non riuscito"
+              exit 1
+            fi
+          fi

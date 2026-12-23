@@ -254,3 +254,18 @@
 [2026-12-23 06:51:52] eurolega: codice 0 in 2s - Calendario: 255 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-23 06:58:34] salvato: diretta
 [2026-12-23 06:58:57] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
+[2026-12-23 06:59:38] salvato: rapido
+[2026-12-23 06:59:58] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T06:59:58Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 10, nuove 0, completate 0
+[2026-12-23 07:01:39] props: codice 0 in 0s - 
+[2026-12-23 07:01:59] totale: codice 0 in 1s - infortuni: 117 giocatori nel report (stati: {'Out': 91, 'Day-To-Day': 26, '>dubbio per la nota': 4}), lettura 2026-12-23T06:19:20Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-22 | partite nelle prossime 12 ore: 0 | righe totali 23, nuove quote 0, completate 0
+[2026-12-23 07:02:00] eventi: codice 0 in 0s - eventi_pinnacle: 26 eventi (0 nuovi), 23 con quote Diretta, 26 chiusi con risultato, 858 righe quote
+[2026-12-23 07:02:00] bot_props: codice 0 in 0s - 
+[2026-12-23 07:02:06] eurolega: codice 0 in 6s - Calendario: 255 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3597 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-23 07:02:06] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
+[2026-12-23 07:06:13] diretta: codice 0 in 27s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 337, 1: 130} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-23 07:12:18] eurolega: codice 0 in 5s - Calendario: 255 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3597 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-23 07:15:38] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 60 minuti fa: salto (15 richieste oggi)
+[2026-12-23 07:17:19] bot_props: codice 0 in 0s - 
+[2026-12-23 07:17:19] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 5 chiuse
+[2026-12-23 07:19:39] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 0 righe nuove (cambi)
+[2026-12-23 07:22:24] eurolega: codice 0 in 5s - Calendario: 255 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3597 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv

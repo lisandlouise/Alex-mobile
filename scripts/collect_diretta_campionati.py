@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Campionati nazionali delle squadre di Eurolega da Diretta.it: SOLO risultati e orari (niente quote).
+"""Campionati nazionali delle squadre di Eurolega da Diretta.it: risultati e orari (modi scopri/storico/aggiorna) e quote di tutti i book (modo quote).
 
 Richiesta: claude/eurolega-primo-controllo.md / approfondimento 23/12/2026. Serve per calcolare riposo e viaggi reali.
 Campionati: Spagna ACB, Turchia Super Lig, Grecia, Lega Adriatica (ABA), Israele, Francia LNB, Germania BBL,
@@ -14,6 +14,10 @@ Modi:
   storico   scarica tutte le stagioni di tutti i campionati trovati (poche pagine per stagione, riprende da solo)
   aggiorna  solo la stagione in corso (lo lancia il coordinatore)
   export    scrive data/campionati/partite.csv (un solo file: data, ora, campionato, casa, ospite, punteggio)
+  quote     scarica apertura e chiusura di tutti i book italiani (testa a testa, totale, handicap) per le partite finite: una sola richiesta
+            per partita porta tutti e tre i mercati. Riprende da dove si e' fermato. Scrive quote_testa_a_testa.csv a ogni giro
+            e, a scarico finito, flat.csv (stesso schema del flat Eurolega + colonna 'campionato') e quality.json
+  flat      ricrea flat.csv, quote_testa_a_testa.csv e quality.json dai dati gia' scaricati
 
 Solo libreria standard. Nessun archivio viene mai svuotato.
 """
@@ -327,11 +331,194 @@ def export_csv():
     log("partite.csv: %d righe" % len(righe))
 
 
+# ------------------------------------------------------------------ quote (apertura/chiusura di tutti i book)
+PAUSA_QUOTE = 0.45
+
+
+def estrai_quote_tutti_i_book(obj, game):
+    """Come extract_odds del collector NBA, ma la partita si tiene anche senza quote bet365 (stessa funzione dell'Eurolega)."""
+    fo = ((obj or {}).get("data") or {}).get("findOddsByEventId")
+    if not isinstance(fo, dict):
+        return None
+    D.CTX.book_names.update(D.bookmaker_names(fo))
+    odds = fo.get("odds") or []
+    hp, ap = game.get("hp"), game.get("ap")
+    main = D.market_for(odds, D.BOOKMAKER_ID, D.SCOPE_SETS["full"], hp, ap)
+    bk = {}
+    for bid in sorted({str(o.get("bookmakerId")) for o in odds if o.get("bookmakerId") is not None}):
+        cm = D.compact_market(D.market_for(odds, bid, D.SCOPES, hp, ap))
+        if cm:
+            bk[bid] = cm
+    if main is None and not bk:
+        return None
+    out = {"ml": None, "ou": [], "ah": [], "sc": None, "scs": {}}
+    if main:
+        out.update(main)
+    if bk:
+        out["bk"] = bk
+    out["v"] = D.ODDS_VERSION
+    out["t"] = int(time.time())
+    return out
+
+
+def scarica_quote(args):
+    ids = carica_ids()
+    if not ids:
+        log("ERRORE: data/campionati/ids.json non c'e': lanciare prima 'scopri'")
+        return {"remaining": 0, "progress": 0}
+    D.extract_odds = estrai_quote_tutti_i_book
+    D.CTX.pause = PAUSA_QUOTE
+    deadline = D.CTX.t0 + args.max_minutes * 60
+    stats = D.new_stats()
+    restanti = 0
+    # senza indicazioni si escludono le stagioni in corso: le aggiorna il coordinatore e i due processi scriverebbero gli stessi file
+    stagioni = [x.strip() for x in args.seasons.split(",") if x.strip()] if args.seasons else [x for x in STAGIONI if x != D.season_label()]
+    for s in sorted(stagioni, reverse=True):          # prima le stagioni piu' recenti, per tutti i campionati
+        for nome, _, _, _ in LEGHE:
+            info = ids.get(nome)
+            if not info or not percorso(nome, s).exists():
+                continue
+            D.DATA_DIR = DATA / nome
+            D.SEASONS = dict(info.get("seasons") or {})
+            arc = D.load_season(s)
+            arc["sid"] = D.SEASONS.get(s) or arc.get("sid")
+            todo = sorted((g for g in arc["games"].values() if g.get("st") == D.STATUS_FINISHED and D.needs_odds(g)), key=lambda g: -(g.get("ts") or 0))
+            if todo and not stats["aborted"] and time.time() < deadline:
+                prima = stats["done"]
+                D.process_final_odds(arc, todo, deadline, 10 ** 9, stats, raw_limit=0)
+                D.save_if_data(arc)
+                log("%s %s: %d quote elaborate in questo giro, %d ancora da fare" % (
+                    nome, s, stats["done"] - prima, len([g for g in arc["games"].values() if g.get("st") == D.STATUS_FINISHED and D.needs_odds(g)])))
+            restanti += len([g for g in arc["games"].values() if g.get("st") == D.STATUS_FINISHED and D.needs_odds(g)])
+    D.DATA_DIR = DATA
+    log("Quote: elaborate %d partite (%d con quote, %d senza, %d errori HTTP, %d risposte imprevisti); ancora da fare: %d" % (
+        stats["done"], stats["ok"], stats["none"], stats["err_http"], stats["err_format"], restanti))
+    return {"remaining": restanti, "progress": stats["done"], "stats": stats}
+
+
+def tutte_le_righe():
+    righe = []
+    nomi = {}
+    for nome, _, _, _ in LEGHE:
+        d = DATA / nome
+        for f in sorted(d.glob("*.json")) if d.exists() else []:
+            if not re.fullmatch(r"\d{4}-\d{2}", f.stem):
+                continue
+            try:
+                arc = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            nomi.update((arc.get("meta") or {}).get("bookmakers") or {})
+            arc.setdefault("season", f.stem)
+            for g in arc.get("games", {}).values():
+                if not g.get("ts"):
+                    continue
+                r = {"campionato": nome}
+                r.update(D.game_row(arc, g))
+                righe.append(r)
+    righe.sort(key=lambda r: (r.get("ts") or 0, r["id"]))
+    return righe, nomi
+
+
+def scrivi_csv(path, righe, cols=None):
+    if cols is None:
+        cols = []
+        for r in righe:
+            for k in r:
+                if k not in cols:
+                    cols.append(k)
+        cols = [k for k in cols if k == "campionato" or any(r.get(k) not in ("", None) for r in righe)]
+    tmp = path.with_suffix(".tmp")
+    with open(tmp, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
+        w.writeheader()
+        for r in righe:
+            w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in cols})
+    tmp.replace(path)
+    return len(cols)
+
+
+def book_ml_cols(righe):
+    cols = []
+    for r in righe:
+        for k in r:
+            if re.fullmatch(r"bk\d+_ml_[ha]_(open|close)", k) and k not in cols and r.get(k) not in ("", None):
+                cols.append(k)
+    return sorted(cols, key=lambda k: (int(re.match(r"bk(\d+)", k).group(1)), k))
+
+
+def qualita(righe, nomi):
+    """Per campionato, stagione, book e mercato: partite con quel mercato e quota con chiusura uguale all'apertura (prezzi 'congelati')."""
+    out = {}
+    base = {}
+    for r in righe:
+        k = (r["campionato"], r["season"])
+        b = base.setdefault(k, {"partite": 0, "finite": 0, "controllate": 0, "con_almeno_un_book": 0})
+        b["partite"] += 1
+        b["finite"] += 1 if r.get("status") == D.STATUS_FINISHED else 0
+        b["controllate"] += 1 if r.get("odds_checked") else 0
+        if any(re.match(r"bk\d+_", c) for c in r if r.get(c) not in ("", None)):
+            b["con_almeno_un_book"] += 1
+    acc = {}
+    for r in righe:
+        k = (r["campionato"], r["season"])
+        for bid in {re.match(r"bk(\d+)_", c).group(1) for c in r if re.match(r"bk\d+_", c) and r.get(c) not in ("", None)}:
+            pf = "bk%s_" % bid
+            for mk, pairs in (("testa_a_testa", [("ml_h_open", "ml_h_close"), ("ml_a_open", "ml_a_close")]),
+                              ("totale", [("ou_open_line", "ou_close_line"), ("ou_open_over", "ou_close_over"), ("ou_open_under", "ou_close_under")]),
+                              ("handicap", [("ah_open_line", "ah_close_line"), ("ah_open_home", "ah_close_home"), ("ah_open_away", "ah_close_away")])):
+                vals = [(r.get(pf + a), r.get(pf + b)) for a, b in pairs]
+                if any(x in ("", None) or y in ("", None) for x, y in vals):
+                    continue
+                e = acc.setdefault((k, bid, mk), [0, 0])
+                e[0] += 1
+                e[1] += 1 if all(abs(float(x) - float(y)) < 1e-9 for x, y in vals) else 0
+    for (k, bid, mk), (n, cong) in sorted(acc.items()):
+        d = out.setdefault(k[0], {}).setdefault(k[1], {"partite": base[k]["partite"], "finite": base[k]["finite"], "controllate": base[k]["controllate"],
+                                                         "con_almeno_un_book": base[k]["con_almeno_un_book"], "book": {}})
+        nome = "%s %s" % (bid, nomi.get(bid, ""))
+        d["book"].setdefault(nome.strip(), {})[mk] = {"partite": n, "chiusura_uguale_apertura": cong, "quota_congelata": round(cong / n, 3)}
+    for k, b in base.items():
+        out.setdefault(k[0], {}).setdefault(k[1], {"partite": b["partite"], "finite": b["finite"], "controllate": b["controllate"],
+                                                    "con_almeno_un_book": b["con_almeno_un_book"], "book": {}})
+    return out
+
+
+def esporta_quote(completo):
+    righe, nomi = tutte_le_righe()
+    if not righe:
+        log("Export quote: nessuna partita")
+        return
+    chiavi = ["campionato", "season", "id", "ts", "date_it", "time_it", "stage", "phase", "status", "home", "away", "home_pts", "away_pts", "odds_checked"]
+    cols = chiavi + book_ml_cols(righe)
+    n = scrivi_csv(DATA / "quote_testa_a_testa.csv", righe, cols)
+    log("quote_testa_a_testa.csv: %d righe, %d colonne" % (len(righe), n))
+    q = qualita(righe, nomi)
+    (DATA / "quality.json").write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+    if nomi:
+        (DATA / "bookmakers.json").write_text(json.dumps(nomi, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    if completo:
+        n = scrivi_csv(DATA / "flat.csv", righe)
+        dim = (DATA / "flat.csv").stat().st_size
+        log("flat.csv: %d righe, %d colonne, %.1f MB" % (len(righe), n, dim / 1e6))
+        if dim > 90e6:
+            (DATA / "flat.csv").unlink()
+            for nome, _, _, _ in LEGHE:
+                rr = [r for r in righe if r["campionato"] == nome]
+                if rr:
+                    scrivi_csv(DATA / ("flat_%s.csv" % nome), rr)
+            log("flat.csv oltre 90 MB: scritto un file per campionato (flat_<campionato>.csv)")
+
+
+
+RES = {}
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["scopri", "storico", "aggiorna", "export"], default="scopri")
+    ap.add_argument("--mode", choices=["scopri", "storico", "aggiorna", "export", "quote", "flat"], default="scopri")
     ap.add_argument("--seasons", default="")
-    ap.add_argument("--max-minutes", type=int, default=120)
+    ap.add_argument("--max-minutes", type=int, default=270)
     ap.add_argument("--no-scan", action="store_true")
     ap.add_argument("--rifai", action="store_true", help="riscarica anche le stagioni gia' presenti")
     args = ap.parse_args()
@@ -347,6 +534,14 @@ def main():
         if args.mode == "aggiorna":
             args.max_minutes = min(args.max_minutes, 6)
             return scarica(args, solo_corrente=True)
+        if args.mode == "quote":
+            res = scarica_quote(args)
+            esporta_quote(completo=res["remaining"] == 0)
+            RES.update(res)
+            return 0
+        if args.mode == "flat":
+            esporta_quote(completo=True)
+            return 0
         export_csv()
         return 0
     except SystemExit:
@@ -355,7 +550,7 @@ def main():
         log("ERRORE imprevisto:\n" + traceback.format_exc())
         return 1
     finally:
-        D.write_outputs({"remaining": 0, "progress": 0})
+        D.write_outputs({"remaining": RES.get("remaining", 0), "progress": RES.get("progress", 0)})
 
 
 if __name__ == "__main__":

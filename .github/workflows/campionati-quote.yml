@@ -1,0 +1,80 @@
+name: Campionati nazionali (quote)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "quote = scarica apertura/chiusura di tutti i book (riprende da dove si e' fermato), flat = ricrea solo i file riassuntivi"
+        type: choice
+        options: [quote, flat]
+        default: quote
+      seasons:
+        description: "Stagioni separate da virgola (vuoto = 2015-16 -> 2025-26; la stagione in corso si lancia a parte)"
+        default: ""
+      chain_left:
+        description: "Riavvii automatici dopo questo giro (0 = nessuno)"
+        default: "6"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: campionati-quote
+  cancel-in-progress: false
+
+jobs:
+  quote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Raccolta
+        id: run
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          SEASONS: ${{ github.event.inputs.seasons }}
+        run: |
+          python scripts/collect_diretta_campionati.py --mode "$MODE" --seasons "$SEASONS" --max-minutes 285
+
+      - name: Salva i dati nel repository
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/campionati
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da salvare"
+          else
+            git commit -m "Quote campionati nazionali"
+            ok=0
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                ok=1
+                break
+              fi
+              sleep 8
+            done
+            if [ "$ok" != "1" ]; then
+              echo "ERRORE: salvataggio nel repository non riuscito"
+              exit 1
+            fi
+          fi
+
+      - name: Riavvio automatico
+        if: success() && github.event.inputs.mode == 'quote' && steps.run.outputs.progress != '0' && steps.run.outputs.remaining != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LEFT: ${{ github.event.inputs.chain_left }}
+          SEASONS: ${{ github.event.inputs.seasons }}
+        run: |
+          if [[ "$LEFT" =~ ^[0-9]+$ ]] && [ "$LEFT" -gt 0 ]; then
+            NEXT=$((LEFT - 1))
+            gh workflow run campionati-quote.yml -f mode=quote -f seasons="$SEASONS" -f chain_left="$NEXT"
+          else
+            echo "Nessun riavvio richiesto"
+          fi

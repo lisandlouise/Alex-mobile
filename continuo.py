@@ -10,7 +10,7 @@
   Lista props punti       ogni 5 min controlla; gira alle 18:00 italiane e 1 ora prima della prima partita
   Bot Telegram props      ogni 5 min la sera (UTC 12-05), ogni 15 min altrimenti: invia la lista, legge le quote, esiti e riepilogo;
                           se ha scritto qualcosa (lascia il file data/props/bot_da_salvare) si salva data/props subito
-Salva nel repository: Pinnacle/ESPN ogni 30 min, Diretta ogni 2 ore, tutto a fine corsa.
+Salva nel repository: Pinnacle/ESPN ogni 30 min, Diretta ogni 2 ore, tutto a fine corsa. Salvataggio senza rebase: un conflitto non blocca piu' nulla (vedi save()).
 Non ferma mai il ciclo per un errore. Solo libreria standard."""
 import collections, datetime, os, pathlib, subprocess, sys, time, traceback
 
@@ -42,6 +42,10 @@ def scrivi_diario():
         pass
 
 
+# data/campionati ha UN SOLO scrittore alla volta. Mentre gira il workflow "Campionati nazionali (quote)" lo scrive lui:
+# il coordinatore non aggiorna ne' salva quella cartella. A scarico finito, portare a True per riprendere l'aggiornamento della stagione in corso.
+CAMPIONATI_NEL_COORDINATORE = False
+
 TASKS = [
     # nome, comando, durata massima (s), intervallo (s) in funzione dell'ora UTC
     ("totale", [PY, "registro_totale.py"], 240, lambda h: 300 if (h >= 12 or h <= 5) else 1800),
@@ -60,12 +64,18 @@ TASKS = [
     ("api_eurolega", [PY, "scripts/collect_euroleague_api.py", "--mode", "aggiorna"], 720, lambda h: 21600),
     ("assenze_eurolega", [PY, "ricostruisci_assenze_eurolega.py"], 300, lambda h: 21600),
 ]
+if not CAMPIONATI_NEL_COORDINATORE:
+    TASKS = [t for t in TASKS if t[0] != "campionati"]
 BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")
 BOT_EL_FLAG = pathlib.Path("data/eurolega/bot_da_salvare")
 SAVES = [
     ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/diretta_eurolega/live", "data/eurolega", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
-    ("diretta", ["data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api"], 7200),
+    ("diretta", ["data/diretta_nba", "data/diretta_eurolega", "data/eurolega_api"] + (["data/campionati"] if CAMPIONATI_NEL_COORDINATORE else []), 7200),
 ]
+# cartelle di cui il coordinatore e' l'unico scrittore: in caso di conflitto vince la sua versione
+PROPRIE = ["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/eurolega", "data/registro", "data/props", "data/inventario"]
+# cartelle che possono scrivere anche i workflow manuali: in caso di conflitto vince la versione gia' nel repository
+CONDIVISE = ["data/eurolega_api", "data/campionati"]
 
 
 def sh(cmd, timeout=300):
@@ -76,33 +86,87 @@ def sh(cmd, timeout=300):
         return 1, str(e)
 
 
+def git(args, timeout=300):
+    return sh(["git"] + args, timeout)
+
+
+def sotto(f, cartelle):
+    return any(f == c or f.startswith(c.rstrip("/") + "/") for c in cartelle)
+
+
+def ripara_git():
+    """Se un rebase o un merge e' rimasto a meta' (conflitto), lo annulla: non deve mai bloccare i salvataggi successivi."""
+    gd = pathlib.Path(".git")
+    if (gd / "rebase-merge").exists() or (gd / "rebase-apply").exists():
+        log("rebase rimasto a meta': annullato (%s)" % git(["rebase", "--abort"])[0])
+    if (gd / "MERGE_HEAD").exists():
+        log("merge rimasto a meta': annullato (%s)" % git(["merge", "--abort"])[0])
+
+
+def _righe(out):
+    return [l for l in out.split("\n") if l.strip()]
+
+
+def _in_blocchi(cmd, files, n=200):
+    rc = 0
+    for i in range(0, len(files), n):
+        rc |= git(cmd + ["--"] + files[i:i + n])[0]
+    return rc
+
+
 def save(paths, label):
+    """Salva nel repository senza mai fare rebase/merge: allinea il ramo locale al repository (reset --mixed, i file di lavoro
+    restano), aggiorna i file che qualcun altro ha cambiato e che qui non sono stati toccati, poi committa solo le cartelle
+    del salvataggio. Conflitti: nelle cartelle PROPRIE vince il coordinatore, nelle CONDIVISE vince il repository."""
     scrivi_diario()
-    sh(["git", "config", "user.name", "github-actions[bot]"])
-    sh(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
-    present = [p for p in paths if pathlib.Path(p).exists()]
-    if present:
-        sh(["git", "add"] + present)
-    if sh(["git", "diff", "--cached", "--quiet"])[0] != 0:
-        rc, out = sh(["git", "commit", "-m", "Raccolta continua: %s" % label])
+    git(["config", "user.name", "github-actions[bot]"])
+    git(["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
+    ripara_git()
+    ultimo = ""
+    for tent in range(4):
+        if tent:
+            time.sleep(5 * tent)
+        rc, out = git(["fetch", "origin", "main"])
         if rc != 0:
-            log("commit non riuscito: %s" % out[-200:])
+            ultimo = "fetch: " + out[-150:]
+            continue
+        rc, base = git(["merge-base", "HEAD", "origin/main"])
+        base = base.strip() if rc == 0 and base.strip() else "origin/main"
+        nostri = set(_righe(git(["diff", "--name-only", base])[1])) | set(_righe(git(["ls-files", "--others", "--exclude-standard"])[1]))
+        remoti = set(_righe(git(["diff", "--name-only", base, "origin/main"])[1])) if base != "origin/main" else set()
+        rc, out = git(["reset", "--mixed", "origin/main"])
+        if rc != 0:
+            ultimo = "reset: " + out[-150:]
+            continue
+        conflitti = nostri & remoti
+        scartati = sorted(f for f in conflitti if sotto(f, CONDIVISE))
+        if scartati:
+            _in_blocchi(["checkout"], scartati)                       # vince il repository
+        da_aggiornare = [f for f in _righe(git(["diff", "--name-only"])[1]) if f not in nostri]
+        if da_aggiornare:
+            _in_blocchi(["checkout"], da_aggiornare)                  # codice e dati cambiati altrove, non toccati qui
+        da_salvare = sorted(f for f in nostri if f not in scartati and sotto(f, paths))
+        if da_salvare:
+            _in_blocchi(["add", "-A"], da_salvare)
+        if git(["diff", "--cached", "--quiet"])[0] == 0:
+            log("salvataggio %s: niente da salvare (%d file del repository aggiornati)" % (label, len(da_aggiornare)))
             return
-    # commit locali non ancora spediti si riprovano ad ogni salvataggio
-    for i in range(3):
-        rc, out = sh(["git", "pull", "--rebase", "--autostash", "origin", "main"], 300)
+        rc, out = git(["commit", "-m", "Raccolta continua: %s" % label])
+        if rc != 0:
+            ultimo = "commit: " + out[-150:]
+            continue
+        rc, out = git(["push", "origin", "HEAD:main"])
         if rc == 0:
-            rc, out = sh(["git", "push", "origin", "HEAD:main"], 300)
-            if rc == 0:
-                log("salvato: %s" % label)
-                return
-        sh(["git", "rebase", "--abort"])
-        time.sleep(5 * (i + 1))
-    log("salvataggio %s non riuscito, riprovo al prossimo giro: %s" % (label, out[-200:]))
+            log("salvato: %s (%d file%s%s)" % (label, len(da_salvare), ", %d lasciati al repository" % len(scartati) if scartati else "",
+                                                 ", %d aggiornati dal repository" % len(da_aggiornare) if da_aggiornare else ""))
+            return
+        ultimo = "push: " + out[-150:]
+    log("salvataggio %s non riuscito, riprovo al prossimo giro: %s" % (label, ultimo))
 
 
 def main():
     log("avvio, durata massima %.0f minuti" % MAX_MIN)
+    ripara_git()
     due = {n: 0.0 for n, *_ in TASKS}
     saved = {n: START for n, *_ in SAVES}
     last_ok = {}
@@ -138,7 +202,8 @@ def main():
                 saved[name] = time.time()
         time.sleep(TICK)
     log("fine del tempo: salvataggio finale")
-    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api", "data/eurolega", "data/registro", "data/props"], "finale")
+    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/eurolega_api", "data/eurolega", "data/registro", "data/props", "data/inventario"]
+         + (["data/campionati"] if CAMPIONATI_NEL_COORDINATORE else []), "finale")
 
 
 if __name__ == "__main__":

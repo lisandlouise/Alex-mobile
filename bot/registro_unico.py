@@ -17,7 +17,7 @@ COLONNE = ["data", "mercato", "evento", "selezione", "book", "quota_avviso", "qu
 ALIAS = {"partita": "evento", "partita_evento": "evento", "modalità": "modalita", "valore_ev": "valore", "ev": "valore",
          "quota_riferimento_finale": "quota_riferimento", "quota_chiusura": "quota_riferimento", "probabilita_modello": "p_modello",
          "probabilità_modello": "p_modello", "quota": "quota_presa"}
-ORDINE = ["EL_CASA", "TN_APERTURA", "TN_UNDER", "TN_LIVE", "NBA_TOT_ASS", "NBA_PROPS", "NAZ_CASA"]
+ORDINE = ["EL_CASA", "EL_CASA_NEUTRO", "TN_APERTURA", "TN_UNDER", "TN_LIVE", "NBA_TOT_ASS", "NBA_PROPS", "NAZ_CASA"]
 
 TENNIS_REPO = os.environ.get("TENNIS_REPO", "lisandlouise/ALEX---tennis")
 TENNIS_BRANCH = os.environ.get("TENNIS_BRANCH", "main")
@@ -76,7 +76,7 @@ def da_el(rows):
         if r.get("stato") != "giocata":
             continue
         out.append(normalizza({
-            "data": r["data"], "mercato": "EL_CASA", "evento": "%s – %s" % (r["casa"], r["ospite"]), "selezione": "casa",
+            "data": r["data"], "mercato": "EL_CASA_NEUTRO" if r.get("campo_neutro") == "si" else "EL_CASA", "evento": "%s – %s" % (r["casa"], r["ospite"]), "selezione": "casa",
             "book": r.get("book_preso", ""), "quota_avviso": r.get("quota_avviso", ""), "quota_presa": r.get("quota_presa", ""),
             "importo": r.get("importo", ""), "modalita": "REALE" if r["modalita"] == "REALE" else "FINTA",
             "ora_giocata_utc": r.get("ora_giocata_utc", ""), "p_modello": r.get("p_modello", ""), "valore": r.get("ev", ""),

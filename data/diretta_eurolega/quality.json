@@ -299,5 +299,29 @@
    "EUROPA: Eurolega - Play Off": 16,
    "EUROPA: Eurolega - Finale a quattro": 3
   }
+ },
+ "2026-27": {
+  "partite": 298,
+  "finite": 185,
+  "controllate": 185,
+  "con_quote_bet365": 185,
+  "con_moneyline": 185,
+  "ml_quote_cambiate": 149,
+  "con_totale": 185,
+  "totale_prezzi_non_standard": 185,
+  "righe_totale_medie": 3.6,
+  "con_handicap": 185,
+  "handicap_prezzi_non_standard": 185,
+  "righe_handicap_medie": 3.1,
+  "con_primo_tempo_bet365": 0,
+  "con_primo_quarto_bet365": 0,
+  "con_sisal": 0,
+  "versione_quote_2": 185,
+  "fasi": {
+   "regular": 298
+  },
+  "stage": {
+   "EUROPA: Eurolega": 298
+  }
  }
 }

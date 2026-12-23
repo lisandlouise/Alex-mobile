@@ -53,15 +53,17 @@ TASKS = [
     ("espn_infortuni", [PY, "collect_espn.py", "--mode", "injuries"], 240, lambda h: 1200 if (h >= 12 or h <= 4) else 3600),
     ("espn_box", [PY, "collect_espn.py", "--mode", "boxscores", "--days", "3", "--max-minutes", "20"], 1500, lambda h: 3600 if (h >= 12 or h <= 5) else 10800),
     ("registro", [PY, "registro.py"], 300, lambda h: 1800),
-    ("eurolega", [PY, "scripts/collect_diretta_eurolega.py", "--mode", "aggiorna", "--max-minutes", "4"], 480, lambda h: 600),
+    ("eurolega", [PY, "scripts/collect_diretta_eurolega.py", "--mode", "aggiorna", "--max-minutes", "4"], 480, lambda h: 240 if 14 <= h <= 21 else 600),
     ("reg_eurolega", [PY, "registro_eurolega.py"], 120, lambda h: 900),
+    ("bot_eurolega", [PY, "bot/bot_eurolega.py"], 120, lambda h: 300 if 11 <= h <= 22 else 1800),
     ("campionati", [PY, "scripts/collect_diretta_campionati.py", "--mode", "aggiorna"], 600, lambda h: 21600),
     ("api_eurolega", [PY, "scripts/collect_euroleague_api.py", "--mode", "aggiorna"], 720, lambda h: 21600),
     ("assenze_eurolega", [PY, "ricostruisci_assenze_eurolega.py"], 300, lambda h: 21600),
 ]
 BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")
+BOT_EL_FLAG = pathlib.Path("data/eurolega/bot_da_salvare")
 SAVES = [
-    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/diretta_eurolega/live", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
+    ("rapido", ["data/pinnapi", "data/espn", "data/diretta_nba/live", "data/diretta_eurolega/live", "data/eurolega", "data/registro", "data/props", "data/inventario/log_coordinatore.txt"], 1800),
     ("diretta", ["data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api"], 7200),
 ]
 
@@ -124,13 +126,19 @@ def main():
                 except OSError:
                     pass
                 save(["data/props"], "bot props")
+            if name == "bot_eurolega" and BOT_EL_FLAG.exists():
+                try:
+                    BOT_EL_FLAG.unlink()
+                except OSError:
+                    pass
+                save(["data/eurolega"], "bot eurolega")
         for name, paths, every in SAVES:
             if time.time() - saved[name] >= every:
                 save(paths, name)
                 saved[name] = time.time()
         time.sleep(TICK)
     log("fine del tempo: salvataggio finale")
-    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api", "data/registro", "data/props"], "finale")
+    save(["data/pinnapi", "data/espn", "data/diretta_nba", "data/diretta_eurolega", "data/campionati", "data/eurolega_api", "data/eurolega", "data/registro", "data/props"], "finale")
 
 
 if __name__ == "__main__":

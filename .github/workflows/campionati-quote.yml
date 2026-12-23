@@ -53,10 +53,12 @@ jobs:
             git commit -m "Quote campionati nazionali"
             ok=0
             for i in 1 2 3 4 5; do
-              if git pull --rebase origin main && git push origin HEAD:main; then
+              # -X theirs: in un rebase "theirs" e' il nostro commit, quindi in caso di conflitto vince la versione appena scaricata
+              if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
                 ok=1
                 break
               fi
+              git rebase --abort 2>/dev/null || true
               sleep 8
             done
             if [ "$ok" != "1" ]; then

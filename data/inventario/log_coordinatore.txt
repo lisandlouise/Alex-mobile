@@ -163,3 +163,62 @@
 [2026-12-24 17:14:06] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-24 17:15:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-24T17:15:26Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
 [2026-12-24 17:15:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:15:30] salvato: rapido (5 file)
+[2026-12-24 17:16:10] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 60 minuti fa: salto (21 richieste oggi)
+[2026-12-24 17:16:10] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 17:17:11] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 102, 'Day-To-Day': 6, '>dubbio per la nota': 2}), lettura 2026-12-24T17:05:51Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 17:17:11] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 17:17:11] props: codice 0 in 0s - 
+[2026-12-24 17:17:11] bot_props: codice 0 in 0s - 
+[2026-12-24 17:17:12] bot_eurolega: codice 0 in 1s - 
+[2026-12-24 17:17:14] salvato: bot eurolega (1 file)
+[2026-12-24 17:18:16] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:19:38] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:22:19] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 102, 'Day-To-Day': 6, '>dubbio per la nota': 2}), lettura 2026-12-24T17:05:51Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 17:22:19] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 17:22:20] props: codice 0 in 0s - 
+[2026-12-24 17:22:20] bot_props: codice 0 in 0s - 
+[2026-12-24 17:22:22] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:22:23] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 17:22:23] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 17:23:45] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:26:05] espn_infortuni: codice 0 in 0s - Infortuni: 108 giocatori, 0 righe nuove (cambi)
+[2026-12-24 17:26:27] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:27:28] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 102, 'Day-To-Day': 6, '>dubbio per la nota': 2}), lettura 2026-12-24T17:26:05Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 17:27:29] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 17:27:29] props: codice 0 in 0s - 
+[2026-12-24 17:27:29] bot_props: codice 0 in 1s - 
+[2026-12-24 17:27:30] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 17:27:30] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 17:27:52] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:30:35] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:31:15] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 75 minuti fa: salto (21 richieste oggi)
+[2026-12-24 17:31:16] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 17:31:57] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:32:38] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 102, 'Day-To-Day': 6, '>dubbio per la nota': 2}), lettura 2026-12-24T17:26:05Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 17:32:38] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 17:32:38] props: codice 0 in 0s - 
+[2026-12-24 17:32:39] bot_props: codice 0 in 0s - 
+[2026-12-24 17:32:39] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 17:32:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 17:34:42] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:36:04] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:37:44] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 102, 'Day-To-Day': 6, '>dubbio per la nota': 2}), lettura 2026-12-24T17:26:05Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 17:37:45] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 17:37:45] props: codice 0 in 0s - 
+[2026-12-24 17:37:45] bot_props: codice 0 in 0s - 
+[2026-12-24 17:37:46] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 17:37:46] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 17:38:49] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:40:10] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:42:51] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 102, 'Day-To-Day': 6, '>dubbio per la nota': 2}), lettura 2026-12-24T17:26:05Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 17:42:52] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 17:42:52] props: codice 0 in 0s - 
+[2026-12-24 17:42:52] bot_props: codice 0 in 0s - 
+[2026-12-24 17:42:54] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 17:42:54] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 17:42:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 17:44:17] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 17:45:19] salvato: diretta (2 file)
+[2026-12-24 17:45:42] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-24 17:45:42] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-24T17:45:42Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

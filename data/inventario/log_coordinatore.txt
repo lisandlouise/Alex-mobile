@@ -251,3 +251,47 @@
 [2026-12-24 14:10:11] pinnapi: codice 0 in 1s - 2026-12-24T14:10:11Z: partite NBA 5, cambiate 1, richieste oggi 20/40
 [2026-12-24 14:10:35] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-24 14:10:37] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:10:39] salvato: rapido (7 file)
+[2026-12-24 14:10:59] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-24 14:10:59] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-24T14:10:59Z UTC | registrazione: 0 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-24 14:11:20] espn_infortuni: codice 0 in 0s - Infortuni: 108 giocatori, 0 righe nuove (cambi)
+[2026-12-24 14:12:00] props: codice 0 in 0s - 
+[2026-12-24 14:12:20] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T14:11:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 14:12:21] bot_props: codice 0 in 0s - 
+[2026-12-24 14:12:21] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 14:12:41] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 14:12:43] salvato: bot eurolega (1 file)
+[2026-12-24 14:14:45] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:17:05] props: codice 0 in 0s - 
+[2026-12-24 14:17:25] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T14:11:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 14:17:26] bot_props: codice 0 in 0s - 
+[2026-12-24 14:17:46] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 14:17:46] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 14:18:49] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:22:09] props: codice 0 in 0s - 
+[2026-12-24 14:22:29] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T14:11:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 14:22:30] bot_props: codice 0 in 0s - 
+[2026-12-24 14:22:52] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:22:52] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 14:22:52] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 14:26:54] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:27:15] props: codice 0 in 0s - 
+[2026-12-24 14:27:35] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T14:11:19Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 14:27:36] bot_props: codice 0 in 0s - 
+[2026-12-24 14:27:36] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 14:27:56] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 14:27:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 14:30:58] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:31:38] espn_infortuni: codice 0 in 0s - Infortuni: 108 giocatori, 0 righe nuove (cambi)
+[2026-12-24 14:32:19] props: codice 0 in 0s - 
+[2026-12-24 14:32:39] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T14:31:38Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 14:32:40] bot_props: codice 0 in 0s - 
+[2026-12-24 14:33:00] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 14:33:00] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 14:35:03] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 14:37:23] props: codice 0 in 0s - 
+[2026-12-24 14:37:44] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T14:31:38Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 14:37:44] bot_props: codice 0 in 0s - 
+[2026-12-24 14:38:04] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 14:38:05] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-24 14:39:06] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0

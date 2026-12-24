@@ -1,10 +1,3 @@
-[2026-12-24 00:54:09] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
-[2026-12-24 00:54:10] props: codice 0 in 0s - 
-[2026-12-24 00:54:10] bot_props: codice 0 in 0s - 
-[2026-12-24 00:57:32] salvato: diretta (13 file)
-[2026-12-24 00:57:56] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 126, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-24 00:57:59] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-24 00:58:20] salvato: rapido (11 file)
 [2026-12-24 00:58:40] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 4 righe nuove (cambi)
 [2026-12-24 00:59:22] totale: codice 0 in 2s -   Los Angeles Lakers - Denver Nuggets (fra 121 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 121 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 151 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
 [2026-12-24 00:59:22] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
@@ -298,3 +291,10 @@
 [2026-12-24 04:25:49] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
 [2026-12-24 04:25:49] props: codice 0 in 0s - 
 [2026-12-24 04:25:50] bot_props: codice 0 in 0s - 
+[2026-12-24 04:29:51] salvato: rapido (4 file)
+[2026-12-24 04:30:52] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | squadre con una partita iniziata e box non ancora disponibile: DAL, DEN, GS, IND, LAC, LAL, PHX, SAC | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 04:30:52] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
+[2026-12-24 04:30:52] props: codice 0 in 0s - 
+[2026-12-24 04:30:53] bot_props: codice 0 in 0s - 
+[2026-12-24 04:30:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-24T04:30:53Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-24 04:32:33] fine del tempo: salvataggio finale

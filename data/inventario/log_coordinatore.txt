@@ -135,3 +135,17 @@
 [2026-12-24 06:25:30] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-24 06:33:33] salvato: diretta (2 file)
 [2026-12-24 06:33:56] espn_box: codice 0 in 4s - Box score: 4 giorni letti, 2 partite nuove, chiamate 6, errori 0
+[2026-12-24 06:33:58] salvato: rapido (6 file)
+[2026-12-24 06:34:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-24T06:34:18Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-24 06:34:19] bot_eurolega: codice 0 in 1s - 
+[2026-12-24 06:34:20] salvato: bot eurolega (1 file)
+[2026-12-24 06:35:01] totale: codice 0 in 1s - infortuni: 108 giocatori nel report (stati: {'Out': 103, 'Day-To-Day': 5, '>dubbio per la nota': 2}), lettura 2026-12-24T06:14:05Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 06:35:02] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
+[2026-12-24 06:35:22] bot_props: codice 0 in 1s - 
+[2026-12-24 06:35:22] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 06:35:46] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 06:45:48] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 06:50:29] bot_props: codice 0 in 1s - 
+[2026-12-24 06:50:29] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 06:55:52] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 07:03:53] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 60 minuti fa: salto (16 richieste oggi)

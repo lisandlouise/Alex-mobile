@@ -2404,3 +2404,10 @@
 {"t":1798069084,"a":"4397424","team":"Boston Celtics","n":"Neemias Queta","ev":"gone","s":"Day-To-Day"}
 {"t":1798069084,"a":"4576087","team":"Cleveland Cavaliers","n":"Peyton Watson","ev":"gone","s":"Day-To-Day"}
 {"t":1798069084,"a":"4066211","team":"Portland Trail Blazers","n":"Robert Williams III","ev":"gone","s":"Day-To-Day"}
+{"team":"Dallas Mavericks","n":"Tobi Lawal","pos":"F","s":"Out","d":"2026-12-23T23:36Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","side":"Right","returnDate":"2026-12-26"},"c":"Lawal (ankle) has been ruled out for Wednesday's game against the Kings.","t":1798070295,"a":"5106040","ev":"chg"}
+{"team":"Toronto Raptors","n":"Jamison Battle","pos":"F","s":"Out","d":"2026-12-23T23:40Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","returnDate":"2026-12-26"},"c":"Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.","t":1798070295,"a":"4431893","ev":"chg"}
+{"team":"Toronto Raptors","n":"Jakob Poeltl","pos":"C","s":"Out","d":"2026-12-23T23:39Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Oblique","location":"Torso","detail":"Strain","side":"Right","returnDate":"2026-12-26"},"c":"Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.","t":1798070295,"a":"3134908","ev":"chg"}
+{"team":"Milwaukee Bucks","n":"Nate Ament","pos":"F","s":"Out","d":"2026-12-24T00:00Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Back","location":"Torso","returnDate":"2026-12-27"},"c":"Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.","t":1798071496,"a":"5164559","ev":"chg"}
+{"t":1798071496,"a":"5112087","team":"Memphis Grizzlies","n":"Jaylen Wells","ev":"gone","s":"Day-To-Day"}
+{"t":1798071496,"a":"4903027","team":"Memphis Grizzlies","n":"Cedric Coward","ev":"gone","s":"Day-To-Day"}
+{"t":1798071496,"a":"4592492","team":"Minnesota Timberwolves","n":"Bones Hyland","ev":"gone","s":"Day-To-Day"}

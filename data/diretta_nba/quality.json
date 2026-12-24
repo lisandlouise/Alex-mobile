@@ -156,29 +156,29 @@
   }
  },
  "2026-27": {
-  "partite": 609,
-  "finite": 497,
-  "controllate": 497,
-  "con_quote_bet365": 497,
-  "con_moneyline": 497,
-  "ml_quote_cambiate": 467,
-  "con_totale": 497,
-  "totale_prezzi_non_standard": 469,
+  "partite": 630,
+  "finite": 512,
+  "controllate": 512,
+  "con_quote_bet365": 512,
+  "con_moneyline": 512,
+  "ml_quote_cambiate": 481,
+  "con_totale": 512,
+  "totale_prezzi_non_standard": 484,
   "righe_totale_medie": 4.1,
-  "con_handicap": 497,
-  "handicap_prezzi_non_standard": 491,
+  "con_handicap": 512,
+  "handicap_prezzi_non_standard": 506,
   "righe_handicap_medie": 3.0,
-  "con_primo_tempo_bet365": 465,
-  "con_primo_quarto_bet365": 464,
-  "con_sisal": 412,
-  "versione_quote_2": 497,
+  "con_primo_tempo_bet365": 480,
+  "con_primo_quarto_bet365": 479,
+  "con_sisal": 427,
+  "versione_quote_2": 512,
   "fasi": {
    "preseason": 66,
-   "regular": 543
+   "regular": 564
   },
   "stage": {
    "USA: NBA - Preparazione": 66,
-   "USA: NBA": 543
+   "USA: NBA": 564
   }
  }
 }

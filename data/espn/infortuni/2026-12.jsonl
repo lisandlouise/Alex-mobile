@@ -2411,3 +2411,5 @@
 {"t":1798071496,"a":"5112087","team":"Memphis Grizzlies","n":"Jaylen Wells","ev":"gone","s":"Day-To-Day"}
 {"t":1798071496,"a":"4903027","team":"Memphis Grizzlies","n":"Cedric Coward","ev":"gone","s":"Day-To-Day"}
 {"t":1798071496,"a":"4592492","team":"Minnesota Timberwolves","n":"Bones Hyland","ev":"gone","s":"Day-To-Day"}
+{"team":"Charlotte Hornets","n":"Grayson Allen","pos":"G","s":"Day-To-Day","d":"2026-12-24T00:21Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Undisclosed","location":"Other","returnDate":"2026-12-23"},"c":"Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports.","t":1798072707,"a":"3135045","ev":"new"}
+{"team":"Phoenix Suns","n":"Collin Gillespie","pos":"G","s":"Out","d":"2026-12-24T00:23Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Right","returnDate":"2026-12-26"},"c":"Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.","t":1798072707,"a":"4278585","ev":"chg"}

@@ -1,43 +1,3 @@
-[2026-12-23 23:29:23] props: codice 0 in 0s - 
-[2026-12-23 23:29:23] bot_props: codice 0 in 0s - 
-[2026-12-23 23:32:34] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:33:15] bot_eurolega: codice 0 in 2s - Telegram getUpdates non riuscito: URLError
-[2026-12-23 23:33:17] salvato: bot eurolega (1 file)
-[2026-12-23 23:34:40] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 205 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 205 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 235 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 23:34:40] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
-[2026-12-23 23:34:40] props: codice 0 in 0s - 
-[2026-12-23 23:34:42] bot_props: codice 0 in 2s - 
-[2026-12-23 23:37:03] diretta: codice 0 in 22s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:38:04] espn_infortuni: codice 0 in 0s - Infortuni: 120 giocatori, 6 righe nuove (cambi)
-[2026-12-23 23:38:46] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 23:39:48] totale: codice 0 in 2s -   Los Angeles Lakers - Denver Nuggets (fra 200 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 200 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 230 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 23:39:49] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
-[2026-12-23 23:39:49] props: codice 0 in 0s - 
-[2026-12-23 23:39:49] bot_props: codice 0 in 0s - 
-[2026-12-23 23:41:21] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:43:21] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-23 23:43:42] pinnapi: codice 0 in 1s - 2026-12-23T23:43:42Z: partite NBA 15, cambiate 13, richieste oggi 28/40
-[2026-12-23 23:45:04] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 195 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 195 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 225 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 23:45:05] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
-[2026-12-23 23:45:05] props: codice 0 in 0s - 
-[2026-12-23 23:45:17] bot_props: codice 0 in 12s - bot: Telegram getUpdates non riuscito: URLError
-[2026-12-23 23:45:53] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:48:55] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-23 23:50:07] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:50:29] totale: codice 0 in 3s -   Los Angeles Lakers - Denver Nuggets (fra 190 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 190 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 220 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 23:50:30] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
-[2026-12-23 23:50:30] props: codice 0 in 0s - 
-[2026-12-23 23:50:30] bot_props: codice 0 in 0s - 
-[2026-12-23 23:54:28] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:55:50] totale: codice 0 in 2s -   Los Angeles Lakers - Denver Nuggets (fra 184 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Sacramento Kings - Dallas Mavericks (fra 184 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Golden State Warriors (fra 214 min): minuti persi nuovi 22.2, in dubbio 22.5 | Keaton Wagler (LAC, 22) | righe totali 24, nuove quote 0, completate 0
-[2026-12-23 23:55:51] eventi: codice 0 in 0s - eventi_pinnacle: 27 eventi (0 nuovi), 24 con quote Diretta, 26 chiusi con risultato, 897 righe quote
-[2026-12-23 23:55:51] props: codice 0 in 0s - 
-[2026-12-23 23:55:51] bot_props: codice 0 in 0s - bot: Telegram getUpdates non riuscito: URLError
-[2026-12-23 23:57:53] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-23 23:57:55] salvato: rapido (10 file)
-[2026-12-23 23:58:15] espn_infortuni: codice 0 in 0s - Infortuni: 117 giocatori, 3 righe nuove (cambi)
-[2026-12-23 23:58:46] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 126, 1: 130} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-23 23:58:46] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-23T23:58:46Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
 [2026-12-23 23:58:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
 [2026-12-23 23:59:07] pinnapi: codice 0 in 1s - 2026-12-23T23:59:07Z: partite NBA 15, cambiate 9, richieste oggi 29/40
 [2026-12-23 23:59:09] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
@@ -298,3 +258,43 @@
 [2026-12-24 02:59:01] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 26 chiusi con risultato, 923 righe quote
 [2026-12-24 02:59:01] props: codice 0 in 0s - 
 [2026-12-24 02:59:02] bot_props: codice 0 in 0s - 
+[2026-12-24 02:59:23] salvato: rapido (14 file)
+[2026-12-24 02:59:44] espn_infortuni: codice 0 in 1s - Infortuni: 110 giocatori, 1 righe nuove (cambi)
+[2026-12-24 03:00:24] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-24T03:00:24Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-24 03:01:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 03:01:25] pinnapi: codice 0 in 1s - 2026-12-24T03:01:25Z: partite NBA 3, cambiate 3, richieste oggi 12/40
+[2026-12-24 03:02:47] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 138} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 03:02:49] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 03:04:10] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, HOU, IND, MEM, MIL, MIN, NO, NY, OKC, PHI, PHX, POR, SA, TOR, UTAH | partite nelle prossime 12 ore: 1 |   LA Clippers - Golden State Warriors (fra 26 min): minuti persi nuovi 0.0, in dubbio 44.7 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 03:04:10] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 26 chiusi con risultato, 923 righe quote
+[2026-12-24 03:04:10] props: codice 0 in 0s - 
+[2026-12-24 03:04:11] bot_props: codice 0 in 0s - 
+[2026-12-24 03:04:11] bot_eurolega: codice 0 in 0s - 
+[2026-12-24 03:04:13] salvato: bot eurolega (1 file)
+[2026-12-24 03:09:14] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, HOU, IND, MEM, MIL, MIN, NO, NY, OKC, PHI, PHX, POR, SA, TOR, UTAH | partite nelle prossime 12 ore: 1 |   LA Clippers - Golden State Warriors (fra 21 min): minuti persi nuovi 0.0, in dubbio 44.7 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 03:09:14] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 26 chiusi con risultato, 923 righe quote
+[2026-12-24 03:09:14] props: codice 0 in 0s - 
+[2026-12-24 03:09:15] bot_props: codice 0 in 1s - 
+[2026-12-24 03:13:01] diretta: codice 0 in 6s - Quote: 2 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 131, 1: 138} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 03:13:03] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 03:14:23] totale: codice 0 in 1s - partite nelle prossime 12 ore: 1 |   LA Clippers - Golden State Warriors (fra 16 min): minuti persi nuovi 0.0, in dubbio 44.7 |   completata Philadelphia 76ers - Houston Rockets soglia 40: totale 221, esito perso, CLV 0.0041 (ok) | righe totali 24, nuove quote 0, completate 1
+[2026-12-24 03:14:24] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
+[2026-12-24 03:14:24] props: codice 0 in 0s - 
+[2026-12-24 03:14:24] bot_props: codice 0 in 0s - 
+[2026-12-24 03:16:24] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-24 03:16:45] pinnapi: codice 0 in 1s - 2026-12-24T03:16:45Z: partite NBA 1, cambiate 1, richieste oggi 13/40
+[2026-12-24 03:19:26] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, DAL, DEN, HOU, IND, LAL, MEM, MIL, MIN, NO, NY, OKC, PHI, PHX, POR, SA, SAC, TOR, UTAH | partite nelle prossime 12 ore: 1 |   LA Clippers - Golden State Warriors (fra 11 min): minuti persi nuovi 0.0, in dubbio 44.7 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 03:19:26] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
+[2026-12-24 03:19:26] props: codice 0 in 0s - 
+[2026-12-24 03:19:29] bot_props: codice 0 in 3s - bot: Telegram getUpdates non riuscito: URLError
+[2026-12-24 03:19:50] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 5 righe nuove (cambi)
+[2026-12-24 03:23:14] diretta: codice 0 in 5s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 145} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-24 03:23:16] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-24 03:24:37] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, DAL, DEN, HOU, IND, LAL, MEM, MIL, MIN, NO, NY, OKC, PHI, PHX, POR, SA, SAC, TOR, UTAH | partite nelle prossime 12 ore: 1 |   LA Clippers - Golden State Warriors (fra 5 min): minuti persi nuovi 0.0, in dubbio 22.2 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 03:24:37] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
+[2026-12-24 03:24:37] props: codice 0 in 0s - 
+[2026-12-24 03:24:38] bot_props: codice 0 in 0s - 
+[2026-12-24 03:29:38] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: BKN, BOS, DAL, DEN, HOU, IND, LAL, MEM, MIL, MIN, NO, NY, OKC, PHI, PHX, POR, SA, SAC, TOR, UTAH | partite nelle prossime 12 ore: 1 |   LA Clippers - Golden State Warriors (fra 0 min): minuti persi nuovi 0.0, in dubbio 22.2 | righe totali 24, nuove quote 0, completate 0
+[2026-12-24 03:29:39] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 27 chiusi con risultato, 936 righe quote
+[2026-12-24 03:29:39] props: codice 0 in 0s - 
+[2026-12-24 03:29:39] bot_props: codice 0 in 0s - 

@@ -1,0 +1,9 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+1,casuale,Davion Mitchell,4278053,MIA,MIA-BOS,2026-12-25T19:30:00Z,rimbalzi,3 5 7,0.517 0.193 0.063,3.0,2.9,0.0,2957835784
+2,priorita,Austin Reaves,4066457,LAL,PHI-LAL,2026-12-25T22:00:00Z,rimbalzi,3 5 7,0.760 0.465 0.186,4.5,4.1,35.2,2957835784
+3,priorita,Jake LaRavia,4592691,LAL,PHI-LAL,2026-12-25T22:00:00Z,punti,10 15 20,0.425 0.154 0.041,8.9,7.8,35.2,2957835784
+4,priorita,Jake LaRavia,4592691,LAL,PHI-LAL,2026-12-25T22:00:00Z,rimbalzi,3 5 7,0.760 0.465 0.186,4.4,4.1,35.2,2957835784
+5,priorita,Quentin Grimes,4397014,LAL,PHI-LAL,2026-12-25T22:00:00Z,rimbalzi,3 5 7,0.618 0.309 0.096,3.6,3.0,35.2,2957835784
+6,priorita,Walker Kessler,4433136,LAL,PHI-LAL,2026-12-25T22:00:00Z,punti,10 15 20,0.638 0.302 0.121,11.7,10.2,35.2,2957835784
+7,casuale,Walker Kessler,4433136,LAL,PHI-LAL,2026-12-25T22:00:00Z,rimbalzi,7 10 13,0.872 0.593 0.321,10.5,11.2,35.2,2957835784
+8,casuale,Cameron Johnson,3138196,DEN,DEN-GS,2026-12-26T03:30:00Z,rimbalzi,3 5 7,0.618 0.309 0.096,3.5,3.3,18.4,2957835784

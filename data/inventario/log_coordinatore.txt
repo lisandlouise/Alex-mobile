@@ -165,3 +165,42 @@
 [2026-12-25 04:57:36] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-25 04:57:56] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
 [2026-12-25 04:58:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T04:58:16Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-25 04:58:18] salvato: rapido (3 file)
+[2026-12-25 04:58:38] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 45 minuti fa: salto (3 richieste oggi)
+[2026-12-25 04:58:39] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 04:58:40] salvato: bot eurolega (1 file)
+[2026-12-25 04:59:00] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 04:59:41] totale: codice 0 in 1s - infortuni: 115 giocatori nel report (stati: {'Out': 106, 'Day-To-Day': 9, '>dubbio per la nota': 5}), lettura 2026-12-25T04:57:56Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 04:59:41] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 04:59:42] props: codice 0 in 0s - 
+[2026-12-25 04:59:42] bot_props: codice 0 in 1s - 
+[2026-12-25 05:00:05] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 05:04:09] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 05:04:50] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 1 |   New York Knicks - San Antonio Spurs (fra 715 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 05:04:50] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 05:04:51] props: codice 0 in 0s - 
+[2026-12-25 05:04:51] bot_props: codice 0 in 1s - 
+[2026-12-25 05:09:52] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 1 |   New York Knicks - San Antonio Spurs (fra 710 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 05:09:52] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 05:09:52] props: codice 0 in 0s - 
+[2026-12-25 05:09:53] bot_props: codice 0 in 1s - 
+[2026-12-25 05:10:16] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 05:13:56] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 60 minuti fa: salto (3 richieste oggi)
+[2026-12-25 05:14:21] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 05:14:21] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 05:15:02] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 1 |   New York Knicks - San Antonio Spurs (fra 705 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 05:15:02] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 05:15:02] props: codice 0 in 0s - 
+[2026-12-25 05:15:03] bot_props: codice 0 in 1s - 
+[2026-12-25 05:18:03] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
+[2026-12-25 05:20:04] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 1 |   New York Knicks - San Antonio Spurs (fra 700 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 05:20:04] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 05:20:04] props: codice 0 in 0s - 
+[2026-12-25 05:20:05] bot_props: codice 0 in 1s - 
+[2026-12-25 05:20:27] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 05:24:32] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 05:25:13] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 1 |   New York Knicks - San Antonio Spurs (fra 695 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 05:25:13] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 05:25:14] props: codice 0 in 0s - 
+[2026-12-25 05:25:15] bot_props: codice 0 in 1s - 
+[2026-12-25 05:28:35] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T05:28:35Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0

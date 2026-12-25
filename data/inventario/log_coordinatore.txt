@@ -120,3 +120,61 @@
 [2026-12-25 20:43:24] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-25 20:45:07] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0
 [2026-12-25 20:45:07] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T20:45:07Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 20:45:09] salvato: rapido (10 file)
+[2026-12-25 20:45:29] pinnapi: codice 0 in 0s - Risparmio (28 richieste oggi): nessuna partita entro 50 minuti, salto
+[2026-12-25 20:45:29] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 2 righe nuove (cambi)
+[2026-12-25 20:45:29] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 20:47:11] totale: codice 0 in 1s -   Minnesota Timberwolves - Oklahoma City Thunder (fra 253 min): minuti persi nuovi 58.5, in dubbio 0.0 | Jonathan Kuminga (MIN, 34); Bones Hyland (MIN, 25) |   Golden State Warriors - Denver Nuggets (fra 403 min): minuti persi nuovi 46.7, in dubbio 54.7 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) |     REGISTRO soglia 40: 10 book, migliore Eurobet 235.5 @ 1.82, Pinnacle 235.5 | righe totali
+[2026-12-25 20:47:11] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 20:47:11] props: codice 0 in 0s - 
+[2026-12-25 20:47:11] bot_props: codice 0 in 0s - 
+[2026-12-25 20:47:36] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 20:47:38] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 20:47:38] bot_eurolega: codice 0 in 0s - 
+[2026-12-25 20:47:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 20:51:44] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 20:51:47] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 20:52:28] totale: codice 0 in 1s -   Los Angeles Lakers - Philadelphia 76ers (fra 68 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 248 min): minuti persi nuovi 58.5, in dubbio 0.0 | Jonathan Kuminga (MIN, 34); Bones Hyland (MIN, 25) |   Golden State Warriors - Denver Nuggets (fra 398 min): minuti persi nuovi 46.7, in dubbio 54.7 | Rui Hachimura (DEN, 28)
+[2026-12-25 20:52:28] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 20:52:29] props: codice 0 in 0s - 
+[2026-12-25 20:52:29] bot_props: codice 0 in 0s - 
+[2026-12-25 20:52:49] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 20:52:51] salvato: bot eurolega (1 file)
+[2026-12-25 20:55:56] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 20:55:58] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 20:57:39] totale: codice 0 in 1s -   Los Angeles Lakers - Philadelphia 76ers (fra 62 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 242 min): minuti persi nuovi 58.5, in dubbio 0.0 | Jonathan Kuminga (MIN, 34); Bones Hyland (MIN, 25) |   Golden State Warriors - Denver Nuggets (fra 392 min): minuti persi nuovi 46.7, in dubbio 54.7 | Rui Hachimura (DEN, 28)
+[2026-12-25 20:57:40] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 20:57:40] props: codice 0 in 0s - 
+[2026-12-25 20:57:40] bot_props: codice 0 in 0s - 
+[2026-12-25 20:58:01] bot_eurolega: codice 0 in 0s - 
+[2026-12-25 20:58:01] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 21:00:06] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 21:00:08] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 21:00:49] pinnapi: codice 0 in 1s - 2026-12-25T21:00:49Z: partite NBA 3, cambiate 2, richieste oggi 29/40
+[2026-12-25 21:00:49] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 21:02:50] totale: codice 0 in 1s -   Los Angeles Lakers - Philadelphia 76ers (fra 57 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 237 min): minuti persi nuovi 58.5, in dubbio 0.0 | Jonathan Kuminga (MIN, 34); Bones Hyland (MIN, 25) |   Golden State Warriors - Denver Nuggets (fra 387 min): minuti persi nuovi 46.7, in dubbio 54.7 | Rui Hachimura (DEN, 28)
+[2026-12-25 21:02:51] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 21:02:51] props: codice 0 in 0s - 
+[2026-12-25 21:02:51] bot_props: codice 0 in 0s - 
+[2026-12-25 21:03:12] bot_eurolega: codice 0 in 0s - 
+[2026-12-25 21:03:12] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 21:04:16] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 21:04:19] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 21:05:40] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 1 righe nuove (cambi)
+[2026-12-25 21:08:01] totale: codice 0 in 1s -   Los Angeles Lakers - Philadelphia 76ers (fra 52 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 232 min): minuti persi nuovi 58.5, in dubbio 0.0 | Jonathan Kuminga (MIN, 34); Bones Hyland (MIN, 25) |   Golden State Warriors - Denver Nuggets (fra 382 min): minuti persi nuovi 46.7, in dubbio 54.7 | Rui Hachimura (DEN, 28)
+[2026-12-25 21:08:01] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 21:08:02] props: codice 0 in 0s - 
+[2026-12-25 21:08:02] bot_props: codice 0 in 0s - 
+[2026-12-25 21:08:27] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 21:08:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 21:08:29] bot_eurolega: codice 0 in 0s - 
+[2026-12-25 21:08:29] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 21:12:36] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 139} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 21:12:39] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 21:13:20] totale: codice 0 in 2s -   Los Angeles Lakers - Philadelphia 76ers (fra 47 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 227 min): minuti persi nuovi 58.5, in dubbio 0.0 | Jonathan Kuminga (MIN, 34); Bones Hyland (MIN, 25) |   Golden State Warriors - Denver Nuggets (fra 377 min): minuti persi nuovi 46.7, in dubbio 54.7 | Rui Hachimura (DEN, 28)
+[2026-12-25 21:13:21] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 21:13:21] props: codice 0 in 0s - 
+[2026-12-25 21:13:21] bot_props: codice 0 in 0s - 
+[2026-12-25 21:13:42] bot_eurolega: codice 0 in 0s - 
+[2026-12-25 21:13:42] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 21:15:23] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-25T21:15:22Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

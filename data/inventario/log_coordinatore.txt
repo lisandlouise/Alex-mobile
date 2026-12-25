@@ -69,3 +69,16 @@
 [2026-12-25 10:34:03] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-25 10:34:04] espn_infortuni: codice 0 in 1s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
 [2026-12-25 10:34:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T10:34:04Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 10:34:05] salvato: rapido (7 file)
+[2026-12-25 10:34:26] bot_props: codice 0 in 1s - 
+[2026-12-25 10:34:26] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 10:34:27] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 10:34:28] salvato: bot eurolega (1 file)
+[2026-12-25 10:34:50] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 10:44:53] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 10:49:33] bot_props: codice 0 in 1s - 
+[2026-12-25 10:49:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 10:54:56] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 11:03:57] totale: codice 0 in 1s -   New York Knicks - San Antonio Spurs (fra 356 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 506 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 656 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 11:03:57] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 11:04:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T11:04:17Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

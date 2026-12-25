@@ -22,3 +22,20 @@
 [2026-12-25 09:03:16] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
 [2026-12-25 09:03:17] bot_props: codice 0 in 1s - 
 [2026-12-25 09:03:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T09:03:17Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 09:03:18] salvato: rapido (3 file)
+[2026-12-25 09:03:41] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 09:03:41] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 09:03:42] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 09:03:43] salvato: bot eurolega (1 file)
+[2026-12-25 09:13:46] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 09:18:26] bot_props: codice 0 in 1s - 
+[2026-12-25 09:18:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 09:23:49] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 09:33:09] props: codice 0 in 0s - 
+[2026-12-25 09:33:30] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   New York Knicks - San Antonio Spurs (fra 447 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 597 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 09:33:31] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 09:33:31] bot_props: codice 0 in 1s - 
+[2026-12-25 09:33:31] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 79 minuti fa: salto (5 richieste oggi)
+[2026-12-25 09:33:39] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 09:33:39] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
+[2026-12-25 09:33:39] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T09:33:39Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

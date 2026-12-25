@@ -1,20 +1,3 @@
-[2026-12-25 02:57:09] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 48 minuti fa: salto (2 richieste oggi)
-[2026-12-25 02:57:13] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-25 02:57:14] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
-[2026-12-25 02:57:16] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-25 02:57:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T02:57:16Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
-[2026-12-25 02:57:19] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-25 02:57:19] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-25 02:57:20] bot_eurolega: codice 0 in 1s - 
-[2026-12-25 02:57:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-25 02:57:32] api_eurolega: codice 0 in 11s - E2026: 0 partite nuove, 190 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3488 righe | Richieste riuscite 20, fallite 0
-[2026-12-25 02:57:32] assenze_eurolega: codice 0 in 0s - Fatto: 3488 partite, 5394 assenze dedotte (244 oltre 10 partite, 2069 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
-[2026-12-25 03:01:35] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-25 03:02:16] totale: codice 0 in 1s - infortuni: 115 giocatori nel report (stati: {'Out': 106, 'Day-To-Day': 9, '>dubbio per la nota': 5}), lettura 2026-12-25T02:57:14Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
-[2026-12-25 03:02:16] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
-[2026-12-25 03:02:16] props: codice 0 in 0s - 
-[2026-12-25 03:02:17] bot_props: codice 0 in 1s - 
-[2026-12-25 03:07:17] totale: codice 0 in 1s - infortuni: 115 giocatori nel report (stati: {'Out': 106, 'Day-To-Day': 9, '>dubbio per la nota': 5}), lettura 2026-12-25T02:57:14Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 0 | righe totali 24, nuove quote 0, completate 0
 [2026-12-25 03:07:18] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
 [2026-12-25 03:07:18] props: codice 0 in 0s - 
 [2026-12-25 03:07:18] bot_props: codice 0 in 1s - 
@@ -298,3 +281,20 @@
 [2026-12-25 07:47:14] bot_props: codice 0 in 1s - 
 [2026-12-25 07:52:40] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
 [2026-12-25 07:59:20] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T07:59:20Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 07:59:42] salvato: rapido (2 file)
+[2026-12-25 08:00:03] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 08:00:05] salvato: bot eurolega (1 file)
+[2026-12-25 08:01:25] props: codice 0 in 0s - 
+[2026-12-25 08:01:46] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   New York Knicks - San Antonio Spurs (fra 538 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 08:01:46] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 08:01:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 08:02:27] bot_props: codice 0 in 1s - 
+[2026-12-25 08:02:49] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 08:06:19] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 08:13:02] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 08:14:23] pinnapi: codice 0 in 1s - 2026-12-25T08:14:23Z: partite NBA 5, cambiate 5, richieste oggi 5/40
+[2026-12-25 08:17:03] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 08:17:44] bot_props: codice 0 in 1s - 
+[2026-12-25 08:18:24] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
+[2026-12-25 08:23:07] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 08:29:27] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T08:29:27Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

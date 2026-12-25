@@ -1,0 +1,9 @@
+numero_riga,tipo,giocatore,pid,squadra,partita,inizio_partita_utc,statistica,gradini,prob_modello,attesi,media_ultime10,minuti_persi_nuovi,seme
+9,casuale,Neemias Queta,4397424,BOS,MIA-BOS,2026-12-25T19:30:00Z,assist,3 5 7,0.440 0.113 0.023,2.6,2.5,0.0,1303373370
+10,priorita,Austin Reaves,4066457,LAL,PHI-LAL,2026-12-25T22:00:00Z,punti,20 25 30,0.709 0.496 0.306,25.8,25.9,35.2,1303373370
+11,priorita,Austin Reaves,4066457,LAL,PHI-LAL,2026-12-25T22:00:00Z,assist,5 7 10,0.679 0.388 0.100,5.9,6.1,35.2,1303373370
+12,priorita,Quentin Grimes,4397014,LAL,PHI-LAL,2026-12-25T22:00:00Z,punti,10 15 20,0.697 0.379 0.150,13.4,13.2,35.2,1303373370
+13,priorita,Quentin Grimes,4397014,LAL,PHI-LAL,2026-12-25T22:00:00Z,assist,3 5 7,0.589 0.239 0.071,3.3,3.1,35.2,1303373370
+14,priorita,Walker Kessler,4433136,LAL,PHI-LAL,2026-12-25T22:00:00Z,assist,3 5 7,0.382 0.089 0.019,2.3,2.3,35.2,1303373370
+15,casuale,Shai Gilgeous-Alexander,4278073,OKC,OKC-MIN,2026-12-26T01:00:00Z,rimbalzi,3 5 7,0.760 0.465 0.189,4.6,4.7,0.0,1303373370
+16,casuale,Rui Hachimura,4066648,DEN,DEN-GS,2026-12-26T03:30:00Z,punti,10 15 20,0.706 0.397 0.182,13.6,13.7,18.4,1303373370

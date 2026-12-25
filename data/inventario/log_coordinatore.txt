@@ -50,3 +50,48 @@
 [2026-12-25 14:37:50] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-25 14:39:10] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
 [2026-12-25 14:39:10] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T14:39:10Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 14:39:12] salvato: rapido (3 file)
+[2026-12-25 14:39:33] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 290 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 440 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 620 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 14:39:33] props: codice 0 in 0s - 
+[2026-12-25 14:39:33] bot_props: codice 0 in 1s - 
+[2026-12-25 14:39:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 14:39:54] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 14:39:56] salvato: bot eurolega (1 file)
+[2026-12-25 14:41:59] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 14:44:40] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 285 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 435 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 615 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 14:44:40] props: codice 0 in 0s - 
+[2026-12-25 14:44:40] bot_props: codice 0 in 1s - 
+[2026-12-25 14:45:01] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 14:45:01] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 14:46:05] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 14:49:25] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
+[2026-12-25 14:49:46] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 280 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 430 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 610 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 14:49:46] props: codice 0 in 0s - 
+[2026-12-25 14:49:47] bot_props: codice 0 in 1s - 
+[2026-12-25 14:50:09] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 14:50:10] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 14:50:10] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 14:54:14] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 14:54:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 14:54:55] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 275 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 425 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 605 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 14:54:55] props: codice 0 in 0s - 
+[2026-12-25 14:54:55] bot_props: codice 0 in 1s - 
+[2026-12-25 14:55:16] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 14:55:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 14:58:19] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 14:59:59] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 270 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 420 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 600 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 15:00:00] props: codice 0 in 0s - 
+[2026-12-25 15:00:00] bot_props: codice 0 in 1s - 
+[2026-12-25 15:00:21] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 15:00:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 15:02:24] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 15:05:05] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 265 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 415 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 595 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 15:05:05] props: codice 0 in 0s - 
+[2026-12-25 15:05:05] bot_props: codice 0 in 1s - 
+[2026-12-25 15:05:26] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 15:05:26] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 15:06:30] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 15:09:11] pinnapi: codice 0 in 1s - 2026-12-25T15:09:11Z: partite NBA 5, cambiate 5, richieste oggi 8/40
+[2026-12-25 15:09:23] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-25 15:09:25] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-25 15:09:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T15:09:25Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

@@ -258,3 +258,18 @@
 [2026-12-25 06:18:09] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
 [2026-12-25 06:21:32] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-25 06:28:52] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T06:28:52Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-25 06:29:14] salvato: rapido (6 file)
+[2026-12-25 06:29:34] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 06:29:36] salvato: bot eurolega (1 file)
+[2026-12-25 06:30:36] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 06:31:16] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-23 | partite nelle prossime 12 ore: 1 |   New York Knicks - San Antonio Spurs (fra 629 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 06:31:17] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 06:31:17] bot_props: codice 0 in 1s - 
+[2026-12-25 06:31:40] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 06:41:43] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 06:45:43] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 06:46:24] bot_props: codice 0 in 1s - 
+[2026-12-25 06:51:46] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 06:57:28] salvato: diretta (1 file)
+[2026-12-25 06:58:11] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-25 06:59:11] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T06:59:11Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0

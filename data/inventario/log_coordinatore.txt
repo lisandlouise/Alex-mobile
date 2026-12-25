@@ -110,3 +110,26 @@
 [2026-12-25 11:34:29] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 132, 1: 143} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-25 11:34:30] espn_infortuni: codice 0 in 1s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
 [2026-12-25 11:34:30] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T11:34:30Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 11:34:31] salvato: rapido (4 file)
+[2026-12-25 11:34:52] bot_props: codice 0 in 1s - 
+[2026-12-25 11:34:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 11:35:13] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 11:35:14] salvato: bot eurolega (1 file)
+[2026-12-25 11:35:36] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 11:40:17] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 11:40:17] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 11:45:18] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 11:45:18] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 11:45:41] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 11:50:02] bot_props: codice 0 in 1s - 
+[2026-12-25 11:50:02] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 11:50:22] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 11:50:23] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 11:55:23] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 11:55:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 11:55:47] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 12:00:27] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 12:00:28] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 12:04:09] totale: codice 0 in 1s -   New York Knicks - San Antonio Spurs (fra 296 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 446 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 596 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 12:04:09] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 12:04:49] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T12:04:49Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

@@ -170,3 +170,42 @@
 [2026-12-25 12:35:00] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 350, 1: 143} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-25 12:35:00] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
 [2026-12-25 12:35:00] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T12:35:00Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-25 12:35:02] salvato: rapido (7 file)
+[2026-12-25 12:35:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 12:36:03] bot_props: codice 0 in 1s - 
+[2026-12-25 12:36:27] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 12:36:28] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 12:36:30] salvato: bot eurolega (1 file)
+[2026-12-25 12:38:50] props: codice 0 in 0s - 
+[2026-12-25 12:39:51] totale: codice 0 in 1s -   New York Knicks - San Antonio Spurs (fra 260 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 410 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 560 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 12:41:11] bot_props: codice 0 in 1s - 
+[2026-12-25 12:41:32] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 12:41:32] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 12:43:52] props: codice 0 in 0s - 
+[2026-12-25 12:44:53] totale: codice 0 in 1s -   New York Knicks - San Antonio Spurs (fra 255 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 405 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 555 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 12:46:14] bot_props: codice 0 in 1s - 
+[2026-12-25 12:46:40] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 12:46:40] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 12:46:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 12:49:01] props: codice 0 in 0s - 
+[2026-12-25 12:50:02] totale: codice 0 in 1s -   New York Knicks - San Antonio Spurs (fra 250 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 400 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 550 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 12:50:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-25 12:51:23] bot_props: codice 0 in 1s - 
+[2026-12-25 12:51:43] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 12:51:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 12:54:04] props: codice 0 in 0s - 
+[2026-12-25 12:55:05] totale: codice 0 in 1s -   New York Knicks - San Antonio Spurs (fra 245 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Miami Heat (fra 395 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 545 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 12:55:05] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
+[2026-12-25 12:56:26] bot_props: codice 0 in 1s - 
+[2026-12-25 12:56:51] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-25 12:56:52] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 12:56:52] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 12:59:12] props: codice 0 in 0s - 
+[2026-12-25 13:00:14] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 390 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 540 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 720 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 13:01:34] bot_props: codice 0 in 1s - 
+[2026-12-25 13:01:55] bot_eurolega: codice 0 in 1s - 
+[2026-12-25 13:01:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-25 13:04:15] props: codice 0 in 0s - 
+[2026-12-25 13:04:36] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-25 13:05:17] totale: codice 0 in 1s -   Boston Celtics - Miami Heat (fra 385 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Philadelphia 76ers (fra 535 min): minuti persi nuovi 35.2, in dubbio 0.0 | Luka Doncic (LAL, 35) |   Minnesota Timberwolves - Oklahoma City Thunder (fra 715 min): minuti persi nuovi 24.9, in dubbio 33.6 | Bones Hyland (MIN, 25) | righe totali 24, nuove quote 0, completate 0
+[2026-12-25 13:05:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-25T13:05:17Z UTC | registrazione: 5 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

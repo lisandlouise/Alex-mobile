@@ -20,3 +20,18 @@
 [2026-12-26 07:17:22] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
 [2026-12-26 07:26:43] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-25 | partite nelle prossime 12 ore: 1 |   Washington Wizards - Portland Trail Blazers (fra 633 min): minuti persi nuovi 0.0, in dubbio 33.6 | righe totali 26, nuove quote 0, completate 0
 [2026-12-26 07:26:43] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 07:26:45] salvato: rapido (5 file)
+[2026-12-26 07:27:05] bot_props: codice 0 in 1s - 
+[2026-12-26 07:27:06] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T07:27:06Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-26 07:27:06] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 07:27:08] salvato: bot eurolega (1 file)
+[2026-12-26 07:27:34] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-26 07:27:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 07:37:41] eurolega: codice 0 in 7s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-26 07:42:21] bot_props: codice 0 in 1s - 
+[2026-12-26 07:42:41] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 07:47:48] eurolega: codice 0 in 7s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-26 07:56:49] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-25 | partite nelle prossime 12 ore: 1 |   Washington Wizards - Portland Trail Blazers (fra 603 min): minuti persi nuovi 0.0, in dubbio 33.6 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 07:56:49] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 07:56:49] props: codice 0 in 0s - 
+[2026-12-26 07:56:49] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 108 minuti fa: salto (14 richieste oggi)

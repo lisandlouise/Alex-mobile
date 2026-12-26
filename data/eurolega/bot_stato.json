@@ -1,8 +1,8 @@
 {
- "offset": 402999142,
- "cassa_iniziale": null,
- "cassa": null,
- "cassa_max": null,
+ "offset": 402999143,
+ "cassa_iniziale": 450.0,
+ "cassa": 450.0,
+ "cassa_max": 450.0,
  "pausa": false,
  "stop": false,
  "attesa": null,
@@ -22,6 +22,6 @@
  "settimana": "",
  "ultimo_saltato": "",
  "scritto": true,
- "tennis_t": 1798282740.2856553,
+ "tennis_t": 1798284556.277475,
  "tennis_percorso": "giocate_tutte.csv"
 }

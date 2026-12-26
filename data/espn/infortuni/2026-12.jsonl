@@ -2549,3 +2549,5 @@
 {"team":"LA Clippers","n":"Darius Garland","pos":"G","s":"Out","d":"2026-12-26T01:43Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Left","returnDate":"2026-12-27"},"c":"Garland (ankle) is listed as out for Saturday's game versus Memphis.","t":1798250450,"a":"4396907","ev":"chg"}
 {"team":"LA Clippers","n":"Isaiah Jackson","pos":"F","s":"Out","d":"2026-12-26T01:37Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Illness","location":"Other","returnDate":"2026-12-27"},"c":"Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.","t":1798250450,"a":"4432170","ev":"chg"}
 {"team":"Golden State Warriors","n":"Stephen Curry","pos":"G","s":"Day-To-Day","d":"2026-12-25T00:43Z","det":{},"c":"Curry (elbow) is questionable for Friday's game against Denver.","t":1798251657,"a":"3975","ev":"chg"}
+{"t":1798252864,"a":"6589","team":"Golden State Warriors","n":"Draymond Green","ev":"gone","s":"Out"}
+{"t":1798252864,"a":"3975","team":"Golden State Warriors","n":"Stephen Curry","ev":"gone","s":"Day-To-Day"}

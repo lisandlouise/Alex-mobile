@@ -135,3 +135,47 @@
 [2026-12-26 02:48:18] props: codice 0 in 0s - 
 [2026-12-26 02:48:18] bot_props: codice 0 in 1s - 
 [2026-12-26 02:51:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T02:51:18Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-26 02:51:20] salvato: rapido (10 file)
+[2026-12-26 02:51:41] pinnapi: codice 0 in 1s - 2026-12-26T02:51:41Z: partite NBA 8, cambiate 2, richieste oggi 10/40
+[2026-12-26 02:51:42] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 02:51:44] salvato: bot eurolega (1 file)
+[2026-12-26 02:52:08] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 02:52:08] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 02:53:29] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 37 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 02:53:29] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 02:53:30] props: codice 0 in 0s - 
+[2026-12-26 02:53:30] bot_props: codice 0 in 1s - 
+[2026-12-26 02:53:33] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 02:56:16] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 02:58:37] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 31 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 02:58:37] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 02:58:37] props: codice 0 in 0s - 
+[2026-12-26 02:58:38] bot_props: codice 0 in 1s - 
+[2026-12-26 03:00:21] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 03:01:21] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 1 righe nuove (cambi)
+[2026-12-26 03:03:42] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 26 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:03:43] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:03:43] props: codice 0 in 0s - 
+[2026-12-26 03:03:44] bot_props: codice 0 in 1s - 
+[2026-12-26 03:03:47] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 03:06:48] pinnapi: codice 0 in 1s - 2026-12-26T03:06:48Z: partite NBA 8, cambiate 4, richieste oggi 11/40
+[2026-12-26 03:07:08] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 03:08:49] totale: codice 0 in 1s - partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 21 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) |     t15 soglia 40: quote salvate (minuti persi 46.7) | righe totali 26, nuove quote 21, completate 0
+[2026-12-26 03:08:49] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:08:50] props: codice 0 in 0s - 
+[2026-12-26 03:08:50] bot_props: codice 0 in 1s - 
+[2026-12-26 03:10:43] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 03:14:04] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 16 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:14:04] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:14:05] props: codice 0 in 0s - 
+[2026-12-26 03:14:05] bot_props: codice 0 in 1s - 
+[2026-12-26 03:14:08] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 03:19:09] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 11 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:19:09] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:19:10] props: codice 0 in 0s - 
+[2026-12-26 03:19:10] bot_props: codice 0 in 1s - 
+[2026-12-26 03:20:53] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 03:20:56] salvato: diretta (3 file)
+[2026-12-26 03:21:18] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-26 03:21:38] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 4 righe nuove (cambi)
+[2026-12-26 03:21:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T03:21:38Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0

@@ -184,3 +184,33 @@
 [2026-12-26 15:34:12] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-26 15:34:32] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T15:34:32Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
 [2026-12-26 15:34:35] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:34:37] salvato: rapido (4 file)
+[2026-12-26 15:34:57] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 15:36:39] totale: codice 0 in 2s -   Chicago Bulls - Detroit Pistons (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Memphis Grizzlies (fra 713 min): minuti persi nuovi 28.6, in dubbio 0.0 | Darius Garland (LAC, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 15:36:40] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 15:36:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 15:38:43] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:41:46] totale: codice 0 in 3s -   Chicago Bulls - Detroit Pistons (fra 558 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 558 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Memphis Grizzlies (fra 708 min): minuti persi nuovi 28.6, in dubbio 0.0 | Darius Garland (LAC, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 15:41:47] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 15:41:48] salvato: bot eurolega (1 file)
+[2026-12-26 15:42:50] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:46:52] totale: codice 0 in 2s -   Chicago Bulls - Detroit Pistons (fra 553 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 553 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Memphis Grizzlies (fra 703 min): minuti persi nuovi 28.6, in dubbio 0.0 | Darius Garland (LAC, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 15:46:56] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:46:56] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 15:46:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 15:50:17] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 15:50:59] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:52:02] totale: codice 0 in 3s -   Chicago Bulls - Detroit Pistons (fra 548 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 548 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Memphis Grizzlies (fra 698 min): minuti persi nuovi 28.6, in dubbio 0.0 | Darius Garland (LAC, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 15:52:02] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 15:52:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 15:54:23] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
+[2026-12-26 15:55:06] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:57:08] totale: codice 0 in 2s -   Chicago Bulls - Detroit Pistons (fra 543 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 543 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Memphis Grizzlies (fra 693 min): minuti persi nuovi 28.6, in dubbio 0.0 | Darius Garland (LAC, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 15:57:08] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 15:57:09] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 15:59:11] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 16:02:13] totale: codice 0 in 2s -   Chicago Bulls - Detroit Pistons (fra 538 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 538 min): minuti persi nuovi 0.0, in dubbio 0.0 |   LA Clippers - Memphis Grizzlies (fra 688 min): minuti persi nuovi 28.6, in dubbio 0.0 | Darius Garland (LAC, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 16:02:14] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 16:02:14] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 16:03:17] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 16:04:38] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-26T16:04:37Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

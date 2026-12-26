@@ -112,3 +112,19 @@
 [2026-12-26 10:19:26] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-26 10:27:47] totale: codice 0 in 1s -   Washington Wizards - Portland Trail Blazers (fra 452 min): minuti persi nuovi 0.0, in dubbio 33.6 |   Atlanta Hawks - Charlotte Hornets (fra 602 min): minuti persi nuovi 29.0, in dubbio 29.9 | Coby White (CHA, 29) |   Utah Jazz - Indiana Pacers (fra 692 min): minuti persi nuovi 0.0, in dubbio 31.9 | righe totali 26, nuove quote 0, completate 0
 [2026-12-26 10:27:47] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 10:27:49] salvato: rapido (4 file, 1 aggiornati dal repository)
+[2026-12-26 10:28:29] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T10:28:29Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-26 10:28:50] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 10:28:52] salvato: bot eurolega (1 file)
+[2026-12-26 10:29:12] bot_props: codice 0 in 1s - 
+[2026-12-26 10:29:12] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 10:29:35] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 10:39:38] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 10:44:18] bot_props: codice 0 in 1s - 
+[2026-12-26 10:44:18] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 10:49:41] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 10:57:03] salvato: diretta (1 file)
+[2026-12-26 10:57:24] props: codice 0 in 0s - 
+[2026-12-26 10:57:24] pinnapi: codice 0 in 1s - 2026-12-26T10:57:24Z: partite NBA 8, cambiate 7, richieste oggi 16/40
+[2026-12-26 10:58:05] totale: codice 0 in 1s -   Washington Wizards - Portland Trail Blazers (fra 422 min): minuti persi nuovi 0.0, in dubbio 33.6 |   Atlanta Hawks - Charlotte Hornets (fra 572 min): minuti persi nuovi 29.0, in dubbio 29.9 | Coby White (CHA, 29) |   Utah Jazz - Indiana Pacers (fra 662 min): minuti persi nuovi 0.0, in dubbio 31.9 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 10:58:06] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote

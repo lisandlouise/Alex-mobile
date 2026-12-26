@@ -2593,3 +2593,7 @@
 {"team":"New Orleans Pelicans","n":"Karlo Matkovic","pos":"F","s":"Out","d":"2026-12-25T22:48Z","det":{},"c":"Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.","t":1798307721,"a":"4997538","ev":"chg"}
 {"team":"New Orleans Pelicans","n":"Bennedict Mathurin","pos":"G","s":"Out","d":"2026-12-25T22:45Z","det":{},"c":"Mathurin (foot) is questionable for Saturday's game against the Nets.","t":1798307721,"a":"4683634","ev":"chg"}
 {"t":1798307721,"a":"4278129","team":"Washington Wizards","n":"Deandre Ayton","ev":"gone","s":"Out"}
+{"team":"Dallas Mavericks","n":"Tobi Lawal","pos":"F","s":"Day-To-Day","d":"2026-12-26T17:53Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Ankle","location":"Leg","detail":"Pinched Nerve","side":"Right","returnDate":"2026-12-26"},"c":"Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.","t":1798308519,"a":"5106040","ev":"chg"}
+{"t":1798308519,"a":"4997538","team":"New Orleans Pelicans","n":"Karlo Matkovic","ev":"gone","s":"Out"}
+{"t":1798308519,"a":"4683634","team":"New Orleans Pelicans","n":"Bennedict Mathurin","ev":"gone","s":"Out"}
+{"team":"Dallas Mavericks","n":"Tarik Biberovic","pos":"F","s":"Out","d":"2026-12-26T17:57Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Heel","location":"Leg","detail":"Inflammation","side":"Right","returnDate":"2026-12-26"},"c":"Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns.","t":1798309722,"a":"5148538","ev":"chg"}

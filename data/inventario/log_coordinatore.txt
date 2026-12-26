@@ -179,3 +179,42 @@
 [2026-12-26 03:21:18] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-26 03:21:38] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 4 righe nuove (cambi)
 [2026-12-26 03:21:38] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T03:21:38Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-26 03:21:40] salvato: rapido (10 file)
+[2026-12-26 03:22:01] pinnapi: codice 0 in 1s - 2026-12-26T03:22:01Z: partite NBA 8, cambiate 5, richieste oggi 12/40
+[2026-12-26 03:22:02] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 03:22:04] salvato: bot eurolega (1 file)
+[2026-12-26 03:22:24] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 03:24:25] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 6 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:24:25] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:24:25] props: codice 0 in 0s - 
+[2026-12-26 03:24:26] bot_props: codice 0 in 1s - 
+[2026-12-26 03:24:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 03:29:29] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 1 |   Golden State Warriors - Denver Nuggets (fra 1 min): minuti persi nuovi 46.7, in dubbio 0.0 | Rui Hachimura (DEN, 28); DeMar DeRozan (DEN, 18) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:29:29] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:29:30] props: codice 0 in 0s - 
+[2026-12-26 03:29:30] bot_props: codice 0 in 1s - 
+[2026-12-26 03:31:14] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 03:34:34] totale: codice 0 in 0s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-25 | squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:34:35] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:34:35] props: codice 0 in 0s - 
+[2026-12-26 03:34:36] bot_props: codice 0 in 1s - 
+[2026-12-26 03:34:38] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 03:37:19] pinnapi: codice 0 in 1s - 2026-12-26T03:37:19Z: partite NBA 8, cambiate 1, richieste oggi 13/40
+[2026-12-26 03:37:40] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 03:39:40] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: MIN, OKC | partite nelle prossime 12 ore: 0 |   completata Minnesota Timberwolves - Oklahoma City Thunder soglia 40: totale 221, esito perso, CLV -0.025 (ok) | righe totali 26, nuove quote 0, completate 1
+[2026-12-26 03:39:41] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:39:41] props: codice 0 in 0s - 
+[2026-12-26 03:39:41] bot_props: codice 0 in 1s - 
+[2026-12-26 03:41:24] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 138, 1: 139} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 03:41:44] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
+[2026-12-26 03:44:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-25 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, MIN, OKC | partite nelle prossime 12 ore: 0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:44:45] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:44:45] props: codice 0 in 0s - 
+[2026-12-26 03:44:46] bot_props: codice 0 in 1s - 
+[2026-12-26 03:44:49] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 03:49:50] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-25 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, MIN, OKC | partite nelle prossime 12 ore: 0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 03:49:50] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
+[2026-12-26 03:49:50] props: codice 0 in 0s - 
+[2026-12-26 03:49:51] bot_props: codice 0 in 1s - 
+[2026-12-26 03:51:37] diretta: codice 0 in 6s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 136, 1: 137} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 03:51:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T03:51:57Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0

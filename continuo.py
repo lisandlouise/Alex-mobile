@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Coordinatore della raccolta continua: resta attivo per ~5h40 e richiama a intervalli i collector.
+"""Coordinatore della raccolta continua (24/12: props e pinnapi NBA spenti, vedi gli interruttori PROPS_ATTIVI e PINNAPI_NBA; i testi qui sotto descrivono il quadro completo): resta attivo per ~5h40 e richiama a intervalli i collector.
   Pinnacle (pinnapi)      ogni 15 min di sera/notte (UTC 15-04), ogni ora altrimenti  [tetto 40 richieste/giorno nello script; ogni 15 min solo nelle 2 ore prima di una partita, altrimenti ogni 2 ore]
   Quote Diretta (update)  ogni 10 min nelle ore delle partite (UTC 16-05), ogni ora altrimenti
   Infortuni ESPN          ogni 20 min (UTC 12-04), ogni ora altrimenti
@@ -46,6 +46,10 @@ def scrivi_diario():
 # il coordinatore non aggiorna ne' salva quella cartella. A scarico finito, portare a True per riprendere l'aggiornamento della stagione in corso.
 CAMPIONATI_NEL_COORDINATORE = False
 
+# INTERRUTTORI (24/12/2026): processi NBA non piu' utili, spenti senza cancellare dati ne' file. Per riaccendere: portare a True.
+PROPS_ATTIVI = False      # lista props punti (props_task.py) e bot Telegram props (bot/bot_props.py): niente piu' liste ne' messaggi
+PINNAPI_NBA = False       # raccolta Pinnacle NBA (collect_pinnapi.py) e registro eventi_pinnacle (registro_eventi.py); le 100 richieste/giorno vanno al tennis
+
 TASKS = [
     # nome, comando, durata massima (s), intervallo (s) in funzione dell'ora UTC
     ("totale", [PY, "registro_totale.py"], 240, lambda h: 300 if (h >= 12 or h <= 5) else 1800),
@@ -66,6 +70,10 @@ TASKS = [
 ]
 if not CAMPIONATI_NEL_COORDINATORE:
     TASKS = [t for t in TASKS if t[0] != "campionati"]
+if not PROPS_ATTIVI:
+    TASKS = [t for t in TASKS if t[0] not in ("props", "bot_props")]
+if not PINNAPI_NBA:
+    TASKS = [t for t in TASKS if t[0] not in ("pinnapi", "eventi")]
 BOT_FLAG = pathlib.Path("data/props/bot_da_salvare")
 BOT_EL_FLAG = pathlib.Path("data/eurolega/bot_da_salvare")
 SAVES = [

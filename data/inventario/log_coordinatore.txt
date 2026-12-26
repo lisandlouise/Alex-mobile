@@ -66,3 +66,18 @@
 [2026-12-26 08:57:12] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
 [2026-12-26 08:57:12] props: codice 0 in 0s - 
 [2026-12-26 08:57:13] pinnapi: codice 0 in 1s - 2026-12-26T08:57:13Z: partite NBA 8, cambiate 8, richieste oggi 15/40
+[2026-12-26 08:57:15] salvato: rapido (5 file)
+[2026-12-26 08:57:49] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 138, 1: 137} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 08:57:50] espn_infortuni: codice 0 in 1s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
+[2026-12-26 08:57:50] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T08:57:50Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-26 08:58:11] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 08:58:13] salvato: bot eurolega (1 file)
+[2026-12-26 08:58:33] bot_props: codice 0 in 1s - 
+[2026-12-26 08:58:36] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 08:58:36] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 09:08:39] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 09:13:40] bot_props: codice 0 in 1s - 
+[2026-12-26 09:13:40] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 09:18:43] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 09:27:23] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Washington Wizards - Portland Trail Blazers (fra 513 min): minuti persi nuovi 0.0, in dubbio 33.6 |   Atlanta Hawks - Charlotte Hornets (fra 663 min): minuti persi nuovi 29.0, in dubbio 29.9 | Coby White (CHA, 29) | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 09:27:24] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote

@@ -1,6 +1,6 @@
 # Assenze di rotazione Eurolega dedotte dai tabellini dell'API ufficiale (metodo NBA versione 3, rotazione 8, minimo 12 minuti)
 
-Generato: 2026-12-26 01:21 UTC
+Generato: 2026-12-26 06:57 UTC
 
 - Partite lette: 3488 (senza colonna MIN, scartate: 0)
 - Squadra-partita valutate (>= 5 partite di storia nella stagione): 5876

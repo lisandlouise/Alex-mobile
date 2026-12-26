@@ -120,3 +120,33 @@
 [2026-12-26 14:33:48] espn_infortuni: codice 0 in 0s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
 [2026-12-26 14:33:51] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-26 14:33:51] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T14:33:51Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-26 14:33:53] salvato: rapido (4 file)
+[2026-12-26 14:34:13] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 14:35:15] totale: codice 0 in 2s -   Orlando Magic - Toronto Raptors (fra 565 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Detroit Pistons (fra 625 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 625 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 14:35:16] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 14:35:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 14:37:18] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 14:40:21] totale: codice 0 in 2s -   Orlando Magic - Toronto Raptors (fra 560 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Detroit Pistons (fra 620 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 620 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 14:40:21] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 14:40:23] salvato: bot eurolega (1 file)
+[2026-12-26 14:41:25] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 14:45:27] totale: codice 0 in 2s -   Orlando Magic - Toronto Raptors (fra 555 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Detroit Pistons (fra 615 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 615 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 14:45:31] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 14:45:31] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 14:45:31] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 14:49:34] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 14:49:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 14:50:36] totale: codice 0 in 2s -   Orlando Magic - Toronto Raptors (fra 549 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Detroit Pistons (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 14:50:36] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 14:50:37] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 14:53:39] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 14:54:00] espn_infortuni: codice 0 in 1s - Infortuni: 110 giocatori, 0 righe nuove (cambi)
+[2026-12-26 14:55:42] totale: codice 0 in 2s -   Orlando Magic - Toronto Raptors (fra 544 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Detroit Pistons (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 14:55:43] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 14:55:43] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 14:57:46] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:00:49] totale: codice 0 in 2s -   Orlando Magic - Toronto Raptors (fra 539 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Chicago Bulls - Detroit Pistons (fra 599 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Dallas Mavericks - Phoenix Suns (fra 599 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 15:00:49] bot_eurolega: codice 0 in 0s - 
+[2026-12-26 15:00:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-26 15:01:51] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 15:04:12] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-26T15:04:11Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0

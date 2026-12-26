@@ -35,3 +35,18 @@
 [2026-12-26 07:56:49] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote
 [2026-12-26 07:56:49] props: codice 0 in 0s - 
 [2026-12-26 07:56:49] pinnapi: codice 0 in 0s - Nessuna partita NBA entro 2 ore e ultima richiesta 108 minuti fa: salto (14 richieste oggi)
+[2026-12-26 07:56:51] salvato: rapido (2 file)
+[2026-12-26 07:57:34] diretta: codice 0 in 23s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 356, 1: 137} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-26 07:57:34] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 1 righe nuove (cambi)
+[2026-12-26 07:57:34] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-26T07:57:34Z UTC | registrazione: 8 partite oggi, 0 con la regola | righe totali 11, nuove 0, completate 0
+[2026-12-26 07:57:36] bot_eurolega: codice 0 in 1s - 
+[2026-12-26 07:57:37] salvato: bot eurolega (1 file)
+[2026-12-26 07:57:58] bot_props: codice 0 in 1s - 
+[2026-12-26 07:58:04] eurolega: codice 0 in 7s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-26 07:58:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 08:08:07] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 08:13:07] bot_props: codice 0 in 1s - 
+[2026-12-26 08:13:07] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-26 08:18:11] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-26 08:26:52] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-25 | partite nelle prossime 12 ore: 1 |   Washington Wizards - Portland Trail Blazers (fra 573 min): minuti persi nuovi 0.0, in dubbio 33.6 | righe totali 26, nuove quote 0, completate 0
+[2026-12-26 08:26:52] eventi: codice 0 in 0s - eventi_pinnacle: 28 eventi (0 nuovi), 25 con quote Diretta, 28 chiusi con risultato, 936 righe quote

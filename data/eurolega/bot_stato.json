@@ -1,5 +1,5 @@
 {
- "offset": 402999143,
+ "offset": 402999144,
  "cassa_iniziale": 450.0,
  "cassa": 450.0,
  "cassa_max": 450.0,
@@ -22,6 +22,6 @@
  "settimana": "",
  "ultimo_saltato": "",
  "scritto": true,
- "tennis_t": 1798284556.277475,
+ "tennis_t": 1798284864.3577218,
  "tennis_percorso": "giocate_tutte.csv"
 }

@@ -17,3 +17,22 @@
 [2026-12-27 11:26:25] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
 [2026-12-27 11:26:26] bot_eurolega: codice 0 in 1s - 
 [2026-12-27 11:26:27] salvato: bot eurolega (1 file)
+[2026-12-27 11:26:29] salvato: rapido (4 file)
+[2026-12-27 11:26:53] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 11:26:53] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 11:31:34] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 11:31:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 11:36:34] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 11:36:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 11:36:58] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 11:41:38] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 11:41:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 11:41:59] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 11:46:39] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 11:46:40] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 11:47:03] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 11:51:43] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 11:51:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 11:56:37] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 11:56:37] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 11:56:38] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0

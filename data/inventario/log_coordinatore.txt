@@ -75,3 +75,41 @@
 [2026-12-27 17:30:44] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-27 17:32:25] espn_infortuni: codice 0 in 0s - Infortuni: 109 giocatori, 0 righe nuove (cambi)
 [2026-12-27 17:32:27] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-27 17:32:29] salvato: rapido (7 file)
+[2026-12-27 17:32:52] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 17:32:53] registro: codice 0 in 1s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
+[2026-12-27 17:33:13] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 17:34:15] totale: codice 0 in 2s -   Golden State Warriors - Minnesota Timberwolves (fra 476 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 506 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 506 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 17:34:57] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 17:34:57] bot_eurolega: codice 0 in 0s - 
+[2026-12-27 17:34:58] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 17:37:13] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 17:39:15] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 17:39:38] totale: codice 0 in 2s -   Golden State Warriors - Minnesota Timberwolves (fra 470 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 500 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 500 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 17:39:58] bot_eurolega: codice 0 in 0s - 
+[2026-12-27 17:39:58] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 17:41:21] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 17:43:24] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 17:44:46] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 465 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 495 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 495 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 17:45:07] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 17:45:07] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 17:45:42] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 17:47:46] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-27 17:48:26] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 11 partite (1 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 17:49:50] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 17:50:12] totale: codice 0 in 2s -   Golden State Warriors - Minnesota Timberwolves (fra 460 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 490 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 490 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 17:50:12] bot_eurolega: codice 0 in 0s - 
+[2026-12-27 17:50:12] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 17:51:56] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 17:52:36] espn_infortuni: codice 0 in 1s - Infortuni: 110 giocatori, 4 righe nuove (cambi)
+[2026-12-27 17:54:10] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 17:55:32] totale: codice 0 in 2s -   Golden State Warriors - Minnesota Timberwolves (fra 454 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 484 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 484 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 17:55:33] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 17:55:34] salvato: bot eurolega (1 file)
+[2026-12-27 17:56:17] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 17:58:20] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 18:00:24] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 18:00:46] totale: codice 0 in 2s -   Golden State Warriors - Minnesota Timberwolves (fra 449 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 479 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 479 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 18:00:47] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 18:00:47] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 18:02:48] diretta: codice 0 in 21s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 10, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0

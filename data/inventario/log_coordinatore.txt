@@ -110,3 +110,32 @@
 [2026-12-27 13:23:40] bot_eurolega: codice 0 in 1s - 
 [2026-12-27 13:23:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-27 13:27:21] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
+[2026-12-27 13:27:23] salvato: rapido (4 file)
+[2026-12-27 13:28:25] totale: codice 0 in 2s -   Detroit Pistons - Portland Trail Blazers (fra 632 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 632 min): minuti persi nuovi 0.0, in dubbio 34.5 |   Denver Nuggets - Indiana Pacers (fra 692 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 13:28:25] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 13:28:46] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 13:28:46] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 13:29:09] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 13:33:32] totale: codice 0 in 2s -   San Antonio Spurs - Atlanta Hawks (fra 627 min): minuti persi nuovi 0.0, in dubbio 34.5 |   Denver Nuggets - Indiana Pacers (fra 687 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Minnesota Timberwolves (fra 717 min): minuti persi nuovi 0.0, in dubbio 27.4 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 13:33:52] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 13:33:53] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 13:37:13] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 13:38:36] totale: codice 0 in 3s -   San Antonio Spurs - Atlanta Hawks (fra 621 min): minuti persi nuovi 0.0, in dubbio 34.5 |   Denver Nuggets - Indiana Pacers (fra 681 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Minnesota Timberwolves (fra 711 min): minuti persi nuovi 0.0, in dubbio 27.4 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 13:38:56] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 13:38:57] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 13:39:19] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 13:43:42] totale: codice 0 in 3s -   San Antonio Spurs - Atlanta Hawks (fra 616 min): minuti persi nuovi 0.0, in dubbio 34.5 |   Denver Nuggets - Indiana Pacers (fra 676 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Minnesota Timberwolves (fra 706 min): minuti persi nuovi 0.0, in dubbio 27.4 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 13:43:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 13:44:02] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 13:44:03] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 13:48:45] totale: codice 0 in 3s -   San Antonio Spurs - Atlanta Hawks (fra 611 min): minuti persi nuovi 0.0, in dubbio 34.5 |   Denver Nuggets - Indiana Pacers (fra 671 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Minnesota Timberwolves (fra 701 min): minuti persi nuovi 0.0, in dubbio 27.4 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 13:49:06] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 13:49:08] salvato: bot eurolega (1 file)
+[2026-12-27 13:49:31] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 13:53:54] totale: codice 0 in 3s -   San Antonio Spurs - Atlanta Hawks (fra 606 min): minuti persi nuovi 0.0, in dubbio 34.5 |   Denver Nuggets - Indiana Pacers (fra 666 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Golden State Warriors - Minnesota Timberwolves (fra 696 min): minuti persi nuovi 0.0, in dubbio 27.4 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 13:54:14] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 13:54:14] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 13:56:37] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-27 13:57:34] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 13:57:34] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 13:57:34] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0

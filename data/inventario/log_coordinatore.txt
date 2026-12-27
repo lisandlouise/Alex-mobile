@@ -56,3 +56,31 @@
 [2026-12-27 12:22:23] bot_eurolega: codice 0 in 1s - 
 [2026-12-27 12:22:23] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-27 12:26:44] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
+[2026-12-27 12:26:45] salvato: rapido (3 file)
+[2026-12-27 12:27:07] totale: codice 0 in 2s -   Sacramento Kings - Utah Jazz (fra 633 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Portland Trail Blazers (fra 693 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 693 min): minuti persi nuovi 0.0, in dubbio 34.5 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 12:27:27] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 12:27:28] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 12:27:30] salvato: bot eurolega (1 file)
+[2026-12-27 12:27:56] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 12:32:18] totale: codice 0 in 2s -   Sacramento Kings - Utah Jazz (fra 628 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Portland Trail Blazers (fra 688 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 688 min): minuti persi nuovi 0.0, in dubbio 34.5 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 12:32:38] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 12:32:38] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 12:37:20] totale: codice 0 in 2s -   Sacramento Kings - Utah Jazz (fra 623 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Portland Trail Blazers (fra 683 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 683 min): minuti persi nuovi 0.0, in dubbio 34.5 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 12:37:41] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 12:37:43] salvato: bot eurolega (1 file)
+[2026-12-27 12:38:08] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 12:42:30] totale: codice 0 in 2s -   Sacramento Kings - Utah Jazz (fra 618 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Portland Trail Blazers (fra 678 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 678 min): minuti persi nuovi 0.0, in dubbio 34.5 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 12:42:30] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 12:42:51] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 12:42:51] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 12:47:33] totale: codice 0 in 2s -   Sacramento Kings - Utah Jazz (fra 612 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Portland Trail Blazers (fra 672 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 672 min): minuti persi nuovi 0.0, in dubbio 34.5 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 12:47:54] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 12:47:54] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 12:48:19] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 12:52:42] totale: codice 0 in 2s -   Sacramento Kings - Utah Jazz (fra 607 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Detroit Pistons - Portland Trail Blazers (fra 667 min): minuti persi nuovi 0.0, in dubbio 24.6 |   San Antonio Spurs - Atlanta Hawks (fra 667 min): minuti persi nuovi 0.0, in dubbio 34.5 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 12:53:02] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 12:53:03] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 12:56:25] salvato: diretta (2 file)
+[2026-12-27 12:57:04] diretta: codice 0 in 19s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 375, 1: 127} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 12:57:04] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 12:57:05] registro: codice 0 in 1s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0

@@ -118,3 +118,15 @@
 [2026-12-27 09:51:40] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
 [2026-12-27 09:51:41] bot_eurolega: codice 0 in 1s - 
 [2026-12-27 09:51:42] salvato: bot eurolega (1 file)
+[2026-12-27 09:51:43] salvato: rapido (3 file)
+[2026-12-27 09:53:46] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 09:53:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 10:01:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | partite nelle prossime 12 ore: 1 |   Houston Rockets - Oklahoma City Thunder (fra 628 min): minuti persi nuovi 66.3, in dubbio 0.0 | Shai Gilgeous-Alexander (OKC, 36); Isaiah Hartenstein (OKC, 31) | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 10:02:44] diretta: codice 0 in 18s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 7, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 10:04:06] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 10:08:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 10:14:09] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 10:21:09] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 10:21:50] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
+[2026-12-27 10:21:50] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 10:21:52] salvato: bot eurolega (1 file)

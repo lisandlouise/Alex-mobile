@@ -194,3 +194,23 @@
 [2026-12-27 03:45:42] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-27T03:45:42Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
 [2026-12-27 03:46:03] bot_eurolega: codice 0 in 1s - 
 [2026-12-27 03:46:05] salvato: bot eurolega (1 file)
+[2026-12-27 03:46:06] salvato: rapido (5 file)
+[2026-12-27 03:46:27] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | squadre con una partita iniziata e box non ancora disponibile: LAC, MEM | partite nelle prossime 12 ore: 0 | righe totali 27, nuove quote 0, completate 0
+[2026-12-27 03:47:07] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 03:47:07] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 03:49:50] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 03:51:31] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | squadre con una partita iniziata e box non ancora disponibile: LAC, MEM | partite nelle prossime 12 ore: 0 | righe totali 27, nuove quote 0, completate 0
+[2026-12-27 03:53:54] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 149, 1: 127} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 03:56:34] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | squadre con una partita iniziata e box non ancora disponibile: LAC, MEM | partite nelle prossime 12 ore: 0 | righe totali 27, nuove quote 0, completate 0
+[2026-12-27 03:59:57] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 04:01:38] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | squadre con una partita iniziata e box non ancora disponibile: LAC, MEM | partite nelle prossime 12 ore: 0 | righe totali 27, nuove quote 0, completate 0
+[2026-12-27 04:02:18] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 04:04:03] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 149, 1: 127} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 04:06:44] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | squadre con una partita iniziata e box non ancora disponibile: LAC, MEM | partite nelle prossime 12 ore: 0 | righe totali 27, nuove quote 0, completate 0
+[2026-12-27 04:07:24] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 04:10:06] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 04:11:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-26 | squadre con una partita iniziata e box non ancora disponibile: LAC, MEM | partite nelle prossime 12 ore: 0 | righe totali 27, nuove quote 0, completate 0
+[2026-12-27 04:14:13] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 149, 1: 127} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 04:15:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-27T04:15:53Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 11, nuove 0, completate 0
+[2026-12-27 04:16:14] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 04:16:15] salvato: bot eurolega (1 file)

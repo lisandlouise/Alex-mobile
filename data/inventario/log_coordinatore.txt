@@ -233,3 +233,36 @@
 [2026-12-27 15:26:31] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-27 15:27:54] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-27 15:28:14] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0
+[2026-12-27 15:28:15] salvato: rapido (6 file)
+[2026-12-27 15:29:56] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 15:31:18] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 599 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 629 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 629 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 15:31:39] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 15:31:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 15:32:02] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:36:05] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:36:27] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 594 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 624 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 624 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 15:36:48] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 15:36:48] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 15:38:28] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 10 righe nuove (cambi)
+[2026-12-27 15:40:11] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:41:33] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 588 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 618 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 618 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 15:41:54] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 15:41:56] salvato: bot eurolega (1 file)
+[2026-12-27 15:44:18] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:44:58] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 10 partite (0 nuove), 5 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-27 15:46:41] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 583 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 613 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 613 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 15:47:02] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 15:47:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 15:48:25] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:51:47] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 578 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 608 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 608 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 15:52:08] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 15:52:08] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 15:52:31] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:56:34] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-27 15:56:56] totale: codice 0 in 3s -   Golden State Warriors - Minnesota Timberwolves (fra 573 min): minuti persi nuovi 0.0, in dubbio 27.4 |   LA Clippers - Philadelphia 76ers (fra 603 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Los Angeles Lakers - Memphis Grizzlies (fra 603 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 28, nuove quote 0, completate 0
+[2026-12-27 15:57:00] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-27 15:57:20] bot_eurolega: codice 0 in 1s - 
+[2026-12-27 15:57:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-27 15:58:35] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 151, 1: 127} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-27 15:58:35] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-27 15:58:35] registro: codice 0 in 0s - registrazione: 12 partite oggi, 2 con la regola |   Orlando Magic - Milwaukee Bucks: gia' registrata |   LA Clippers - Philadelphia 76ers: gia' registrata | righe totali 13, nuove 0, completate 0

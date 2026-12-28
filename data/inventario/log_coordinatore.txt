@@ -37,3 +37,16 @@
 [2026-12-28 10:40:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-28 10:49:49] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T10:19:56Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
 [2026-12-28 10:50:09] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T10:50:09Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 10:50:10] salvato: rapido (2 file)
+[2026-12-28 10:50:33] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 10:50:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 10:50:33] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 10:50:35] salvato: bot eurolega (1 file)
+[2026-12-28 11:00:37] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 11:05:37] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 11:10:40] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 11:19:43] salvato: diretta (3 file)
+[2026-12-28 11:20:03] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T10:19:56Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 11:20:08] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 11:20:08] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
+[2026-12-28 11:20:28] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T11:20:28Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

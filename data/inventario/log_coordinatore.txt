@@ -1,27 +1,3 @@
-[2026-12-28 14:55:17] avvio, durata massima 335 minuti
-[2026-12-28 14:55:18] totale: codice 0 in 2s -   Toronto Raptors - New Orleans Pelicans (fra 575 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 605 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 665 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:55:22] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 14:55:23] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 14:55:25] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-28 14:55:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T14:55:26Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 14:55:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:55:28] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 14:55:29] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 14:55:31] salvato: bot eurolega (1 file)
-[2026-12-28 14:55:40] api_eurolega: codice 0 in 9s - E2026: 0 partite nuove, 190 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3488 righe | Richieste riuscite 20, fallite 0
-[2026-12-28 14:55:41] assenze_eurolega: codice 0 in 1s - Fatto: 3488 partite, 5394 assenze dedotte (244 oltre 10 partite, 2069 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
-[2026-12-28 14:59:43] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 15:00:24] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 570 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 600 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 660 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 15:00:44] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 15:00:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 15:03:47] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 15:05:28] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 565 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 595 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 655 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 15:05:48] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 15:05:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 15:07:51] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 15:10:32] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 559 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 649 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 15:10:32] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 15:10:53] bot_eurolega: codice 0 in 0s - 
 [2026-12-28 15:10:53] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-28 15:11:55] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-28 15:15:36] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 554 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 644 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
@@ -285,3 +261,40 @@
 [2026-12-28 18:56:52] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T18:56:51Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-28 18:56:52] bot_eurolega: codice 0 in 1s - 
 [2026-12-28 18:56:52] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 18:56:54] salvato: rapido (4 file)
+[2026-12-28 18:57:14] espn_infortuni: codice 0 in 0s - Infortuni: 121 giocatori, 1 righe nuove (cambi)
+[2026-12-28 18:58:05] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 18:58:07] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 6, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 18:58:07] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 16 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 19:01:48] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 358 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 418 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 508 min): minuti persi nuovi 0.0, in dubbio 31.8 | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 19:02:11] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:02:17] eurolega: codice 0 in 7s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 3, esiti {'ok': 3}, righe 'live' scritte 3
+[2026-12-28 19:02:18] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 19:02:20] salvato: bot eurolega (1 file)
+[2026-12-28 19:06:26] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:06:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 19:07:09] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 353 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 413 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 503 min): minuti persi nuovi 0.0, in dubbio 31.8 | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 19:07:30] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 19:07:30] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 19:10:33] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:10:35] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 19:12:17] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 348 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 408 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 498 min): minuti persi nuovi 0.0, in dubbio 31.8 | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 19:12:37] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 19:12:37] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 19:13:17] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 18 partite (2 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 19:14:44] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:14:47] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 19:17:29] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 343 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 403 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 493 min): minuti persi nuovi 0.0, in dubbio 31.8 | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 19:17:29] espn_infortuni: codice 0 in 0s - Infortuni: 121 giocatori, 2 righe nuove (cambi)
+[2026-12-28 19:17:50] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 19:17:50] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 19:18:53] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:18:57] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 19:22:38] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 337 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 397 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 487 min): minuti persi nuovi 0.0, in dubbio 31.8 | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 19:23:09] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:23:12] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 19:23:12] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 19:23:13] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 19:26:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T19:26:53Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 19:27:17] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 19:27:20] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 8, da fare 0, esiti {}, righe 'live' scritte 0

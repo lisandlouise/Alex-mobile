@@ -148,3 +148,29 @@
 [2026-12-28 13:21:00] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-28 13:21:20] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
 [2026-12-28 13:21:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T13:21:20Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 13:21:22] salvato: rapido (4 file)
+[2026-12-28 13:22:03] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 668 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 698 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 13:22:03] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 13:22:25] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 13:22:26] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 13:22:27] salvato: bot eurolega (1 file)
+[2026-12-28 13:27:08] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 663 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 13:27:29] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 13:27:29] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 13:32:10] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 658 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 13:32:32] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 13:32:33] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 13:32:33] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 13:37:14] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 653 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 683 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 13:37:14] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 13:37:35] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 13:37:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 13:41:35] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
+[2026-12-28 13:42:16] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 648 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 678 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 13:42:38] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 13:42:39] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 13:42:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 13:47:20] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 643 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 13:47:40] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 13:47:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 13:51:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T13:51:21Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

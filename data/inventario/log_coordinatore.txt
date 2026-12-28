@@ -81,3 +81,40 @@
 [2026-12-28 21:31:28] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-28 21:31:48] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T21:31:48Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-28 21:31:48] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 21:31:50] salvato: rapido (7 file)
+[2026-12-28 21:32:10] espn_infortuni: codice 0 in 0s - Infortuni: 118 giocatori, 1 righe nuove (cambi)
+[2026-12-28 21:33:51] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 206 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 266 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 356 min): minuti persi nuovi 31.8, in dubbio 0.0 | Jonathan Kuminga (MIN, 32) | righe totali 32, nuove quote 0, co
+[2026-12-28 21:33:51] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 21:33:52] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 21:34:19] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:34:22] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:38:30] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:38:32] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:38:53] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 201 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 261 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 351 min): minuti persi nuovi 31.8, in dubbio 0.0 | Jonathan Kuminga (MIN, 32) | righe totali 32, nuove quote 0, co
+[2026-12-28 21:38:54] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 21:38:56] salvato: bot eurolega (1 file)
+[2026-12-28 21:42:43] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:42:46] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:44:07] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 196 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 256 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 346 min): minuti persi nuovi 31.8, in dubbio 0.0 | Jonathan Kuminga (MIN, 32) | righe totali 32, nuove quote 0, co
+[2026-12-28 21:44:08] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 21:44:08] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 21:46:55] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:46:58] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:46:58] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 21:49:19] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 191 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 251 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 341 min): minuti persi nuovi 31.8, in dubbio 0.0 | Jonathan Kuminga (MIN, 32) | righe totali 32, nuove quote 0, co
+[2026-12-28 21:49:20] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 21:49:20] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 21:51:07] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:51:09] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:52:29] espn_infortuni: codice 0 in 0s - Infortuni: 118 giocatori, 3 righe nuove (cambi)
+[2026-12-28 21:54:30] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 186 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 246 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 336 min): minuti persi nuovi 31.8, in dubbio 0.0 | Jonathan Kuminga (MIN, 32) | righe totali 32, nuove quote 0, co
+[2026-12-28 21:54:31] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 21:54:31] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 21:55:18] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:55:20] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:59:31] diretta: codice 0 in 11s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 21:59:34] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 21:59:35] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 21:59:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 21:59:56] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 180 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 240 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 330 min): minuti persi nuovi 31.8, in dubbio 0.0 | Jonathan Kuminga (MIN, 32) | righe totali 32, nuove quote 0, co
+[2026-12-28 22:01:56] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T22:01:56Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

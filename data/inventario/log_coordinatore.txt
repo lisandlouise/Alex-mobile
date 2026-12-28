@@ -124,3 +124,14 @@
 [2026-12-28 07:14:51] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T07:14:51Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-28 07:14:52] bot_eurolega: codice 0 in 1s - 
 [2026-12-28 07:14:53] salvato: bot eurolega (1 file)
+[2026-12-28 07:15:15] salvato: rapido (7 file)
+[2026-12-28 07:16:55] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 07:17:23] eurolega: codice 0 in 7s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-28 07:27:31] eurolega: codice 0 in 9s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 2, esiti {'ok': 2}, righe 'live' scritte 2 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-28 07:31:32] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T07:04:02Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 07:32:12] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 07:37:39] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-28 07:44:03] salvato: diretta (6 file)
+[2026-12-28 07:45:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T07:45:03Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 07:45:05] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 07:45:06] salvato: bot eurolega (1 file)

@@ -101,3 +101,14 @@
 [2026-12-28 06:14:48] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T06:14:48Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 13, nuove 0, completate 0
 [2026-12-28 06:14:49] bot_eurolega: codice 0 in 1s - 
 [2026-12-28 06:14:50] salvato: bot eurolega (1 file)
+[2026-12-28 06:14:52] salvato: rapido (7 file)
+[2026-12-28 06:16:12] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 06:16:37] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-28 06:26:43] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 2, esiti {'ok': 2}, righe 'live' scritte 2
+[2026-12-28 06:31:04] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T06:03:57Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 06:31:24] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 06:36:46] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 06:44:29] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-28 06:44:49] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T06:44:49Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 13, nuove 0, completate 0
+[2026-12-28 06:44:50] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 06:44:52] salvato: bot eurolega (1 file)

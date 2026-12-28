@@ -169,3 +169,5 @@
 [2026-12-28 09:15:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T09:15:39Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-28 09:15:40] bot_eurolega: codice 0 in 0s - 
 [2026-12-28 09:15:42] salvato: bot eurolega (1 file)
+[2026-12-28 09:16:04] salvato: rapido (5 file)
+[2026-12-28 09:18:44] fine del tempo: salvataggio finale

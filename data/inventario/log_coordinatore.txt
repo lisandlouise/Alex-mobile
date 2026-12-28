@@ -1,6 +1,3 @@
-[2026-12-28 16:26:02] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T16:26:02Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 16:26:04] salvato: rapido (6 file)
-[2026-12-28 16:26:44] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
 [2026-12-28 16:27:05] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 513 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 573 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |   Denver Nuggets - Minnesota Timberwolves (fra 663 min): minuti persi nuovi 0.0, in dubbio 31.8 | righe totali 32, nuove quote 0, completate 0
 [2026-12-28 16:27:26] bot_eurolega: codice 0 in 1s - 
 [2026-12-28 16:27:27] salvato: bot eurolega (1 file)
@@ -298,3 +295,6 @@
 [2026-12-28 20:25:48] bot_eurolega: codice 0 in 0s - 
 [2026-12-28 20:25:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-28 20:27:09] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T20:27:09Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 20:27:51] salvato: rapido (8 file)
+[2026-12-28 20:29:11] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 20:30:31] fine del tempo: salvataggio finale

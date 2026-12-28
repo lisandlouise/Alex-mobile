@@ -1,242 +1,37 @@
-[2026-12-28 09:19:24] avvio, durata massima 335 minuti
-[2026-12-28 09:19:25] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T09:04:08Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 09:19:28] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 09:19:28] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 09:19:31] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-28 09:19:31] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T09:19:31Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 09:19:33] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 09:19:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 09:19:34] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 09:19:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 09:19:44] api_eurolega: codice 0 in 9s - E2026: 0 partite nuove, 190 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3488 righe | Richieste riuscite 20, fallite 0
-[2026-12-28 09:19:45] assenze_eurolega: codice 0 in 0s - Fatto: 3488 partite, 5394 assenze dedotte (244 oltre 10 partite, 2069 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
-[2026-12-28 09:29:49] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
-[2026-12-28 09:34:50] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 09:39:52] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 09:49:33] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T09:19:28Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 09:49:33] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T09:49:33Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 09:49:35] salvato: rapido (4 file)
-[2026-12-28 09:49:59] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 09:49:59] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 09:50:00] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 09:50:01] salvato: bot eurolega (1 file)
-[2026-12-28 10:00:04] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 10:05:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 10:10:07] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 10:19:47] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T09:19:28Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 10:19:56] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 10:19:56] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 10:19:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T10:19:56Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 10:19:58] salvato: rapido (4 file)
-[2026-12-28 10:20:21] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 10:20:21] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 10:20:21] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 10:20:23] salvato: bot eurolega (1 file)
-[2026-12-28 10:30:26] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 10:35:26] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 10:40:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 10:49:49] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T10:19:56Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 10:50:09] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T10:50:09Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 10:50:10] salvato: rapido (2 file)
-[2026-12-28 10:50:33] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 10:50:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 10:50:33] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 10:50:35] salvato: bot eurolega (1 file)
-[2026-12-28 11:00:37] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 11:05:37] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 11:10:40] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 11:19:43] salvato: diretta (3 file)
-[2026-12-28 11:20:03] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T10:19:56Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 11:20:08] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 11:20:08] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 11:20:28] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T11:20:28Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 11:20:30] salvato: rapido (4 file)
-[2026-12-28 11:20:52] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 11:20:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 11:20:53] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 11:20:54] salvato: bot eurolega (1 file)
-[2026-12-28 11:25:55] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 11:25:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 11:30:58] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 11:30:58] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 11:30:58] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 11:35:58] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 11:35:59] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 11:35:59] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 11:41:02] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 11:41:02] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 11:41:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 11:46:03] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 11:46:03] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 11:50:24] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T11:20:08Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 11:50:44] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T11:50:44Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 11:50:46] salvato: rapido (2 file)
-[2026-12-28 11:51:08] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 11:51:08] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 11:51:09] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 11:51:10] salvato: bot eurolega (1 file)
-[2026-12-28 11:56:11] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 11:56:11] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:01:15] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 12:01:15] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:01:15] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:06:15] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 12:06:16] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:06:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:11:20] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 12:11:20] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:11:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:16:21] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:16:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:19:44] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-28 12:20:38] diretta: codice 0 in 14s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 340, 1: 136} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 12:20:38] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 12:20:59] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T12:20:38Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:20:59] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T12:20:59Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 12:21:00] salvato: rapido (4 file)
-[2026-12-28 12:21:25] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 12:21:26] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 12:21:26] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 12:21:28] salvato: bot eurolega (1 file)
-[2026-12-28 12:26:09] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T12:20:38Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:26:29] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:26:30] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:31:10] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 1 |   Toronto Raptors - New Orleans Pelicans (fra 719 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:31:34] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 12:31:35] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:31:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:36:16] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 1 |   Toronto Raptors - New Orleans Pelicans (fra 714 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:36:36] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 12:36:36] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:36:37] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:40:57] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 12:41:18] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 1 |   Toronto Raptors - New Orleans Pelicans (fra 709 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:41:42] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 12:41:42] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:41:43] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:46:23] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 1 |   Toronto Raptors - New Orleans Pelicans (fra 704 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:46:44] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:46:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 12:51:04] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T12:51:04Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 12:51:07] salvato: rapido (3 file)
-[2026-12-28 12:51:28] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 1 |   Toronto Raptors - New Orleans Pelicans (fra 699 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:51:52] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 12:51:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 12:51:53] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 12:51:54] salvato: bot eurolega (1 file)
-[2026-12-28 12:56:35] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 1 |   Toronto Raptors - New Orleans Pelicans (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 12:56:56] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 12:56:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:01:16] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 13:01:37] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 718 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:01:59] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 13:02:00] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:02:00] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:06:41] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 683 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 713 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:07:01] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 13:07:01] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:07:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:11:43] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 678 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 708 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:12:05] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 13:12:05] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:12:06] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:16:47] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 703 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:17:07] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:17:07] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:19:50] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-28 13:19:52] salvato: diretta (1 file)
-[2026-12-28 13:21:00] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 13:21:20] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 13:21:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T13:21:20Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 13:21:22] salvato: rapido (4 file)
-[2026-12-28 13:22:03] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 668 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 698 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:22:03] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 13:22:25] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 13:22:26] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 13:22:27] salvato: bot eurolega (1 file)
-[2026-12-28 13:27:08] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 663 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:27:29] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:27:29] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:32:10] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 658 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:32:32] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 13:32:33] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 13:32:33] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:37:14] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 653 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 683 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:37:14] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 13:37:35] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:37:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:41:35] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 13:42:16] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 648 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 678 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:42:38] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 13:42:39] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:42:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:47:20] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 643 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:47:40] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:47:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 13:51:21] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T13:51:21Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 13:51:43] salvato: rapido (3 file)
-[2026-12-28 13:52:24] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 638 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 668 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:52:24] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 13:52:47] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 13:52:48] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 13:52:49] salvato: bot eurolega (1 file)
-[2026-12-28 13:57:30] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Toronto Raptors - New Orleans Pelicans (fra 633 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 663 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 31, nuove quote 0, completate 0
-[2026-12-28 13:57:51] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 13:57:51] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:01:51] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 14:02:33] totale: codice 0 in 1s -   Boston Celtics - Cleveland Cavaliers (fra 657 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 717 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) |     REGISTRO soglia 40: 9 book, migliore WilliamHill 218.5 @ 1.91, Pinnacle n/d | righe totali 32, nuove quote 9, completate 0
-[2026-12-28 14:02:54] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:02:55] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 14:02:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:06:58] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:07:39] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 622 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 652 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 712 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:07:39] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 14:07:59] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 14:08:00] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:11:01] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:12:43] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 617 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 647 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 707 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:13:03] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 14:13:04] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:15:06] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:17:47] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 612 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 642 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 702 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:18:08] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 14:18:08] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:19:10] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:20:12] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-28 14:21:20] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-28 14:21:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T14:21:40Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 14:22:00] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 14:22:02] salvato: rapido (6 file)
-[2026-12-28 14:22:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 14:23:03] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 607 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 637 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 697 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:23:27] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:23:27] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 14:23:29] salvato: bot eurolega (1 file)
-[2026-12-28 14:27:31] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:28:12] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 602 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 632 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 692 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:28:32] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 14:28:33] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:31:36] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:33:17] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 597 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 627 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 687 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:33:37] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 14:33:37] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:35:40] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:38:00] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 14:38:21] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 592 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 622 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 682 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:38:41] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 14:38:42] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:39:44] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:42:04] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
-[2026-12-28 14:43:25] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 587 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 617 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 677 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:43:47] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:43:48] bot_eurolega: codice 0 in 0s - 
-[2026-12-28 14:43:48] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:47:51] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:48:32] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 581 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 611 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 671 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
-[2026-12-28 14:48:53] bot_eurolega: codice 0 in 1s - 
-[2026-12-28 14:48:53] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-28 14:51:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T14:51:53Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
-[2026-12-28 14:51:55] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-28 14:52:17] salvato: rapido (4 file)
-[2026-12-28 14:53:17] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
-[2026-12-28 14:54:37] fine del tempo: salvataggio finale
+[2026-12-28 14:55:17] avvio, durata massima 335 minuti
+[2026-12-28 14:55:18] totale: codice 0 in 2s -   Toronto Raptors - New Orleans Pelicans (fra 575 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 605 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 665 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 14:55:22] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 14:55:23] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
+[2026-12-28 14:55:25] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-28 14:55:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T14:55:26Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 14:55:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 14:55:28] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 14:55:29] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 14:55:31] salvato: bot eurolega (1 file)
+[2026-12-28 14:55:40] api_eurolega: codice 0 in 9s - E2026: 0 partite nuove, 190 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3488 righe | Richieste riuscite 20, fallite 0
+[2026-12-28 14:55:41] assenze_eurolega: codice 0 in 1s - Fatto: 3488 partite, 5394 assenze dedotte (244 oltre 10 partite, 2069 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
+[2026-12-28 14:59:43] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:00:24] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 570 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 600 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 660 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 15:00:44] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 15:00:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 15:03:47] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:05:28] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 565 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 595 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 655 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 15:05:48] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 15:05:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 15:07:51] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:10:32] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 559 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 649 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 15:10:32] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 15:10:53] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 15:10:53] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 15:11:55] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:15:36] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 554 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 644 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 15:15:36] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
+[2026-12-28 15:15:59] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:15:59] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 15:16:00] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 15:20:02] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:20:43] totale: codice 0 in 1s -   Toronto Raptors - New Orleans Pelicans (fra 549 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Boston Celtics - Cleveland Cavaliers (fra 579 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - Golden State Warriors (fra 639 min): minuti persi nuovi 54.7, in dubbio 0.0 | Stephen Curry (GS, 28); Draymond Green (GS, 26) | righe totali 32, nuove quote 0, completate 0
+[2026-12-28 15:21:03] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 15:21:04] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-28 15:24:06] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 15:25:26] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T15:25:26Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

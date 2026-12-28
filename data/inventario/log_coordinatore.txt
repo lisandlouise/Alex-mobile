@@ -237,3 +237,6 @@
 [2026-12-28 14:48:53] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-28 14:51:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T14:51:53Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-28 14:51:55] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 14:52:17] salvato: rapido (4 file)
+[2026-12-28 14:53:17] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 14:54:37] fine del tempo: salvataggio finale

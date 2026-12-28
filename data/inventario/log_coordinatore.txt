@@ -264,3 +264,23 @@
 [2026-12-28 03:08:32] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | squadre con una partita iniziata e box non ancora disponibile: ATL, DEN, DET, GS, IND, LAC, LAL, MEM, MIN, PHI, POR, SA | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
 [2026-12-28 03:08:56] espn_box: codice 0 in 4s - Box score: 4 giorni letti, 2 partite nuove, chiamate 6, errori 0
 [2026-12-28 03:09:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T03:09:16Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 13, nuove 0, completate 0
+[2026-12-28 03:09:18] salvato: rapido (6 file)
+[2026-12-28 03:11:02] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 125, 1: 136} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 03:11:02] espn_infortuni: codice 0 in 0s - Infortuni: 115 giocatori, 0 righe nuove (cambi)
+[2026-12-28 03:11:22] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 03:13:44] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, IND, LAC, LAL, MEM, MIN, PHI | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 03:15:30] eurolega: codice 0 in 7s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 2, esiti {'ok': 2}, righe 'live' scritte 2
+[2026-12-28 03:18:52] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, IND, LAC, LAL, MEM, MIN, PHI | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 03:21:14] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 125, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 03:23:56] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, IND, LAC, LAL, MEM, MIN, PHI | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 03:25:39] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 03:26:39] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 03:29:00] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, IND, LAC, LAL, MEM, MIN, PHI | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 03:31:26] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 125, 1: 136} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 03:31:27] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 1 righe nuove (cambi)
+[2026-12-28 03:34:08] totale: codice 0 in 1s - squadre con una partita iniziata e box non ancora disponibile: DEN, GS, IND, LAC, LAL, MEM, MIN, PHI | partite nelle prossime 12 ore: 0 |   completata Denver Nuggets - Indiana Pacers soglia 40: totale 227, esito perso, CLV n/d (senza_pinnacle) | righe totali 31, nuove quote 0, completate 1
+[2026-12-28 03:35:50] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 03:36:11] bot_eurolega: codice 0 in 1s - 
+[2026-12-28 03:36:13] salvato: bot eurolega (1 file)
+[2026-12-28 03:39:14] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | squadre con una partita iniziata e box non ancora disponibile: DEN, GS, IND, LAC, LAL, MEM, MIN, PHI | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 03:39:34] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T03:39:34Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 13, nuove 0, completate 0

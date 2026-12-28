@@ -157,3 +157,15 @@
 [2026-12-28 08:45:36] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T08:45:35Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-28 08:45:36] bot_eurolega: codice 0 in 1s - 
 [2026-12-28 08:45:38] salvato: bot eurolega (1 file)
+[2026-12-28 08:45:59] salvato: rapido (3 file)
+[2026-12-28 08:48:19] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 08:48:42] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 08:58:47] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-28 09:02:08] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T08:04:04Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 09:03:28] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 09:04:08] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
+[2026-12-28 09:07:56] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-28 09:08:59] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-28 09:15:40] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T09:15:39Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 09:15:40] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 09:15:42] salvato: bot eurolega (1 file)

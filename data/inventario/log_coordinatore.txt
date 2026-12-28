@@ -27,3 +27,13 @@
 [2026-12-28 10:19:56] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 3, errori 0 | Codici stato visti: {3: 128, 1: 136} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-28 10:19:56] espn_infortuni: codice 0 in 0s - Infortuni: 119 giocatori, 0 righe nuove (cambi)
 [2026-12-28 10:19:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T10:19:56Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-28 10:19:58] salvato: rapido (4 file)
+[2026-12-28 10:20:21] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 10:20:21] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 10:20:21] bot_eurolega: codice 0 in 0s - 
+[2026-12-28 10:20:23] salvato: bot eurolega (1 file)
+[2026-12-28 10:30:26] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 10:35:26] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 15 partite (0 nuove), 6 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-28 10:40:28] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-28 10:49:49] totale: codice 0 in 1s - infortuni: 119 giocatori nel report (stati: {'Out': 107, 'Day-To-Day': 12}), lettura 2026-12-28T10:19:56Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-27 | partite nelle prossime 12 ore: 0 | righe totali 31, nuove quote 0, completate 0
+[2026-12-28 10:50:09] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-28T10:50:09Z UTC | registrazione: 4 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

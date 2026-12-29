@@ -156,3 +156,37 @@
 [2026-12-29 15:46:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-29 15:47:52] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-29 15:50:12] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T15:50:12Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 15:50:14] salvato: rapido (5 file)
+[2026-12-29 15:51:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 15:51:56] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 668 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 668 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 698 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 15:51:58] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:51:58] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 15:52:00] salvato: bot eurolega (1 file)
+[2026-12-29 15:56:02] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:57:04] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 663 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 663 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 693 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 15:57:05] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 15:57:05] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:00:05] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 2 righe nuove (cambi)
+[2026-12-29 16:00:07] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:02:09] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 658 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 658 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 688 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:02:10] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:02:10] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:04:12] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:06:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 16:07:14] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 653 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 653 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 683 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:07:15] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:07:15] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:08:17] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:12:19] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 648 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 648 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 678 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:12:21] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:12:21] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:12:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:16:23] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:17:26] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 643 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 643 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:17:26] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:17:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:20:22] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 16:20:22] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 0 righe nuove (cambi)
+[2026-12-29 16:20:25] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-29 16:20:25] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T16:20:25Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 16:20:27] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0

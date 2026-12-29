@@ -15,6 +15,16 @@
    "book": "Sisal/PokerStars",
    "in_regola": true,
    "fuori": false
+  },
+  "KWWOIX3d": {
+   "mod": "PROVA",
+   "t": 1798569440.4981315,
+   "t_foto": 1798569186,
+   "q": 2.6,
+   "book": "Betflag/Lottomatica",
+   "in_regola": true,
+   "fuori": false,
+   "neutro": false
   }
  },
  "anteprima": "2026-12-29",

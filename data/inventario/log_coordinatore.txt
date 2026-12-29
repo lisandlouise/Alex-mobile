@@ -191,3 +191,13 @@
 [2026-12-29 07:03:06] eurolega: codice 0 in 6s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
 [2026-12-29 07:05:22] diretta: codice 0 in 36s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 350, 1: 133} | Richieste riuscite 13, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-29 07:09:02] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 2 righe nuove (cambi)
+[2026-12-29 07:09:04] salvato: rapido (6 file)
+[2026-12-29 07:09:44] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-29T07:09:44Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 07:09:45] bot_eurolega: codice 0 in 1s - 
+[2026-12-29 07:09:46] salvato: bot eurolega (1 file)
+[2026-12-29 07:11:06] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 07:13:14] eurolega: codice 0 in 8s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-29 07:23:22] eurolega: codice 0 in 8s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-29 07:26:22] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 07:32:23] totale: codice 0 in 1s - infortuni: 113 giocatori nel report (stati: {'Out': 89, 'Day-To-Day': 24, '>dubbio per la nota': 6}), lettura 2026-12-29T07:09:02Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 07:33:31] eurolega: codice 0 in 8s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv

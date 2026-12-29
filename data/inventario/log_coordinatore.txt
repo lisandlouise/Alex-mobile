@@ -61,3 +61,33 @@
 [2026-12-29 14:19:28] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 0 righe nuove (cambi)
 [2026-12-29 14:19:31] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-29 14:19:31] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T14:19:31Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 14:19:33] salvato: rapido (5 file)
+[2026-12-29 14:19:53] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 14:20:14] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 640 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 640 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 640 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:20:15] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:20:16] salvato: bot eurolega (1 file)
+[2026-12-29 14:22:18] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:25:20] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 635 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 635 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 635 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:25:20] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:25:20] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 14:26:23] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:30:25] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 630 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 630 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 630 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:30:27] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:30:27] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:30:28] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 14:34:30] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:35:10] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 14:35:32] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 624 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 624 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 624 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:35:32] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:35:32] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 14:38:34] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:39:34] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 0 righe nuove (cambi)
+[2026-12-29 14:40:36] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 619 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 619 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 619 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:40:37] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:40:37] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 14:42:39] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:45:40] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 614 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 614 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 614 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:45:41] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:45:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 14:46:43] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:49:43] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T14:49:43Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

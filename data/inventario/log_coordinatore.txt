@@ -194,3 +194,40 @@
 [2026-12-29 21:25:24] bot_eurolega: codice 0 in 0s - 
 [2026-12-29 21:25:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-29 21:25:47] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 334 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 334 min): minuti persi nuovi 29.2, in dubbio 32.1 | Jaylen Brown (PHI, 29) |   Los Angeles Lakers - Houston Rockets (fra 364 min): minuti persi nuovi 0.0, in dubbio 25.5 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 21:25:48] salvato: rapido (6 file)
+[2026-12-29 21:26:09] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T21:26:08Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 21:26:49] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 12 chiuse
+[2026-12-29 21:28:04] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 8, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:28:07] eurolega: codice 0 in 4s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:30:28] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 21:30:29] salvato: bot eurolega (1 file)
+[2026-12-29 21:30:51] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 329 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 329 min): minuti persi nuovi 29.2, in dubbio 32.1 | Jaylen Brown (PHI, 29) |   Los Angeles Lakers - Houston Rockets (fra 359 min): minuti persi nuovi 0.0, in dubbio 25.5 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 21:32:15] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:32:18] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:35:38] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 21:35:39] salvato: bot eurolega (1 file)
+[2026-12-29 21:36:02] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 324 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 324 min): minuti persi nuovi 29.2, in dubbio 32.1 | Jaylen Brown (PHI, 29) |   Los Angeles Lakers - Houston Rockets (fra 354 min): minuti persi nuovi 0.0, in dubbio 25.5 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 21:36:36] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 8, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:36:39] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:36:59] espn_infortuni: codice 0 in 1s - Infortuni: 116 giocatori, 0 righe nuove (cambi)
+[2026-12-29 21:40:43] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:40:45] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:40:45] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 21:40:46] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 21:41:08] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 319 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 319 min): minuti persi nuovi 29.2, in dubbio 32.1 | Jaylen Brown (PHI, 29) |   Los Angeles Lakers - Houston Rockets (fra 349 min): minuti persi nuovi 0.0, in dubbio 25.5 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 21:42:08] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 13 chiuse
+[2026-12-29 21:45:04] diretta: codice 0 in 16s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 8, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:45:06] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:45:46] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 21:45:47] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 21:46:29] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 314 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 314 min): minuti persi nuovi 29.2, in dubbio 32.1 | Jaylen Brown (PHI, 29) |   Los Angeles Lakers - Houston Rockets (fra 344 min): minuti persi nuovi 0.0, in dubbio 25.5 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 21:49:13] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:49:15] eurolega: codice 0 in 2s - Calendario: 249 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:50:56] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 21:50:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 21:51:38] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 308 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 308 min): minuti persi nuovi 29.2, in dubbio 32.1 | Jaylen Brown (PHI, 29) |   Los Angeles Lakers - Houston Rockets (fra 338 min): minuti persi nuovi 0.0, in dubbio 25.5 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 21:53:34] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 8, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 21:53:37] eurolega: codice 0 in 3s - Calendario: 251 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 21:55:59] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-29 21:56:00] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 21:56:00] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)

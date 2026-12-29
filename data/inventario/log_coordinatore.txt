@@ -106,3 +106,23 @@
 [2026-12-29 11:44:49] diretta: codice 0 in 17s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 9, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 10, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-29 11:44:49] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 0 righe nuove (cambi)
 [2026-12-29 11:44:49] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T11:44:49Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 11:44:51] salvato: rapido (4 file)
+[2026-12-29 11:45:35] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-29 11:45:35] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 11:45:36] bot_eurolega: codice 0 in 1s - 
+[2026-12-29 11:45:37] salvato: bot eurolega (1 file)
+[2026-12-29 11:50:38] bot_eurolega: codice 0 in 1s - 
+[2026-12-29 11:50:38] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 11:55:41] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 11:55:42] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 11:55:42] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 12:00:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 12:00:47] bot_eurolega: codice 0 in 6s - 
+[2026-12-29 12:00:48] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 12:05:53] eurolega: codice 0 in 5s - Calendario: 257 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 12:05:54] bot_eurolega: codice 0 in 2s - 
+[2026-12-29 12:05:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 12:10:55] bot_eurolega: codice 0 in 0s - Telegram getUpdates non riuscito: URLError
+[2026-12-29 12:10:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 12:14:16] totale: codice 0 in 1s -   Atlanta Hawks - Chicago Bulls (fra 706 min): minuti persi nuovi 0.0, in dubbio 23.8 |   Charlotte Hornets - Orlando Magic (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Indiana Pacers - LA Clippers (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 12:14:57] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T12:14:57Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

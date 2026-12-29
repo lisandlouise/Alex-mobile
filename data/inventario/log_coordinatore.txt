@@ -190,3 +190,35 @@
 [2026-12-29 16:20:25] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-29 16:20:25] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T16:20:25Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
 [2026-12-29 16:20:27] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:20:29] salvato: rapido (6 file)
+[2026-12-29 16:22:09] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 16:22:31] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 638 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 638 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 668 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:22:31] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:22:33] salvato: bot eurolega (1 file)
+[2026-12-29 16:24:35] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:27:37] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 632 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 632 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 662 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:27:37] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:27:37] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:28:40] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:30:42] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 16:32:45] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 627 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 627 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 657 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:32:47] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:32:47] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:32:47] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:36:49] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:37:10] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 16:37:52] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 622 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 622 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 652 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:37:52] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:37:52] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:40:33] espn_infortuni: codice 0 in 1s - Infortuni: 114 giocatori, 4 righe nuove (cambi)
+[2026-12-29 16:40:55] diretta: codice 0 in 2s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 16:40:57] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:42:59] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 617 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 617 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 647 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:42:59] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:42:59] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:45:03] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-29 16:48:06] totale: codice 0 in 2s -   Portland Trail Blazers - Brooklyn Nets (fra 612 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 612 min): minuti persi nuovi 0.0, in dubbio 32.1 |   Los Angeles Lakers - Houston Rockets (fra 642 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 16:48:06] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 16:48:06] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 16:49:08] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 16:50:28] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T16:50:28Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

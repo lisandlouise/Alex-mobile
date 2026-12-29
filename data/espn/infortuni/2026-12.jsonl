@@ -2982,3 +2982,13 @@
 {"t":1798583857,"a":"4278067","team":"Chicago Bulls","n":"Nic Claxton","ev":"gone","s":"Day-To-Day"}
 {"t":1798583857,"a":"5106060","team":"Indiana Pacers","n":"Jarace Walker","ev":"gone","s":"Day-To-Day"}
 {"t":1798583857,"a":"3149673","team":"Indiana Pacers","n":"Pascal Siakam","ev":"gone","s":"Day-To-Day"}
+{"team":"LA Clippers","n":"Baba Miller","pos":"F","s":"Day-To-Day","d":"2026-12-29T17:51Z","det":{},"c":"Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.","t":1798585062,"a":"5075626","ev":"chg"}
+{"team":"LA Clippers","n":"Isaiah Jackson","pos":"F","s":"Out","d":"2026-12-29T17:47Z","det":{},"c":"Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.","t":1798585062,"a":"4432170","ev":"chg"}
+{"team":"LA Clippers","n":"Darius Garland","pos":"G","s":"Day-To-Day","d":"2026-12-29T17:43Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Left","returnDate":"2026-12-31"},"c":"Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.","t":1798585062,"a":"4396907","ev":"chg"}
+{"team":"New York Knicks","n":"Landry Shamet","pos":"G","s":"Day-To-Day","d":"2026-12-29T22:38Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Calf","location":"Leg","detail":"Strain","side":"Right","returnDate":"2026-12-30"},"c":"Shamet (calf) is listed as probable for Wednesday's game against the Jazz.","t":1798585062,"a":"3914044","ev":"new"}
+{"team":"New York Knicks","n":"Miles McBride","pos":"G","s":"Out","d":"2026-12-29T22:34Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Groin","location":"Groin","side":"Left","returnDate":"2027-01-06"},"c":"McBride (groin) is out for Wednesday's game against the Jazz.","t":1798585062,"a":"4431823","ev":"chg"}
+{"t":1798585062,"a":"4433249","team":"Charlotte Hornets","n":"Moussa Diabate","ev":"gone","s":"Out"}
+{"team":"LA Clippers","n":"Darius Garland","pos":"G","s":"Out","d":"2026-12-29T22:50Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Ankle","location":"Leg","detail":"Sprain","side":"Left","returnDate":"2026-12-31"},"c":"Garland (ankle) has been ruled out for Tuesday's game at Indiana.","t":1798586293,"a":"4396907","ev":"chg"}
+{"t":1798586293,"a":"4396971","team":"Charlotte Hornets","n":"Naz Reid","ev":"gone","s":"Day-To-Day"}
+{"t":1798586293,"a":"5075626","team":"LA Clippers","n":"Baba Miller","ev":"gone","s":"Day-To-Day"}
+{"t":1798586293,"a":"4432170","team":"LA Clippers","n":"Isaiah Jackson","ev":"gone","s":"Out"}

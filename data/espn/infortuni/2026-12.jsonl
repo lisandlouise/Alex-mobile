@@ -2976,3 +2976,9 @@
 {"team":"Washington Wizards","n":"Will Riley","pos":"G","s":"Day-To-Day","d":"2026-12-29T22:06Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Head","location":"Head","returnDate":"2026-12-30"},"c":"Riley (migraine) is listed as questionable for Wednesday's game at Toronto.","t":1798582646,"a":"5144126","ev":"chg"}
 {"t":1798582646,"a":"2490149","team":"Atlanta Hawks","n":"CJ McCollum","ev":"gone","s":"Out"}
 {"t":1798582646,"a":"4280151","team":"Atlanta Hawks","n":"Corey Kispert","ev":"gone","s":"Day-To-Day"}
+{"team":"Boston Celtics","n":"Devin Carter","pos":"G","s":"Day-To-Day","d":"2026-12-29T21:46Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Wrist","location":"Arm","detail":"Sprain","side":"Right","returnDate":"2026-12-30"},"c":"Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.","t":1798583857,"a":"4433188","ev":"chg"}
+{"team":"Washington Wizards","n":"Kyshawn George","pos":"F","s":"Day-To-Day","d":"2026-12-29T22:08Z","det":{"fantasyStatus":{"description":"GTD","abbreviation":"GTD"},"type":"Groin","location":"Groin","detail":"Soreness","side":"Right","returnDate":"2026-12-30"},"c":"George (groin) is questionable for Wednesday's game against Toronto.","t":1798583857,"a":"5174563","ev":"chg"}
+{"t":1798583857,"a":"4066650","team":"Chicago Bulls","n":"Zach Collins","ev":"gone","s":"Day-To-Day"}
+{"t":1798583857,"a":"4278067","team":"Chicago Bulls","n":"Nic Claxton","ev":"gone","s":"Day-To-Day"}
+{"t":1798583857,"a":"5106060","team":"Indiana Pacers","n":"Jarace Walker","ev":"gone","s":"Day-To-Day"}
+{"t":1798583857,"a":"3149673","team":"Indiana Pacers","n":"Pascal Siakam","ev":"gone","s":"Day-To-Day"}

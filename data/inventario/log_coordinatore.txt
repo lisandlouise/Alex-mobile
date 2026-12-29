@@ -69,3 +69,24 @@
 [2026-12-29 03:29:39] eurolega: codice 0 in 4s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-29 03:31:42] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-29 03:34:23] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, GS, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 03:37:44] salvato: rapido (5 file)
+[2026-12-29 03:38:24] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T03:38:24Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 13, nuove 0, completate 0
+[2026-12-29 03:38:24] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 03:38:25] bot_eurolega: codice 0 in 1s - 
+[2026-12-29 03:38:27] salvato: bot eurolega (1 file)
+[2026-12-29 03:39:28] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, GS, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 03:39:51] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 03:41:54] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 130, 1: 135} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 03:44:35] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, GS, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 03:48:16] espn_infortuni: codice 0 in 0s - Infortuni: 111 giocatori, 0 righe nuove (cambi)
+[2026-12-29 03:49:37] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, DEN, GS, MIN, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 03:50:00] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 03:52:05] diretta: codice 0 in 6s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 03:53:25] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 03:54:47] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, DEN, GS, MIN, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 03:59:48] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, DEN, GS, MIN, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 04:00:10] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 04:02:14] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 132, 1: 133} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 04:04:54] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-28 | squadre con una partita iniziata e box non ancora disponibile: BOS, CLE, DEN, GS, MIN, PHX | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 04:07:16] salvato: diretta (2 file)
+[2026-12-29 04:08:00] espn_box: codice 0 in 4s - Box score: 4 giorni letti, 1 partite nuove, chiamate 5, errori 0

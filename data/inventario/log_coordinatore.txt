@@ -91,3 +91,38 @@
 [2026-12-29 14:45:41] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-29 14:46:43] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-29 14:49:43] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T14:49:43Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0
+[2026-12-29 14:49:45] salvato: rapido (3 file)
+[2026-12-29 14:50:25] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 14:50:47] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:50:49] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:50:49] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:50:51] salvato: bot eurolega (1 file)
+[2026-12-29 14:54:53] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:55:55] totale: codice 0 in 2s -   Dallas Mavericks - Miami Heat (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Memphis Grizzlies - San Antonio Spurs (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Milwaukee Bucks (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 14:55:55] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 14:55:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 14:58:57] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 14:59:38] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 0 righe nuove (cambi)
+[2026-12-29 15:01:00] totale: codice 0 in 2s -   Oklahoma City Thunder - Milwaukee Bucks (fra 599 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Brooklyn Nets (fra 719 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 719 min): minuti persi nuovi 0.0, in dubbio 32.1 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 15:01:00] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 15:01:01] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 15:03:02] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:05:43] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 10 chiuse
+[2026-12-29 15:06:05] totale: codice 0 in 2s -   Oklahoma City Thunder - Milwaukee Bucks (fra 594 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Brooklyn Nets (fra 714 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 714 min): minuti persi nuovi 0.0, in dubbio 32.1 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 15:06:05] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 15:06:06] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 15:07:08] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:11:10] totale: codice 0 in 2s -   Oklahoma City Thunder - Milwaukee Bucks (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Brooklyn Nets (fra 709 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 709 min): minuti persi nuovi 0.0, in dubbio 32.1 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 15:11:12] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:11:13] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 15:11:13] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 15:15:15] eurolega: codice 0 in 2s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:16:17] totale: codice 0 in 2s -   Oklahoma City Thunder - Milwaukee Bucks (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Portland Trail Blazers - Brooklyn Nets (fra 704 min): minuti persi nuovi 0.0, in dubbio 26.8 |   Sacramento Kings - Philadelphia 76ers (fra 704 min): minuti persi nuovi 0.0, in dubbio 32.1 | righe totali 32, nuove quote 0, completate 0
+[2026-12-29 15:16:17] bot_eurolega: codice 0 in 0s - 
+[2026-12-29 15:16:17] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-29 15:19:20] eurolega: codice 0 in 3s - Calendario: 257 record, 0 partite nuove | Fotografie: partite entro 48h 10, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-29 15:19:22] salvato: diretta (3 file)
+[2026-12-29 15:19:53] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 133} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-29 15:19:53] espn_infortuni: codice 0 in 0s - Infortuni: 113 giocatori, 1 righe nuove (cambi)
+[2026-12-29 15:19:55] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-29 15:19:55] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-29T15:19:55Z UTC | registrazione: 9 partite oggi, 0 con la regola | righe totali 13, nuove 0, completate 0

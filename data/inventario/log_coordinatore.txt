@@ -31,3 +31,13 @@
 [2026-12-30 07:07:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
 [2026-12-30 07:07:34] bot_eurolega: codice 0 in 1s - 
 [2026-12-30 07:07:36] salvato: bot eurolega (1 file)
+[2026-12-30 07:07:37] salvato: rapido (7 file)
+[2026-12-30 07:17:44] eurolega: codice 0 in 7s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-30 07:22:44] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 07:27:50] eurolega: codice 0 in 6s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-30 07:37:10] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | squadre con una partita iniziata e box non ancora disponibile: HOU, LAL | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 07:37:31] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-30T07:37:30Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
+[2026-12-30 07:37:57] eurolega: codice 0 in 6s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-30 07:37:57] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 07:37:59] bot_eurolega: codice 0 in 2s - 
+[2026-12-30 07:38:01] salvato: bot eurolega (1 file)

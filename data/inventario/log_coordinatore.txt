@@ -156,3 +156,43 @@
 [2026-12-30 19:18:17] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 402 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 402 min): minuti persi nuovi 0.0, in dubbio 22.7 |   Golden State Warriors - Houston Rockets (fra 462 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 33, nuove quote 0, completate 0
 [2026-12-30 19:18:39] salvato: diretta (5 file)
 [2026-12-30 19:19:02] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-30 19:19:03] salvato: rapido (6 file)
+[2026-12-30 19:19:23] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T19:19:23Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
+[2026-12-30 19:19:44] espn_infortuni: codice 0 in 0s - Infortuni: 112 giocatori, 2 righe nuove (cambi)
+[2026-12-30 19:20:09] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:20:13] eurolega: codice 0 in 4s - Calendario: 260 record, 0 partite nuove | Fotografie: partite entro 48h 2, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-30 19:20:13] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 19:23:14] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 19:23:14] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 19:23:36] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 396 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 396 min): minuti persi nuovi 0.0, in dubbio 22.7 |   Golden State Warriors - Houston Rockets (fra 456 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 33, nuove quote 0, completate 0
+[2026-12-30 19:24:22] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:24:24] eurolega: codice 0 in 3s - Calendario: 260 record, 0 partite nuove | Fotografie: partite entro 48h 2, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 19:28:29] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:28:32] eurolega: codice 0 in 2s - Calendario: 260 record, 0 partite nuove | Fotografie: partite entro 48h 2, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 19:28:32] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 19:28:34] salvato: bot eurolega (1 file)
+[2026-12-30 19:28:56] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 391 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 391 min): minuti persi nuovi 0.0, in dubbio 22.7 |   Golden State Warriors - Houston Rockets (fra 451 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 33, nuove quote 0, completate 0
+[2026-12-30 19:32:42] diretta: codice 0 in 6s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:32:48] eurolega: codice 0 in 6s - Calendario: 256 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 1, esiti {'ok': 1}, righe 'live' scritte 1
+[2026-12-30 19:33:48] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 19:33:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 19:34:11] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 386 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 386 min): minuti persi nuovi 0.0, in dubbio 22.7 |   Golden State Warriors - Houston Rockets (fra 446 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 33, nuove quote 0, completate 0
+[2026-12-30 19:35:31] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 16 chiuse
+[2026-12-30 19:36:55] diretta: codice 0 in 5s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:36:58] eurolega: codice 0 in 2s - Calendario: 254 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 19:38:58] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 19:38:58] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 19:39:20] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 381 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 381 min): minuti persi nuovi 0.0, in dubbio 22.7 |   Golden State Warriors - Houston Rockets (fra 441 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 33, nuove quote 0, completate 0
+[2026-12-30 19:40:00] espn_infortuni: codice 0 in 0s - Infortuni: 112 giocatori, 1 righe nuove (cambi)
+[2026-12-30 19:41:07] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 3, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:41:10] eurolega: codice 0 in 3s - Calendario: 254 record, 0 partite nuove | Fotografie: partite entro 48h 1, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 19:44:10] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 19:44:11] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 19:44:32] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 375 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 375 min): minuti persi nuovi 0.0, in dubbio 22.7 |   Golden State Warriors - Houston Rockets (fra 435 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 33, nuove quote 0, completate 0
+[2026-12-30 19:45:20] diretta: codice 0 in 8s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 1, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:45:23] eurolega: codice 0 in 3s - Calendario: 254 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 19:49:35] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 19:49:36] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T19:49:36Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
+[2026-12-30 19:49:38] eurolega: codice 0 in 2s - Calendario: 254 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 19:49:38] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 19:49:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)

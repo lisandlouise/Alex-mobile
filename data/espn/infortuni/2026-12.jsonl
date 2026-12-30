@@ -2993,3 +2993,8 @@
 {"t":1798586293,"a":"5075626","team":"LA Clippers","n":"Baba Miller","ev":"gone","s":"Day-To-Day"}
 {"t":1798586293,"a":"4432170","team":"LA Clippers","n":"Isaiah Jackson","ev":"gone","s":"Out"}
 {"team":"Golden State Warriors","n":"Anthony Davis","pos":"F","s":"Out","d":"2026-12-29T23:25Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Not Injury Related","returnDate":"2027-01-02"},"c":"Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.","t":1798587511,"a":"6583","ev":"chg"}
+{"team":"San Antonio Spurs","n":"Jordan McLaughlin","pos":"G","s":"Day-To-Day","d":"2026-12-28T23:05Z","det":{},"c":"McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.","t":1798588712,"a":"3134916","ev":"chg"}
+{"team":"Utah Jazz","n":"Jusuf Nurkic","pos":"C","s":"Out","d":"2026-12-30T00:05Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Foot","location":"Leg","side":"Right","returnDate":"2027-01-01"},"c":"Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.","t":1798589931,"a":"3102530","ev":"chg"}
+{"t":1798589931,"a":"3134916","team":"San Antonio Spurs","n":"Jordan McLaughlin","ev":"gone","s":"Day-To-Day"}
+{"t":1798589931,"a":"5104157","team":"San Antonio Spurs","n":"Victor Wembanyama","ev":"gone","s":"Day-To-Day"}
+{"t":1798589931,"a":"4065663","team":"Utah Jazz","n":"Josh Okogie","ev":"gone","s":"Day-To-Day"}

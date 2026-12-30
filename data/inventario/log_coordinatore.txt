@@ -85,3 +85,16 @@
 [2026-12-30 09:38:20] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-30T09:38:19Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
 [2026-12-30 09:38:41] bot_eurolega: codice 0 in 1s - 
 [2026-12-30 09:38:42] salvato: bot eurolega (1 file)
+[2026-12-30 09:38:43] salvato: rapido (2 file)
+[2026-12-30 09:39:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 09:39:26] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 09:49:28] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 09:54:08] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 09:59:30] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 10:07:12] salvato: diretta (1 file)
+[2026-12-30 10:08:13] totale: codice 0 in 1s - infortuni: 104 giocatori nel report (stati: {'Out': 83, 'Day-To-Day': 21, '>dubbio per la nota': 1}), lettura 2026-12-30T09:08:08Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 10:08:17] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 131} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 10:08:17] espn_infortuni: codice 0 in 0s - Infortuni: 104 giocatori, 0 righe nuove (cambi)
+[2026-12-30 10:08:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T10:08:37Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
+[2026-12-30 10:08:58] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 10:08:59] salvato: bot eurolega (1 file)

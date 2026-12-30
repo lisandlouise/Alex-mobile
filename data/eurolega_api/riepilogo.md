@@ -13,6 +13,6 @@
 | 2023 | 331 | 0 | 7165 |
 | 2024 | 330 | 0 | 7106 |
 | 2025 | 402 | 0 | 8741 |
-| 2026 | 191 | 0 | 4289 |
+| 2026 | 195 | 0 | 4381 |
 
 Una stagione regolare completa ha circa 306 partite (34 squadre-giornate x 18 squadre / 2) piu' i playoff; 2019-20 e' stata interrotta dal Covid.

@@ -232,3 +232,33 @@
 [2026-12-30 15:43:44] espn_infortuni: codice 0 in 0s - Infortuni: 105 giocatori, 1 righe nuove (cambi)
 [2026-12-30 15:43:47] eurolega: codice 0 in 3s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-30 15:44:08] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-30T15:44:08Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
+[2026-12-30 15:44:10] salvato: rapido (6 file)
+[2026-12-30 15:47:12] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 613 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 613 min): minuti persi nuovi 0.0, in dubbio 30.3 |   Golden State Warriors - Houston Rockets (fra 673 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 15:47:12] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 15:47:13] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 15:47:14] salvato: bot eurolega (1 file)
+[2026-12-30 15:47:57] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 15:51:59] eurolega: codice 0 in 3s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 15:52:21] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 608 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 608 min): minuti persi nuovi 0.0, in dubbio 30.3 |   Golden State Warriors - Houston Rockets (fra 668 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 15:52:22] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 15:52:22] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 15:56:05] eurolega: codice 0 in 3s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 15:57:27] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 603 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 603 min): minuti persi nuovi 0.0, in dubbio 30.3 |   Golden State Warriors - Houston Rockets (fra 663 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 15:57:27] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 15:57:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 16:00:11] eurolega: codice 0 in 3s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 16:02:32] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 597 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 597 min): minuti persi nuovi 0.0, in dubbio 30.3 |   Golden State Warriors - Houston Rockets (fra 657 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 16:02:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 16:02:33] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 16:02:33] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 16:03:54] espn_infortuni: codice 0 in 0s - Infortuni: 106 giocatori, 1 righe nuove (cambi)
+[2026-12-30 16:04:17] eurolega: codice 0 in 3s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 16:07:39] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 592 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 592 min): minuti persi nuovi 0.0, in dubbio 30.3 |   Golden State Warriors - Houston Rockets (fra 652 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 16:07:39] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 16:07:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 16:08:22] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 16:12:24] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 16:12:46] totale: codice 0 in 2s -   Phoenix Suns - Philadelphia 76ers (fra 587 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Utah Jazz - New York Knicks (fra 587 min): minuti persi nuovi 0.0, in dubbio 30.3 |   Golden State Warriors - Houston Rockets (fra 647 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 16:12:47] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 16:12:47] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 16:14:27] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T16:14:27Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0

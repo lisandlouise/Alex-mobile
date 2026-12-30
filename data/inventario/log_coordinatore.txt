@@ -25,3 +25,29 @@
 [2026-12-30 12:08:01] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-30 12:12:42] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | partite nelle prossime 12 ore: 1 |   Detroit Pistons - New Orleans Pelicans (fra 707 min): minuti persi nuovi 0.0, in dubbio 24.0 | righe totali 32, nuove quote 0, completate 0
 [2026-12-30 12:12:42] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T12:12:42Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0
+[2026-12-30 12:12:44] salvato: rapido (3 file)
+[2026-12-30 12:13:10] eurolega: codice 0 in 6s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 12:13:10] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 12:13:11] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 12:13:13] salvato: bot eurolega (1 file)
+[2026-12-30 12:17:54] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | partite nelle prossime 12 ore: 1 |   Detroit Pistons - New Orleans Pelicans (fra 702 min): minuti persi nuovi 0.0, in dubbio 24.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 12:18:14] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 12:18:15] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 12:22:56] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | partite nelle prossime 12 ore: 1 |   Detroit Pistons - New Orleans Pelicans (fra 697 min): minuti persi nuovi 0.0, in dubbio 24.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 12:23:24] eurolega: codice 0 in 7s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 12:23:24] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 12:23:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 12:28:05] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | partite nelle prossime 12 ore: 1 |   Detroit Pistons - New Orleans Pelicans (fra 692 min): minuti persi nuovi 0.0, in dubbio 24.0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 12:28:25] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 12:28:26] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 12:28:26] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 12:33:07] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Detroit Pistons - New Orleans Pelicans (fra 687 min): minuti persi nuovi 0.0, in dubbio 24.0 |   Toronto Raptors - Washington Wizards (fra 717 min): minuti persi nuovi 35.3, in dubbio 56.3 | Anthony Davis (WSH, 35) | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 12:33:32] eurolega: codice 0 in 4s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 12:33:32] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 12:33:32] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 12:38:14] totale: codice 0 in 1s - partite nelle prossime 12 ore: 2 |   Detroit Pistons - New Orleans Pelicans (fra 682 min): minuti persi nuovi 0.0, in dubbio 24.0 |   Toronto Raptors - Washington Wizards (fra 712 min): minuti persi nuovi 35.3, in dubbio 56.3 | Anthony Davis (WSH, 35) | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 12:38:34] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 12:38:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-30 12:42:41] diretta: codice 0 in 7s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 346, 1: 131} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 12:42:42] espn_infortuni: codice 0 in 0s - Infortuni: 104 giocatori, 0 righe nuove (cambi)
+[2026-12-30 12:43:02] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T12:43:02Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: gia' registrata | righe totali 14, nuove 0, completate 0

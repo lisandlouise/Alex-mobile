@@ -14,3 +14,20 @@
 [2026-12-30 06:22:02] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
 [2026-12-30 06:27:04] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-30 06:36:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | squadre con una partita iniziata e box non ancora disponibile: HOU, LAL | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 06:36:47] salvato: rapido (5 file)
+[2026-12-30 06:37:07] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T06:37:07Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 13, nuove 0, completate 0
+[2026-12-30 06:37:09] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 06:37:09] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 06:37:10] bot_eurolega: codice 0 in 0s - 
+[2026-12-30 06:37:11] salvato: bot eurolega (1 file)
+[2026-12-30 06:47:13] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 06:52:13] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 06:57:15] eurolega: codice 0 in 2s - Calendario: 253 record, 0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-30 07:06:56] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-29 | squadre con una partita iniziata e box non ancora disponibile: HOU, LAL | partite nelle prossime 12 ore: 0 | righe totali 32, nuove quote 0, completate 0
+[2026-12-30 07:07:27] diretta: codice 0 in 31s - Quote: 1 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 346, 1: 131} | Richieste riuscite 12, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-30 07:07:28] espn_infortuni: codice 0 in 0s - Infortuni: 104 giocatori, 2 righe nuove (cambi)
+[2026-12-30 07:07:28] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-30T07:07:28Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Chicago Bulls - Boston Celtics: REGISTRO ospite a 1.17 (rilevata 2026-12-30T07:07:05Z), Pinnacle non disponibile | righe totali 14, nuove 1, completate 0
+[2026-12-30 07:07:34] eurolega: codice 0 in 6s - Calendario: 253 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 5, da fare 0, esiti {}, righe 'live' scritte 0 | Export: 3599 righe (0 duplicati scartati), 321 colonne in data/diretta_eurolega/flat.csv
+[2026-12-30 07:07:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 15 chiuse
+[2026-12-30 07:07:34] bot_eurolega: codice 0 in 1s - 
+[2026-12-30 07:07:36] salvato: bot eurolega (1 file)

@@ -2998,3 +2998,7 @@
 {"t":1798589931,"a":"3134916","team":"San Antonio Spurs","n":"Jordan McLaughlin","ev":"gone","s":"Day-To-Day"}
 {"t":1798589931,"a":"5104157","team":"San Antonio Spurs","n":"Victor Wembanyama","ev":"gone","s":"Day-To-Day"}
 {"t":1798589931,"a":"4065663","team":"Utah Jazz","n":"Josh Okogie","ev":"gone","s":"Day-To-Day"}
+{"team":"Memphis Grizzlies","n":"Kris Murray","pos":"F","s":"Out","d":"2026-12-30T00:14Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Back","location":"Torso","detail":"Soreness","returnDate":"2027-01-03"},"c":"Murray (back) has been ruled out for Tuesday's game against the Spurs.","t":1798590657,"a":"4594326","ev":"chg"}
+{"team":"Golden State Warriors","n":"De'Anthony Melton","pos":"G","s":"Out","d":"2026-12-30T00:37Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Knee","location":"Leg","detail":"Soreness","side":"Left","returnDate":"2027-01-02"},"c":"Melton (knee) has been ruled out for Wednesday's game against the Rockets.","t":1798591877,"a":"4066436","ev":"chg"}
+{"team":"Golden State Warriors","n":"Stephen Curry","pos":"G","s":"Out","d":"2026-12-30T00:36Z","det":{"fantasyStatus":{"description":"OUT","abbreviation":"OUT"},"type":"Knee","location":"Leg","detail":"Bruise","side":"Right","returnDate":"2027-01-02"},"c":"Curry (knee) has been ruled out for Wednesday's game against Houston.","t":1798591877,"a":"3975","ev":"chg"}
+{"t":1798591877,"a":"3213","team":"Golden State Warriors","n":"Al Horford","ev":"gone","s":"Day-To-Day"}

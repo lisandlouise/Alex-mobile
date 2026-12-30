@@ -336,8 +336,9 @@ def testo_avviso(g, v, mod, imp, frac, intest="", scaduta_min=None, neutro=False
     alt = " · ".join("%s %s" % (k, it(q)) for k, q in v["altri"])
     righe.append("Quota migliore: %s %s%s" % (v["book"], it(v["q"]), " (%s)" % alt if alt else ""))
     if v["ap"]:
-        fr = {"su": "⬆️ (quota salita: segnale forte)", "giu": "⬇️ (quota scesa)", "ferma": "(ferma)"}[v["mov"]]
-        righe.append("Apertura %s → ora %s %s" % (it(v["ap"]), it(v["q"]), fr))
+        d = v["q"] - v["ap"]
+        fr = {"su": "⬆️", "giu": "⬇️", "ferma": "ferma"}[v["mov"]]
+        righe.append("Apertura %s → ora %s %s (%s%s)" % (it(v["ap"]), it(v["q"]), fr, "+" if d >= 0 else "−", it(abs(d))))
     if neutro:
         puntata = "Nessuna puntata suggerita (solo finta)"
     elif imp is None:

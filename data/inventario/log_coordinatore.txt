@@ -1,280 +1,37 @@
-[2026-12-31 10:06:38] avvio, durata massima 335 minuti
-[2026-12-31 10:06:40] totale: codice 0 in 2s -   Cleveland Cavaliers - LA Clippers (fra 593 min): minuti persi nuovi 0.0, in dubbio 44.5 |   Indiana Pacers - Orlando Magic (fra 593 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 653 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 10:06:44] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 2, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-31 10:06:44] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 10:06:47] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-31 10:06:47] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T10:06:47Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 10:06:50] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 10:06:50] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 10:06:50] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 10:06:51] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 10:07:01] api_eurolega: codice 0 in 10s - E2026: 0 partite nuove, 200 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3498 righe | Richieste riuscite 20, fallite 0
-[2026-12-31 10:07:02] assenze_eurolega: codice 0 in 0s - Fatto: 3498 partite, 5425 assenze dedotte (249 oltre 10 partite, 2078 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
-[2026-12-31 10:17:05] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 10:22:05] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 10:27:08] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 10:36:49] totale: codice 0 in 1s -   Cleveland Cavaliers - LA Clippers (fra 563 min): minuti persi nuovi 0.0, in dubbio 44.5 |   Indiana Pacers - Orlando Magic (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 623 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 10:36:49] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T10:36:49Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 10:36:51] salvato: rapido (3 file)
-[2026-12-31 10:37:14] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 10:37:14] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 10:37:14] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 10:37:16] salvato: bot eurolega (1 file)
-[2026-12-31 10:47:19] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 10:52:19] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 10:57:22] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 11:07:04] totale: codice 0 in 2s -   Indiana Pacers - Orlando Magic (fra 533 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 593 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 713 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 11:07:17] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-31 11:07:17] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 11:07:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T11:07:17Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 11:07:18] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:07:19] salvato: bot eurolega (1 file)
-[2026-12-31 11:07:20] salvato: rapido (4 file)
-[2026-12-31 11:07:43] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 11:07:43] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 11:12:24] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:12:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:17:25] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:17:25] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:17:48] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 11:22:29] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:22:29] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:22:49] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 11:27:30] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:27:31] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:27:54] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 11:32:35] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:32:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:37:16] totale: codice 0 in 2s -   Indiana Pacers - Orlando Magic (fra 503 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 563 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 683 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 11:37:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T11:37:37Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 11:37:37] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:37:39] salvato: bot eurolega (1 file)
-[2026-12-31 11:37:40] salvato: rapido (2 file)
-[2026-12-31 11:38:03] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 11:38:03] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 11:42:44] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:42:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:47:45] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:47:45] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:48:08] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 11:52:49] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:52:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:53:09] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 11:57:50] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 11:57:50] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 11:58:14] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:02:54] bot_eurolega: codice 0 in 1s - Telegram getUpdates non riuscito: URLError
-[2026-12-31 12:02:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:06:57] salvato: diretta (2 file)
-[2026-12-31 12:07:18] totale: codice 0 in 2s -   Indiana Pacers - Orlando Magic (fra 473 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 533 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 653 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:07:33] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 347, 1: 136} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-31 12:07:33] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 12:07:53] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T12:07:53Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 12:07:55] salvato: rapido (4 file)
-[2026-12-31 12:08:20] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:08:20] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 12:08:21] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:08:22] salvato: bot eurolega (1 file)
-[2026-12-31 12:12:23] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 468 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 528 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 648 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:13:24] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:13:25] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:17:26] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 463 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 523 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 643 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:18:31] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:18:31] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:18:32] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:22:33] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 457 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 517 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 637 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:23:33] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 12:23:34] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:23:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:27:35] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 452 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 512 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 632 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:27:35] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 12:28:42] eurolega: codice 0 in 6s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:28:42] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:28:42] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:32:44] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 447 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 507 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 627 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:33:44] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:33:45] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:37:46] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 442 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 502 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 622 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:38:06] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T12:38:06Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 12:38:08] salvato: rapido (3 file)
-[2026-12-31 12:38:52] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:38:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 12:38:53] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:38:55] salvato: bot eurolega (1 file)
-[2026-12-31 12:42:56] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 437 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 497 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 617 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:43:57] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:43:57] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:47:37] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 12:47:59] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 432 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 492 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 612 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:49:04] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:49:04] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:49:04] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:53:06] totale: codice 0 in 1s -   Indiana Pacers - Orlando Magic (fra 427 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 487 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 607 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:54:06] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 12:54:06] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:54:07] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 12:58:08] totale: codice 0 in 2s -   Indiana Pacers - Orlando Magic (fra 422 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 482 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 602 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 12:59:14] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 12:59:14] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 12:59:14] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:03:16] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 597 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 717 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 717 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:04:17] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:04:17] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:07:00] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-31 13:07:55] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-31 13:07:56] espn_infortuni: codice 0 in 1s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 13:08:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T13:08:16Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 13:08:18] salvato: rapido (4 file)
-[2026-12-31 13:08:39] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 591 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 711 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:09:22] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 13:09:22] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 13:09:23] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:09:25] salvato: bot eurolega (1 file)
-[2026-12-31 13:13:46] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 586 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 706 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:14:27] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:14:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:18:49] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 581 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 701 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:19:32] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 13:19:33] bot_eurolega: codice 0 in 2s - 
-[2026-12-31 13:19:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:23:55] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 576 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 696 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:24:35] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 13:24:36] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:24:36] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:27:57] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 13:28:58] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 571 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 691 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:29:42] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 13:29:42] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:29:42] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:34:04] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 566 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 686 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 686 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:34:45] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:34:45] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:38:26] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-31T13:38:25Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 13:38:28] salvato: rapido (3 file)
-[2026-12-31 13:39:10] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 561 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 681 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 681 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:39:52] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 13:39:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 13:39:53] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:39:54] salvato: bot eurolega (1 file)
-[2026-12-31 13:44:16] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 556 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 676 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 676 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:44:57] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:44:57] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:47:57] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 13:49:19] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 551 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 671 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 671 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:50:02] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 13:50:02] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:50:03] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:54:24] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 546 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 666 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 666 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 13:55:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 13:55:05] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 13:55:05] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 13:59:27] totale: codice 0 in 2s -   Sacramento Kings - Brooklyn Nets (fra 541 min): minuti persi nuovi 0.0, in dubbio 33.3 |   New Orleans Pelicans - Los Angeles Lakers (fra 661 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 661 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:00:10] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:00:11] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:00:11] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:04:13] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:04:35] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 655 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 715 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:05:17] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:05:17] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:06:59] salvato: diretta (1 file)
-[2026-12-31 14:07:21] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-31 14:08:23] diretta: codice 0 in 22s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 8, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 11, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-31 14:08:23] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 14:08:26] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:08:46] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T14:08:46Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 14:08:47] salvato: rapido (4 file)
-[2026-12-31 14:09:50] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 650 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 710 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:10:10] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 14:10:32] bot_eurolega: codice 0 in 2s - 
-[2026-12-31 14:10:33] salvato: bot eurolega (1 file)
-[2026-12-31 14:12:36] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:14:58] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 645 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 645 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 705 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:15:38] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:15:38] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:16:41] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:20:03] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 640 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 640 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 700 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:20:45] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:20:46] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:20:46] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:24:49] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:25:10] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 635 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 635 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 695 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:25:10] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 14:25:51] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:25:51] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:28:32] espn_infortuni: codice 0 in 1s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 14:28:58] eurolega: codice 0 in 6s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:30:20] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 630 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 630 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 690 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:31:00] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:31:01] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:33:03] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:35:25] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 625 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 625 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 685 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:36:06] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:36:07] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:37:09] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:38:50] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T14:38:49Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 14:38:51] salvato: rapido (3 file)
-[2026-12-31 14:40:11] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 14:40:34] totale: codice 0 in 3s -   New Orleans Pelicans - Los Angeles Lakers (fra 619 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 619 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 679 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:41:16] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:41:17] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:41:19] salvato: bot eurolega (1 file)
-[2026-12-31 14:45:21] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:45:43] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 614 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 614 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 674 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:46:24] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:46:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:48:44] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 14:49:27] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:50:49] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 609 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 669 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:51:30] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:51:30] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:53:32] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 14:55:12] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 14:55:54] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 604 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 664 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 14:56:35] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 14:56:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 14:57:38] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:01:00] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 599 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 599 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 659 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:01:43] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:01:44] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:01:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:05:46] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:06:09] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 594 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 594 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 654 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:06:49] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:06:50] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:07:32] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2026-12-31 15:08:47] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
-[2026-12-31 15:08:47] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
-[2026-12-31 15:09:08] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T15:09:07Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 15:09:09] salvato: rapido (4 file)
-[2026-12-31 15:09:51] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:10:31] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 15:11:14] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 649 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:11:55] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:11:56] salvato: bot eurolega (1 file)
-[2026-12-31 15:13:59] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:16:21] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 644 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:17:02] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:17:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:18:04] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:21:26] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 579 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 579 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 639 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:22:09] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:22:09] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:22:10] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:25:50] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2026-12-31 15:26:13] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:26:35] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 573 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 573 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 633 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:27:16] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:27:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:28:56] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 2 righe nuove (cambi)
-[2026-12-31 15:30:19] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:31:41] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 568 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 568 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 628 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:32:22] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:32:22] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:34:24] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:36:46] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 623 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
-[2026-12-31 15:37:27] bot_eurolega: codice 0 in 1s - 
-[2026-12-31 15:37:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2026-12-31 15:38:29] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2026-12-31 15:39:10] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-31T15:39:09Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
-[2026-12-31 15:39:12] salvato: rapido (5 file)
-[2026-12-31 15:41:52] fine del tempo: salvataggio finale
+[2026-12-31 15:42:27] avvio, durata massima 335 minuti
+[2026-12-31 15:42:29] totale: codice 0 in 3s -   New Orleans Pelicans - Los Angeles Lakers (fra 558 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 558 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 618 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:42:33] diretta: codice 0 in 4s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-31 15:42:34] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 0 righe nuove (cambi)
+[2026-12-31 15:42:36] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-31 15:42:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T15:42:36Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
+[2026-12-31 15:42:39] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:42:39] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 15:42:40] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:42:42] salvato: bot eurolega (1 file)
+[2026-12-31 15:42:51] api_eurolega: codice 0 in 10s - E2026: 0 partite nuove, 200 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3498 righe | Richieste riuscite 20, fallite 0
+[2026-12-31 15:42:52] assenze_eurolega: codice 0 in 0s - Fatto: 3498 partite, 5425 assenze dedotte (249 oltre 10 partite, 2078 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
+[2026-12-31 15:46:55] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:47:37] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 552 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 552 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 612 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:47:57] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 15:47:58] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:51:00] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:52:42] totale: codice 0 in 3s -   New Orleans Pelicans - Los Angeles Lakers (fra 547 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 547 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 607 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:53:03] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 15:53:03] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:55:05] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:57:47] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 542 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 542 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 602 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:57:47] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 15:58:08] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 15:58:08] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:59:11] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 16:02:53] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 537 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 537 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 597 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 16:02:53] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 1 righe nuove (cambi)
+[2026-12-31 16:03:15] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 16:03:16] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 16:03:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 16:07:19] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 16:08:01] totale: codice 0 in 3s -   New Orleans Pelicans - Los Angeles Lakers (fra 532 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 532 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 592 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 16:08:22] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 16:08:22] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 16:11:24] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 16:12:45] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-31T16:12:44Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0

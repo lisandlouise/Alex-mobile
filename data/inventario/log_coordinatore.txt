@@ -276,3 +276,5 @@
 [2026-12-31 15:37:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2026-12-31 15:38:29] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-31 15:39:10] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-31T15:39:09Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
+[2026-12-31 15:39:12] salvato: rapido (5 file)
+[2026-12-31 15:41:52] fine del tempo: salvataggio finale

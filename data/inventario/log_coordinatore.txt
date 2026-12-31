@@ -29,3 +29,23 @@
 [2026-12-31 11:07:17] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T11:07:17Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
 [2026-12-31 11:07:18] bot_eurolega: codice 0 in 1s - 
 [2026-12-31 11:07:19] salvato: bot eurolega (1 file)
+[2026-12-31 11:07:20] salvato: rapido (4 file)
+[2026-12-31 11:07:43] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 11:07:43] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 11:12:24] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 11:12:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 11:17:25] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 11:17:25] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 11:17:48] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 11:22:29] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 11:22:29] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 11:22:49] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 11:27:30] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 11:27:31] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 11:27:54] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 11:32:35] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 11:32:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 11:37:16] totale: codice 0 in 2s -   Indiana Pacers - Orlando Magic (fra 503 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 563 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) |   Sacramento Kings - Brooklyn Nets (fra 683 min): minuti persi nuovi 0.0, in dubbio 33.3 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 11:37:37] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T11:37:37Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
+[2026-12-31 11:37:37] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 11:37:39] salvato: bot eurolega (1 file)

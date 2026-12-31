@@ -301,27 +301,27 @@
   }
  },
  "2026-27": {
-  "partite": 300,
-  "finite": 195,
-  "controllate": 195,
-  "con_quote_bet365": 195,
-  "con_moneyline": 195,
-  "ml_quote_cambiate": 156,
-  "con_totale": 195,
-  "totale_prezzi_non_standard": 195,
+  "partite": 310,
+  "finite": 200,
+  "controllate": 200,
+  "con_quote_bet365": 200,
+  "con_moneyline": 200,
+  "ml_quote_cambiate": 160,
+  "con_totale": 200,
+  "totale_prezzi_non_standard": 200,
   "righe_totale_medie": 3.6,
-  "con_handicap": 195,
-  "handicap_prezzi_non_standard": 195,
+  "con_handicap": 200,
+  "handicap_prezzi_non_standard": 200,
   "righe_handicap_medie": 3.1,
   "con_primo_tempo_bet365": 0,
   "con_primo_quarto_bet365": 0,
   "con_sisal": 0,
-  "versione_quote_2": 195,
+  "versione_quote_2": 200,
   "fasi": {
-   "regular": 300
+   "regular": 310
   },
   "stage": {
-   "EUROPA: Eurolega": 300
+   "EUROPA: Eurolega": 310
   }
  }
 }

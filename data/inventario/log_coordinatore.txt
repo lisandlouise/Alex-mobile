@@ -245,3 +245,34 @@
 [2026-12-31 15:08:47] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 6, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 8, fallite 0. Partite ancora senza controllo quote: 0
 [2026-12-31 15:08:47] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
 [2026-12-31 15:09:08] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T15:09:07Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
+[2026-12-31 15:09:09] salvato: rapido (4 file)
+[2026-12-31 15:09:51] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:10:31] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 15:11:14] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 589 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 649 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:11:55] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:11:56] salvato: bot eurolega (1 file)
+[2026-12-31 15:13:59] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:16:21] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 584 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 644 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:17:02] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:17:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:18:04] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:21:26] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 579 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 579 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 639 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:22:09] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:22:09] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:22:10] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:25:50] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 15:26:13] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:26:35] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 573 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 573 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 633 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:27:16] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:27:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:28:56] espn_infortuni: codice 0 in 0s - Infortuni: 116 giocatori, 2 righe nuove (cambi)
+[2026-12-31 15:30:19] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:31:41] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 568 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 568 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 628 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:32:22] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:32:22] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:34:24] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:36:46] totale: codice 0 in 2s -   New Orleans Pelicans - Los Angeles Lakers (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Oklahoma City Thunder - Miami Heat (fra 563 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Phoenix Suns - New York Knicks (fra 623 min): minuti persi nuovi 0.0, in dubbio 0.0 | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 15:37:27] bot_eurolega: codice 0 in 1s - 
+[2026-12-31 15:37:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2026-12-31 15:38:29] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 15:39:10] registro: codice 0 in 1s - # Registro giocate finte - 2026-12-31T15:39:09Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0

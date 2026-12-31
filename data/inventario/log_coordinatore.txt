@@ -142,3 +142,13 @@
 [2026-12-31 09:23:55] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-31 09:31:18] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
 [2026-12-31 09:32:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T09:32:18Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
+[2026-12-31 09:32:19] salvato: rapido (4 file)
+[2026-12-31 09:32:40] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 09:32:41] salvato: bot eurolega (1 file)
+[2026-12-31 09:33:02] totale: codice 0 in 1s -   Cleveland Cavaliers - LA Clippers (fra 627 min): minuti persi nuovi 0.0, in dubbio 44.5 |   Indiana Pacers - Orlando Magic (fra 627 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 687 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 09:34:04] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 09:34:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 09:44:05] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 09:49:05] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 09:54:07] eurolega: codice 0 in 1s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 10:02:27] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T10:02:27Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0

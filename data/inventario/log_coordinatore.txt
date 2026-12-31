@@ -129,3 +129,16 @@
 [2026-12-31 08:48:35] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
 [2026-12-31 08:53:36] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2026-12-31 09:02:16] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T09:02:16Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0
+[2026-12-31 09:02:18] salvato: rapido (2 file)
+[2026-12-31 09:02:38] bot_eurolega: codice 0 in 0s - 
+[2026-12-31 09:02:40] salvato: bot eurolega (1 file)
+[2026-12-31 09:03:01] totale: codice 0 in 1s -   Cleveland Cavaliers - LA Clippers (fra 657 min): minuti persi nuovi 0.0, in dubbio 44.5 |   Indiana Pacers - Orlando Magic (fra 657 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Minnesota Timberwolves - Denver Nuggets (fra 717 min): minuti persi nuovi 21.7, in dubbio 0.0 | Derrick Jones Jr. (DEN, 22) | righe totali 37, nuove quote 0, completate 0
+[2026-12-31 09:03:10] diretta: codice 0 in 10s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 5, errori 0 | Codici stato visti: {3: 133, 1: 136} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
+[2026-12-31 09:03:52] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 09:03:52] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 09:11:32] espn_infortuni: codice 0 in 0s - Infortuni: 114 giocatori, 0 righe nuove (cambi)
+[2026-12-31 09:13:54] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 09:18:54] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2026-12-31 09:23:55] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2026-12-31 09:31:18] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2026-12-31 09:32:18] registro: codice 0 in 0s - # Registro giocate finte - 2026-12-31T09:32:18Z UTC | registrazione: 9 partite oggi, 1 con la regola |   New Orleans Pelicans - Los Angeles Lakers: gia' registrata | righe totali 15, nuove 0, completate 0

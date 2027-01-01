@@ -35,3 +35,35 @@
 [2027-01-01 14:31:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2027-01-01 14:34:42] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2027-01-01 14:36:02] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T14:36:02Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
+[2027-01-01 14:36:03] salvato: rapido (3 file)
+[2027-01-01 14:36:25] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 624 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 654 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 714 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:36:25] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-01 14:36:46] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:36:47] salvato: bot eurolega (1 file)
+[2027-01-01 14:38:51] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:41:33] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 618 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 648 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 708 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:41:53] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:41:54] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:42:56] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:46:17] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
+[2027-01-01 14:46:38] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 613 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 643 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 703 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:47:01] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:47:01] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:47:02] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:51:04] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:51:46] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 608 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 638 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 698 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:51:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-01 14:52:06] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:52:07] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:55:09] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:56:51] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 603 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 633 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 693 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:57:11] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:57:12] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:59:14] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 15:01:56] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 598 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 628 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 688 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 15:02:17] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 15:02:17] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 15:03:19] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 15:06:08] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
+[2027-01-01 15:06:11] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2027-01-01 15:06:11] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T15:06:11Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0

@@ -1,6 +1,6 @@
 # Assenze di rotazione Eurolega dedotte dai tabellini dell'API ufficiale (metodo NBA versione 3, rotazione 8, minimo 12 minuti)
 
-Generato: 2027-01-01 14:06 UTC
+Generato: 2027-01-01 19:42 UTC
 
 - Partite lette: 3498 (senza colonna MIN, scartate: 0)
 - Squadra-partita valutate (>= 5 partite di storia nella stagione): 5896

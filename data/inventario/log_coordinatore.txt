@@ -182,3 +182,8 @@
 [2027-01-01 08:13:26] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
 [2027-01-01 08:15:46] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
 [2027-01-01 08:19:49] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 08:26:11] salvato: rapido (4 file)
+[2027-01-01 08:26:31] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T08:26:31Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
+[2027-01-01 08:26:32] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 08:26:33] salvato: bot eurolega (1 file)
+[2027-01-01 08:29:13] fine del tempo: salvataggio finale

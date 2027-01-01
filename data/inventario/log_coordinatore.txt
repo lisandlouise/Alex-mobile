@@ -210,3 +210,6 @@
 [2027-01-01 13:59:04] bot_eurolega: codice 0 in 1s - 
 [2027-01-01 13:59:05] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
 [2027-01-01 14:02:25] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T14:02:25Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
+[2027-01-01 14:02:27] salvato: rapido (3 file)
+[2027-01-01 14:03:49] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 626 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 656 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 686 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:05:09] fine del tempo: salvataggio finale

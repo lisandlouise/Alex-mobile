@@ -1,215 +1,37 @@
-[2027-01-01 08:29:55] avvio, durata massima 335 minuti
-[2027-01-01 08:29:56] totale: codice 0 in 1s - infortuni: 126 giocatori nel report (stati: {'Day-To-Day': 41, 'Out': 85}), lettura 2027-01-01T08:15:46Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 0 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 08:29:59] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
-[2027-01-01 08:30:00] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 08:30:03] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2027-01-01 08:30:03] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T08:30:03Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 08:30:06] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 08:30:06] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 08:30:07] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 08:30:08] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 08:30:19] api_eurolega: codice 0 in 10s - E2026: 0 partite nuove, 200 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3498 righe | Richieste riuscite 20, fallite 0
-[2027-01-01 08:30:19] assenze_eurolega: codice 0 in 1s - Fatto: 3498 partite, 5425 assenze dedotte (249 oltre 10 partite, 2078 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
-[2027-01-01 08:40:22] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 08:45:22] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 08:50:24] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 09:00:06] totale: codice 0 in 1s - infortuni: 126 giocatori nel report (stati: {'Day-To-Day': 41, 'Out': 85}), lettura 2027-01-01T08:30:00Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 0 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 09:00:06] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T09:00:06Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 09:00:08] salvato: rapido (3 file)
-[2027-01-01 09:00:30] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 09:00:30] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 09:00:31] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 09:00:32] salvato: bot eurolega (1 file)
-[2027-01-01 09:10:35] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 09:15:35] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 09:20:38] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 09:30:19] totale: codice 0 in 1s - infortuni: 126 giocatori nel report (stati: {'Day-To-Day': 41, 'Out': 85}), lettura 2027-01-01T08:30:00Z | rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 0 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 09:30:34] diretta: codice 0 in 15s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 6, fallite 0. Partite ancora senza controllo quote: 0
-[2027-01-01 09:30:34] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 09:30:35] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T09:30:34Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 09:30:35] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 09:30:37] salvato: bot eurolega (1 file)
-[2027-01-01 09:30:38] salvato: rapido (4 file)
-[2027-01-01 09:31:01] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 09:31:01] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 09:41:04] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 09:46:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 09:51:07] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 10:00:28] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 720 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 10:00:49] registro: codice 0 in 1s - # Registro giocate finte - 2027-01-01T10:00:49Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 10:00:50] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 10:00:51] salvato: bot eurolega (1 file)
-[2027-01-01 10:00:53] salvato: rapido (2 file)
-[2027-01-01 10:01:16] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 10:01:16] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 10:11:18] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 10:16:19] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 10:21:21] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 10:30:04] salvato: diretta (2 file)
-[2027-01-01 10:30:45] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 689 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 10:30:54] diretta: codice 0 in 9s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 4, fallite 0. Partite ancora senza controllo quote: 0
-[2027-01-01 10:30:54] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 10:30:55] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T10:30:54Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 10:30:55] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 10:30:57] salvato: bot eurolega (1 file)
-[2027-01-01 10:30:58] salvato: rapido (4 file)
-[2027-01-01 10:31:42] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 10:31:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 10:41:45] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 10:46:45] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 10:51:47] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:00:49] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 659 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 11:01:09] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T11:01:09Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 11:01:10] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:01:11] salvato: bot eurolega (1 file)
-[2027-01-01 11:01:13] salvato: rapido (2 file)
-[2027-01-01 11:01:56] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:01:56] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 11:06:17] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:06:17] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:11:18] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:11:18] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:12:00] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:16:21] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:16:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:17:01] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 11:21:22] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:21:22] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:22:05] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:26:25] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 11:26:25] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:30:08] espn_box: codice 0 in 3s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
-[2027-01-01 11:31:10] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 629 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 11:31:22] diretta: codice 0 in 12s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 5, fallite 0. Partite ancora senza controllo quote: 0
-[2027-01-01 11:31:23] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 11:31:23] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T11:31:23Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 11:31:25] salvato: rapido (4 file)
-[2027-01-01 11:31:46] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:31:47] salvato: bot eurolega (1 file)
-[2027-01-01 11:32:10] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:32:11] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 11:36:51] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 11:36:51] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:41:52] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:41:52] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:42:15] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:46:55] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:46:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:47:16] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 11:51:56] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:51:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 11:52:19] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 11:57:00] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 11:57:00] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:01:21] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 599 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:01:42] registro: codice 0 in 1s - # Registro giocate finte - 2027-01-01T12:01:41Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 12:01:44] salvato: rapido (2 file)
-[2027-01-01 12:02:04] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:02:06] salvato: bot eurolega (1 file)
-[2027-01-01 12:02:32] eurolega: codice 0 in 6s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 12:02:32] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 12:06:33] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 593 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:07:14] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 12:07:14] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:11:36] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 588 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:12:16] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:12:16] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:12:42] eurolega: codice 0 in 6s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 12:16:43] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 583 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:17:24] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:17:24] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:17:44] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 12:21:46] totale: codice 0 in 2s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 578 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:22:26] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:22:27] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:22:52] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 12:26:53] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 573 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:27:34] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 12:27:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:30:16] salvato: diretta (1 file)
-[2027-01-01 12:31:50] diretta: codice 0 in 13s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 2, errori 0 | Codici stato visti: {3: 347, 1: 141} | Richieste riuscite 7, fallite 0. Partite ancora senza controllo quote: 0
-[2027-01-01 12:31:50] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 12:31:51] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T12:31:50Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 12:31:52] salvato: rapido (4 file)
-[2027-01-01 12:32:14] totale: codice 0 in 2s -   Washington Wizards - San Antonio Spurs (fra 568 min): minuti persi nuovi 0.0, in dubbio 28.6 |   Detroit Pistons - Orlando Magic (fra 718 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 718 min): minuti persi nuovi 0.0, in dubbio 27.8 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:32:34] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:32:36] salvato: bot eurolega (1 file)
-[2027-01-01 12:33:02] eurolega: codice 0 in 6s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 12:33:02] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 12:37:23] totale: codice 0 in 2s -   Washington Wizards - San Antonio Spurs (fra 563 min): minuti persi nuovi 0.0, in dubbio 28.6 |   Detroit Pistons - Orlando Magic (fra 713 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 713 min): minuti persi nuovi 0.0, in dubbio 27.8 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:37:44] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:37:44] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:42:26] totale: codice 0 in 2s -   Washington Wizards - San Antonio Spurs (fra 558 min): minuti persi nuovi 0.0, in dubbio 28.6 |   Detroit Pistons - Orlando Magic (fra 708 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 708 min): minuti persi nuovi 0.0, in dubbio 27.8 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:42:47] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:42:47] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:43:12] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 12:47:34] totale: codice 0 in 2s -   Washington Wizards - San Antonio Spurs (fra 552 min): minuti persi nuovi 0.0, in dubbio 28.6 |   Detroit Pistons - Orlando Magic (fra 702 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 702 min): minuti persi nuovi 0.0, in dubbio 27.8 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:47:55] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:47:55] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:48:15] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 12:51:55] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 12:52:37] totale: codice 0 in 2s -   Washington Wizards - San Antonio Spurs (fra 547 min): minuti persi nuovi 0.0, in dubbio 28.6 |   Detroit Pistons - Orlando Magic (fra 697 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 697 min): minuti persi nuovi 0.0, in dubbio 27.8 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:52:58] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 12:52:58] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 12:53:22] eurolega: codice 0 in 5s - Calendario: 259 record, 0 partite nuove | Feed stagione 2026-27: +0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 12:57:44] totale: codice 0 in 2s -   Washington Wizards - San Antonio Spurs (fra 542 min): minuti persi nuovi 0.0, in dubbio 28.6 |   Detroit Pistons - Orlando Magic (fra 692 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 692 min): minuti persi nuovi 0.0, in dubbio 27.8 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 12:58:05] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 12:58:05] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:02:06] registro: codice 0 in 1s - # Registro giocate finte - 2027-01-01T13:02:05Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 13:02:07] salvato: rapido (3 file)
-[2027-01-01 13:02:49] totale: codice 0 in 2s -   Detroit Pistons - Orlando Magic (fra 687 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 687 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 717 min): minuti persi nuovi 0.0, in dubbio 54.3 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:03:10] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:03:11] salvato: bot eurolega (1 file)
-[2027-01-01 13:03:35] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 13:03:35] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 13:07:57] totale: codice 0 in 2s -   Detroit Pistons - Orlando Magic (fra 682 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 682 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 712 min): minuti persi nuovi 0.0, in dubbio 54.3 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:08:17] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 13:08:18] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:11:58] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 13:13:00] totale: codice 0 in 2s -   Detroit Pistons - Orlando Magic (fra 677 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 677 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 707 min): minuti persi nuovi 0.0, in dubbio 54.3 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:13:20] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:13:21] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:13:43] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 13:18:05] totale: codice 0 in 2s -   Detroit Pistons - Orlando Magic (fra 672 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 672 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 702 min): minuti persi nuovi 0.0, in dubbio 54.3 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:18:26] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 13:18:26] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:18:46] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 13:23:08] totale: codice 0 in 2s -   Detroit Pistons - Orlando Magic (fra 667 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 667 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 697 min): minuti persi nuovi 0.0, in dubbio 54.3 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:23:29] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:23:29] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:23:52] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 13:28:14] totale: codice 0 in 2s -   Detroit Pistons - Orlando Magic (fra 662 min): minuti persi nuovi 0.0, in dubbio 0.0 |   Toronto Raptors - LA Clippers (fra 662 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 692 min): minuti persi nuovi 0.0, in dubbio 54.3 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:28:35] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:28:35] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:32:14] diretta: codice 0 in 19s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 4, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 9, fallite 0. Partite ancora senza controllo quote: 0
-[2027-01-01 13:32:14] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 13:32:14] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T13:32:14Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 13:32:16] salvato: rapido (4 file)
-[2027-01-01 13:33:18] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 657 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 687 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 717 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:33:39] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:33:40] salvato: bot eurolega (1 file)
-[2027-01-01 13:34:03] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 13:34:03] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 13:38:26] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 652 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 682 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 712 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:38:46] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:38:46] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:43:28] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 647 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 677 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 707 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:43:49] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:43:49] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:44:13] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 13:48:35] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 641 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 671 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 701 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:48:55] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:48:56] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:49:16] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
-[2027-01-01 13:52:16] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
-[2027-01-01 13:53:38] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 636 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 666 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 696 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:53:59] bot_eurolega: codice 0 in 0s - 
-[2027-01-01 13:53:59] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 13:54:22] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
-[2027-01-01 13:58:44] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 631 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 661 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 691 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 13:59:04] bot_eurolega: codice 0 in 1s - 
-[2027-01-01 13:59:05] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
-[2027-01-01 14:02:25] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T14:02:25Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
-[2027-01-01 14:02:27] salvato: rapido (3 file)
-[2027-01-01 14:03:49] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 626 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 656 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 686 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
-[2027-01-01 14:05:09] fine del tempo: salvataggio finale
+[2027-01-01 14:05:47] avvio, durata massima 335 minuti
+[2027-01-01 14:05:49] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 624 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 654 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 684 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:05:52] diretta: codice 0 in 3s - Quote: 0 con Bet365, 0 senza quote Bet365, 0 errori HTTP, 0 risposte in formato imprevisto, 0 moneyline incoerenti | Rilevazioni prematch: 0, errori 0 | Codici stato visti: {3: 134, 1: 141} | Richieste riuscite 1, fallite 0. Partite ancora senza controllo quote: 0
+[2027-01-01 14:05:52] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
+[2027-01-01 14:05:54] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2027-01-01 14:05:54] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T14:05:54Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
+[2027-01-01 14:05:56] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:05:56] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-01 14:05:57] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:06:00] salvato: bot eurolega (1 file)
+[2027-01-01 14:06:09] api_eurolega: codice 0 in 9s - E2026: 0 partite nuove, 200 in archivio. Scarti: {'Boxscore: vuota': 10} | partite.csv: 3498 righe | Richieste riuscite 20, fallite 0
+[2027-01-01 14:06:10] assenze_eurolega: codice 0 in 1s - Fatto: 3498 partite, 5425 assenze dedotte (249 oltre 10 partite, 2078 nuove). Vedi data/eurolega_api/assenze/riepilogo.md
+[2027-01-01 14:10:12] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:10:54] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 619 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 649 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 679 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:11:14] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:11:14] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:14:17] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:15:59] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 614 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 644 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 674 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:16:19] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:16:20] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:18:22] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:21:04] totale: codice 0 in 1s -   Toronto Raptors - LA Clippers (fra 609 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 639 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 669 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:21:04] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-01 14:21:24] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:21:25] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:22:27] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:26:09] totale: codice 0 in 2s -   Toronto Raptors - LA Clippers (fra 604 min): minuti persi nuovi 0.0, in dubbio 27.8 |   Milwaukee Bucks - Philadelphia 76ers (fra 634 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 664 min): minuti persi nuovi 0.0, in dubbio 94.1 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:26:09] espn_infortuni: codice 0 in 0s - Infortuni: 126 giocatori, 0 righe nuove (cambi)
+[2027-01-01 14:26:33] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:26:33] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:26:34] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:30:36] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:31:18] totale: codice 0 in 2s -   Milwaukee Bucks - Philadelphia 76ers (fra 629 min): minuti persi nuovi 0.0, in dubbio 54.3 |   Houston Rockets - Dallas Mavericks (fra 659 min): minuti persi nuovi 0.0, in dubbio 94.1 |   Utah Jazz - Boston Celtics (fra 719 min): minuti persi nuovi 30.9, in dubbio 57.8 | Ace Bailey (UTAH, 31) | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 14:31:38] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 14:31:39] salvataggio bot eurolega: niente da salvare (0 file del repository aggiornati)
+[2027-01-01 14:34:42] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 14:36:02] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T14:36:02Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0

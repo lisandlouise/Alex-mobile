@@ -52,3 +52,13 @@
 [2027-01-01 10:30:55] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T10:30:54Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
 [2027-01-01 10:30:55] bot_eurolega: codice 0 in 1s - 
 [2027-01-01 10:30:57] salvato: bot eurolega (1 file)
+[2027-01-01 10:30:58] salvato: rapido (4 file)
+[2027-01-01 10:31:42] eurolega: codice 0 in 4s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 10:31:42] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-01 10:41:45] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 10:46:45] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-01 10:51:47] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-01 11:00:49] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2026-12-31 | partite nelle prossime 12 ore: 1 |   Washington Wizards - San Antonio Spurs (fra 659 min): minuti persi nuovi 0.0, in dubbio 28.6 | righe totali 41, nuove quote 0, completate 0
+[2027-01-01 11:01:09] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-01T11:01:09Z UTC | registrazione: 6 partite oggi, 1 con la regola |   Milwaukee Bucks - Philadelphia 76ers: gia' registrata | righe totali 16, nuove 0, completate 0
+[2027-01-01 11:01:10] bot_eurolega: codice 0 in 1s - 
+[2027-01-01 11:01:11] salvato: bot eurolega (1 file)

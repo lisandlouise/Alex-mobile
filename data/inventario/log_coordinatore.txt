@@ -212,3 +212,13 @@
 [2027-01-02 06:06:19] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
 [2027-01-02 06:13:01] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
 [2027-01-02 06:18:23] espn_box: codice 0 in 2s - Box score: 4 giorni letti, 0 partite nuove, chiamate 4, errori 0
+[2027-01-02 06:19:05] salvato: rapido (5 file)
+[2027-01-02 06:19:25] registro: codice 0 in 0s - # Registro giocate finte - 2027-01-02T06:19:25Z UTC | registrazione: prima delle 08:00 italiane, salto | righe totali 16, nuove 0, completate 0
+[2027-01-02 06:19:26] bot_eurolega: codice 0 in 1s - 
+[2027-01-02 06:19:27] salvato: bot eurolega (1 file)
+[2027-01-02 06:21:27] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-02 06:23:10] eurolega: codice 0 in 2s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-02 06:33:13] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
+[2027-01-02 06:33:34] totale: codice 0 in 1s - rotazione: 30 squadre, partita piu' recente nei box 2027-01-01 | partite nelle prossime 12 ore: 1 |   Charlotte Hornets - Cleveland Cavaliers (fra 686 min): minuti persi nuovi 0.0, in dubbio 28.5 | righe totali 48, nuove quote 0, completate 0
+[2027-01-02 06:36:34] reg_eurolega: codice 0 in 0s - eurolega_casa_sfavorita: 20 partite (0 nuove), 7 con casa sfavorita all'ultima fotografia, 20 chiuse
+[2027-01-02 06:43:16] eurolega: codice 0 in 3s - Calendario: 259 record, 0 partite nuove | Fotografie: partite entro 48h 0, da fare 0, esiti {}, righe 'live' scritte 0
